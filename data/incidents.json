@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-11-28T16:16:05+00:00",
-  "total": 1717,
+  "updated_at": "2026-11-28T17:16:40+00:00",
+  "total": 1718,
   "date_range": {
-    "start": "2023-01-01",
+    "start": "2024-11-25",
     "end": "2026-11-28"
   },
   "daily_counts_90d": [
@@ -298,11 +298,11 @@
     },
     {
       "date": "2026-11-12",
-      "count": 40
+      "count": 41
     },
     {
       "date": "2026-11-13",
-      "count": 72
+      "count": 73
     },
     {
       "date": "2026-11-14",
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026-11-25",
-      "count": 26
+      "count": 27
     },
     {
       "date": "2026-11-26",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-11-28",
-      "count": 5
+      "count": 6
     },
     {
       "date": "2026-11-29",
@@ -370,6 +370,30 @@
     }
   ],
   "incidents": [
+    {
+      "id": "3a0bde6774f9b1eb",
+      "published_at": "2026-11-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "静岡大学",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 1364,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/dbdd485bbdbb428b1e89b1c47e8e5219e26e70be"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-11-28T17:16:40+00:00",
+      "updated_at": "2026-11-28T17:16:40+00:00"
+    },
     {
       "id": "710c5a81bd44b773",
       "published_at": "2026-11-27T15:00:00+00:00",
@@ -2467,6 +2491,65 @@
       "service_aliases": [],
       "added_at": "2026-11-26T04:16:07+00:00",
       "updated_at": "2026-11-26T04:16:07+00:00"
+    },
+    {
+      "id": "9e21ebb7b6285cd1",
+      "published_at": "2026-11-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "サツドラホールディングス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 229026,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "ab05ff1232dc6230",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/78219e7c200aa24500c4d4abf0724e3a4d031205",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/78219e7c200aa24500c4d4abf0724e3a4d031205"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://satudora.co.jp/news/ps_information_1125"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/78219e7c200aa24500c4d4abf0724e3a4d031205"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/1cbb5e82eed5bd5b9214df20bb6e0dcc9fa7787f"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/cadacb84783aeb5f25cc00aa4def96901c1df4e8"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261125de81337"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/27fd859f3794eb87614acc344b9eea7565ddb9ea"
+        },
+        {
+          "name": "テクノエッジ TechnoEdge",
+          "url": "https://www.techno-edge.net/article/2026/11/25/5814.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "サツドラ公式アプリ",
+      "service_aliases": [],
+      "added_at": "2026-11-25T09:16:11+00:00",
+      "updated_at": "2026-11-28T17:16:40+00:00"
     },
     {
       "id": "a53cf1119db65c04",
@@ -19105,6 +19188,42 @@
       "updated_at": "2026-11-27T13:17:14+00:00"
     },
     {
+      "id": "ab529d3af2baedd7",
+      "published_at": "2026-11-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "群馬県渋川市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "a99204c7fb0a8fea",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iNU8xaE8wblJkekdEaXFfM050MTVjUE9mQXRabGN1N1p4U1RfckZ5LWdPZDVUeU9Fa1hfM0w4d0I2S2tRa0YwRFNCNzRFYllQdVdDNjduSU1TZw?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iNU8xaE8wblJkekdEaXFfM050MTVjUE9mQXRabGN1N1p4U1RfckZ5LWdPZDVUeU9Fa1hfM0w4d0I2S2tRa0YwRFNCNzRFYllQdVdDNjduSU1TZw?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "上毛新聞電子版",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iNU8xaE8wblJkekdEaXFfM050MTVjUE9mQXRabGN1N1p4U1RfckZ5LWdPZDVUeU9Fa1hfM0w4d0I2S2tRa0YwRFNCNzRFYllQdVdDNjduSU1TZw?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "Vitalityしぶかわウォーク",
+      "service_aliases": [],
+      "added_at": "2026-11-14T19:15:15+00:00",
+      "updated_at": "2026-11-28T17:16:40+00:00"
+    },
+    {
       "id": "c315588305545d55",
       "published_at": "2026-11-12T15:00:00+00:00",
       "disclosed_at": "2026-11-12T15:00:00+00:00",
@@ -20207,6 +20326,79 @@
       "service_aliases": [],
       "added_at": "2026-11-15T02:15:29+00:00",
       "updated_at": "2026-11-15T02:15:29+00:00"
+    },
+    {
+      "id": "e6f0b455afa038da",
+      "published_at": "2026-11-11T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "アディーレ法律事務所",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1828,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "5b02019999cfdf0b",
+          "relationship": "affected_by",
+          "evidence_url": "https://mainichi.jp/articles/20261126/k00/00m/040/151000c",
+          "evidence_urls": [
+            "https://mainichi.jp/articles/20261126/k00/00m/040/151000c",
+            "https://news.yahoo.co.jp/articles/7e2b91f3aa3fd28cb098e342a3c278a32094171a"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/3fd0ee18b0a0be6ddfbe9840232342d3030a0e7f?source=rss"
+        },
+        {
+          "name": "ライブドアニュース",
+          "url": "https://news.livedoor.com/article/detail/32906140/"
+        },
+        {
+          "name": "毎日新聞",
+          "url": "https://mainichi.jp/articles/20261126/k00/00m/040/151000c"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/3fd0ee18b0a0be6ddfbe9840232342d3030a0e7f"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/7e2b91f3aa3fd28cb098e342a3c278a32094171a"
+        },
+        {
+          "name": "ABEMA TIMES",
+          "url": "https://times.abema.tv/articles/-/10292323"
+        },
+        {
+          "name": "Infoseek",
+          "url": "https://news.infoseek.co.jp/article/mainichi_20261126k0000m040151000c/"
+        },
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3113329?display=1"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/118984"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/adire-mailshonin-1828-personal-data-breach/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "ウェブサイトの問い合わせフォーム",
+      "service_aliases": [],
+      "added_at": "2026-11-26T06:16:57+00:00",
+      "updated_at": "2026-11-28T17:16:40+00:00"
     },
     {
       "id": "e9088ded1dd0ae6f",
@@ -78169,65 +78361,6 @@
       "updated_at": "2026-11-12T08:18:15+00:00"
     },
     {
-      "id": "9e21ebb7b6285cd1",
-      "published_at": "2025-07-14T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "サツドラホールディングス",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 229026,
-      "confidence": "high",
-      "confidence_score": 90,
-      "related": [
-        {
-          "incident_id": "ab05ff1232dc6230",
-          "relationship": "affected_by",
-          "evidence_url": "https://news.yahoo.co.jp/articles/78219e7c200aa24500c4d4abf0724e3a4d031205",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/78219e7c200aa24500c4d4abf0724e3a4d031205"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "satimo list",
-          "url": "https://satudora.co.jp/news/ps_information_1125"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/78219e7c200aa24500c4d4abf0724e3a4d031205"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/1cbb5e82eed5bd5b9214df20bb6e0dcc9fa7787f"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/cadacb84783aeb5f25cc00aa4def96901c1df4e8"
-        },
-        {
-          "name": "NHKニュース",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261125de81337"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/27fd859f3794eb87614acc344b9eea7565ddb9ea"
-        },
-        {
-          "name": "テクノエッジ TechnoEdge",
-          "url": "https://www.techno-edge.net/article/2026/11/25/5814.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "occurrence",
-      "affected_service": "サツドラ公式アプリ",
-      "service_aliases": [],
-      "added_at": "2026-11-25T09:16:11+00:00",
-      "updated_at": "2026-11-26T03:16:09+00:00"
-    },
-    {
       "id": "ab05ff1232dc6230",
       "published_at": "2025-07-14T15:00:00+00:00",
       "disclosed_at": null,
@@ -78328,115 +78461,6 @@
       "service_aliases": [],
       "added_at": "2026-11-18T04:18:02+00:00",
       "updated_at": "2026-11-18T04:18:02+00:00"
-    },
-    {
-      "id": "ab529d3af2baedd7",
-      "published_at": "2023-12-23T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "群馬県渋川市",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 2,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "a99204c7fb0a8fea",
-          "relationship": "affected_by",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iNU8xaE8wblJkekdEaXFfM050MTVjUE9mQXRabGN1N1p4U1RfckZ5LWdPZDVUeU9Fa1hfM0w4d0I2S2tRa0YwRFNCNzRFYllQdVdDNjduSU1TZw?oc=5",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iNU8xaE8wblJkekdEaXFfM050MTVjUE9mQXRabGN1N1p4U1RfckZ5LWdPZDVUeU9Fa1hfM0w4d0I2S2tRa0YwRFNCNzRFYllQdVdDNjduSU1TZw?oc=5"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "上毛新聞電子版",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iNU8xaE8wblJkekdEaXFfM050MTVjUE9mQXRabGN1N1p4U1RfckZ5LWdPZDVUeU9Fa1hfM0w4d0I2S2tRa0YwRFNCNzRFYllQdVdDNjduSU1TZw?oc=5"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "affected_service": "Vitalityしぶかわウォーク",
-      "service_aliases": [],
-      "added_at": "2026-11-14T19:15:15+00:00",
-      "updated_at": "2026-11-21T01:16:22+00:00"
-    },
-    {
-      "id": "e6f0b455afa038da",
-      "published_at": "2022-12-31T15:00:00+00:00",
-      "disclosed_at": "2022-12-31T15:00:00+00:00",
-      "organization": "アディーレ法律事務所",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 1828,
-      "confidence": "high",
-      "confidence_score": 90,
-      "related": [
-        {
-          "incident_id": "5b02019999cfdf0b",
-          "relationship": "affected_by",
-          "evidence_url": "https://mainichi.jp/articles/20261126/k00/00m/040/151000c",
-          "evidence_urls": [
-            "https://mainichi.jp/articles/20261126/k00/00m/040/151000c",
-            "https://news.yahoo.co.jp/articles/7e2b91f3aa3fd28cb098e342a3c278a32094171a"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/3fd0ee18b0a0be6ddfbe9840232342d3030a0e7f?source=rss"
-        },
-        {
-          "name": "ライブドアニュース",
-          "url": "https://news.livedoor.com/article/detail/32906140/"
-        },
-        {
-          "name": "毎日新聞",
-          "url": "https://mainichi.jp/articles/20261126/k00/00m/040/151000c"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/3fd0ee18b0a0be6ddfbe9840232342d3030a0e7f"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/7e2b91f3aa3fd28cb098e342a3c278a32094171a"
-        },
-        {
-          "name": "ABEMA TIMES",
-          "url": "https://times.abema.tv/articles/-/10292323"
-        },
-        {
-          "name": "Infoseek",
-          "url": "https://news.infoseek.co.jp/article/mainichi_20261126k0000m040151000c/"
-        },
-        {
-          "name": "TBS NEWS DIG",
-          "url": "https://newsdig.tbs.co.jp/articles/-/3113329?display=1"
-        },
-        {
-          "name": "Cybersecurity.jp",
-          "url": "https://cybersecurity-jp.com/news/118984"
-        },
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/adire-mailshonin-1828-personal-data-breach/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "affected_service": "ウェブサイトの問い合わせフォーム",
-      "service_aliases": [],
-      "added_at": "2026-11-26T06:16:57+00:00",
-      "updated_at": "2026-11-27T02:16:39+00:00"
     }
   ],
   "aliases": {
