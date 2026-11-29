@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-11-29T16:16:04+00:00",
-  "total": 1729,
+  "updated_at": "2026-11-29T17:15:57+00:00",
+  "total": 1730,
   "date_range": {
     "start": "2024-11-25",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
   "daily_counts_90d": [
     {
@@ -366,10 +366,44 @@
     },
     {
       "date": "2026-11-30",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "fd4ef22e97129fab",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "New Balance Japan",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 3740000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+          "evidence_urls": [
+            "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-11-29T17:15:57+00:00",
+      "updated_at": "2026-11-29T17:15:57+00:00"
+    },
     {
       "id": "55678efbf65ba983",
       "published_at": "2026-11-28T15:00:00+00:00",
@@ -435,12 +469,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/0af9a7a5e1a4bf2dc9c6fbf3abee8e13f4231b29"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/291117ce-c131-458a-b61c-4899911703f2"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-11-29T14:16:25+00:00",
-      "updated_at": "2026-11-29T15:16:14+00:00"
+      "updated_at": "2026-11-29T17:15:57+00:00"
     },
     {
       "id": "3a0bde6774f9b1eb",
@@ -17478,6 +17516,14 @@
           ]
         },
         {
+          "incident_id": "fd4ef22e97129fab",
+          "relationship": "affects",
+          "evidence_url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+          "evidence_urls": [
+            "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+          ]
+        },
+        {
           "incident_id": "fece3f126eae9e73",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/aircloset-karte-50990-customer-information-leak/",
@@ -17563,7 +17609,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-11-29T01:15:57+00:00"
+      "updated_at": "2026-11-29T17:15:57+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
