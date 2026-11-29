@@ -91,7 +91,7 @@ def describe(nodes, edges, unknown=()):
         downstream=role_counts['downstream'] + role_counts['both'])
 
 
-def rank_upstream(nodes, edges, downstream_total):
+def rank_upstream(nodes, edges, incident_total):
     """Rank unique causal descendants, exposing only ranks and aggregate totals."""
     children = defaultdict(set)
     for a, b, kind in edges:
@@ -111,7 +111,7 @@ def rank_upstream(nodes, edges, downstream_total):
             stack.extend(children[child] - visited)
         totals.append(len(visited) - 1)
     return [dict(rank=rank, downstream=total,
-                 percentage=round(total * 100 / downstream_total, 1) if downstream_total else 0.0)
+                 percentage=round(total * 100 / incident_total, 1) if incident_total else 0.0)
             for rank, total in enumerate(sorted(totals, reverse=True)[:3], 1)]
 
 
@@ -123,10 +123,10 @@ def ranking_html(ranking):
         rank, total, percentage = item['rank'], item['downstream'], item['percentage']
         rows.append(f'''<li class="upstream-row">
           <span class="upstream-rank">#{rank}</span>
-          <dl class="upstream-metrics"><div><dt data-copy="downstreamTotal">Downstream incidents</dt><dd>{total}</dd></div><div><dt data-copy="downstreamShare">Share of downstream</dt><dd>{percentage:.1f}%</dd></div></dl>
+          <dl class="upstream-metrics"><div><dt data-copy="downstreamTotal">Downstream incidents</dt><dd>{total}</dd></div><div><dt data-copy="downstreamShare">Share of all incidents</dt><dd>{percentage:.1f}%</dd></div></dl>
           <div class="upstream-bar" aria-hidden="true"><span style="width: {percentage:.1f}%"></span></div>
         </li>''')
-    columns = '''<div class="ranking-columns" aria-hidden="true"><span></span><div class="ranking-metric-labels"><span data-copy="downstreamTotal">Downstream incidents</span><span data-copy="downstreamShare">Share of downstream</span></div></div>'''
+    columns = '''<div class="ranking-columns" aria-hidden="true"><span></span><div class="ranking-metric-labels"><span data-copy="downstreamTotal">Downstream incidents</span><span data-copy="downstreamShare">Share of all incidents</span></div></div>'''
     return columns + '<ol class="upstream-ranking">' + ''.join(rows) + '</ol>'
 
 
@@ -238,7 +238,7 @@ def refresh(source, root, now=None, force=False):
     template = (root/'linkage.template.html').read_text()
     template_sha256 = hashlib.sha256(template.encode()).hexdigest()
     counts = describe(nodes, edges, unknown)[3]
-    ranking = rank_upstream(nodes, edges, counts['downstream'])
+    ranking = rank_upstream(nodes, edges, counts['incidents'])
     reuse_image = False
     try:
         previous = json.loads(metadata_path.read_text())

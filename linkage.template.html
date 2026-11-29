@@ -50,10 +50,10 @@
         <h2 id="upstream-title" data-copy="rankingTitle">Top 3 upstream incidents</h2>
         <p class="ranking-intro" data-copy="rankingIntro">Ranked by total downstream incidents. Identities are anonymized.</p>
         {{top_upstream}}
-        <p class="ranking-note"><span data-copy="rankingBase">All downstream incidents in this snapshot:</span> <strong>{{downstream}}</strong>.</p>
+        <p class="ranking-note"><span data-copy="rankingBase">All incidents in this snapshot:</span> <strong>{{incidents}}</strong>.</p>
         <details class="ranking-method">
           <summary data-copy="rankingMethod">How totals are counted</summary>
-          <p class="ranking-note" data-copy="rankingDefinition">Counts include direct and indirect downstream incidents, counted once per upstream incident. Percentages use all downstream incidents in this snapshot, including those with an unknown or overseas upstream. Shared downstream incidents may appear in more than one rank.</p>
+          <p class="ranking-note" data-copy="rankingDefinition">Counts include direct and indirect downstream incidents, counted once per upstream incident. Percentages use all incidents in this snapshot, including upstream, downstream and standalone incidents. Shared downstream incidents may appear in more than one rank.</p>
           <p class="ranking-note" data-copy="rankingIdentity">Ranks are snapshot positions, not persistent identifiers.</p>
         </details>
         <p class="ranking-note" data-copy="rankingRefresh">Updated with every publication.</p>
@@ -86,6 +86,6 @@
     <p class="map-source"><span data-copy="sourceUpdated">Source data updated</span>: <time datetime="{{data_updated}}">{{data_updated}}</time> · <a href="./" data-copy="browse">Browse the incident index</a></p>
   </main>
   <footer><div class="shell footer-inner"><p data-copy="footer">Public reports. Recorded relationships. An anonymized overview.</p><a href="./" data-copy="back">Back to incidents</a></div></footer>
-  <script src="linkage.js?v=20261129-numbers" defer></script>
+  <script src="linkage.js?v=20261129-all-incidents" defer></script>
 </body>
 </html>

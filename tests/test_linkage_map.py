@@ -23,10 +23,10 @@ class LinkageMapTests(unittest.TestCase):
                  (5, 6, 'same_organization'), (6, 7, 'same_event')]
         counts = module.describe(nodes, edges, unknown=[8])[3]
         self.assertEqual(counts['downstream'], 5)
-        self.assertEqual(module.rank_upstream(nodes, edges, counts['downstream']), [
-            dict(rank=1, downstream=4, percentage=80.0),
-            dict(rank=2, downstream=3, percentage=60.0),
-            dict(rank=3, downstream=2, percentage=40.0)])
+        self.assertEqual(module.rank_upstream(nodes, edges, counts['incidents']), [
+            dict(rank=1, downstream=4, percentage=44.4),
+            dict(rank=2, downstream=3, percentage=33.3),
+            dict(rank=3, downstream=2, percentage=22.2)])
 
     def test_ranking_cycles_ties_and_empty_graph(self):
         edges = [(0, 1, 'affects'), (1, 0, 'affects'), (1, 2, 'affects')]
@@ -148,7 +148,7 @@ class LinkageMapTests(unittest.TestCase):
         self.assertEqual(set(metadata), {'version','generated_at','source_updated_at','counts',
                                         'image_sha256','page_sha256','topology_sha256','template_sha256',
                                         'top_upstream','image_generated_at'})
-        self.assertEqual(metadata['top_upstream'], [dict(rank=1, downstream=1, percentage=100.0)])
+        self.assertEqual(metadata['top_upstream'], [dict(rank=1, downstream=1, percentage=25.0)])
         page = (self.root/'linkage.html').read_text()
         for key in ('direct', 'upstream', 'standalone', 'downstream'):
             self.assertIn(f'id="{key}-count">{metadata["counts"][key]}<', page)

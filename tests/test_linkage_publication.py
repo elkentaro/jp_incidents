@@ -70,7 +70,7 @@ class LinkagePublicationTests(unittest.TestCase):
                 metadata = json.loads((root/'data/linkage-map.json').read_text())
                 self.assertEqual(metadata['counts']['incidents'], 2)
                 self.assertEqual(metadata['counts']['links'], 1)
-                self.assertEqual(metadata['top_upstream'], [dict(rank=1, downstream=1, percentage=100.0)])
+                self.assertEqual(metadata['top_upstream'], [dict(rank=1, downstream=1, percentage=50.0)])
                 commit = next(args for args in calls if args[0] == 'commit')
                 self.assertEqual(set(commit[commit.index('--')+1:]), expected)
                 # The next publication recalculates the rank and denominator,
@@ -80,8 +80,8 @@ class LinkagePublicationTests(unittest.TestCase):
                 publish()
                 metadata = json.loads((root/'data/linkage-map.json').read_text())
                 self.assertEqual(metadata['top_upstream'], [
-                    dict(rank=1, downstream=2, percentage=100.0),
-                    dict(rank=2, downstream=1, percentage=50.0)])
+                    dict(rank=1, downstream=2, percentage=66.7),
+                    dict(rank=2, downstream=1, percentage=33.3)])
                 calls.clear()
                 with patch.object(linkage_map, 'refresh', side_effect=ValueError('Invalid graph input')):
                     with self.assertRaises(ValueError):
