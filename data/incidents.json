@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-11-29T06:16:04+00:00",
-  "total": 1725,
+  "updated_at": "2026-11-29T08:15:55+00:00",
+  "total": 1727,
   "date_range": {
     "start": "2024-11-25",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "daily_counts_90d": [
     {
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-11-27",
-      "count": 26
+      "count": 27
     },
     {
       "date": "2026-11-28",
@@ -366,10 +366,37 @@
     },
     {
       "date": "2026-11-29",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "55678efbf65ba983",
+      "published_at": "2026-11-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "フェリシモ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1670000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF290890Z21C26A1000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "メール配信",
+      "service_aliases": [],
+      "added_at": "2026-11-29T08:15:55+00:00",
+      "updated_at": "2026-11-29T08:15:55+00:00"
+    },
     {
       "id": "3a0bde6774f9b1eb",
       "published_at": "2026-11-27T15:00:00+00:00",
@@ -613,6 +640,33 @@
       "date_basis": "ingestion",
       "added_at": "2026-11-27T16:17:36+00:00",
       "updated_at": "2026-11-27T16:17:36+00:00"
+    },
+    {
+      "id": "041aa27bfc2ed2ef",
+      "published_at": "2026-11-26T15:00:00+00:00",
+      "disclosed_at": "2026-11-26T15:00:00+00:00",
+      "organization": "沖縄総合事務局",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 68091,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/c25f5980e687af0f1c5f9faea6a216004e2deaed"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "Microsoft 365",
+      "service_aliases": [],
+      "added_at": "2026-11-29T08:15:55+00:00",
+      "updated_at": "2026-11-29T08:15:55+00:00"
     },
     {
       "id": "0963568ef95855c5",
@@ -1255,6 +1309,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/34c6800b2c3a0e0dbd03a3b7ffaae5c05390f52a"
+        },
+        {
+          "name": "東奥日報社",
+          "url": "https://www.toonippo.co.jp/articles/-/2412449"
         }
       ],
       "affected_system": null,
@@ -1262,7 +1320,7 @@
       "affected_service": "健診予約システム",
       "service_aliases": [],
       "added_at": "2026-11-27T12:16:24+00:00",
-      "updated_at": "2026-11-27T16:17:36+00:00"
+      "updated_at": "2026-11-29T08:15:55+00:00"
     },
     {
       "id": "14093b518d9b2f0b",
