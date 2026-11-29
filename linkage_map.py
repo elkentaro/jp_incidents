@@ -122,11 +122,12 @@ def ranking_html(ranking):
     for item in ranking:
         rank, total, percentage = item['rank'], item['downstream'], item['percentage']
         rows.append(f'''<li class="upstream-row">
-          <div class="upstream-heading"><span class="upstream-rank">#{rank}</span><h3 data-copy="anonymousUpstream">Anonymous upstream incident</h3></div>
+          <span class="upstream-rank">#{rank}</span>
           <dl class="upstream-metrics"><div><dt data-copy="downstreamTotal">Downstream incidents</dt><dd>{total}</dd></div><div><dt data-copy="downstreamShare">Share of downstream</dt><dd>{percentage:.1f}%</dd></div></dl>
           <div class="upstream-bar" aria-hidden="true"><span style="width: {percentage:.1f}%"></span></div>
         </li>''')
-    return '<ol class="upstream-ranking">' + ''.join(rows) + '</ol>'
+    columns = '''<div class="ranking-columns" aria-hidden="true"><span></span><div class="ranking-metric-labels"><span data-copy="downstreamTotal">Downstream incidents</span><span data-copy="downstreamShare">Share of downstream</span></div></div>'''
+    return columns + '<ol class="upstream-ranking">' + ''.join(rows) + '</ol>'
 
 
 def layout(nodes, edges, neighbors, downstream):

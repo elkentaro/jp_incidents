@@ -22,14 +22,14 @@
 .upstream-summary { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; }
 .upstream-summary h2 { margin: 0 0 6px; font-size: 22px; letter-spacing: -.025em; }
 .ranking-intro { margin: 0; color: var(--muted); font-size: 14px; }
-.upstream-ranking { flex: 1; display: grid; align-content: center; list-style: none; padding: 0; margin: 12px 0; }
-.upstream-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 8px 18px; align-items: center; }
+.ranking-columns { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 18px; margin-top: 18px; color: var(--muted); font-size: 14px; }
+.ranking-metric-labels { display: grid; grid-template-columns: 1.2fr 1fr; gap: 16px; }
+.upstream-ranking { flex: 1; display: grid; grid-auto-rows: 1fr; list-style: none; padding: 0; margin: 8px 0 12px; }
+.upstream-row { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 8px 18px; align-items: center; }
 .upstream-row + .upstream-row { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
-.upstream-heading { display: flex; align-items: baseline; gap: 10px; }
 .upstream-rank { color: #b34f00; font-size: 16px; font-weight: 700; }
-.upstream-heading h3 { margin: 0; font-size: 14px; font-weight: 650; }
 .upstream-metrics { display: grid; grid-template-columns: 1.2fr 1fr; gap: 16px; margin: 0; }
-.upstream-metrics dt { color: var(--muted); font-size: 14px; }
+.upstream-metrics dt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .upstream-metrics dd { margin: 2px 0 0; font-size: 27px; font-weight: 650; letter-spacing: -.035em; line-height: 1.2; font-variant-numeric: tabular-nums; }
 .upstream-bar { grid-column: 1 / -1; height: 4px; overflow: hidden; border-radius: 3px; background: var(--wash); }
 .upstream-bar span { display: block; height: 100%; background: #d55e00; }
@@ -77,8 +77,8 @@
   .map-stats, .upstream-summary { padding: 18px; }
   .map-stats div { padding-block: 12px; }
   .map-stats dd { font-size: 27px; }
-  .upstream-row { grid-template-columns: 1fr; }
-  .upstream-metrics { gap: 12px; }
+  .upstream-row, .ranking-columns { grid-template-columns: 28px minmax(0, 1fr); column-gap: 12px; }
+  .upstream-metrics, .ranking-metric-labels { gap: 12px; }
   .upstream-metrics dd { font-size: 27px; }
   .map-notes { grid-template-columns: 1fr; gap: 24px; margin-top: 30px; }
 }
