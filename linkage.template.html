@@ -6,7 +6,7 @@
   <meta name="description" content="An anonymized snapshot of recorded relationships between cyber incidents in Japan.">
   <title>Linkage map — JP Incident Monitor</title>
   <link rel="stylesheet" href="styles.css?v=20261024-recent">
-  <link rel="stylesheet" href="linkage.css?v=20261101-direct">
+  <link rel="stylesheet" href="linkage.css?v=20261129-ranking">
 </head>
 <body>
   <header class="site-header">
@@ -39,12 +39,26 @@
       <p class="direct-excluded"><strong id="downstream-count">{{downstream}}</strong> <span data-copy="directExcluded">downstream records excluded, including incidents with both roles.</span></p>
       <p class="direct-definition" data-copy="directDefinition">Direct incidents = upstream + standalone, based on recorded causal links. Standalone incidents have no upstream or downstream causal links, but may have other links, such as separate events at the same organization.</p>
     </section>
-    <dl class="map-stats">
-      <div><dt data-copy="total">Incidents in snapshot</dt><dd>{{incidents}}</dd></div>
-      <div><dt data-copy="linked">With recorded connections</dt><dd>{{linked}}</dd></div>
-      <div><dt data-copy="links">Recorded connections</dt><dd>{{links}}</dd></div>
-      <div><dt data-copy="networks">Connected networks</dt><dd>{{networks}}</dd></div>
-    </dl>
+    <div class="map-overview">
+      <dl class="map-stats">
+        <div><dt data-copy="total">Incidents in snapshot</dt><dd>{{incidents}}</dd></div>
+        <div><dt data-copy="linked">With recorded connections</dt><dd>{{linked}}</dd></div>
+        <div><dt data-copy="links">Recorded connections</dt><dd>{{links}}</dd></div>
+        <div><dt data-copy="networks">Connected networks</dt><dd>{{networks}}</dd></div>
+      </dl>
+      <section class="upstream-summary" aria-labelledby="upstream-title">
+        <h2 id="upstream-title" data-copy="rankingTitle">Top 3 upstream incidents</h2>
+        <p class="ranking-intro" data-copy="rankingIntro">Ranked by total downstream incidents. Identities are anonymized.</p>
+        {{top_upstream}}
+        <p class="ranking-note"><span data-copy="rankingBase">All downstream incidents in this snapshot:</span> <strong>{{downstream}}</strong>.</p>
+        <details class="ranking-method">
+          <summary data-copy="rankingMethod">How totals are counted</summary>
+          <p class="ranking-note" data-copy="rankingDefinition">Counts include direct and indirect downstream incidents, counted once per upstream incident. Percentages use all downstream incidents in this snapshot, including those with an unknown or overseas upstream. Shared downstream incidents may appear in more than one rank.</p>
+          <p class="ranking-note" data-copy="rankingIdentity">Ranks are snapshot positions, not persistent identifiers.</p>
+        </details>
+        <p class="ranking-note" data-copy="rankingRefresh">Updated with every publication.</p>
+      </section>
+    </div>
     <figure class="map-figure">
       <div class="map-image">
         <img src="data/linkage-map.png" width="2400" height="1440" alt="Anonymized incident map. Orange upstream hubs connect to blue downstream incidents; purple unlinked incidents appear throughout the same map without connecting lines." data-copy-alt="alt">
@@ -72,6 +86,6 @@
     <p class="map-source"><span data-copy="sourceUpdated">Source data updated</span>: <time datetime="{{data_updated}}">{{data_updated}}</time> · <a href="./" data-copy="browse">Browse the incident index</a></p>
   </main>
   <footer><div class="shell footer-inner"><p data-copy="footer">Public reports. Recorded relationships. An anonymized overview.</p><a href="./" data-copy="back">Back to incidents</a></div></footer>
-  <script src="linkage.js?v=20261107-spacing" defer></script>
+  <script src="linkage.js?v=20261129-ranking" defer></script>
 </body>
 </html>

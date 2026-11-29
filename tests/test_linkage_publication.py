@@ -24,7 +24,7 @@ class LinkagePublicationTests(unittest.TestCase):
             source = root/'data/incidents.json'
             document = {'updated_at':'2026-10-26T00:00:00+00:00','incidents':[]}
             calls = []
-            def write_json(path):
+            def write_json(path, **snapshot):
                 Path(path).write_text(json.dumps(document))
                 return True
             def git(args, cwd, check=True):
@@ -57,6 +57,12 @@ class LinkagePublicationTests(unittest.TestCase):
                 with patch.object(linkage_map, 'render', side_effect=AssertionError('Do not redraw an unchanged graph before 24 hours')):
                     publish()
                 self.assertEqual((root/'data/linkage-map.png').read_bytes(), before)
+                document['updated_at'] = '2026-10-26T01:00:00+00:00'
+                with patch.object(linkage_map, 'render', side_effect=AssertionError('Unchanged image is reusable')):
+                    publish()
+                metadata = json.loads((root/'data/linkage-map.json').read_text())
+                self.assertEqual(metadata['source_updated_at'], document['updated_at'])
+                self.assertEqual(metadata['top_upstream'], [])
                 calls.clear()
                 document['incidents'] = [{'id':'upstream', 'related':[
                     {'incident_id':'victim', 'relationship':'affects'}]}, {'id':'victim'}]
@@ -64,8 +70,18 @@ class LinkagePublicationTests(unittest.TestCase):
                 metadata = json.loads((root/'data/linkage-map.json').read_text())
                 self.assertEqual(metadata['counts']['incidents'], 2)
                 self.assertEqual(metadata['counts']['links'], 1)
+                self.assertEqual(metadata['top_upstream'], [dict(rank=1, downstream=1, percentage=100.0)])
                 commit = next(args for args in calls if args[0] == 'commit')
                 self.assertEqual(set(commit[commit.index('--')+1:]), expected)
+                # The next publication recalculates the rank and denominator,
+                # even if the source's timestamp has not changed.
+                document['incidents'].append({'id':'second-victim', 'related':[
+                    {'incident_id':'victim', 'relationship':'affected_by'}]})
+                publish()
+                metadata = json.loads((root/'data/linkage-map.json').read_text())
+                self.assertEqual(metadata['top_upstream'], [
+                    dict(rank=1, downstream=2, percentage=100.0),
+                    dict(rank=2, downstream=1, percentage=50.0)])
                 calls.clear()
                 with patch.object(linkage_map, 'refresh', side_effect=ValueError('Invalid graph input')):
                     with self.assertRaises(ValueError):
@@ -77,7 +93,8 @@ class LinkagePublicationTests(unittest.TestCase):
             root = Path(directory)
             def git(args, cwd, check=True):
                 return SimpleNamespace(stdout=str(root) if args[0] == 'rev-parse' else '0' if args[0] == 'rev-list' else '', returncode=0)
-            with patch.object(core, 'write_public_json', return_value=False), \
+            with patch.object(core, 'public_snapshot', return_value=dict(incidents=[],aliases={},heartbeat=None), create=True), \
+                 patch.object(core, 'write_public_json', return_value=False), \
                  patch.object(core, 'write_public_rss', return_value=False), \
                  patch.object(core, 'write_public_sources', return_value=False), \
                  patch.object(core.ops, 'get_state', return_value=None), \

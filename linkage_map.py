@@ -13,7 +13,7 @@ import os
 from pathlib import Path
 import tempfile
 
-VERSION = 8
+VERSION = 10
 SITE_URL = 'https://elkentaro.github.io/jp_incidents/'
 OUTPUTS = ('data/linkage-map.png', 'linkage.html', 'data/linkage-map.json')
 COLORS = {'upstream': '#d55e00', 'downstream': '#0072b2', 'both': '#008568',
@@ -55,9 +55,9 @@ def topology(document):
     return list(range(len(ids))), sorted(edges)
 
 
-def describe(nodes, edges):
+def describe(nodes, edges, unknown=()):
     neighbors = {i: set() for i in nodes}
-    upstream, downstream = Counter(), Counter()
+    upstream, downstream = Counter({i:1 for i in unknown}), Counter()
     for a, b, kind in edges:
         neighbors[a].add(b)
         neighbors[b].add(a)
@@ -91,6 +91,44 @@ def describe(nodes, edges):
         downstream=role_counts['downstream'] + role_counts['both'])
 
 
+def rank_upstream(nodes, edges, downstream_total):
+    """Rank unique causal descendants, exposing only ranks and aggregate totals."""
+    children = defaultdict(set)
+    for a, b, kind in edges:
+        if kind == 'affects':
+            children[a].add(b)
+    totals = []
+    for node in nodes:
+        if not children[node]:
+            continue
+        visited = {node}
+        stack = list(children[node])
+        while stack:
+            child = stack.pop()
+            if child in visited:
+                continue
+            visited.add(child)
+            stack.extend(children[child] - visited)
+        totals.append(len(visited) - 1)
+    return [dict(rank=rank, downstream=total,
+                 percentage=round(total * 100 / downstream_total, 1) if downstream_total else 0.0)
+            for rank, total in enumerate(sorted(totals, reverse=True)[:3], 1)]
+
+
+def ranking_html(ranking):
+    if not ranking:
+        return '<p class="ranking-empty" data-copy="rankingEmpty">No upstream incidents with recorded downstream connections in this snapshot.</p>'
+    rows = []
+    for item in ranking:
+        rank, total, percentage = item['rank'], item['downstream'], item['percentage']
+        rows.append(f'''<li class="upstream-row">
+          <div class="upstream-heading"><span class="upstream-rank">#{rank}</span><h3 data-copy="anonymousUpstream">Anonymous upstream incident</h3></div>
+          <dl class="upstream-metrics"><div><dt data-copy="downstreamTotal">Downstream incidents</dt><dd>{total}</dd></div><div><dt data-copy="downstreamShare">Share of downstream</dt><dd>{percentage:.1f}%</dd></div></dl>
+          <div class="upstream-bar" aria-hidden="true"><span style="width: {percentage:.1f}%"></span></div>
+        </li>''')
+    return '<ol class="upstream-ranking">' + ''.join(rows) + '</ol>'
+
+
 def layout(nodes, edges, neighbors, downstream):
     """Pack radial networks and standalone incidents into the same map."""
     parents = defaultdict(set)
@@ -109,7 +147,7 @@ def layout(nodes, edges, neighbors, downstream):
         if node in owned:
             continue
         children = sorted(satellites[node])
-        radius = max(48, len(children)*13/(2*math.pi)) if children else 0
+        radius = max(72, len(children)*24/(2*math.pi)) if children else 0
         points = {node: (0, 0)}
         for index, child in enumerate(children):
             angle = -math.pi/2 + 2*math.pi*index/len(children)
@@ -117,26 +155,27 @@ def layout(nodes, edges, neighbors, downstream):
         # Reserve breathing room around multi-victim clusters, including space
         # for their outermost victim nodes. Larger clusters need wider margins;
         # standalone nodes must not fill that reserved space on later passes.
-        padding = 54 + radius * 0.25 if len(children) >= 2 else 15
+        padding = 72 + radius * 0.25 if len(children) >= 2 else 20
         clusters.append((radius+padding, node, points))
     placed, positions = [], {}
     for radius, node, points in sorted(clusters, key=lambda c: (-c[0], c[1])):
         for step in range(100000):
-            distance = 6*math.sqrt(step)
+            distance = 9*math.sqrt(step)
             angle = step*math.pi*(3-math.sqrt(5))
-            x, y = distance*math.cos(angle), distance*math.sin(angle)
-            if all(math.hypot(x-px, y-py) >= radius+pr+14 for px, py, pr in placed):
+            # Use the landscape canvas while keeping each radial cluster round.
+            x, y = 1.65*distance*math.cos(angle), distance*math.sin(angle)
+            if all(math.hypot(x-px, y-py) >= radius+pr+22 for px, py, pr in placed):
                 break
         else:
-            x, y = max((px+pr for px, py, pr in placed), default=0)+radius+14, 0
+            x, y = max((px+pr for px, py, pr in placed), default=0)+radius+22, 0
         placed.append((x, y, radius))
         positions.update({i: (x+px, y+py) for i, (px, py) in points.items()})
     return positions
 
 
-def render(nodes, edges, now):
+def render(nodes, edges, now, unknown=()):
     from PIL import Image, ImageDraw, ImageFont
-    neighbors, roles, downstream, counts = describe(nodes, edges)
+    neighbors, roles, downstream, counts = describe(nodes, edges, unknown)
     positions = layout(nodes, edges, neighbors, downstream)
     width, height = 2400, 1440
     image = Image.new('RGB', (width, height), '#fafbf8')
@@ -146,7 +185,8 @@ def render(nodes, edges, now):
         scale = min(2110/max(max(xs)-min(xs), 1), 1220/max(max(ys)-min(ys), 1), 6)
         mx, my = (max(xs)+min(xs))/2, (max(ys)+min(ys))/2
         positions = {i: (1200+(x-mx)*scale, 720+(y-my)*scale) for i, (x, y) in positions.items()}
-        radii = {i: min(20, 12*scale) if downstream[i] else min(10, 5*scale) for i in positions}
+        # Keep individual dots visible when fitting a large graph to the image.
+        radii = {i: min(20, max(5, 12*scale)) if downstream[i] else min(10, max(2.5, 5*scale)) for i in positions}
         for a, b, kind in edges:
             ax, ay = positions[a]; bx, by = positions[b]
             distance = math.hypot(bx-ax, by-ay)
@@ -189,37 +229,49 @@ def refresh(source, root, now=None, force=False):
     document = json.loads(source.read_text())
     data_updated = instant(document['updated_at']).isoformat()
     nodes, edges = topology(document)
+    unknown = [i for i, r in enumerate(sorted(document['incidents'], key=lambda r:r['id'])) if r.get('upstream_status') in {'unknown', 'outside_japan'}]
     # Hash only anonymous graph structure: a collection timestamp or source
     # wording change alone does not require a redraw, but new/removed incidents,
     # changed relationships and withdrawals must reach the next publication.
-    topology_sha256 = hashlib.sha256(json.dumps([nodes, edges], separators=(',', ':')).encode()).hexdigest()
+    topology_sha256 = hashlib.sha256(json.dumps([nodes, edges, unknown], separators=(',', ':')).encode()).hexdigest()
     template = (root/'linkage.template.html').read_text()
     template_sha256 = hashlib.sha256(template.encode()).hexdigest()
+    counts = describe(nodes, edges, unknown)[3]
+    ranking = rank_upstream(nodes, edges, counts['downstream'])
+    reuse_image = False
     try:
         previous = json.loads(metadata_path.read_text())
-        age = now-instant(previous['generated_at'])
+        age = now-instant(previous['image_generated_at'])
         intact = all(hashlib.sha256(p.read_bytes()).hexdigest() == previous[key]
                      for p, key in [(png_path, 'image_sha256'), (page_path, 'page_sha256')])
-        if (not force and previous['version'] == VERSION and intact
+        reuse_image = (not force and previous['version'] == VERSION and intact
                 and previous.get('topology_sha256') == topology_sha256
-                and previous.get('template_sha256') == template_sha256
-                and timedelta(0) <= age < timedelta(hours=24)):
+                and timedelta(0) <= age < timedelta(hours=24))
+        if (reuse_image and previous.get('template_sha256') == template_sha256
+                and previous.get('source_updated_at') == data_updated
+                and previous.get('top_upstream') == ranking):
             return False
     except (OSError, ValueError, TypeError, KeyError):
         pass
-    png, counts = render(nodes, edges, now)
+    # Recompute the summary on every publication. An unchanged image can be
+    # reused while the page and metadata follow the latest published snapshot.
+    png = png_path.read_bytes() if reuse_image else render(nodes, edges, now, unknown)[0]
     stamp = now.isoformat()
     replacements = dict(generated_at=stamp, updated_display=now.strftime('%Y-%m-%d %H:%M UTC'),
-                        data_updated=data_updated, **{k: str(v) for k, v in counts.items()})
+                        data_updated=data_updated, top_upstream=ranking_html(ranking),
+                        **{k: str(v) for k, v in counts.items()})
     for key, value in replacements.items():
         template = template.replace('{{'+key+'}}', value)
     if '{{' in template:
         raise ValueError('Unresolved linkage page template token')
     page = template.encode()
     metadata = dict(version=VERSION, generated_at=stamp, source_updated_at=data_updated, counts=counts,
+                    top_upstream=ranking,
+                    image_generated_at=previous['image_generated_at'] if reuse_image else stamp,
                     topology_sha256=topology_sha256, template_sha256=template_sha256,
                     image_sha256=hashlib.sha256(png).hexdigest(), page_sha256=hashlib.sha256(page).hexdigest())
-    atomic_write(png_path, png)
+    if not reuse_image:
+        atomic_write(png_path, png)
     atomic_write(page_path, page)
     atomic_write(metadata_path, (json.dumps(metadata, indent=2)+'\n').encode())
     return True

@@ -13,10 +13,32 @@
 .direct-total dd { font-size: 48px; }
 .direct-excluded { margin: 18px 0 6px; font-size: 13px; }
 .direct-definition { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; max-width: 1000px; }
-.map-stats { display: grid; grid-template-columns: repeat(4, 1fr); margin: 32px 0 24px; border-block: 1px solid var(--line); }
-.map-stats div { padding: 18px 0; }
-.map-stats dt { color: var(--muted); font-size: 12px; }
-.map-stats dd { margin: 3px 0 0; font-size: 31px; font-weight: 650; letter-spacing: -.035em; }
+.map-overview { display: grid; grid-template-columns: minmax(240px, 1fr) minmax(0, 2.5fr); gap: 24px; margin: 24px 0; align-items: stretch; }
+.map-stats { display: grid; margin: 0; padding: 6px 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--wash); }
+.map-stats > div { padding: 20px 0; }
+.map-stats > div + div { border-top: 1px solid var(--line); }
+.map-stats dt { color: var(--muted); font-size: 14px; }
+.map-stats dd { margin: 3px 0 0; font-size: 36px; font-weight: 650; letter-spacing: -.035em; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.upstream-summary { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; }
+.upstream-summary h2 { margin: 0 0 6px; font-size: 22px; letter-spacing: -.025em; }
+.ranking-intro { margin: 0; color: var(--muted); font-size: 14px; }
+.upstream-ranking { flex: 1; display: grid; align-content: center; list-style: none; padding: 0; margin: 12px 0; }
+.upstream-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 8px 18px; align-items: center; }
+.upstream-row + .upstream-row { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.upstream-heading { display: flex; align-items: baseline; gap: 10px; }
+.upstream-rank { color: #b34f00; font-size: 16px; font-weight: 700; }
+.upstream-heading h3 { margin: 0; font-size: 14px; font-weight: 650; }
+.upstream-metrics { display: grid; grid-template-columns: 1.2fr 1fr; gap: 16px; margin: 0; }
+.upstream-metrics dt { color: var(--muted); font-size: 14px; }
+.upstream-metrics dd { margin: 2px 0 0; font-size: 27px; font-weight: 650; letter-spacing: -.035em; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.upstream-bar { grid-column: 1 / -1; height: 4px; overflow: hidden; border-radius: 3px; background: var(--wash); }
+.upstream-bar span { display: block; height: 100%; background: #d55e00; }
+.ranking-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); line-height: 1.6; }
+.ranking-method { margin-top: 6px; color: var(--muted); font-size: 13px; }
+.ranking-method summary { width: fit-content; cursor: pointer; text-underline-offset: 3px; }
+.ranking-method summary:hover { text-decoration: underline; }
+.ranking-method summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.ranking-empty { margin-block: 24px; font-size: 16px; }
 .map-figure { margin: 0; }
 .map-image { display: block; border: 1px solid #dce3dc; border-radius: 5px; overflow: hidden; background: #fafbf8; }
 .map-figure img { display: block; width: 100%; height: auto; }
@@ -38,6 +60,9 @@
 .map-notes h2 { margin: 0 0 9px; font-size: 15px; }
 .map-notes p, .map-source { color: var(--muted); font-size: 13px; line-height: 1.7; margin: 0; }
 .map-source { margin-top: 22px; }
+@media(max-width: 800px) {
+  .map-overview { grid-template-columns: 1fr; }
+}
 @media(max-width: 650px) {
   .linkage-page { padding-block: 30px 36px; }
   .map-heading { align-items: flex-start; flex-direction: column; gap: 0; margin-bottom: 16px; }
@@ -49,8 +74,11 @@
   .direct-stats > div:nth-child(3) { padding-left: 16px; }
   .direct-stats dd { font-size: 30px; }
   .direct-total dd { font-size: 42px; }
-  .map-stats { grid-template-columns: 1fr 1fr; }
+  .map-stats, .upstream-summary { padding: 18px; }
   .map-stats div { padding-block: 12px; }
   .map-stats dd { font-size: 27px; }
+  .upstream-row { grid-template-columns: 1fr; }
+  .upstream-metrics { gap: 12px; }
+  .upstream-metrics dd { font-size: 27px; }
   .map-notes { grid-template-columns: 1fr; gap: 24px; margin-top: 30px; }
 }

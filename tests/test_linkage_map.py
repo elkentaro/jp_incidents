@@ -16,6 +16,56 @@ BASE = Path(__file__).resolve().parents[1]
 
 
 class LinkageMapTests(unittest.TestCase):
+    def test_ranking_counts_unique_descendants_including_intermediates(self):
+        nodes = list(range(9))
+        edges = [(0, 2, 'affects'), (1, 2, 'affects'), (2, 3, 'affects'),
+                 (0, 3, 'affects'), (3, 4, 'affects'), (1, 5, 'affects'),
+                 (5, 6, 'same_organization'), (6, 7, 'same_event')]
+        counts = module.describe(nodes, edges, unknown=[8])[3]
+        self.assertEqual(counts['downstream'], 5)
+        self.assertEqual(module.rank_upstream(nodes, edges, counts['downstream']), [
+            dict(rank=1, downstream=4, percentage=80.0),
+            dict(rank=2, downstream=3, percentage=60.0),
+            dict(rank=3, downstream=2, percentage=40.0)])
+
+    def test_ranking_cycles_ties_and_empty_graph(self):
+        edges = [(0, 1, 'affects'), (1, 0, 'affects'), (1, 2, 'affects')]
+        expected = [dict(rank=1, downstream=2, percentage=66.7),
+                    dict(rank=2, downstream=2, percentage=66.7)]
+        self.assertEqual(module.rank_upstream([0, 1, 2], edges, 3), expected)
+        self.assertEqual(module.rank_upstream([2, 1, 0], edges[::-1], 3), expected)
+        self.assertEqual(module.rank_upstream([], [], 0), [])
+        self.assertEqual(module.rank_upstream([0, 1], [(0, 1, 'same_event')], 0), [])
+        self.assertIn('data-copy="rankingEmpty"', module.ranking_html([]))
+
+    def test_unknown_upstream_is_affected_without_an_edge(self):
+        neighbors, roles, _, counts = module.describe([0, 1], [], unknown=[0])
+        self.assertEqual(roles, {0: 'downstream', 1: 'unlinked'})
+        self.assertEqual(neighbors, {0: set(), 1: set()})
+        self.assertEqual(counts['links'], 0)
+        self.assertEqual(counts['downstream'], 1)
+        self.assertEqual(counts['direct'], 1)
+
+    def test_unknown_status_change_redraws_without_fabricating_links(self):
+        module.refresh(self.source, self.root, self.now)
+        self.document['incidents'][-1]['upstream_status'] = 'unknown'
+        self.source.write_text(json.dumps(self.document))
+        self.assertTrue(module.refresh(self.source, self.root, self.now+timedelta(minutes=1)))
+        metadata = json.loads((self.root/'data/linkage-map.json').read_text())
+        self.assertEqual(metadata['counts']['links'], 2)
+        self.assertEqual(metadata['counts']['downstream'], 2)
+        self.assertEqual(metadata['counts']['direct'], 2)
+
+    def test_outside_japan_status_change_redraws_without_fabricating_links(self):
+        module.refresh(self.source, self.root, self.now)
+        self.document['incidents'][-1]['upstream_status'] = 'outside_japan'
+        self.source.write_text(json.dumps(self.document))
+        self.assertTrue(module.refresh(self.source, self.root, self.now+timedelta(minutes=1)))
+        metadata = json.loads((self.root/'data/linkage-map.json').read_text())
+        self.assertEqual(metadata['counts']['links'], 2)
+        self.assertEqual(metadata['counts']['downstream'], 2)
+        self.assertEqual(metadata['counts']['direct'], 2)
+
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
@@ -96,7 +146,9 @@ class LinkageMapTests(unittest.TestCase):
         self.assertEqual(image.size, (2400, 1440))
         metadata = json.loads((self.root/'data/linkage-map.json').read_text())
         self.assertEqual(set(metadata), {'version','generated_at','source_updated_at','counts',
-                                        'image_sha256','page_sha256','topology_sha256','template_sha256'})
+                                        'image_sha256','page_sha256','topology_sha256','template_sha256',
+                                        'top_upstream','image_generated_at'})
+        self.assertEqual(metadata['top_upstream'], [dict(rank=1, downstream=1, percentage=100.0)])
         page = (self.root/'linkage.html').read_text()
         for key in ('direct', 'upstream', 'standalone', 'downstream'):
             self.assertIn(f'id="{key}-count">{metadata["counts"][key]}<', page)
@@ -121,6 +173,8 @@ class LinkageMapTests(unittest.TestCase):
         second_radius = math.dist(positions[1], positions[102])
         gap = math.dist(positions[0], positions[1]) - first_radius - second_radius
         self.assertGreater(gap, 200)
+        # Dense victim rings must leave visible space between individual dots.
+        self.assertGreater(min(math.dist(positions[i], positions[i+1]) for i in range(2, 101)), 20)
         for node in range(185, 260):
             self.assertGreater(math.dist(positions[0], positions[node]) - first_radius, 100)
 
@@ -144,12 +198,23 @@ class LinkageMapTests(unittest.TestCase):
 
     def test_timestamp_and_identity_only_changes_do_not_redraw(self):
         module.refresh(self.source, self.root, self.now)
+        before = (self.root/'data/linkage-map.png').read_bytes()
         self.document['updated_at'] = (self.now+timedelta(minutes=2)).isoformat()
         self.document['incidents'][0]['organization'] = 'Corrected name'
         self.document['incidents'].reverse()
         self.source.write_text(json.dumps(self.document))
         with patch.object(module, 'render', side_effect=AssertionError('Unexpected regeneration')):
-            self.assertFalse(module.refresh(self.source, self.root, self.now+timedelta(minutes=2)))
+            self.assertTrue(module.refresh(self.source, self.root, self.now+timedelta(minutes=2)))
+        metadata = json.loads((self.root/'data/linkage-map.json').read_text())
+        self.assertEqual(metadata['source_updated_at'], self.document['updated_at'])
+        self.assertEqual(metadata['generated_at'], self.document['updated_at'])
+        self.assertEqual(metadata['image_generated_at'], self.now.isoformat())
+        self.assertEqual((self.root/'data/linkage-map.png').read_bytes(), before)
+        self.assertIn('2026-10-26 00:02 UTC', (self.root/'linkage.html').read_text())
+        # Updating the summary must not postpone the image's daily refresh.
+        with patch.object(module, 'render', wraps=module.render) as render:
+            self.assertTrue(module.refresh(self.source, self.root, self.now+timedelta(hours=24)))
+            render.assert_called_once()
 
     def test_template_updates_refresh_immediately(self):
         module.refresh(self.source, self.root, self.now)
