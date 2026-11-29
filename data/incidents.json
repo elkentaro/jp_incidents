@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-11-29T05:15:59+00:00",
-  "total": 1724,
+  "updated_at": "2026-11-29T06:16:04+00:00",
+  "total": 1725,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-11-28"
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-11-28",
-      "count": 6
+      "count": 7
     },
     {
       "date": "2026-11-29",
@@ -393,6 +393,40 @@
       "date_basis": "publication",
       "added_at": "2026-11-28T17:16:40+00:00",
       "updated_at": "2026-11-28T17:16:40+00:00"
+    },
+    {
+      "id": "551e8a32cad7717d",
+      "published_at": "2026-11-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "JERA",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 428,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "63501d67ec214e3e",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jera.co.jp/news/notice/20261129_2615",
+          "evidence_urls": [
+            "https://www.jera.co.jp/news/notice/20261129_2615"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "JERA",
+          "url": "https://www.jera.co.jp/news/notice/20261129_2615"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-11-29T06:16:04+00:00",
+      "updated_at": "2026-11-29T06:16:04+00:00"
     },
     {
       "id": "710c5a81bd44b773",
@@ -40075,6 +40109,10 @@
         {
           "name": "三重大学",
           "url": "https://www.mie-u.ac.jp/news/topics/2026/11/anpic.html"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/mie-university-anpic-arara-14074-email-leak-20261126/"
         }
       ],
       "affected_system": null,
@@ -40082,7 +40120,7 @@
       "affected_service": "安否確認システム(ANPIC)",
       "service_aliases": [],
       "added_at": "2026-11-26T02:16:13+00:00",
-      "updated_at": "2026-11-26T02:16:13+00:00"
+      "updated_at": "2026-11-29T06:16:04+00:00"
     },
     {
       "id": "42560da6b1cfdf94",
@@ -41209,6 +41247,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "551e8a32cad7717d",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jera.co.jp/news/notice/20261129_2615",
+          "evidence_urls": [
+            "https://www.jera.co.jp/news/notice/20261129_2615"
+          ]
+        },
+        {
           "incident_id": "e0bf7f8e71d6ba85",
           "relationship": "affected_by",
           "evidence_url": "https://www.jera.co.jp/news/notice/20261030_2567",
@@ -41238,7 +41284,7 @@
       "affected_service": "JERAサンデイ",
       "service_aliases": [],
       "added_at": "2026-10-30T03:15:54+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-11-29T06:16:04+00:00"
     },
     {
       "id": "7426faef7c02541b",
