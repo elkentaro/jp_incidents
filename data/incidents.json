@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-11-29T04:16:15+00:00",
-  "total": 1723,
+  "updated_at": "2026-11-29T05:15:59+00:00",
+  "total": 1724,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-11-28"
@@ -326,7 +326,7 @@
     },
     {
       "date": "2026-11-19",
-      "count": 35
+      "count": 36
     },
     {
       "date": "2026-11-20",
@@ -1357,8 +1357,9 @@
       "date_basis": "publication",
       "affected_service": "スキンチェックスコープ",
       "service_aliases": [],
+      "upstream_status": "unknown",
       "added_at": "2026-11-29T04:16:14+00:00",
-      "updated_at": "2026-11-29T04:16:14+00:00"
+      "updated_at": "2026-11-29T05:15:59+00:00"
     },
     {
       "id": "5e036ed37538cefa",
@@ -8157,6 +8158,42 @@
       "service_aliases": [],
       "added_at": "2026-11-18T23:23:22+00:00",
       "updated_at": "2026-11-18T23:23:22+00:00"
+    },
+    {
+      "id": "89004f0198d25b72",
+      "published_at": "2026-11-18T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "くふうカンパニー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 17035,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "671c427eadb6fc63",
+          "relationship": "affected_by",
+          "evidence_url": "https://kufu.co.jp/2026/11/19/kufu-announce-5/",
+          "evidence_urls": [
+            "https://kufu.co.jp/2026/11/19/kufu-announce-5/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://kufu.co.jp/2026/11/19/kufu-announce-5/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "お問い合わせ等のフォーム",
+      "service_aliases": [],
+      "added_at": "2026-11-29T05:15:59+00:00",
+      "updated_at": "2026-11-29T05:15:59+00:00"
     },
     {
       "id": "90f48cf1abe6fcb9",
@@ -19073,6 +19110,10 @@
         {
           "name": "朝日放送",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RUWpNc2lrTW5TVDRlX2tLelk0UURoQ01PUm50ZHVJUWdIRHRsWjR4QjJXVUg4bkRZSVljUW9qVmJYZG5Cc1hTX2xZT1RfUl9iYmFobXo1SzJnRkN6aGd4YWpn?oc=5"
+        },
+        {
+          "name": "朝日新聞",
+          "url": "https://www.asahi.com/articles/ASVCW31DWVCWOXIE024M.html"
         }
       ],
       "affected_system": null,
@@ -19080,7 +19121,7 @@
       "affected_service": "食費支援事業",
       "service_aliases": [],
       "added_at": "2026-11-13T19:16:21+00:00",
-      "updated_at": "2026-11-14T00:16:05+00:00"
+      "updated_at": "2026-11-29T05:15:59+00:00"
     },
     {
       "id": "decc065454a34cbc",
@@ -69243,6 +69284,14 @@
           ]
         },
         {
+          "incident_id": "89004f0198d25b72",
+          "relationship": "affects",
+          "evidence_url": "https://kufu.co.jp/2026/11/19/kufu-announce-5/",
+          "evidence_urls": [
+            "https://kufu.co.jp/2026/11/19/kufu-announce-5/"
+          ]
+        },
+        {
           "incident_id": "8ae96c6e4f168f7c",
           "relationship": "affects",
           "evidence_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14cHhmQ0d1a3NBTlpqRW1qTGtJTHhqLTdCZ1RLekxoM254Z1p4VjRQSDU2SzZIR0tzRG9wb3E4N29Dc2pzbk53YTZSZ09IQThzSktEU19qSUN2OGwyaTR6aWZTQmVJODVQ?oc=5",
@@ -69578,7 +69627,7 @@
       "affected_system": "Studio cloud environment",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T11:10:22+00:00",
-      "updated_at": "2026-11-27T13:17:14+00:00"
+      "updated_at": "2026-11-29T05:15:59+00:00"
     },
     {
       "id": "7a4c57d5a37c3971",
