@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-11-30T02:16:21+00:00",
-  "total": 1742,
+  "updated_at": "2026-11-30T03:16:11+00:00",
+  "total": 1746,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-11-30"
@@ -298,7 +298,7 @@
     },
     {
       "date": "2026-11-13",
-      "count": 73
+      "count": 76
     },
     {
       "date": "2026-11-14",
@@ -314,7 +314,7 @@
     },
     {
       "date": "2026-11-17",
-      "count": 37
+      "count": 38
     },
     {
       "date": "2026-11-18",
@@ -553,6 +553,57 @@
       "updated_at": "2026-11-28T17:16:40+00:00"
     },
     {
+      "id": "4c89c74060e3fa9c",
+      "published_at": "2026-11-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "栃木県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 13015,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "480305accdcb6db8",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.shimotsuke.co.jp/articles/-/1467604",
+          "evidence_urls": [
+            "https://www.shimotsuke.co.jp/articles/-/1467604"
+          ]
+        },
+        {
+          "incident_id": "837e64fbe47b271e",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.shimotsuke.co.jp/articles/-/1467604",
+          "evidence_urls": [
+            "https://www.shimotsuke.co.jp/articles/-/1467604"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "栃木県 / Tochigi",
+          "url": "https://www.pref.tochigi.lg.jp/c09/houdou/houdou/nikkanarena.html"
+        },
+        {
+          "name": "下野新聞社",
+          "url": "https://www.shimotsuke.co.jp/articles/-/1467604"
+        },
+        {
+          "name": "47NEWS",
+          "url": "https://www.47news.jp/15297828.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "日環アリーナ栃木",
+      "service_aliases": [],
+      "added_at": "2026-11-27T16:17:36+00:00",
+      "updated_at": "2026-11-30T03:16:11+00:00"
+    },
+    {
       "id": "551e8a32cad7717d",
       "published_at": "2026-11-27T15:00:00+00:00",
       "disclosed_at": null,
@@ -583,12 +634,16 @@
         {
           "name": "JERA",
           "url": "https://www.jera.co.jp/news/notice/20261130_2616"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/jera-cyberattack-428-data-leak-202611/"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-11-29T06:16:04+00:00",
-      "updated_at": "2026-11-30T02:16:21+00:00"
+      "updated_at": "2026-11-30T03:16:11+00:00"
     },
     {
       "id": "710c5a81bd44b773",
@@ -716,53 +771,6 @@
       "service_aliases": [],
       "added_at": "2026-11-28T04:16:53+00:00",
       "updated_at": "2026-11-29T01:15:57+00:00"
-    },
-    {
-      "id": "4c89c74060e3fa9c",
-      "published_at": "2026-11-27T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "栃木県",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 13015,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "480305accdcb6db8",
-          "relationship": "same_organization",
-          "evidence_url": "https://www.shimotsuke.co.jp/articles/-/1467604",
-          "evidence_urls": [
-            "https://www.shimotsuke.co.jp/articles/-/1467604"
-          ]
-        },
-        {
-          "incident_id": "837e64fbe47b271e",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.shimotsuke.co.jp/articles/-/1467604",
-          "evidence_urls": [
-            "https://www.shimotsuke.co.jp/articles/-/1467604"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "下野新聞社",
-          "url": "https://www.shimotsuke.co.jp/articles/-/1467604"
-        },
-        {
-          "name": "47NEWS",
-          "url": "https://www.47news.jp/15297828.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "affected_service": "日環アリーナ栃木",
-      "service_aliases": [],
-      "added_at": "2026-11-27T16:17:36+00:00",
-      "updated_at": "2026-11-29T00:16:01+00:00"
     },
     {
       "id": "5782d9359d4cfcc0",
@@ -1101,6 +1109,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC281GK0Y6A121C2000000/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/92c175aea682341d96b68083639c1685644b371c"
         }
       ],
       "affected_system": null,
@@ -1122,7 +1134,7 @@
         }
       ],
       "added_at": "2026-11-27T13:17:14+00:00",
-      "updated_at": "2026-11-28T15:17:48+00:00"
+      "updated_at": "2026-11-30T03:16:11+00:00"
     },
     {
       "id": "63ba1b24ba4b1d6e",
@@ -12564,6 +12576,41 @@
       "updated_at": "2026-11-18T02:17:02+00:00"
     },
     {
+      "id": "c5113b8abcad73a5",
+      "published_at": "2026-11-16T15:00:00+00:00",
+      "disclosed_at": "2026-11-26T15:00:00+00:00",
+      "organization": "アメアスポーツジャパン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 4456,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/salomon_amer_sports_japan_karte_data_breach_4456_2026/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/salomon_amer_sports_japan_karte_data_breach_4456_2026/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/salomon_amer_sports_japan_karte_data_breach_4456_2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "サロモン公式オンラインストア",
+      "service_aliases": [],
+      "added_at": "2026-11-30T03:16:11+00:00",
+      "updated_at": "2026-11-30T03:16:11+00:00"
+    },
+    {
       "id": "027a77624c548ee7",
       "published_at": "2026-11-15T15:00:00+00:00",
       "disclosed_at": null,
@@ -15974,6 +16021,42 @@
       "updated_at": "2026-11-19T05:16:46+00:00"
     },
     {
+      "id": "2e228e0fb3af8e8a",
+      "published_at": "2026-11-12T15:00:00+00:00",
+      "disclosed_at": "2026-11-12T15:00:00+00:00",
+      "organization": "三井住友信託銀行",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1823,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/smtb-smart-life-designer-karte-1823-data-breach-2026/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/smtb-smart-life-designer-karte-1823-data-breach-2026/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/smtb-smart-life-designer-karte-1823-data-breach-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "Smart Life Designer",
+      "service_aliases": [],
+      "added_at": "2026-11-30T03:16:11+00:00",
+      "updated_at": "2026-11-30T03:16:11+00:00"
+    },
+    {
       "id": "39dc60a57ae2e4d9",
       "published_at": "2026-11-12T15:00:00+00:00",
       "disclosed_at": "2026-11-12T15:00:00+00:00",
@@ -16977,11 +17060,35 @@
           ]
         },
         {
+          "incident_id": "2c95024e766073e0",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/medpeer-karte-91441-data-breach-phishing-202611/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/medpeer-karte-91441-data-breach-phishing-202611/"
+          ]
+        },
+        {
           "incident_id": "2d0d6c1797ebfdcc",
           "relationship": "affects",
           "evidence_url": "https://www.nikkei.com/article/DGXZQOUC204BP0Q6A121C2000000/",
           "evidence_urls": [
             "https://www.nikkei.com/article/DGXZQOUC204BP0Q6A121C2000000/"
+          ]
+        },
+        {
+          "incident_id": "2e228e0fb3af8e8a",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/smtb-smart-life-designer-karte-1823-data-breach-2026/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/smtb-smart-life-designer-karte-1823-data-breach-2026/"
+          ]
+        },
+        {
+          "incident_id": "2e93f199e8a10b84",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/qvc-japan-karte-57595-data-breach-202611/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/qvc-japan-karte-57595-data-breach-202611/"
           ]
         },
         {
@@ -17729,6 +17836,14 @@
           ]
         },
         {
+          "incident_id": "c5113b8abcad73a5",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/salomon_amer_sports_japan_karte_data_breach_4456_2026/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/salomon_amer_sports_japan_karte_data_breach_4456_2026/"
+          ]
+        },
+        {
           "incident_id": "c51c86b251d28315",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/omura_city_lookme_unifa_karte_data_breach_202611/",
@@ -18084,7 +18199,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-11-30T01:16:23+00:00"
+      "updated_at": "2026-11-30T03:16:11+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
@@ -19928,6 +20043,94 @@
       "service_aliases": [],
       "added_at": "2026-11-13T20:16:21+00:00",
       "updated_at": "2026-11-13T20:16:21+00:00"
+    },
+    {
+      "id": "2c95024e766073e0",
+      "published_at": "2026-11-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "メドピア",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 91441,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/medpeer-karte-91441-data-breach-phishing-202611/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/medpeer-karte-91441-data-breach-phishing-202611/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/medpeer-karte-91441-data-breach-phishing-202611/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "MedPeer / ClinPeer / MedPeer Career",
+      "service_aliases": [],
+      "affected_services": [
+        "MedPeer",
+        "ClinPeer",
+        "MedPeer Career"
+      ],
+      "service_details": [
+        {
+          "name": "MedPeer",
+          "aliases": []
+        },
+        {
+          "name": "ClinPeer",
+          "aliases": []
+        },
+        {
+          "name": "MedPeer Career",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-11-30T03:16:11+00:00",
+      "updated_at": "2026-11-30T03:16:11+00:00"
+    },
+    {
+      "id": "2e93f199e8a10b84",
+      "published_at": "2026-11-12T15:00:00+00:00",
+      "disclosed_at": "2026-11-17T15:00:00+00:00",
+      "organization": "QVCジャパン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 57595,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/qvc-japan-karte-57595-data-breach-202611/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/qvc-japan-karte-57595-data-breach-202611/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/qvc-japan-karte-57595-data-breach-202611/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-11-30T03:16:11+00:00",
+      "updated_at": "2026-11-30T03:16:11+00:00"
     },
     {
       "id": "439280998e7962c2",
