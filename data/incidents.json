@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-11-29T23:16:05+00:00",
-  "total": 1736,
+  "updated_at": "2026-11-30T00:16:09+00:00",
+  "total": 1740,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-11-30"
@@ -266,7 +266,7 @@
     },
     {
       "date": "2026-11-05",
-      "count": 61
+      "count": 62
     },
     {
       "date": "2026-11-06",
@@ -286,7 +286,7 @@
     },
     {
       "date": "2026-11-10",
-      "count": 54
+      "count": 55
     },
     {
       "date": "2026-11-11",
@@ -310,7 +310,7 @@
     },
     {
       "date": "2026-11-16",
-      "count": 38
+      "count": 39
     },
     {
       "date": "2026-11-17",
@@ -318,7 +318,7 @@
     },
     {
       "date": "2026-11-18",
-      "count": 44
+      "count": 45
     },
     {
       "date": "2026-11-19",
@@ -1272,8 +1272,9 @@
       "date_basis": "first_disclosure",
       "affected_service": "Notion AI",
       "service_aliases": [],
+      "upstream_status": "outside_japan",
       "added_at": "2026-11-29T22:15:52+00:00",
-      "updated_at": "2026-11-29T22:15:52+00:00"
+      "updated_at": "2026-11-30T00:16:09+00:00"
     },
     {
       "id": "d99f26b5dc8a8ef1",
@@ -1806,12 +1807,16 @@
         {
           "name": "ニッキンONLINE",
           "url": "https://www.nikkinonline.com/article/443309"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.tokiomarine-nichido.co.jp/company/release/pdf/261127_01.pdf"
         }
       ],
       "affected_system": null,
       "date_basis": "first_disclosure",
       "added_at": "2026-11-27T16:17:36+00:00",
-      "updated_at": "2026-11-27T16:17:36+00:00"
+      "updated_at": "2026-11-30T00:16:09+00:00"
     },
     {
       "id": "b3302fafe7131b03",
@@ -10298,6 +10303,42 @@
       "updated_at": "2026-11-18T20:16:16+00:00"
     },
     {
+      "id": "47c336989ee5f129",
+      "published_at": "2026-11-17T15:00:00+00:00",
+      "disclosed_at": "2026-11-17T15:00:00+00:00",
+      "organization": "石川県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 4,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "b1d3e8ecab0d1480",
+          "relationship": "affected_by",
+          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56928.html",
+          "evidence_urls": [
+            "https://scan.netsecurity.ne.jp/article/2026/11/30/56928.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56928.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "いしかわのWa!",
+      "service_aliases": [],
+      "added_at": "2026-11-30T00:16:09+00:00",
+      "updated_at": "2026-11-30T00:16:09+00:00"
+    },
+    {
       "id": "5bf28033535fe7f2",
       "published_at": "2026-11-17T15:00:00+00:00",
       "disclosed_at": "2026-11-17T15:00:00+00:00",
@@ -13126,6 +13167,10 @@
           "url": "https://www.sbbit.jp/article/cont1/188526"
         },
         {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56926.html"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/cc322716235b4739c75138aea6598f862b8b804f"
         }
@@ -13133,7 +13178,7 @@
       "affected_system": null,
       "date_basis": "first_disclosure",
       "added_at": "2026-11-17T22:16:17+00:00",
-      "updated_at": "2026-11-18T07:15:49+00:00"
+      "updated_at": "2026-11-30T00:16:09+00:00"
     },
     {
       "id": "8fd7a29689d65168",
@@ -13672,6 +13717,42 @@
       "service_aliases": [],
       "added_at": "2026-11-16T20:15:47+00:00",
       "updated_at": "2026-11-16T20:15:47+00:00"
+    },
+    {
+      "id": "b1d3e8ecab0d1480",
+      "published_at": "2026-11-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日本電気",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "47c336989ee5f129",
+          "relationship": "affects",
+          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56928.html",
+          "evidence_urls": [
+            "https://scan.netsecurity.ne.jp/article/2026/11/30/56928.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56928.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "NEC応援経済圏構築プラットフォーム",
+      "service_aliases": [],
+      "added_at": "2026-11-30T00:16:09+00:00",
+      "updated_at": "2026-11-30T00:16:09+00:00"
     },
     {
       "id": "d37cf1e7d39a355b",
@@ -14574,6 +14655,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/legoland-japan-accesso-annual-pass-data-breach-2026/"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56927.html"
         }
       ],
       "affected_system": null,
@@ -14581,7 +14666,7 @@
       "affected_service": "年間パスポート",
       "service_aliases": [],
       "added_at": "2026-11-19T02:15:42+00:00",
-      "updated_at": "2026-11-19T10:17:50+00:00"
+      "updated_at": "2026-11-30T00:16:09+00:00"
     },
     {
       "id": "d318d48ee62aac20",
@@ -16314,6 +16399,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "6268fc36858fcd77",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/timee_notion_ai_fireworks_data_breach_20261127/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/timee_notion_ai_fireworks_data_breach_20261127/"
+          ]
+        },
+        {
           "incident_id": "8cf67a97b55e1d57",
           "relationship": "affected_by",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/timee_karte_employer_data_leak_226662_20261119/",
@@ -16353,7 +16446,7 @@
       "affected_service": "求人事業者の担当者情報",
       "service_aliases": [],
       "added_at": "2026-11-19T10:17:50+00:00",
-      "updated_at": "2026-11-20T11:16:07+00:00"
+      "updated_at": "2026-11-30T00:16:09+00:00"
     },
     {
       "id": "828995cb9bdb1c50",
@@ -24036,6 +24129,10 @@
           "url": "https://goq.co.jp/security-incident-4.html"
         },
         {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56931.html"
+        },
+        {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/goqsystem-order-data-breach-4367390-202611/"
         },
@@ -24065,7 +24162,7 @@
       "affected_service": "GoQSystem",
       "service_aliases": [],
       "added_at": "2026-11-15T18:16:24+00:00",
-      "updated_at": "2026-11-29T18:16:53+00:00"
+      "updated_at": "2026-11-30T00:16:09+00:00"
     },
     {
       "id": "64589e58e48fed43",
@@ -25508,6 +25605,43 @@
       "service_aliases": [],
       "added_at": "2026-11-10T06:15:30+00:00",
       "updated_at": "2026-11-21T01:16:22+00:00"
+    },
+    {
+      "id": "6268fc36858fcd77",
+      "published_at": "2026-11-09T15:00:00+00:00",
+      "disclosed_at": "2026-11-26T15:00:00+00:00",
+      "organization": "タイミー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 4124,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "80b904ca2b008feb",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/timee_notion_ai_fireworks_data_breach_20261127/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/timee_notion_ai_fireworks_data_breach_20261127/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/timee_notion_ai_fireworks_data_breach_20261127/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "Notion AI",
+      "service_aliases": [],
+      "upstream_status": "outside_japan",
+      "added_at": "2026-11-30T00:16:09+00:00",
+      "updated_at": "2026-11-30T00:16:09+00:00"
     },
     {
       "id": "731fe307751f589b",
@@ -33561,6 +33695,50 @@
       "updated_at": "2026-11-21T00:16:43+00:00"
     },
     {
+      "id": "d440cbf30b373c2c",
+      "published_at": "2026-11-04T15:00:00+00:00",
+      "disclosed_at": "2026-11-04T15:00:00+00:00",
+      "organization": "株式会社ユーグレナ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 177063,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "e0bf7f8e71d6ba85",
+          "relationship": "affected_by",
+          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56925.html",
+          "evidence_urls": [
+            "https://scan.netsecurity.ne.jp/article/2026/11/30/56925.html"
+          ]
+        },
+        {
+          "incident_id": "f565d4025213af60",
+          "relationship": "same_organization",
+          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56925.html",
+          "evidence_urls": [
+            "https://scan.netsecurity.ne.jp/article/2026/11/30/56925.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56925.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "メールマガジン",
+      "service_aliases": [],
+      "added_at": "2026-11-30T00:16:09+00:00",
+      "updated_at": "2026-11-30T00:16:09+00:00"
+    },
+    {
       "id": "ecdde5656e98d227",
       "published_at": "2026-11-04T15:00:00+00:00",
       "disclosed_at": "2026-11-23T15:00:00+00:00",
@@ -34910,7 +35088,16 @@
       "potential_records": 490000,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "d440cbf30b373c2c",
+          "relationship": "same_organization",
+          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56925.html",
+          "evidence_urls": [
+            "https://scan.netsecurity.ne.jp/article/2026/11/30/56925.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "株式会社ユーグレナ",
@@ -34923,12 +35110,16 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/euglena-akyrise-data-breach-20261116-second-report-430828/"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56925.html"
         }
       ],
       "affected_service": "akyrise(あきゅらいず)",
       "service_aliases": [],
       "added_at": "2026-11-06T08:36:04+00:00",
-      "updated_at": "2026-11-19T04:16:16+00:00"
+      "updated_at": "2026-11-30T00:16:09+00:00"
     },
     {
       "id": "03ec9333584e44dd",
@@ -48053,6 +48244,14 @@
           ]
         },
         {
+          "incident_id": "d440cbf30b373c2c",
+          "relationship": "affects",
+          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56925.html",
+          "evidence_urls": [
+            "https://scan.netsecurity.ne.jp/article/2026/11/30/56925.html"
+          ]
+        },
+        {
           "incident_id": "d56f89db8ff00015",
           "relationship": "affects",
           "evidence_url": "https://www.ryobi-holdings.jp/bus/news-kousoku/20261102/",
@@ -48438,7 +48637,7 @@
         }
       ],
       "added_at": "2026-10-29T01:16:22+00:00",
-      "updated_at": "2026-11-29T22:15:52+00:00"
+      "updated_at": "2026-11-30T00:16:09+00:00"
     },
     {
       "id": "e9aee8b5e4ee9ebb",
