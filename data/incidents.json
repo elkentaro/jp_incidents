@@ -1,17 +1,13 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-11-30T11:16:20+00:00",
-  "total": 1759,
+  "updated_at": "2026-11-30T15:16:12+00:00",
+  "total": 1763,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-11-30"
   },
   "daily_counts_90d": [
-    {
-      "date": "2026-09-02",
-      "count": 0
-    },
     {
       "date": "2026-09-03",
       "count": 0
@@ -366,7 +362,11 @@
     },
     {
       "date": "2026-11-30",
-      "count": 9
+      "count": 13
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0
     }
   ],
   "incidents": [
@@ -456,6 +456,39 @@
       "updated_at": "2026-11-30T11:16:20+00:00"
     },
     {
+      "id": "41b9a574871d24ba",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "新潟県",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "bffa94823c6b63ba",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.niigata.lg.jp/sec/chiikiseisaku/tabechoku-houdou.html",
+          "evidence_urls": [
+            "https://www.pref.niigata.lg.jp/sec/chiikiseisaku/tabechoku-houdou.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "新潟県 / Niigata",
+          "url": "https://www.pref.niigata.lg.jp/sec/chiikiseisaku/tabechoku-houdou.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-11-30T15:16:12+00:00",
+      "updated_at": "2026-11-30T15:16:12+00:00"
+    },
+    {
       "id": "7cdda1ed966fa405",
       "published_at": "2026-11-29T15:00:00+00:00",
       "disclosed_at": "2026-11-29T15:00:00+00:00",
@@ -475,12 +508,32 @@
           "url": "https://www.iij.ad.jp/news/pressrelease/2026/1130.html"
         },
         {
+          "name": "Infoseek",
+          "url": "https://news.infoseek.co.jp/article/itmedia_mobile_20261130079/"
+        },
+        {
           "name": "INTERNET Watch",
           "url": "https://internet.watch.impress.co.jp/docs/news/2160549.html"
         },
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC306FZ0Q6A131C2000000/"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/f0873255-dfaf-4b40-8a51-7235911969b6"
+        },
+        {
+          "name": "朝日新聞",
+          "url": "https://www.asahi.com/articles/ASVCZ2SB0VCZULFA024M.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/dee1058bffadef0ba10d3c6721e45d75520206d4"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/188893"
         }
       ],
       "affected_system": null,
@@ -488,7 +541,7 @@
       "affected_service": "ISP向けMailSaaSソリューション",
       "service_aliases": [],
       "added_at": "2026-11-30T10:16:12+00:00",
-      "updated_at": "2026-11-30T11:16:20+00:00"
+      "updated_at": "2026-11-30T15:16:12+00:00"
     },
     {
       "id": "c33fc3868a2e85da",
@@ -557,6 +610,63 @@
       "updated_at": "2026-11-30T07:16:26+00:00"
     },
     {
+      "id": "688840c92758d813",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "アールビーズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 14097,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC309SL0Q6A131C2000000/"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261130de83915"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "RUNNET",
+      "service_aliases": [],
+      "added_at": "2026-11-30T15:16:12+00:00",
+      "updated_at": "2026-11-30T15:16:12+00:00"
+    },
+    {
+      "id": "c08d0a64bcb6f385",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "大同生命SVリーグ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 235,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Infoseek",
+          "url": "https://news.infoseek.co.jp/article/hochi_20261130-OHT1T51222/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "VメンバーID",
+      "service_aliases": [],
+      "added_at": "2026-11-30T15:16:12+00:00",
+      "updated_at": "2026-11-30T15:16:12+00:00"
+    },
+    {
       "id": "fd4ef22e97129fab",
       "published_at": "2026-11-29T15:00:00+00:00",
       "disclosed_at": null,
@@ -589,6 +699,39 @@
       "date_basis": "ingestion",
       "added_at": "2026-11-29T17:15:57+00:00",
       "updated_at": "2026-11-29T17:15:57+00:00"
+    },
+    {
+      "id": "1f53135c89018a97",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "茂木町",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "e0bf7f8e71d6ba85",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.shimotsuke.co.jp/articles/-/1468943",
+          "evidence_urls": [
+            "https://www.shimotsuke.co.jp/articles/-/1468943"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "下野新聞社",
+          "url": "https://www.shimotsuke.co.jp/articles/-/1468943"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-11-30T15:16:12+00:00",
+      "updated_at": "2026-11-30T15:16:12+00:00"
     },
     {
       "id": "58d7f69ccaf77b25",
@@ -949,12 +1092,16 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/jera-cyberattack-428-data-leak-202611/"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/japan-jera-cyberattack-energy"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-11-29T06:16:04+00:00",
-      "updated_at": "2026-11-30T03:16:11+00:00"
+      "updated_at": "2026-11-30T15:16:12+00:00"
     },
     {
       "id": "710c5a81bd44b773",
@@ -1150,6 +1297,14 @@
         {
           "name": "47NEWS",
           "url": "https://www.47news.jp/15303009.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/93f9f0c4949487f932f0520847ceb8984eff7fef"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193490"
         }
       ],
       "affected_system": null,
@@ -1157,7 +1312,7 @@
       "affected_service": "Microsoft 365",
       "service_aliases": [],
       "added_at": "2026-11-29T08:15:55+00:00",
-      "updated_at": "2026-11-30T07:16:26+00:00"
+      "updated_at": "2026-11-30T15:16:12+00:00"
     },
     {
       "id": "0963568ef95855c5",
@@ -1520,6 +1675,10 @@
           "url": "https://www.daimaru-matsuzakaya.com/assets/news/news_87.pdf"
         },
         {
+          "name": "NOVAIST",
+          "url": "https://novaist.jp/articles/daimaru-data-breach/"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261130588278.pdf"
         },
@@ -1541,7 +1700,7 @@
       "affected_service": "大丸松坂屋オンラインストア",
       "service_aliases": [],
       "added_at": "2026-11-27T15:18:29+00:00",
-      "updated_at": "2026-11-30T10:16:12+00:00"
+      "updated_at": "2026-11-30T15:16:12+00:00"
     },
     {
       "id": "7a73ede14297fb1e",
@@ -2445,6 +2604,14 @@
           "evidence_urls": [
             "https://www.pref.saitama.lg.jp/a0902/news/page/news2026113001.html"
           ]
+        },
+        {
+          "incident_id": "41b9a574871d24ba",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.niigata.lg.jp/sec/chiikiseisaku/tabechoku-houdou.html",
+          "evidence_urls": [
+            "https://www.pref.niigata.lg.jp/sec/chiikiseisaku/tabechoku-houdou.html"
+          ]
         }
       ],
       "sources": [
@@ -2454,7 +2621,7 @@
         }
       ],
       "added_at": "2026-11-30T10:16:12+00:00",
-      "updated_at": "2026-11-30T10:16:12+00:00"
+      "updated_at": "2026-11-30T15:16:12+00:00"
     },
     {
       "id": "06584284fefe0723",
@@ -11142,6 +11309,10 @@
         {
           "name": "中国新聞デジタル",
           "url": "https://www.chugoku-np.co.jp/articles/-/926634"
+        },
+        {
+          "name": "HTB 北海道テレビ",
+          "url": "https://www.htb.co.jp/news/archives_40700.html"
         }
       ],
       "affected_system": null,
@@ -11149,7 +11320,7 @@
       "affected_service": "旅客サービスシステム",
       "service_aliases": [],
       "added_at": "2026-11-18T16:15:49+00:00",
-      "updated_at": "2026-11-18T23:14:19+00:00"
+      "updated_at": "2026-11-30T15:16:12+00:00"
     },
     {
       "id": "d1cfed978db69b09",
@@ -47666,6 +47837,14 @@
           ]
         },
         {
+          "incident_id": "1f53135c89018a97",
+          "relationship": "affects",
+          "evidence_url": "https://www.shimotsuke.co.jp/articles/-/1468943",
+          "evidence_urls": [
+            "https://www.shimotsuke.co.jp/articles/-/1468943"
+          ]
+        },
+        {
           "incident_id": "214ea014f03e906c",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/popkit-arara-email-leak-202167-202611/",
@@ -49571,7 +49750,7 @@
         }
       ],
       "added_at": "2026-10-29T01:16:22+00:00",
-      "updated_at": "2026-11-30T00:16:09+00:00"
+      "updated_at": "2026-11-30T15:16:12+00:00"
     },
     {
       "id": "e9aee8b5e4ee9ebb",
