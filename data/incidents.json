@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-11-30T05:16:10+00:00",
-  "total": 1748,
+  "updated_at": "2026-11-30T06:16:24+00:00",
+  "total": 1751,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-11-30"
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-11-27",
-      "count": 32
+      "count": 33
     },
     {
       "date": "2026-11-28",
@@ -366,10 +366,46 @@
     },
     {
       "date": "2026-11-30",
-      "count": 2
+      "count": 4
     }
   ],
   "incidents": [
+    {
+      "id": "c33fc3868a2e85da",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "港区",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "83b5b0f606804f90",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202611/20261130.html",
+          "evidence_urls": [
+            "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202611/20261130.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "港区 / Minato",
+          "url": "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202611/20261130.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "保育業務支援システム「コドモン」",
+      "service_aliases": [],
+      "added_at": "2026-11-30T06:16:24+00:00",
+      "updated_at": "2026-11-30T06:16:24+00:00"
+    },
     {
       "id": "fd4ef22e97129fab",
       "published_at": "2026-11-29T15:00:00+00:00",
@@ -452,6 +488,48 @@
       ],
       "added_at": "2026-11-30T05:16:10+00:00",
       "updated_at": "2026-11-30T05:16:10+00:00"
+    },
+    {
+      "id": "83b5b0f606804f90",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "コドモン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202611/20261130.html",
+          "evidence_urls": [
+            "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202611/20261130.html"
+          ]
+        },
+        {
+          "incident_id": "c33fc3868a2e85da",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202611/20261130.html",
+          "evidence_urls": [
+            "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202611/20261130.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "港区 / Minato",
+          "url": "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202611/20261130.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-11-30T06:16:24+00:00",
+      "updated_at": "2026-11-30T06:16:24+00:00"
     },
     {
       "id": "55678efbf65ba983",
@@ -1250,6 +1328,10 @@
           "url": "https://www.daimaru-matsuzakaya.com/assets/news/news_87.pdf"
         },
         {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261130588278.pdf"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC27B5Q0X21C26A1000000/"
         },
@@ -1263,7 +1345,7 @@
       "affected_service": "大丸松坂屋オンラインストア",
       "service_aliases": [],
       "added_at": "2026-11-27T15:18:29+00:00",
-      "updated_at": "2026-11-30T05:16:10+00:00"
+      "updated_at": "2026-11-30T06:16:24+00:00"
     },
     {
       "id": "7a73ede14297fb1e",
@@ -1370,6 +1452,10 @@
         {
           "name": "legalagent list",
           "url": "https://www.asean.or.jp/announcement/20261127/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/asean-japan-centre-microsoft365-4110-emails-20261127/"
         }
       ],
       "affected_system": null,
@@ -1377,7 +1463,7 @@
       "affected_service": "Microsoft 365",
       "service_aliases": [],
       "added_at": "2026-11-29T22:15:52+00:00",
-      "updated_at": "2026-11-29T22:15:52+00:00"
+      "updated_at": "2026-11-30T06:16:24+00:00"
     },
     {
       "id": "94f377f69583f96b",
@@ -1410,6 +1496,32 @@
       "upstream_status": "outside_japan",
       "added_at": "2026-11-29T22:15:52+00:00",
       "updated_at": "2026-11-30T01:16:23+00:00"
+    },
+    {
+      "id": "9967dfb02c4abcc6",
+      "published_at": "2026-11-26T15:00:00+00:00",
+      "disclosed_at": "2026-11-26T15:00:00+00:00",
+      "organization": "日本アムウェイ",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/amwaylive-unauthorized-access-account-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "amwaylive",
+      "service_aliases": [],
+      "added_at": "2026-11-30T06:16:24+00:00",
+      "updated_at": "2026-11-30T06:16:24+00:00"
     },
     {
       "id": "d99f26b5dc8a8ef1",
@@ -17659,6 +17771,14 @@
           ]
         },
         {
+          "incident_id": "83b5b0f606804f90",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202611/20261130.html",
+          "evidence_urls": [
+            "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202611/20261130.html"
+          ]
+        },
+        {
           "incident_id": "84d6396c568949f9",
           "relationship": "affects",
           "evidence_url": "https://cybersecurity-jp.com/news/118636",
@@ -18358,7 +18478,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-11-30T04:16:20+00:00"
+      "updated_at": "2026-11-30T06:16:24+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
@@ -36979,6 +37099,10 @@
         {
           "name": "株式会社アクト",
           "url": "https://act1.co.jp/2026-11-27-10/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/osaka-university-anpic-arara-51891-email-leak-202611/"
         }
       ],
       "affected_system": null,
@@ -36986,7 +37110,7 @@
       "affected_service": "安否確認システム",
       "service_aliases": [],
       "added_at": "2026-11-27T06:16:39+00:00",
-      "updated_at": "2026-11-29T09:16:09+00:00"
+      "updated_at": "2026-11-30T06:16:24+00:00"
     },
     {
       "id": "4ae714ea4b465c28",
@@ -41572,6 +41696,33 @@
       "updated_at": "2026-11-21T00:16:43+00:00"
     },
     {
+      "id": "9fc1fd802ab2beb6",
+      "published_at": "2026-10-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "スマートニュース株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2822,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "スマートニュース株式会社",
+          "url": "https://about.smartnews.com/ja/news/2629.html"
+        },
+        {
+          "name": "スマートニュース株式会社",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DN0FuQUphaHB5UWVFVFJpX0hBdE9DR1IyRHRVczZVZWROSkw1NmJGNTcxY1NwQklKVEFPQlJJcHJxdjRvTUtwdnY0WjNoem9weEJqREcyMy0?oc=5"
+        }
+      ],
+      "added_at": "2026-11-07T10:15:34+00:00",
+      "updated_at": "2026-11-30T06:16:24+00:00"
+    },
+    {
       "id": "cd53485734240a90",
       "published_at": "2026-10-30T15:00:00+00:00",
       "disclosed_at": null,
@@ -41908,29 +42059,6 @@
       "service_aliases": [],
       "added_at": "2026-11-06T08:36:04+00:00",
       "updated_at": "2026-11-06T08:36:04+00:00"
-    },
-    {
-      "id": "9fc1fd802ab2beb6",
-      "published_at": "2026-10-30T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "スマートニュース株式会社",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 2822,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [],
-      "sources": [
-        {
-          "name": "スマートニュース株式会社",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DN0FuQUphaHB5UWVFVFJpX0hBdE9DR1IyRHRVczZVZWROSkw1NmJGNTcxY1NwQklKVEFPQlJJcHJxdjRvTUtwdnY0WjNoem9weEJqREcyMy0?oc=5"
-        }
-      ],
-      "added_at": "2026-11-07T10:15:34+00:00",
-      "updated_at": "2026-11-07T10:15:34+00:00"
     },
     {
       "id": "a37bbd0dd41fad67",
