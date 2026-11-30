@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-11-30T10:16:12+00:00",
-  "total": 1757,
+  "updated_at": "2026-11-30T11:16:20+00:00",
+  "total": 1759,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-11-30"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-11-30",
-      "count": 7
+      "count": 9
     }
   ],
   "incidents": [
@@ -418,6 +418,77 @@
       ],
       "added_at": "2026-11-30T10:16:12+00:00",
       "updated_at": "2026-11-30T10:16:12+00:00"
+    },
+    {
+      "id": "2405428ae930f0af",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "フジドリームエアラインズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "89317549083d282f",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.fujidream.co.jp/special_notice/20261130/",
+          "evidence_urls": [
+            "https://www.fujidream.co.jp/special_notice/20261130/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "フジドリームエアラインズ / Fuji Dream Airlines",
+          "url": "https://www.fujidream.co.jp/special_notice/20261130/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "FDAメンバーズ",
+      "service_aliases": [],
+      "added_at": "2026-11-30T11:16:20+00:00",
+      "updated_at": "2026-11-30T11:16:20+00:00"
+    },
+    {
+      "id": "7cdda1ed966fa405",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": "2026-11-29T15:00:00+00:00",
+      "organization": "インターネットイニシアティブ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 309342,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "インターネットイニシアティブ",
+          "url": "https://www.iij.ad.jp/news/pressrelease/2026/1130.html"
+        },
+        {
+          "name": "INTERNET Watch",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2160549.html"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC306FZ0Q6A131C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "ISP向けMailSaaSソリューション",
+      "service_aliases": [],
+      "added_at": "2026-11-30T10:16:12+00:00",
+      "updated_at": "2026-11-30T11:16:20+00:00"
     },
     {
       "id": "c33fc3868a2e85da",
@@ -484,37 +555,6 @@
       "date_basis": "publication",
       "added_at": "2026-11-30T07:16:26+00:00",
       "updated_at": "2026-11-30T07:16:26+00:00"
-    },
-    {
-      "id": "7cdda1ed966fa405",
-      "published_at": "2026-11-29T15:00:00+00:00",
-      "disclosed_at": "2026-11-29T15:00:00+00:00",
-      "organization": "インターネットイニシアティブ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 309342,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "インターネットイニシアティブ",
-          "url": "https://www.iij.ad.jp/news/pressrelease/2026/1130.html"
-        },
-        {
-          "name": "INTERNET Watch",
-          "url": "https://internet.watch.impress.co.jp/docs/news/2160549.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "affected_service": "ISP向けMailSaaSソリューション",
-      "service_aliases": [],
-      "added_at": "2026-11-30T10:16:12+00:00",
-      "updated_at": "2026-11-30T10:16:12+00:00"
     },
     {
       "id": "fd4ef22e97129fab",
@@ -640,6 +680,40 @@
       "date_basis": "publication",
       "added_at": "2026-11-30T06:16:24+00:00",
       "updated_at": "2026-11-30T06:16:24+00:00"
+    },
+    {
+      "id": "89317549083d282f",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社アクル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "2405428ae930f0af",
+          "relationship": "affects",
+          "evidence_url": "https://www.fujidream.co.jp/special_notice/20261130/",
+          "evidence_urls": [
+            "https://www.fujidream.co.jp/special_notice/20261130/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "フジドリームエアラインズ / Fuji Dream Airlines",
+          "url": "https://www.fujidream.co.jp/special_notice/20261130/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-11-30T11:16:20+00:00",
+      "updated_at": "2026-11-30T11:16:20+00:00"
     },
     {
       "id": "55678efbf65ba983",
