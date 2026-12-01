@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-01T04:16:18+00:00",
-  "total": 1779,
+  "updated_at": "2026-12-01T05:16:22+00:00",
+  "total": 1782,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-01"
@@ -134,7 +134,7 @@
     },
     {
       "date": "2026-10-04",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-10-05",
@@ -362,11 +362,11 @@
     },
     {
       "date": "2026-11-30",
-      "count": 19
+      "count": 20
     },
     {
       "date": "2026-12-01",
-      "count": 3
+      "count": 4
     }
   ],
   "incidents": [
@@ -477,6 +477,30 @@
       "service_aliases": [],
       "added_at": "2026-12-01T04:16:18+00:00",
       "updated_at": "2026-12-01T04:16:18+00:00"
+    },
+    {
+      "id": "7eab5262f2d98dec",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日本漢字能力検定協会",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/kanken-unauthorized-access-service-suspension-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-01T05:16:22+00:00",
+      "updated_at": "2026-12-01T05:16:22+00:00"
     },
     {
       "id": "11096460723359e1",
@@ -985,6 +1009,41 @@
       "service_aliases": [],
       "added_at": "2026-12-01T03:16:19+00:00",
       "updated_at": "2026-12-01T03:16:19+00:00"
+    },
+    {
+      "id": "fc44a9c9364dd9fd",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "富山県",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "bffa94823c6b63ba",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.toyama.jp/1107/08tabechokuoshirase.html",
+          "evidence_urls": [
+            "https://www.pref.toyama.jp/1107/08tabechokuoshirase.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.pref.toyama.jp/1107/08tabechokuoshirase.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "食べチョク",
+      "service_aliases": [],
+      "added_at": "2026-12-01T05:16:22+00:00",
+      "updated_at": "2026-12-01T05:16:22+00:00"
     },
     {
       "id": "fff448c79ac6f794",
@@ -1829,12 +1888,16 @@
         {
           "name": "note株式会社",
           "url": "https://note.jp/n/n41f0c251cf1e?hl=en&cdr=1"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/note-studio-openlogi-data-breach-20261127/"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-27T13:17:14+00:00",
-      "updated_at": "2026-11-29T12:16:40+00:00"
+      "updated_at": "2026-12-01T05:16:22+00:00"
     },
     {
       "id": "52d79f87a51bfdfe",
@@ -2310,6 +2373,14 @@
           "evidence_urls": [
             "https://www.pref.niigata.lg.jp/sec/chiikiseisaku/tabechoku-houdou.html"
           ]
+        },
+        {
+          "incident_id": "fc44a9c9364dd9fd",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.toyama.jp/1107/08tabechokuoshirase.html",
+          "evidence_urls": [
+            "https://www.pref.toyama.jp/1107/08tabechokuoshirase.html"
+          ]
         }
       ],
       "sources": [
@@ -2337,7 +2408,7 @@
       "affected_service": "食べチョク",
       "service_aliases": [],
       "added_at": "2026-11-30T10:16:12+00:00",
-      "updated_at": "2026-12-01T04:16:18+00:00"
+      "updated_at": "2026-12-01T05:16:22+00:00"
     },
     {
       "id": "d99f26b5dc8a8ef1",
@@ -4241,12 +4312,16 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ1VmQUg3eWVYOU43VzFlYnlaUFlFV1RpQWN1cFd1eFNBY1k0MmRtRDBWQW9RVmNpV2JtdHFKMVVZbjRPWnJ4YzhZT3Rnc1U3VGVrcGNLTVdxcGpnZWRPVGRnOWNrQjZHWjVTM1d2NEV6ZmpkRjNGX3k2VVZvelRVRTI3cDJ3M1FjaXRhMVFEbDhTMUlFY3l0SHpvZTNwb1RldF9rWWZEOGlRdw?oc=5"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.whi-holdings.co.jp/ja/news/news-20261201.html"
         }
       ],
       "affected_service": "COMPANY Talent Management 2.0",
       "service_aliases": [],
       "added_at": "2026-11-26T04:16:07+00:00",
-      "updated_at": "2026-11-26T04:16:07+00:00"
+      "updated_at": "2026-12-01T05:16:22+00:00"
     },
     {
       "id": "9e21ebb7b6285cd1",
@@ -29224,12 +29299,16 @@
         {
           "name": "note株式会社",
           "url": "https://note.jp/n/n41f0c251cf1e?hl=en&cdr=1"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/note-studio-openlogi-data-breach-20261127/"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-11-27T13:17:14+00:00",
-      "updated_at": "2026-11-29T12:16:40+00:00"
+      "updated_at": "2026-12-01T05:16:22+00:00"
     },
     {
       "id": "216aab0416ecb893",
@@ -79484,6 +79563,43 @@
       ],
       "added_at": "2026-10-27T00:15:41+00:00",
       "updated_at": "2026-11-12T07:15:39+00:00"
+    },
+    {
+      "id": "1084e14066d4c826",
+      "published_at": "2026-10-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日本経済新聞社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 6353,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "ASCII.jp",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfQjNVcFFRc1paT2J4bkI3a0ZzbmlLdkk5LWJ3OHNLNXo4MU5rUVlrc1ZUT1dlUmVlZGxqOVlGS0FNOWswZkptM25XRWQ3ZFFOcXpCeQ?oc=5"
+        },
+        {
+          "name": "www.nikkei.co.jp",
+          "url": "https://www.nikkei.co.jp/nikkeiinfo/news/information/1554.html"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/119195"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.nikkei.co.jp/nikkeiinfo/news/information/1593.html"
+        }
+      ],
+      "affected_service": "マイクロソフト365",
+      "service_aliases": [],
+      "added_at": "2026-12-01T05:16:22+00:00",
+      "updated_at": "2026-12-01T05:16:22+00:00"
     },
     {
       "id": "25fd83ac16efb188",
