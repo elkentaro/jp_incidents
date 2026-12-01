@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-01T21:15:58+00:00",
-  "total": 1802,
+  "updated_at": "2026-12-01T22:16:11+00:00",
+  "total": 1804,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-01"
@@ -246,7 +246,7 @@
     },
     {
       "date": "2026-11-02",
-      "count": 64
+      "count": 65
     },
     {
       "date": "2026-11-03",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 17
+      "count": 18
     },
     {
       "date": "2026-12-02",
@@ -564,6 +564,42 @@
       "service_aliases": [],
       "added_at": "2026-12-01T07:16:08+00:00",
       "updated_at": "2026-12-01T07:16:08+00:00"
+    },
+    {
+      "id": "ba3e02cdebfa84f8",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "台東区",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "d99f26b5dc8a8ef1",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.taito.lg.jp/bunka_kanko/other/geirakusai.html",
+          "evidence_urls": [
+            "https://www.city.taito.lg.jp/bunka_kanko/other/geirakusai.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "台東区 / Taito",
+          "url": "https://www.city.taito.lg.jp/bunka_kanko/other/geirakusai.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "江戸まちたいとう芸楽祭",
+      "service_aliases": [],
+      "added_at": "2026-12-01T22:16:11+00:00",
+      "updated_at": "2026-12-01T22:16:11+00:00"
     },
     {
       "id": "de48d362a4635322",
@@ -3019,7 +3055,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "ba3e02cdebfa84f8",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.taito.lg.jp/bunka_kanko/other/geirakusai.html",
+          "evidence_urls": [
+            "https://www.city.taito.lg.jp/bunka_kanko/other/geirakusai.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "合同会社ロケットボーイズ",
@@ -3039,7 +3084,7 @@
       "affected_service": "カンフェティ",
       "service_aliases": [],
       "added_at": "2026-11-27T16:17:36+00:00",
-      "updated_at": "2026-12-01T04:16:18+00:00"
+      "updated_at": "2026-12-01T22:16:11+00:00"
     },
     {
       "id": "eaa922489c486d57",
@@ -42857,6 +42902,40 @@
       "updated_at": "2026-11-21T01:16:22+00:00"
     },
     {
+      "id": "898d74158eda5670",
+      "published_at": "2026-11-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "深谷市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1680,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "e0bf7f8e71d6ba85",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IUFFIUmgyeXE1WS05MDhjUTNESmtRUGRldm5TSUtxVndnUEFkOTB6Smozay1QN0QzZ1VmUGVQanp1el9BekpPTll2ZG1Ca0VSNE9sLTZxbTRpTUxaZWpwd2lwWFJTejdDR2d6S2stR3lNb3lSQnZiVy10WTU?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IUFFIUmgyeXE1WS05MDhjUTNESmtRUGRldm5TSUtxVndnUEFkOTB6Smozay1QN0QzZ1VmUGVQanp1el9BekpPTll2ZG1Ca0VSNE9sLTZxbTRpTUxaZWpwd2lwWFJTejdDR2d6S2stR3lNb3lSQnZiVy10WTU?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "深谷市",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IUFFIUmgyeXE1WS05MDhjUTNESmtRUGRldm5TSUtxVndnUEFkOTB6Smozay1QN0QzZ1VmUGVQanp1el9BekpPTll2ZG1Ca0VSNE9sLTZxbTRpTUxaZWpwd2lwWFJTejdDR2d6S2stR3lNb3lSQnZiVy10WTU?oc=5"
+        }
+      ],
+      "affected_service": "マイナンバーカード交付予約・管理システム",
+      "service_aliases": [],
+      "added_at": "2026-12-01T22:16:11+00:00",
+      "updated_at": "2026-12-01T22:16:11+00:00"
+    },
+    {
       "id": "c5286701125111b4",
       "published_at": "2026-11-01T15:00:00+00:00",
       "disclosed_at": "2026-11-01T15:00:00+00:00",
@@ -50267,6 +50346,14 @@
           ]
         },
         {
+          "incident_id": "898d74158eda5670",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IUFFIUmgyeXE1WS05MDhjUTNESmtRUGRldm5TSUtxVndnUEFkOTB6Smozay1QN0QzZ1VmUGVQanp1el9BekpPTll2ZG1Ca0VSNE9sLTZxbTRpTUxaZWpwd2lwWFJTejdDR2d6S2stR3lNb3lSQnZiVy10WTU?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IUFFIUmgyeXE1WS05MDhjUTNESmtRUGRldm5TSUtxVndnUEFkOTB6Smozay1QN0QzZ1VmUGVQanp1el9BekpPTll2ZG1Ca0VSNE9sLTZxbTRpTUxaZWpwd2lwWFJTejdDR2d6S2stR3lNb3lSQnZiVy10WTU?oc=5"
+          ]
+        },
+        {
           "incident_id": "89daed31e3dba05b",
           "relationship": "affects",
           "evidence_url": "https://news.yahoo.co.jp/articles/4dcb753a85642355a838a6c3c59cef2b3a7da5a1",
@@ -51253,7 +51340,7 @@
         }
       ],
       "added_at": "2026-10-29T01:16:22+00:00",
-      "updated_at": "2026-12-01T15:16:10+00:00"
+      "updated_at": "2026-12-01T22:16:11+00:00"
     },
     {
       "id": "e9aee8b5e4ee9ebb",
