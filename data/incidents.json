@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-01T22:16:11+00:00",
-  "total": 1804,
+  "updated_at": "2026-12-01T23:15:58+00:00",
+  "total": 1808,
   "date_range": {
     "start": "2024-11-25",
-    "end": "2026-12-01"
+    "end": "2026-12-02"
   },
   "daily_counts_90d": [
     {
@@ -158,7 +158,7 @@
     },
     {
       "date": "2026-10-11",
-      "count": 16
+      "count": 17
     },
     {
       "date": "2026-10-12",
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-11-26",
-      "count": 20
+      "count": 21
     },
     {
       "date": "2026-11-27",
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-11-30",
-      "count": 23
+      "count": 24
     },
     {
       "date": "2026-12-01",
@@ -366,10 +366,52 @@
     },
     {
       "date": "2026-12-02",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "e0a1e6526c8d9d80",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "那須塩原市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "5f14db3e89b72105",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/digitalsuishinka/huseiakusesu_zyouhourouei/24710.html",
+          "evidence_urls": [
+            "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/digitalsuishinka/huseiakusesu_zyouhourouei/24710.html"
+          ]
+        },
+        {
+          "incident_id": "bffa94823c6b63ba",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/digitalsuishinka/huseiakusesu_zyouhourouei/24710.html",
+          "evidence_urls": [
+            "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/digitalsuishinka/huseiakusesu_zyouhourouei/24710.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/digitalsuishinka/huseiakusesu_zyouhourouei/24710.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-01T23:15:58+00:00",
+      "updated_at": "2026-12-01T23:15:58+00:00"
+    },
     {
       "id": "30a6941bfb534a80",
       "published_at": "2026-11-30T15:00:00+00:00",
@@ -621,6 +663,10 @@
           "url": "https://rocket-boys.co.jp/security-measures-lab/mbs-mbsflight-cyberattack-data-breach-1100-202612/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.mbs.jp/kouhou/log/9f38f737e042ab50334a23b0ceec6a79df12147d.pdf"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/b545e337f62cae25c9232a7c0152cb57478026a5"
         },
@@ -634,7 +680,7 @@
       "affected_service": "番組素材の搬入システム",
       "service_aliases": [],
       "added_at": "2026-12-01T10:16:05+00:00",
-      "updated_at": "2026-12-01T15:16:10+00:00"
+      "updated_at": "2026-12-01T23:15:58+00:00"
     },
     {
       "id": "f9946137410768ab",
@@ -801,6 +847,10 @@
         {
           "name": "佐賀新聞",
           "url": "https://www.saga-s.co.jp/articles/-/1841663"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.takeo.lg.jp/kyouiku-blog/2026/12/post-435.html"
         }
       ],
       "affected_system": null,
@@ -808,7 +858,7 @@
       "affected_service": "学習支援サービス",
       "service_aliases": [],
       "added_at": "2026-12-01T15:16:10+00:00",
-      "updated_at": "2026-12-01T15:16:10+00:00"
+      "updated_at": "2026-12-01T23:15:58+00:00"
     },
     {
       "id": "23c7ffeba64e7ffa",
@@ -1770,6 +1820,42 @@
       "updated_at": "2026-11-30T15:16:12+00:00"
     },
     {
+      "id": "2288701f5570128f",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "船橋市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "bffa94823c6b63ba",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.funabashi.lg.jp/kurashi/zei/005/p152532.html",
+          "evidence_urls": [
+            "https://www.city.funabashi.lg.jp/kurashi/zei/005/p152532.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.funabashi.lg.jp/kurashi/zei/005/p152532.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "食べチョクふるさと納税",
+      "service_aliases": [],
+      "added_at": "2026-12-01T23:15:58+00:00",
+      "updated_at": "2026-12-01T23:15:58+00:00"
+    },
+    {
       "id": "2c82a05fbf31b85d",
       "published_at": "2026-11-29T15:00:00+00:00",
       "disclosed_at": null,
@@ -1935,10 +2021,14 @@
         "unauthorized access"
       ],
       "potential_records": 1210000,
-      "confidence": "medium",
-      "confidence_score": 50,
+      "confidence": "high",
+      "confidence_score": 90,
       "related": [],
       "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.nhk-cul-online.jp/ondemandseminar/mypage.php"
+        },
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC292610Z21C26A1000000/"
@@ -1967,7 +2057,7 @@
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-11-29T14:16:25+00:00",
-      "updated_at": "2026-11-29T18:16:53+00:00"
+      "updated_at": "2026-12-01T23:15:58+00:00"
     },
     {
       "id": "aa5ce4d3fc8f7047",
@@ -2995,11 +3085,27 @@
           ]
         },
         {
+          "incident_id": "2288701f5570128f",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.funabashi.lg.jp/kurashi/zei/005/p152532.html",
+          "evidence_urls": [
+            "https://www.city.funabashi.lg.jp/kurashi/zei/005/p152532.html"
+          ]
+        },
+        {
           "incident_id": "41b9a574871d24ba",
           "relationship": "affects",
           "evidence_url": "https://www.pref.niigata.lg.jp/sec/chiikiseisaku/tabechoku-houdou.html",
           "evidence_urls": [
             "https://www.pref.niigata.lg.jp/sec/chiikiseisaku/tabechoku-houdou.html"
+          ]
+        },
+        {
+          "incident_id": "e0a1e6526c8d9d80",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/digitalsuishinka/huseiakusesu_zyouhourouei/24710.html",
+          "evidence_urls": [
+            "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/digitalsuishinka/huseiakusesu_zyouhourouei/24710.html"
           ]
         },
         {
@@ -3015,6 +3121,10 @@
         {
           "name": "vivid-garden.co.jp",
           "url": "https://vivid-garden.co.jp/news/20261130-security-incident"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://vivid-garden.co.jp/news/20261201-security-incident-update"
         },
         {
           "name": "ITmedia",
@@ -3040,7 +3150,7 @@
       "affected_service": "食べチョク",
       "service_aliases": [],
       "added_at": "2026-11-30T10:16:12+00:00",
-      "updated_at": "2026-12-01T11:16:02+00:00"
+      "updated_at": "2026-12-01T23:15:58+00:00"
     },
     {
       "id": "d99f26b5dc8a8ef1",
@@ -3843,6 +3953,31 @@
       "date_basis": "publication",
       "added_at": "2026-11-26T08:16:23+00:00",
       "updated_at": "2026-12-01T00:16:06+00:00"
+    },
+    {
+      "id": "2a2592d18a14530d",
+      "published_at": "2026-11-25T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "スタディポケット株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://studypocket.co.jp/news/20261130"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-01T23:15:58+00:00",
+      "updated_at": "2026-12-01T23:15:58+00:00"
     },
     {
       "id": "46dab18aa62e1ffa",
@@ -4961,12 +5096,16 @@
         {
           "name": "legalagent list",
           "url": "https://www.whi-holdings.co.jp/ja/news/news-20261201.html"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/whi-holdings-cydas-ctm20-data-breach-second-report-2026/"
         }
       ],
       "affected_service": "COMPANY Talent Management 2.0",
       "service_aliases": [],
       "added_at": "2026-11-26T04:16:07+00:00",
-      "updated_at": "2026-12-01T05:16:22+00:00"
+      "updated_at": "2026-12-01T23:15:58+00:00"
     },
     {
       "id": "9e21ebb7b6285cd1",
@@ -5461,6 +5600,10 @@
         {
           "name": "読売新聞",
           "url": "https://www.yomiuri.co.jp/national/20261125-GYT1T00379/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/ab1a3122d8ffa454572aff34d221cf795e9de8e1"
         }
       ],
       "affected_system": null,
@@ -5468,7 +5611,7 @@
       "affected_service": "イオンシネマポイント",
       "service_aliases": [],
       "added_at": "2026-11-26T06:16:57+00:00",
-      "updated_at": "2026-11-26T06:16:57+00:00"
+      "updated_at": "2026-12-01T23:15:58+00:00"
     },
     {
       "id": "c7a8c86149d0e030",
@@ -23100,6 +23243,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "e0a1e6526c8d9d80",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/digitalsuishinka/huseiakusesu_zyouhourouei/24710.html",
+          "evidence_urls": [
+            "https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/digitalsuishinka/huseiakusesu_zyouhourouei/24710.html"
+          ]
+        },
+        {
           "incident_id": "e0bf7f8e71d6ba85",
           "relationship": "affected_by",
           "evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fcFNnQ2psUTNkOXdFYnR3dkl3QW1rd1VtY1g2WVY4UUpIOVZrX2Y1OHBYdTJya05rNHVETGRkYlZ5NzVFSkE0N043SjBudW1mSnlicENGT3NRMmc?oc=5",
@@ -23125,7 +23276,7 @@
       "affected_service": "オンライン申請システム",
       "service_aliases": [],
       "added_at": "2026-11-12T22:15:17+00:00",
-      "updated_at": "2026-11-21T00:16:43+00:00"
+      "updated_at": "2026-12-01T23:15:58+00:00"
     },
     {
       "id": "5f23ed62d57889d9",
@@ -62584,6 +62735,10 @@
           "url": "https://www.daj.jp/ir/news/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://pages.daj.jp/webtopics/1367/"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261021554017.pdf"
         },
@@ -62605,7 +62760,7 @@
         }
       ],
       "added_at": "2026-10-21T08:05:23+00:00",
-      "updated_at": "2026-11-19T02:15:42+00:00"
+      "updated_at": "2026-12-01T23:15:58+00:00"
     },
     {
       "id": "53ec72ba13cb644f",
@@ -75898,6 +76053,14 @@
           ]
         },
         {
+          "incident_id": "08c06cbbfca95d5a",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.suwa.lg.jp/site/bousai/87275.html",
+          "evidence_urls": [
+            "https://www.city.suwa.lg.jp/site/bousai/87275.html"
+          ]
+        },
+        {
           "incident_id": "08e7b21d1f804144",
           "relationship": "affects",
           "evidence_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16YzBYRE90dW4xQzhCcy1uS3JKVUstc3Y4YjJNWnA0ejdFdlNidkxKUlRuVk1kV2NmRnlWZTN0NHViNE1NcW8ybXNUV3dPdlJxbXNjZG0yUzhNSlFza2c?oc=5",
@@ -76518,7 +76681,7 @@
       "affected_service": "SpeeCAN RAIDEN",
       "service_aliases": [],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-11-18T00:16:21+00:00"
+      "updated_at": "2026-12-01T23:15:58+00:00"
     },
     {
       "id": "196233ffeb2e2379",
@@ -78456,6 +78619,41 @@
       ],
       "added_at": "2026-10-19T22:05:10+00:00",
       "updated_at": "2026-10-20T07:59:44+00:00"
+    },
+    {
+      "id": "08c06cbbfca95d5a",
+      "published_at": "2026-10-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "諏訪市",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "0a08a3f6bcd30b82",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.suwa.lg.jp/site/bousai/87275.html",
+          "evidence_urls": [
+            "https://www.city.suwa.lg.jp/site/bousai/87275.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.suwa.lg.jp/site/bousai/87275.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "防災メールサービスシステム",
+      "service_aliases": [],
+      "added_at": "2026-12-01T23:15:58+00:00",
+      "updated_at": "2026-12-01T23:15:58+00:00"
     },
     {
       "id": "70b3479deadcc2a6",
