@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-01T20:15:58+00:00",
-  "total": 1800,
+  "updated_at": "2026-12-01T21:15:58+00:00",
+  "total": 1802,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-01"
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 15
+      "count": 17
     },
     {
       "date": "2026-12-02",
@@ -838,6 +838,47 @@
       "updated_at": "2026-12-01T15:16:10+00:00"
     },
     {
+      "id": "814bc213b26a271c",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "熊本県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 38319,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "10b632dbac87cb2a",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.tku.co.jp/news/?news_id=20261201-00000012",
+          "evidence_urls": [
+            "https://www.tku.co.jp/news/?news_id=20261201-00000012"
+          ]
+        },
+        {
+          "incident_id": "b62ba8893b657d44",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.tku.co.jp/news/?news_id=20261201-00000012",
+          "evidence_urls": [
+            "https://www.tku.co.jp/news/?news_id=20261201-00000012"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "TKU テレビ熊本",
+          "url": "https://www.tku.co.jp/news/?news_id=20261201-00000012"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-01T21:15:58+00:00",
+      "updated_at": "2026-12-01T21:15:58+00:00"
+    },
+    {
       "id": "aa06396a837f4208",
       "published_at": "2026-11-30T15:00:00+00:00",
       "disclosed_at": null,
@@ -863,6 +904,40 @@
       "service_aliases": [],
       "added_at": "2026-12-01T07:16:08+00:00",
       "updated_at": "2026-12-01T07:16:08+00:00"
+    },
+    {
+      "id": "b62ba8893b657d44",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "サイバーレコード",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 38319,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "814bc213b26a271c",
+          "relationship": "affects",
+          "evidence_url": "https://www.tku.co.jp/news/?news_id=20261201-00000012",
+          "evidence_urls": [
+            "https://www.tku.co.jp/news/?news_id=20261201-00000012"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "TKU テレビ熊本",
+          "url": "https://www.tku.co.jp/news/?news_id=20261201-00000012"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-01T21:15:58+00:00",
+      "updated_at": "2026-12-01T21:15:58+00:00"
     },
     {
       "id": "11096460723359e1",
@@ -7268,6 +7343,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/ir-ishikawa-railway-fanclub-data-breach-9418-2026/"
+        },
+        {
+          "name": "47NEWS",
+          "url": "https://www.47news.jp/15290957.html"
         }
       ],
       "affected_system": null,
@@ -7275,7 +7354,7 @@
       "affected_service": "いしてつ愛あーるクラブ",
       "service_aliases": [],
       "added_at": "2026-11-20T13:17:33+00:00",
-      "updated_at": "2026-11-27T07:16:23+00:00"
+      "updated_at": "2026-12-01T21:15:58+00:00"
     },
     {
       "id": "330ccdb8fc90d8b6",
@@ -79598,6 +79677,14 @@
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ScmxVanA3aDZvX3ZQaHVCZWtYNHItUy13eEc2b19qVlg3QnZxTk1ZeS13b3lRdS1JWmkzZmdBdWRXeW51TDFaaVA1UlpVSFlsSnpRNXZ3?oc=5"
           ]
+        },
+        {
+          "incident_id": "814bc213b26a271c",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.tku.co.jp/news/?news_id=20261201-00000012",
+          "evidence_urls": [
+            "https://www.tku.co.jp/news/?news_id=20261201-00000012"
+          ]
         }
       ],
       "sources": [
@@ -79617,7 +79704,7 @@
       "affected_service": "ARスタンプラリー「くまモンテクテク」",
       "service_aliases": [],
       "added_at": "2026-11-02T21:15:57+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
+      "updated_at": "2026-12-01T21:15:58+00:00"
     },
     {
       "id": "f764fcd74c2c165e",
