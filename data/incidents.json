@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-01T10:16:05+00:00",
-  "total": 1788,
+  "updated_at": "2026-12-01T11:16:02+00:00",
+  "total": 1790,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-01"
@@ -294,7 +294,7 @@
     },
     {
       "date": "2026-11-13",
-      "count": 77
+      "count": 78
     },
     {
       "date": "2026-11-14",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 9
+      "count": 10
     }
   ],
   "incidents": [
@@ -459,12 +459,16 @@
         {
           "name": "日本郵便 / Japan Post",
           "url": "https://www.post.japanpost.jp/newsrelease/pressrelease/3934215061.html"
+        },
+        {
+          "name": "HTB 北海道テレビ",
+          "url": "https://www.htb.co.jp/news/archives_40721.html"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-01T06:16:32+00:00",
-      "updated_at": "2026-12-01T06:16:32+00:00"
+      "updated_at": "2026-12-01T11:16:02+00:00"
     },
     {
       "id": "69f1f083bd221711",
@@ -558,6 +562,33 @@
       "updated_at": "2026-12-01T07:16:08+00:00"
     },
     {
+      "id": "f9946137410768ab",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "富山赤十字病院",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 48,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "読売新聞",
+          "url": "https://www.yomiuri.co.jp/national/20261201-GYT1T00287/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ウェブ予約システム",
+      "service_aliases": [],
+      "added_at": "2026-12-01T11:16:02+00:00",
+      "updated_at": "2026-12-01T11:16:02+00:00"
+    },
+    {
       "id": "de48d362a4635322",
       "published_at": "2026-11-30T15:00:00+00:00",
       "disclosed_at": "2026-11-30T15:00:00+00:00",
@@ -575,6 +606,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/b545e337f62cae25c9232a7c0152cb57478026a5"
+        },
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/mbs/3125326?display=1"
         }
       ],
       "affected_system": null,
@@ -582,7 +617,7 @@
       "affected_service": "番組素材の搬入システム",
       "service_aliases": [],
       "added_at": "2026-12-01T10:16:05+00:00",
-      "updated_at": "2026-12-01T10:16:05+00:00"
+      "updated_at": "2026-12-01T11:16:02+00:00"
     },
     {
       "id": "0d5c0dd67d95f70a",
@@ -2649,12 +2684,16 @@
         {
           "name": "ASCII.jp",
           "url": "https://ascii.jp/elem/000/004/456/4456479/"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC014AP0R01C26A2000000/"
         }
       ],
       "affected_service": "食べチョク",
       "service_aliases": [],
       "added_at": "2026-11-30T10:16:12+00:00",
-      "updated_at": "2026-12-01T05:16:22+00:00"
+      "updated_at": "2026-12-01T11:16:02+00:00"
     },
     {
       "id": "d99f26b5dc8a8ef1",
@@ -18503,6 +18542,14 @@
           ]
         },
         {
+          "incident_id": "0737e0da356779bc",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/kobayashi-pharmaceutical-karte-data-breach-60000-2026/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/kobayashi-pharmaceutical-karte-data-breach-60000-2026/"
+          ]
+        },
+        {
           "incident_id": "073f272eda1d2604",
           "relationship": "affects",
           "evidence_url": "https://news.yahoo.co.jp/articles/0fedc66ae1a7bd4b885bdbb411b74a041edcb100",
@@ -19851,7 +19898,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-12-01T04:16:18+00:00"
+      "updated_at": "2026-12-01T11:16:02+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
@@ -21699,6 +21746,39 @@
       "service_aliases": [],
       "added_at": "2026-11-13T20:16:21+00:00",
       "updated_at": "2026-11-13T20:16:21+00:00"
+    },
+    {
+      "id": "0737e0da356779bc",
+      "published_at": "2026-11-12T15:00:00+00:00",
+      "disclosed_at": "2026-11-12T15:00:00+00:00",
+      "organization": "小林製薬",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 60000,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/kobayashi-pharmaceutical-karte-data-breach-60000-2026/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/kobayashi-pharmaceutical-karte-data-breach-60000-2026/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/kobayashi-pharmaceutical-karte-data-breach-60000-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-01T11:16:02+00:00",
+      "updated_at": "2026-12-01T11:16:02+00:00"
     },
     {
       "id": "2e93f199e8a10b84",
@@ -81626,6 +81706,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC24AG30U6A121C2000000/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/cc8cb288c1879c8414b6f46c39ad83c172f04d34"
         }
       ],
       "affected_system": null,
@@ -81633,7 +81717,7 @@
       "affected_service": "ヴェレダ 公式オンラインショップ",
       "service_aliases": [],
       "added_at": "2026-11-25T14:16:34+00:00",
-      "updated_at": "2026-12-01T04:16:18+00:00"
+      "updated_at": "2026-12-01T11:16:02+00:00"
     },
     {
       "id": "16c96d334af3d492",
@@ -81669,6 +81753,10 @@
         {
           "name": "ネットショップ担当者フォーラム",
           "url": "https://netshop.impress.co.jp/n/2026/11/25/17092"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/cc8cb288c1879c8414b6f46c39ad83c172f04d34"
         }
       ],
       "affected_system": null,
@@ -81678,7 +81766,7 @@
         "Bellezza"
       ],
       "added_at": "2026-11-24T07:16:31+00:00",
-      "updated_at": "2026-11-26T01:17:16+00:00"
+      "updated_at": "2026-12-01T11:16:02+00:00"
     },
     {
       "id": "5a1fe07d3ccdb569",
