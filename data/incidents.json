@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-01T23:15:58+00:00",
-  "total": 1808,
+  "updated_at": "2026-12-02T00:15:59+00:00",
+  "total": 1810,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-02"
@@ -302,7 +302,7 @@
     },
     {
       "date": "2026-11-16",
-      "count": 39
+      "count": 40
     },
     {
       "date": "2026-11-17",
@@ -314,7 +314,7 @@
     },
     {
       "date": "2026-11-19",
-      "count": 35
+      "count": 36
     },
     {
       "date": "2026-11-20",
@@ -8630,12 +8630,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/8781107f31352c8e1d2c9b127a90a0e17441a5e3"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-21T02:16:04+00:00",
-      "updated_at": "2026-11-24T08:16:51+00:00"
+      "updated_at": "2026-12-02T00:15:59+00:00"
     },
     {
       "id": "22d5d068692ef51d",
@@ -9450,6 +9454,35 @@
       "service_aliases": [],
       "added_at": "2026-11-28T09:18:07+00:00",
       "updated_at": "2026-11-28T09:18:07+00:00"
+    },
+    {
+      "id": "0a4ebaeb9dc2add3",
+      "published_at": "2026-11-18T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社LIFULL",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 5863,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "株式会社LIFULL",
+          "url": "https://lifull.com/news/51226/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVpiTl9RMGF6aUdHWDl4U3o5SWhMOU5EUlgxWVVWRE4xTzhXUFNGQjNyUW02d0taQXVQTnV2Q19hRG5XVHlGUWE4SC1fd0NRYUU2YkRwUHR6aG5BcVV4emFzU0pQMFR6TmtsWGhSUTZjVzhQS3dGeVZKVko1b3FxQ05odWNJRld6bnFQWnV4V1c2Y1c1Q25OelYwWjNrMGJRaENDTWZtWQ?oc=5"
+        }
+      ],
+      "affected_service": "社内用業務管理ツール",
+      "service_aliases": [],
+      "added_at": "2026-12-02T00:15:59+00:00",
+      "updated_at": "2026-12-02T00:15:59+00:00"
     },
     {
       "id": "12b92fba1daecda5",
@@ -13154,6 +13187,10 @@
         {
           "name": "legalagent list",
           "url": "https://www.proto-g.co.jp/news/8644/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/proto-livepass-8112-data-breach-20261130/"
         }
       ],
       "affected_system": null,
@@ -13175,7 +13212,7 @@
         }
       ],
       "added_at": "2026-12-01T04:16:18+00:00",
-      "updated_at": "2026-12-01T04:16:18+00:00"
+      "updated_at": "2026-12-02T00:15:59+00:00"
     },
     {
       "id": "29dde3abfdd971bd",
@@ -14944,6 +14981,14 @@
           "evidence_urls": [
             "https://www.proto-g.co.jp/news/8644/"
           ]
+        },
+        {
+          "incident_id": "d54122fdeff93eb0",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/cosmo-my-car-lease-livepass-data-breach-400-20261130/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/cosmo-my-car-lease-livepass-data-breach-400-20261130/"
+          ]
         }
       ],
       "sources": [
@@ -14963,7 +15008,7 @@
         "リブパスキャッチ"
       ],
       "added_at": "2026-11-25T02:16:29+00:00",
-      "updated_at": "2026-12-01T04:16:18+00:00"
+      "updated_at": "2026-12-02T00:15:59+00:00"
     },
     {
       "id": "3400df8f00c9953d",
@@ -15665,6 +15710,42 @@
       "date_basis": "publication",
       "added_at": "2026-11-16T06:15:50+00:00",
       "updated_at": "2026-11-16T06:15:50+00:00"
+    },
+    {
+      "id": "d54122fdeff93eb0",
+      "published_at": "2026-11-15T15:00:00+00:00",
+      "disclosed_at": "2026-11-29T15:00:00+00:00",
+      "organization": "コスモ石油マーケティング",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 400,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "121e55d79620466a",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/cosmo-my-car-lease-livepass-data-breach-400-20261130/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/cosmo-my-car-lease-livepass-data-breach-400-20261130/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/cosmo-my-car-lease-livepass-data-breach-400-20261130/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "コスモMyカーリース",
+      "service_aliases": [],
+      "added_at": "2026-12-02T00:15:59+00:00",
+      "updated_at": "2026-12-02T00:15:59+00:00"
     },
     {
       "id": "dff8577ff2d1786f",
@@ -61402,6 +61483,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/3d2c25f6ed4310eb52e005feba269cacb76c7f8b"
+        },
+        {
+          "name": "KSBニュース",
+          "url": "https://news.ksb.co.jp/article/17093841"
         }
       ],
       "affected_system": null,
@@ -61409,7 +61494,7 @@
       "affected_service": "メールマガジン",
       "service_aliases": [],
       "added_at": "2026-12-01T03:16:19+00:00",
-      "updated_at": "2026-12-01T03:16:19+00:00"
+      "updated_at": "2026-12-02T00:15:59+00:00"
     },
     {
       "id": "2f7765d4fa16d2a1",
@@ -78340,6 +78425,10 @@
         {
           "name": "satimo list",
           "url": "https://www.mos.jp/topics/past/20261120_1/"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html"
         }
       ],
       "affected_system": null,
@@ -78347,7 +78436,7 @@
       "affected_service": "モスのネット注文",
       "service_aliases": [],
       "added_at": "2026-11-25T01:15:59+00:00",
-      "updated_at": "2026-11-25T01:15:59+00:00"
+      "updated_at": "2026-12-02T00:15:59+00:00"
     },
     {
       "id": "889809dcebdd0ccb",
