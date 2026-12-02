@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-02T09:16:57+00:00",
-  "total": 1836,
+  "updated_at": "2026-12-02T10:15:28+00:00",
+  "total": 1842,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-02"
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-11-27",
-      "count": 35
+      "count": 36
     },
     {
       "date": "2026-11-28",
@@ -366,10 +366,37 @@
     },
     {
       "date": "2026-12-02",
-      "count": 3
+      "count": 8
     }
   ],
   "incidents": [
+    {
+      "id": "52d8ef3162554941",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": "2026-12-01T15:00:00+00:00",
+      "organization": "富国生命保険相互会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 520000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/fukoku-life-mypage-cyberattack-data-breach-520000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "フコク生命お客さまマイページ",
+      "service_aliases": [],
+      "added_at": "2026-12-02T10:15:28+00:00",
+      "updated_at": "2026-12-02T10:15:28+00:00"
+    },
     {
       "id": "e0a1e6526c8d9d80",
       "published_at": "2026-12-01T15:00:00+00:00",
@@ -449,6 +476,73 @@
       "updated_at": "2026-12-02T03:16:16+00:00"
     },
     {
+      "id": "1dcea421fc22ca3a",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ユニリタ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261201589463.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "社内文書管理システム",
+      "service_aliases": [],
+      "added_at": "2026-12-02T10:15:28+00:00",
+      "updated_at": "2026-12-02T10:15:28+00:00"
+    },
+    {
+      "id": "2102639cae0f6866",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "AOKIホールディングス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [
+        {
+          "incident_id": "89317549083d282f",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261202590494.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261202590494.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261202590494.pdf"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC0271U0S6A201C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "AOKI及びORIHICA公式オンラインショップ",
+      "service_aliases": [],
+      "added_at": "2026-12-02T10:15:28+00:00",
+      "updated_at": "2026-12-02T10:15:28+00:00"
+    },
+    {
       "id": "14128100a11015a0",
       "published_at": "2026-12-01T15:00:00+00:00",
       "disclosed_at": null,
@@ -474,6 +568,60 @@
       "service_aliases": [],
       "added_at": "2026-12-02T06:16:31+00:00",
       "updated_at": "2026-12-02T06:16:31+00:00"
+    },
+    {
+      "id": "2f91e84771ec49cd",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "X Mile",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "物流ニュースのLNEWS",
+          "url": "https://www.lnews.jp/2026/12/s1202703.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "クロスワーク",
+      "service_aliases": [],
+      "added_at": "2026-12-02T10:15:28+00:00",
+      "updated_at": "2026-12-02T10:15:28+00:00"
+    },
+    {
+      "id": "35aa20a7afbe6055",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "富国生命",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 520000,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "ニッキンONLINE",
+          "url": "https://www.nikkinonline.com/article/444533"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "フコク生命お客さまマイページ",
+      "service_aliases": [],
+      "added_at": "2026-12-02T10:15:28+00:00",
+      "updated_at": "2026-12-02T10:15:28+00:00"
     },
     {
       "id": "30a6941bfb534a80",
@@ -1031,6 +1179,10 @@
         {
           "name": "NHKニュース",
           "url": "https://news.web.nhk/newsweb/na/nd-20261202de84952"
+        },
+        {
+          "name": "Impress Watch",
+          "url": "https://www.watch.impress.co.jp/docs/news/2161142.html"
         }
       ],
       "affected_system": null,
@@ -1038,7 +1190,7 @@
       "affected_service": "オンラインチケット販売",
       "service_aliases": [],
       "added_at": "2026-12-02T01:14:35+00:00",
-      "updated_at": "2026-12-02T06:16:31+00:00"
+      "updated_at": "2026-12-02T10:15:28+00:00"
     },
     {
       "id": "05470d5478037924",
@@ -1252,12 +1404,16 @@
         {
           "name": "TKU テレビ熊本",
           "url": "https://www.tku.co.jp/news/?news_id=20261201-00000012"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/cyber_records_kumamoto_furusato_phishing_38319_20261201/"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-01T21:15:58+00:00",
-      "updated_at": "2026-12-01T21:15:58+00:00"
+      "updated_at": "2026-12-02T10:15:28+00:00"
     },
     {
       "id": "cd600d1e613dc7d6",
@@ -1810,6 +1966,18 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003639/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/6c71dbbbe71e3e7255940b90118acb2fea34eec8?source=rss"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261202de85157"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/8c0a8bbef26722c089589b2623d9fa8c0270bc4c"
         }
       ],
       "affected_system": null,
@@ -1817,7 +1985,7 @@
       "affected_service": "VIEW's NET",
       "service_aliases": [],
       "added_at": "2026-12-02T08:16:27+00:00",
-      "updated_at": "2026-12-02T08:16:27+00:00"
+      "updated_at": "2026-12-02T10:15:28+00:00"
     },
     {
       "id": "bc3a717b77ae2fa7",
@@ -2388,6 +2556,14 @@
       "confidence_score": 30,
       "related": [
         {
+          "incident_id": "2102639cae0f6866",
+          "relationship": "affects",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261202590494.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261202590494.pdf"
+          ]
+        },
+        {
           "incident_id": "2405428ae930f0af",
           "relationship": "affects",
           "evidence_url": "https://www.fujidream.co.jp/special_notice/20261130/",
@@ -2405,7 +2581,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-30T11:16:20+00:00",
-      "updated_at": "2026-11-30T11:16:20+00:00"
+      "updated_at": "2026-12-02T10:15:28+00:00"
     },
     {
       "id": "55678efbf65ba983",
@@ -2686,12 +2862,16 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261202590749.pdf"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/188968"
         }
       ],
       "affected_system": null,
       "date_basis": "discovery",
       "added_at": "2026-12-02T07:15:58+00:00",
-      "updated_at": "2026-12-02T08:16:27+00:00"
+      "updated_at": "2026-12-02T10:15:28+00:00"
     },
     {
       "id": "710c5a81bd44b773",
@@ -3269,6 +3449,33 @@
       "service_aliases": [],
       "added_at": "2026-11-27T12:16:24+00:00",
       "updated_at": "2026-11-29T22:15:52+00:00"
+    },
+    {
+      "id": "58c2a6396aba7205",
+      "published_at": "2026-11-26T15:00:00+00:00",
+      "disclosed_at": "2026-11-29T15:00:00+00:00",
+      "organization": "人響社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 97,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/jinkyosha-banushi-densetsu-data-breach-202611/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "バヌシ伝説 めっちゃモテる競馬シミュレーション",
+      "service_aliases": [],
+      "added_at": "2026-12-02T10:15:28+00:00",
+      "updated_at": "2026-12-02T10:15:28+00:00"
     },
     {
       "id": "5a0a577514a3025e",
@@ -61167,6 +61374,10 @@
           "url": "https://ecnomikata.com/ecnews/eclogistics/52309/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www2.sagawa-exp.co.jp/information/detail/420/"
+        },
+        {
           "name": "秋田魁新報電子版",
           "url": "https://www.sakigake.jp/news/article/20261022AK0034/"
         },
@@ -61194,7 +61405,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-02T05:16:18+00:00"
+      "updated_at": "2026-12-02T10:15:28+00:00"
     },
     {
       "id": "4220c745782e4b6d",
@@ -72287,6 +72498,10 @@
           "url": "https://act1.co.jp/2026-11-25-02/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.keio.co.jp/news/update/announce/nr260926v13404/"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JXzBLNE9DWXNwcVg4eHNEMzZWSTM3MTJ3RTdhTEhhNk5YRC1wbVRQdnd4aFFlaDFZVzRlcEFrQ1NJdHF0ZW9ZVDVTMGJjc0RITWNQVVN5ZkExWUZ5QWdSRGhwa1cwdG55VTdkSWRyT3ZWRXQ4M0ZWa0U2d2tUN2c?oc=5"
         },
@@ -72312,7 +72527,7 @@
         }
       ],
       "added_at": "2026-10-19T09:06:44+00:00",
-      "updated_at": "2026-11-25T02:16:29+00:00"
+      "updated_at": "2026-12-02T10:15:28+00:00"
     },
     {
       "id": "22ac72ce65c7ebe1",
