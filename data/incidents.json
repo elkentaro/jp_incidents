@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-02T05:16:18+00:00",
-  "total": 1821,
+  "updated_at": "2026-12-02T06:16:31+00:00",
+  "total": 1826,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-02"
@@ -330,7 +330,7 @@
     },
     {
       "date": "2026-11-23",
-      "count": 2
+      "count": 3
     },
     {
       "date": "2026-11-24",
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-11-30",
-      "count": 25
+      "count": 27
     },
     {
       "date": "2026-12-01",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-02",
-      "count": 2
+      "count": 3
     }
   ],
   "incidents": [
@@ -447,6 +447,33 @@
       "service_aliases": [],
       "added_at": "2026-12-02T03:16:16+00:00",
       "updated_at": "2026-12-02T03:16:16+00:00"
+    },
+    {
+      "id": "14128100a11015a0",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "インターサポート",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/intersupport-g-scan-data-breach-202611/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "G-SCAN関連サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-02T06:16:31+00:00",
+      "updated_at": "2026-12-02T06:16:31+00:00"
     },
     {
       "id": "30a6941bfb534a80",
@@ -740,6 +767,10 @@
         {
           "name": "TBS NEWS DIG",
           "url": "https://newsdig.tbs.co.jp/articles/mbs/3125326?display=1"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/288f1c8e6e53f9602ce575da072a8fadb500bd9e"
         }
       ],
       "affected_system": null,
@@ -747,7 +778,7 @@
       "affected_service": "番組素材の搬入システム",
       "service_aliases": [],
       "added_at": "2026-12-01T10:16:05+00:00",
-      "updated_at": "2026-12-01T23:15:58+00:00"
+      "updated_at": "2026-12-02T06:16:31+00:00"
     },
     {
       "id": "f9946137410768ab",
@@ -947,6 +978,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/a735e64590df0651992a497484404cf6be35b72b"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261202de84952"
         }
       ],
       "affected_system": null,
@@ -954,7 +989,7 @@
       "affected_service": "オンラインチケット販売",
       "service_aliases": [],
       "added_at": "2026-12-02T01:14:35+00:00",
-      "updated_at": "2026-12-02T05:16:18+00:00"
+      "updated_at": "2026-12-02T06:16:31+00:00"
     },
     {
       "id": "05470d5478037924",
@@ -1215,6 +1250,33 @@
       "date_basis": "publication",
       "added_at": "2026-12-01T21:15:58+00:00",
       "updated_at": "2026-12-01T21:15:58+00:00"
+    },
+    {
+      "id": "0023e404c866e622",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": "2026-11-29T15:00:00+00:00",
+      "organization": "walkey",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/walkey-health-data-breach-password-reuse-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "walkeyアプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-02T06:16:31+00:00",
+      "updated_at": "2026-12-02T06:16:31+00:00"
     },
     {
       "id": "11096460723359e1",
@@ -1931,6 +1993,39 @@
       "date_basis": "publication",
       "added_at": "2026-12-01T04:16:18+00:00",
       "updated_at": "2026-12-01T04:16:18+00:00"
+    },
+    {
+      "id": "4f521ebc35c62152",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "松江市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 1,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "72b700cb0445fe71",
+          "relationship": "same_organization",
+          "evidence_url": "https://newsdig.tbs.co.jp/articles/-/3123277?display=1",
+          "evidence_urls": [
+            "https://newsdig.tbs.co.jp/articles/-/3123277?display=1"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3123277?display=1"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-02T06:16:31+00:00",
+      "updated_at": "2026-12-02T06:16:31+00:00"
     },
     {
       "id": "b1073892e2236fd0",
@@ -7149,6 +7244,47 @@
       "service_aliases": [],
       "added_at": "2026-11-25T02:16:29+00:00",
       "updated_at": "2026-11-25T02:16:29+00:00"
+    },
+    {
+      "id": "87e2d946cf69a7fe",
+      "published_at": "2026-11-22T15:00:00+00:00",
+      "disclosed_at": "2026-11-30T15:00:00+00:00",
+      "organization": "三菱自動車工業",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2062,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/mitsubishi_motors_phev_world_2062_data_breach_2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "PHEV World / 三菱オートギャラリー",
+      "service_aliases": [],
+      "affected_services": [
+        "PHEV World",
+        "三菱オートギャラリー"
+      ],
+      "service_details": [
+        {
+          "name": "PHEV World",
+          "aliases": []
+        },
+        {
+          "name": "三菱オートギャラリー",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-02T06:16:31+00:00",
+      "updated_at": "2026-12-02T06:16:31+00:00"
     },
     {
       "id": "7003c08b4e166bf2",
@@ -33592,7 +33728,16 @@
       "potential_records": 16740,
       "confidence": "medium",
       "confidence_score": 50,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "4f521ebc35c62152",
+          "relationship": "same_organization",
+          "evidence_url": "https://newsdig.tbs.co.jp/articles/-/3123277?display=1",
+          "evidence_urls": [
+            "https://newsdig.tbs.co.jp/articles/-/3123277?display=1"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "山陰中央新報デジタル",
@@ -33606,7 +33751,7 @@
       "affected_service": "市公式LINE",
       "service_aliases": [],
       "added_at": "2026-11-06T20:15:40+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
+      "updated_at": "2026-12-02T06:16:31+00:00"
     },
     {
       "id": "96a714031476fd50",
@@ -53727,6 +53872,10 @@
           "url": "https://www.release.tdnet.info/inbs/140120261126586941.pdf"
         },
         {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261202590618.pdf"
+        },
+        {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/thinca_kaikura_internal_server_5286_data_breach_202611/"
         },
@@ -53744,7 +53893,7 @@
       "affected_service": "カイクラ",
       "service_aliases": [],
       "added_at": "2026-11-26T11:16:22+00:00",
-      "updated_at": "2026-11-28T02:19:19+00:00"
+      "updated_at": "2026-12-02T06:16:31+00:00"
     },
     {
       "id": "832c90a535a1d08d",
@@ -82726,6 +82875,33 @@
       "date_basis": "occurrence",
       "added_at": "2026-10-20T07:24:24+00:00",
       "updated_at": "2026-11-12T07:15:39+00:00"
+    },
+    {
+      "id": "455dfcc71bfc29e8",
+      "published_at": "2026-08-16T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "加賀ソルネット",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 165587,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.solnet.ne.jp/news/20260817"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "アカデミコナビ",
+      "service_aliases": [],
+      "added_at": "2026-12-02T06:16:31+00:00",
+      "updated_at": "2026-12-02T06:16:31+00:00"
     },
     {
       "id": "efa5082295878e09",
