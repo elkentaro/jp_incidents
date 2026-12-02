@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-02T15:16:05+00:00",
-  "total": 1850,
+  "updated_at": "2026-12-02T16:16:38+00:00",
+  "total": 1854,
   "date_range": {
     "start": "2024-11-25",
-    "end": "2026-12-02"
+    "end": "2026-12-03"
   },
   "daily_counts_90d": [
     {
@@ -302,7 +302,7 @@
     },
     {
       "date": "2026-11-17",
-      "count": 41
+      "count": 42
     },
     {
       "date": "2026-11-18",
@@ -314,7 +314,7 @@
     },
     {
       "date": "2026-11-20",
-      "count": 50
+      "count": 51
     },
     {
       "date": "2026-11-21",
@@ -362,14 +362,49 @@
     },
     {
       "date": "2026-12-02",
-      "count": 9
+      "count": 10
     },
     {
       "date": "2026-12-03",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "9428ceaa7ab271d2",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ラクスル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 5110000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC02BXL0S6A201C2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC02BXL0S6A201C2000000/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC02BXL0S6A201C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "ネット印刷サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-02T16:16:38+00:00",
+      "updated_at": "2026-12-02T16:16:38+00:00"
+    },
     {
       "id": "1dcea421fc22ca3a",
       "published_at": "2026-12-01T15:00:00+00:00",
@@ -400,6 +435,57 @@
       "service_aliases": [],
       "added_at": "2026-12-02T10:15:28+00:00",
       "updated_at": "2026-12-02T10:25:26+00:00"
+    },
+    {
+      "id": "27cf7c3a446a547a",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "JFA",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "29dde3abfdd971bd",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.jfa.jp/news/00037100/",
+          "evidence_urls": [
+            "https://www.jfa.jp/news/00037100/"
+          ]
+        },
+        {
+          "incident_id": "8e1708341ecca0be",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jfa.jp/news/00037100/",
+          "evidence_urls": [
+            "https://www.jfa.jp/news/00037100/"
+          ]
+        },
+        {
+          "incident_id": "ca35872041127442",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jfa.jp/news/00037100/",
+          "evidence_urls": [
+            "https://www.jfa.jp/news/00037100/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "JFA",
+          "url": "https://www.jfa.jp/news/00037100/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "JFAクラウドファンディング",
+      "service_aliases": [],
+      "added_at": "2026-12-02T16:16:38+00:00",
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "52d8ef3162554941",
@@ -620,6 +706,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/04047278f7dbb056d6571cf43be51820b0376248"
+        },
+        {
+          "name": "47NEWS",
+          "url": "https://www.47news.jp/15320376.html"
         }
       ],
       "affected_system": null,
@@ -627,7 +717,7 @@
       "affected_service": "フコク生命お客さまマイページ",
       "service_aliases": [],
       "added_at": "2026-12-02T10:15:28+00:00",
-      "updated_at": "2026-12-02T12:16:49+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "14128100a11015a0",
@@ -818,6 +908,10 @@
         {
           "name": "legalagent list",
           "url": "https://www.e-catv.ne.jp/news/12926/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/c2e8f82662929c23aa6f05ac962480ec4690fda4"
         }
       ],
       "affected_system": null,
@@ -825,7 +919,7 @@
       "affected_service": "当社メールサービス",
       "service_aliases": [],
       "added_at": "2026-12-01T04:16:18+00:00",
-      "updated_at": "2026-12-01T04:16:18+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "7eab5262f2d98dec",
@@ -848,12 +942,16 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/119253"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193641"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-01T05:16:22+00:00",
-      "updated_at": "2026-12-01T09:16:07+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "8a0854c59148e30a",
@@ -983,6 +1081,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/288f1c8e6e53f9602ce575da072a8fadb500bd9e"
+        },
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-02-02/"
         }
       ],
       "affected_system": null,
@@ -990,7 +1092,7 @@
       "affected_service": "番組素材の搬入システム",
       "service_aliases": [],
       "added_at": "2026-12-01T10:16:05+00:00",
-      "updated_at": "2026-12-02T06:16:31+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "f9946137410768ab",
@@ -1023,6 +1125,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/ae63bedc47cffcb4ca86345c42e6719621f347b7"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84687"
         }
       ],
       "affected_system": null,
@@ -1030,7 +1136,7 @@
       "affected_service": "ウェブ予約システム",
       "service_aliases": [],
       "added_at": "2026-12-01T11:16:02+00:00",
-      "updated_at": "2026-12-02T08:16:27+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "2591b04ed8b671f9",
@@ -1176,7 +1282,8 @@
       "organization": "熊本県",
       "incident_type": "data leak",
       "incident_categories": [
-        "data leak"
+        "data leak",
+        "unauthorized access"
       ],
       "potential_records": 38319,
       "confidence": "medium",
@@ -1207,12 +1314,16 @@
         {
           "name": "TBS NEWS DIG",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GZDR1SGo4TDlpT2R4SVMtRGJiNW1QZWg5aU1vZ2d3VHY1Si05OERNNDE0OU0zNGw2ZU1GaDZjR0hMTGs3aS1TbHBOVjNoLU1RVDN1eXNLd2Y3UQ?oc=5"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/acb4c5fa844b01bb62426cea3a7cf097e266dd16"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-01T21:15:58+00:00",
-      "updated_at": "2026-12-02T09:16:57+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "efa3c0f1559eed87",
@@ -1247,6 +1358,10 @@
         {
           "name": "Impress Watch",
           "url": "https://www.watch.impress.co.jp/docs/news/2161142.html"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/72d1a3f3-0ec9-4cd6-ba86-a6880e905dcc"
         }
       ],
       "affected_system": null,
@@ -1254,7 +1369,7 @@
       "affected_service": "オンラインチケット販売",
       "service_aliases": [],
       "added_at": "2026-12-02T01:14:35+00:00",
-      "updated_at": "2026-12-02T10:15:28+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "05470d5478037924",
@@ -2037,6 +2152,10 @@
         },
         {
           "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/480be15fded3925a2c1f43638b7d2f187c9b7a8b"
+        },
+        {
+          "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/6c71dbbbe71e3e7255940b90118acb2fea34eec8?source=rss"
         },
         {
@@ -2065,7 +2184,7 @@
       "affected_service": "VIEW's NET",
       "service_aliases": [],
       "added_at": "2026-12-02T08:16:27+00:00",
-      "updated_at": "2026-12-02T12:16:49+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "bc3a717b77ae2fa7",
@@ -2418,6 +2537,10 @@
         {
           "name": "朝日新聞",
           "url": "https://www.asahi.com/articles/ASVD23DZ0VD2ULFA01NM.html"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261202de85294"
         }
       ],
       "affected_system": null,
@@ -2428,7 +2551,7 @@
         "LDPf"
       ],
       "added_at": "2026-12-02T11:16:53+00:00",
-      "updated_at": "2026-12-02T12:16:49+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "b1073892e2236fd0",
@@ -2838,6 +2961,98 @@
       "updated_at": "2026-11-29T18:16:53+00:00"
     },
     {
+      "id": "298dca1e7ed12611",
+      "published_at": "2026-11-27T15:00:00+00:00",
+      "disclosed_at": "2026-12-01T15:00:00+00:00",
+      "organization": "シー・ビー・ティ・ソリューションズ",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "ea037a05d85d0256",
+          "relationship": "affects",
+          "evidence_url": "https://www.asahi.com/articles/ASVD21SGZVD2OXIE00FM.html",
+          "evidence_urls": [
+            "https://www.asahi.com/articles/ASVD21SGZVD2OXIE00FM.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-02-09/"
+        },
+        {
+          "name": "テクノエッジ TechnoEdge",
+          "url": "https://www.techno-edge.net/article/2026/12/02/5878.html"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/5da2db80-62bc-42f7-8b6f-d756738212a1"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "ニュース時事能力検定(N検) / ウェブデザイン技能検定 / 世界遺産検定 / 屋外広告士試験 / 情報配線施工技能検定 / 技術英語能力検定 / 河川技術者資格試験 / 消費生活アドバイザー資格試験 / 自主保全士検定試験",
+      "service_aliases": [],
+      "affected_services": [
+        "ニュース時事能力検定(N検)",
+        "ウェブデザイン技能検定",
+        "世界遺産検定",
+        "屋外広告士試験",
+        "情報配線施工技能検定",
+        "技術英語能力検定",
+        "河川技術者資格試験",
+        "消費生活アドバイザー資格試験",
+        "自主保全士検定試験"
+      ],
+      "service_details": [
+        {
+          "name": "ニュース時事能力検定(N検)",
+          "aliases": []
+        },
+        {
+          "name": "ウェブデザイン技能検定",
+          "aliases": []
+        },
+        {
+          "name": "世界遺産検定",
+          "aliases": []
+        },
+        {
+          "name": "屋外広告士試験",
+          "aliases": []
+        },
+        {
+          "name": "情報配線施工技能検定",
+          "aliases": []
+        },
+        {
+          "name": "技術英語能力検定",
+          "aliases": []
+        },
+        {
+          "name": "河川技術者資格試験",
+          "aliases": []
+        },
+        {
+          "name": "消費生活アドバイザー資格試験",
+          "aliases": []
+        },
+        {
+          "name": "自主保全士検定試験",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-02T07:15:58+00:00",
+      "updated_at": "2026-12-02T16:16:38+00:00"
+    },
+    {
       "id": "3a0bde6774f9b1eb",
       "published_at": "2026-11-27T15:00:00+00:00",
       "disclosed_at": null,
@@ -3004,12 +3219,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/a450c38afce4d06afae1e99ae06420273c046e30"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/7801e251e667b321c46d0accaf62d8e5be10e0dd"
         }
       ],
       "affected_system": null,
       "date_basis": "discovery",
       "added_at": "2026-12-02T07:15:58+00:00",
-      "updated_at": "2026-12-02T12:16:49+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "710c5a81bd44b773",
@@ -3225,6 +3444,10 @@
         {
           "name": "朝日新聞",
           "url": "https://www.asahi.com/articles/ASVD21SGZVD2OXIE00FM.html"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/5da2db80-62bc-42f7-8b6f-d756738212a1"
         }
       ],
       "affected_system": null,
@@ -3232,91 +3455,7 @@
       "affected_service": "ニュース検定",
       "service_aliases": [],
       "added_at": "2026-12-02T08:16:27+00:00",
-      "updated_at": "2026-12-02T08:16:27+00:00"
-    },
-    {
-      "id": "298dca1e7ed12611",
-      "published_at": "2026-11-27T15:00:00+00:00",
-      "disclosed_at": "2026-12-01T15:00:00+00:00",
-      "organization": "シー・ビー・ティ・ソリューションズ",
-      "incident_type": "unauthorized access",
-      "incident_categories": [
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "ea037a05d85d0256",
-          "relationship": "affects",
-          "evidence_url": "https://www.asahi.com/articles/ASVD21SGZVD2OXIE00FM.html",
-          "evidence_urls": [
-            "https://www.asahi.com/articles/ASVD21SGZVD2OXIE00FM.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "テクノエッジ TechnoEdge",
-          "url": "https://www.techno-edge.net/article/2026/12/02/5878.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "ニュース時事能力検定(N検) / ウェブデザイン技能検定 / 世界遺産検定 / 屋外広告士試験 / 情報配線施工技能検定 / 技術英語能力検定 / 河川技術者資格試験 / 消費生活アドバイザー資格試験 / 自主保全士検定試験",
-      "service_aliases": [],
-      "affected_services": [
-        "ニュース時事能力検定(N検)",
-        "ウェブデザイン技能検定",
-        "世界遺産検定",
-        "屋外広告士試験",
-        "情報配線施工技能検定",
-        "技術英語能力検定",
-        "河川技術者資格試験",
-        "消費生活アドバイザー資格試験",
-        "自主保全士検定試験"
-      ],
-      "service_details": [
-        {
-          "name": "ニュース時事能力検定(N検)",
-          "aliases": []
-        },
-        {
-          "name": "ウェブデザイン技能検定",
-          "aliases": []
-        },
-        {
-          "name": "世界遺産検定",
-          "aliases": []
-        },
-        {
-          "name": "屋外広告士試験",
-          "aliases": []
-        },
-        {
-          "name": "情報配線施工技能検定",
-          "aliases": []
-        },
-        {
-          "name": "技術英語能力検定",
-          "aliases": []
-        },
-        {
-          "name": "河川技術者資格試験",
-          "aliases": []
-        },
-        {
-          "name": "消費生活アドバイザー資格試験",
-          "aliases": []
-        },
-        {
-          "name": "自主保全士検定試験",
-          "aliases": []
-        }
-      ],
-      "added_at": "2026-12-02T07:15:58+00:00",
-      "updated_at": "2026-12-02T08:16:27+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "041aa27bfc2ed2ef",
@@ -6789,6 +6928,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/474e1c9067ccd54fb62a232513378c91c224b05b"
+        },
+        {
+          "name": "中国新聞デジタル",
+          "url": "https://www.chugoku-np.co.jp/articles/-/933633"
         }
       ],
       "affected_system": null,
@@ -6810,7 +6953,7 @@
         }
       ],
       "added_at": "2026-12-02T10:25:26+00:00",
-      "updated_at": "2026-12-02T12:16:49+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "5ff4a950ee5fcfe0",
@@ -10717,6 +10860,32 @@
       "updated_at": "2026-11-22T02:15:52+00:00"
     },
     {
+      "id": "8c08bbecb6629301",
+      "published_at": "2026-11-19T15:00:00+00:00",
+      "disclosed_at": "2026-11-30T15:00:00+00:00",
+      "organization": "NIMS",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-02-03/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "研究情報の外部公開や研究会・シンポジウムの参加受付に使っている複数のWebサーバ",
+      "service_aliases": [],
+      "added_at": "2026-12-02T16:16:38+00:00",
+      "updated_at": "2026-12-02T16:16:38+00:00"
+    },
+    {
       "id": "9a9e4e94ab7076ec",
       "published_at": "2026-11-19T15:00:00+00:00",
       "disclosed_at": null,
@@ -14495,6 +14664,41 @@
       "updated_at": "2026-11-26T02:16:13+00:00"
     },
     {
+      "id": "1304f3579580f5f1",
+      "published_at": "2026-11-16T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "袋井市",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.fukuroi.shizuoka.jp/juyo/15129.html",
+          "evidence_urls": [
+            "https://www.city.fukuroi.shizuoka.jp/juyo/15129.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "袋井市",
+          "url": "https://www.city.fukuroi.shizuoka.jp/juyo/15129.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "ルクミー",
+      "service_aliases": [],
+      "added_at": "2026-12-02T16:16:38+00:00",
+      "updated_at": "2026-12-02T16:16:38+00:00"
+    },
+    {
       "id": "1ee7597652533c53",
       "published_at": "2026-11-16T15:00:00+00:00",
       "disclosed_at": null,
@@ -14625,6 +14829,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "27cf7c3a446a547a",
+          "relationship": "affects",
+          "evidence_url": "https://www.jfa.jp/news/00037100/",
+          "evidence_urls": [
+            "https://www.jfa.jp/news/00037100/"
+          ]
+        },
+        {
           "incident_id": "8cf67a97b55e1d57",
           "relationship": "affected_by",
           "evidence_url": "https://camp-fire.jp/news/2026/11/17/campfire",
@@ -14658,7 +14870,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-17T20:16:23+00:00",
-      "updated_at": "2026-11-18T20:16:16+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "4eff9c512313004a",
@@ -15842,6 +16054,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/e3b09e8dbd72f55788ee094b055fdd73ba280288"
+        },
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-02-06/"
         }
       ],
       "affected_system": null,
@@ -15849,7 +16065,7 @@
       "affected_service": "ホームページ",
       "service_aliases": [],
       "added_at": "2026-12-02T07:15:58+00:00",
-      "updated_at": "2026-12-02T07:15:58+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "76902a32579961b4",
@@ -20765,6 +20981,14 @@
           ]
         },
         {
+          "incident_id": "1304f3579580f5f1",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.fukuroi.shizuoka.jp/juyo/15129.html",
+          "evidence_urls": [
+            "https://www.city.fukuroi.shizuoka.jp/juyo/15129.html"
+          ]
+        },
+        {
           "incident_id": "139fc37d798d08f8",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/autobacs_seven_karte_membership_id_ip_1370000_breach/",
@@ -21470,6 +21694,14 @@
           ]
         },
         {
+          "incident_id": "9428ceaa7ab271d2",
+          "relationship": "affects",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC02BXL0S6A201C2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC02BXL0S6A201C2000000/"
+          ]
+        },
+        {
           "incident_id": "958475ed41c0f37d",
           "relationship": "affects",
           "evidence_url": "https://agriculture.kubota.co.jp/ksas/news/detail/54014.html",
@@ -22071,7 +22303,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-12-02T08:16:27+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
@@ -26636,6 +26868,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "27cf7c3a446a547a",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jfa.jp/news/00037100/",
+          "evidence_urls": [
+            "https://www.jfa.jp/news/00037100/"
+          ]
+        },
+        {
           "incident_id": "ca35872041127442",
           "relationship": "same_organization",
           "evidence_url": "https://news.yahoo.co.jp/articles/8e580d2effb3e25d621f072cafe3db11fa8842e6",
@@ -26673,7 +26913,7 @@
       "affected_service": "JFA STORE",
       "service_aliases": [],
       "added_at": "2026-11-11T07:16:10+00:00",
-      "updated_at": "2026-11-21T01:16:22+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "a8cb481db54a38a4",
@@ -72154,6 +72394,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "27cf7c3a446a547a",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jfa.jp/news/00037100/",
+          "evidence_urls": [
+            "https://www.jfa.jp/news/00037100/"
+          ]
+        },
+        {
           "incident_id": "8e1708341ecca0be",
           "relationship": "same_organization",
           "evidence_url": "https://news.yahoo.co.jp/articles/8e580d2effb3e25d621f072cafe3db11fa8842e6",
@@ -72197,7 +72445,7 @@
         }
       ],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "f641bcd0cb64a33f",
@@ -81117,8 +81365,44 @@
           "url": "https://hi-ho.co.jp/%E3%80%90%E9%87%8D%E8%A6%81%E3%81%AA%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91%E3%81%8A%E5%AE%A2%E6%A7%98%E6%83%85%E5%A0%B1%E3%81%B8%E3%81%AE%E7%AC%AC%E4%B8%89%E8%80%85%E3%81%AB%E3%82%88%E3%82%8B"
         }
       ],
+      "affected_service": "BiZiMo光/BiZiMoネット / CLOUD LINE / CP WiMAX / Toppa! / ダントツネット/ダントツひかり / 光ギガ",
+      "service_aliases": [],
+      "affected_services": [
+        "BiZiMo光/BiZiMoネット",
+        "CLOUD LINE",
+        "CP WiMAX",
+        "Toppa!",
+        "ダントツネット/ダントツひかり",
+        "光ギガ"
+      ],
+      "service_details": [
+        {
+          "name": "BiZiMo光/BiZiMoネット",
+          "aliases": []
+        },
+        {
+          "name": "CLOUD LINE",
+          "aliases": []
+        },
+        {
+          "name": "CP WiMAX",
+          "aliases": []
+        },
+        {
+          "name": "Toppa!",
+          "aliases": []
+        },
+        {
+          "name": "ダントツネット/ダントツひかり",
+          "aliases": []
+        },
+        {
+          "name": "光ギガ",
+          "aliases": []
+        }
+      ],
       "added_at": "2026-10-19T09:06:44+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-02T16:16:38+00:00"
     },
     {
       "id": "2b25cef2acb2ad08",
