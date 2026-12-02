@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-02T02:16:18+00:00",
-  "total": 1815,
+  "updated_at": "2026-12-02T03:16:16+00:00",
+  "total": 1816,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-02"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-02",
-      "count": 1
+      "count": 2
     }
   ],
   "incidents": [
@@ -411,6 +411,42 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-01T23:15:58+00:00",
       "updated_at": "2026-12-01T23:15:58+00:00"
+    },
+    {
+      "id": "f3d764d77fab314f",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "がん研有明病院",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "bb7059032518ce2a",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.jfcr.or.jp/hospital/information/general/12359.html",
+          "evidence_urls": [
+            "https://www.jfcr.or.jp/hospital/information/general/12359.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "がん研究会有明病院 / Cancer Institute Hospital",
+          "url": "https://www.jfcr.or.jp/hospital/information/general/12359.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "オンラインセカンドオピニオン",
+      "service_aliases": [],
+      "added_at": "2026-12-02T03:16:16+00:00",
+      "updated_at": "2026-12-02T03:16:16+00:00"
     },
     {
       "id": "30a6941bfb534a80",
@@ -726,7 +762,16 @@
       "potential_records": 48,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "bb7059032518ce2a",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.yomiuri.co.jp/national/20261201-GYT1T00287/",
+          "evidence_urls": [
+            "https://www.yomiuri.co.jp/national/20261201-GYT1T00287/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "読売新聞",
@@ -738,7 +783,7 @@
       "affected_service": "ウェブ予約システム",
       "service_aliases": [],
       "added_at": "2026-12-01T11:16:02+00:00",
-      "updated_at": "2026-12-01T11:16:02+00:00"
+      "updated_at": "2026-12-02T03:16:16+00:00"
     },
     {
       "id": "417529f7bc53d12f",
@@ -1666,6 +1711,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/medicalnote-data-breach/"
+        },
+        {
+          "name": "www.atsugicity-hp.jp",
+          "url": "https://www.atsugicity-hp.jp/?p=52217"
         }
       ],
       "affected_system": null,
@@ -1673,7 +1722,7 @@
       "affected_service": "ウェブ患者予約システム",
       "service_aliases": [],
       "added_at": "2026-12-01T03:16:19+00:00",
-      "updated_at": "2026-12-02T02:16:18+00:00"
+      "updated_at": "2026-12-02T03:16:16+00:00"
     },
     {
       "id": "f9817b3aeba94caf",
@@ -3198,6 +3247,10 @@
           "url": "https://vivid-garden.co.jp/news/20261201-security-incident-update"
         },
         {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-01-03/"
+        },
+        {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003578/"
         },
@@ -3221,7 +3274,7 @@
       "affected_service": "食べチョク",
       "service_aliases": [],
       "added_at": "2026-11-30T10:16:12+00:00",
-      "updated_at": "2026-12-01T23:15:58+00:00"
+      "updated_at": "2026-12-02T03:16:16+00:00"
     },
     {
       "id": "d99f26b5dc8a8ef1",
@@ -5321,6 +5374,22 @@
           "evidence_urls": [
             "https://rocket-boys.co.jp/security-measures-lab/medicalnote-data-breach/"
           ]
+        },
+        {
+          "incident_id": "f3d764d77fab314f",
+          "relationship": "affects",
+          "evidence_url": "https://www.jfcr.or.jp/hospital/information/general/12359.html",
+          "evidence_urls": [
+            "https://www.jfcr.or.jp/hospital/information/general/12359.html"
+          ]
+        },
+        {
+          "incident_id": "f9946137410768ab",
+          "relationship": "affects",
+          "evidence_url": "https://www.yomiuri.co.jp/national/20261201-GYT1T00287/",
+          "evidence_urls": [
+            "https://www.yomiuri.co.jp/national/20261201-GYT1T00287/"
+          ]
         }
       ],
       "sources": [
@@ -5331,6 +5400,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/medicalnote-data-breach/"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RX3FqZi1GMzV2Y3JXVXlFdjZCUnNlZXVVS3JfdnBMcVAtRnJjZ3lHS0dqQm1CcUw0T0N3dUhXbzgxVmt5bmNQWDEtd1pIRUhVdmw3U1JjR1lCZEIxVThRb1g2cWhsUzB2Qmc?oc=5"
         }
       ],
       "affected_system": null,
@@ -5357,7 +5430,7 @@
         }
       ],
       "added_at": "2026-12-02T01:14:35+00:00",
-      "updated_at": "2026-12-02T02:16:18+00:00"
+      "updated_at": "2026-12-02T03:16:16+00:00"
     },
     {
       "id": "bc0f72cc3a750835",
@@ -11601,8 +11674,9 @@
         {
           "incident_id": "8cf67a97b55e1d57",
           "relationship": "affected_by",
-          "evidence_url": "https://www.sanyo-shokai.co.jp/important/2026/11/17-1301.html",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/sanyo-shokai-karte-data-breach-12806-20261130/",
           "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/sanyo-shokai-karte-data-breach-12806-20261130/",
             "https://www.nikkei.com/article/DGXZQOUC188980Y6A111C2000000/",
             "https://www.sanyo-shokai.co.jp/important/2026/11/17-1301.html"
           ]
@@ -11616,12 +11690,16 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC188980Y6A111C2000000/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/sanyo-shokai-karte-data-breach-12806-20261130/"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-11-18T14:16:38+00:00",
-      "updated_at": "2026-11-21T08:16:17+00:00"
+      "updated_at": "2026-12-02T03:16:16+00:00"
     },
     {
       "id": "356549be3a98ed12",
@@ -19615,8 +19693,9 @@
         {
           "incident_id": "2880d200bc56b5c0",
           "relationship": "affects",
-          "evidence_url": "https://www.sanyo-shokai.co.jp/important/2026/11/17-1301.html",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/sanyo-shokai-karte-data-breach-12806-20261130/",
           "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/sanyo-shokai-karte-data-breach-12806-20261130/",
             "https://www.nikkei.com/article/DGXZQOUC188980Y6A111C2000000/",
             "https://www.sanyo-shokai.co.jp/important/2026/11/17-1301.html"
           ]
@@ -20803,7 +20882,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-12-02T01:14:35+00:00"
+      "updated_at": "2026-12-02T03:16:16+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
