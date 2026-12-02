@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-02T10:15:28+00:00",
-  "total": 1842,
+  "updated_at": "2026-12-02T10:25:26+00:00",
+  "total": 1844,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-02"
@@ -338,7 +338,7 @@
     },
     {
       "date": "2026-11-25",
-      "count": 30
+      "count": 32
     },
     {
       "date": "2026-11-26",
@@ -370,6 +370,37 @@
     }
   ],
   "incidents": [
+    {
+      "id": "1dcea421fc22ca3a",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ユニリタ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261201589463/"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261201589463.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "社内文書管理システム",
+      "service_aliases": [],
+      "added_at": "2026-12-02T10:15:28+00:00",
+      "updated_at": "2026-12-02T10:25:26+00:00"
+    },
     {
       "id": "52d8ef3162554941",
       "published_at": "2026-12-01T15:00:00+00:00",
@@ -474,33 +505,6 @@
       "service_aliases": [],
       "added_at": "2026-12-02T03:16:16+00:00",
       "updated_at": "2026-12-02T03:16:16+00:00"
-    },
-    {
-      "id": "1dcea421fc22ca3a",
-      "published_at": "2026-12-01T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "ユニリタ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "high",
-      "confidence_score": 80,
-      "related": [],
-      "sources": [
-        {
-          "name": "日本取引所グループ TDnet / JPX TDnet",
-          "url": "https://www.release.tdnet.info/inbs/140120261201589463.pdf"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "affected_service": "社内文書管理システム",
-      "service_aliases": [],
-      "added_at": "2026-12-02T10:15:28+00:00",
-      "updated_at": "2026-12-02T10:15:28+00:00"
     },
     {
       "id": "2102639cae0f6866",
@@ -2928,6 +2932,22 @@
           "evidence_urls": [
             "https://www.shimotsuke.co.jp/articles/-/1467604"
           ]
+        },
+        {
+          "incident_id": "51aa2b3f628d96b7",
+          "relationship": "affects",
+          "evidence_url": "https://newsdig.tbs.co.jp/articles/tys/3129458?display=1",
+          "evidence_urls": [
+            "https://newsdig.tbs.co.jp/articles/tys/3129458?display=1"
+          ]
+        },
+        {
+          "incident_id": "8c2cb0fc0606dc41",
+          "relationship": "affects",
+          "evidence_url": "https://news.yahoo.co.jp/articles/608b9990e8b55300030774faf90ddd3c58870841",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/608b9990e8b55300030774faf90ddd3c58870841"
+          ]
         }
       ],
       "sources": [
@@ -2963,7 +2983,7 @@
         }
       ],
       "added_at": "2026-11-27T16:17:36+00:00",
-      "updated_at": "2026-11-30T09:16:52+00:00"
+      "updated_at": "2026-12-02T10:25:26+00:00"
     },
     {
       "id": "fc159332859ce7b9",
@@ -6556,6 +6576,56 @@
       "updated_at": "2026-11-27T00:16:07+00:00"
     },
     {
+      "id": "51aa2b3f628d96b7",
+      "published_at": "2026-11-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "山口県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "837e64fbe47b271e",
+          "relationship": "affected_by",
+          "evidence_url": "https://newsdig.tbs.co.jp/articles/tys/3129458?display=1",
+          "evidence_urls": [
+            "https://newsdig.tbs.co.jp/articles/tys/3129458?display=1"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/tys/3129458?display=1"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "山口きらら博記念公園 / 県立下関武道館",
+      "service_aliases": [],
+      "affected_services": [
+        "山口きらら博記念公園",
+        "県立下関武道館"
+      ],
+      "service_details": [
+        {
+          "name": "山口きらら博記念公園",
+          "aliases": []
+        },
+        {
+          "name": "県立下関武道館",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-02T10:25:26+00:00",
+      "updated_at": "2026-12-02T10:25:26+00:00"
+    },
+    {
       "id": "5ff4a950ee5fcfe0",
       "published_at": "2026-11-24T15:00:00+00:00",
       "disclosed_at": null,
@@ -6611,6 +6681,50 @@
       "service_aliases": [],
       "added_at": "2026-11-26T06:16:57+00:00",
       "updated_at": "2026-12-01T23:15:58+00:00"
+    },
+    {
+      "id": "8c2cb0fc0606dc41",
+      "published_at": "2026-11-24T15:00:00+00:00",
+      "disclosed_at": "2026-11-24T15:00:00+00:00",
+      "organization": "志賀町",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 272,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "5646507935721ef4",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/608b9990e8b55300030774faf90ddd3c58870841",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/608b9990e8b55300030774faf90ddd3c58870841"
+          ]
+        },
+        {
+          "incident_id": "837e64fbe47b271e",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/608b9990e8b55300030774faf90ddd3c58870841",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/608b9990e8b55300030774faf90ddd3c58870841"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/608b9990e8b55300030774faf90ddd3c58870841"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "志賀町富来B&G海洋センター",
+      "service_aliases": [],
+      "added_at": "2026-12-02T10:25:26+00:00",
+      "updated_at": "2026-12-02T10:25:26+00:00"
     },
     {
       "id": "c7a8c86149d0e030",
@@ -76915,6 +77029,14 @@
           "evidence_urls": [
             "https://www.hokkoku.co.jp/articles/-/2258014"
           ]
+        },
+        {
+          "incident_id": "8c2cb0fc0606dc41",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/608b9990e8b55300030774faf90ddd3c58870841",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/608b9990e8b55300030774faf90ddd3c58870841"
+          ]
         }
       ],
       "sources": [
@@ -76924,7 +77046,7 @@
         }
       ],
       "added_at": "2026-10-21T00:43:04+00:00",
-      "updated_at": "2026-10-21T00:43:04+00:00"
+      "updated_at": "2026-12-02T10:25:26+00:00"
     },
     {
       "id": "66c8be9171c08474",
