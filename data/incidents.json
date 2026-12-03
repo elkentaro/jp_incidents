@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-03T03:20:06+00:00",
-  "total": 1869,
+  "updated_at": "2026-12-03T04:16:08+00:00",
+  "total": 1870,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-03"
@@ -214,7 +214,7 @@
     },
     {
       "date": "2026-10-26",
-      "count": 40
+      "count": 41
     },
     {
       "date": "2026-10-27",
@@ -28986,8 +28986,9 @@
       "date_basis": "discovery",
       "affected_service": "Notion",
       "service_aliases": [],
+      "upstream_status": "outside_japan",
       "added_at": "2026-11-17T01:16:38+00:00",
-      "updated_at": "2026-11-17T01:16:38+00:00"
+      "updated_at": "2026-12-03T04:16:08+00:00"
     },
     {
       "id": "4af336cfb4255f5a",
@@ -29680,7 +29681,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "eaca5e7fa41b913d",
+          "relationship": "affected_by",
+          "evidence_url": "https://haju.jp/shop/information/haju20261201",
+          "evidence_urls": [
+            "https://haju.jp/shop/information/haju20261201"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "legalagent list",
@@ -29692,7 +29702,7 @@
       "affected_service": "オンラインショップ「haju」",
       "service_aliases": [],
       "added_at": "2026-12-03T03:15:07+00:00",
-      "updated_at": "2026-12-03T03:15:07+00:00"
+      "updated_at": "2026-12-03T04:16:08+00:00"
     },
     {
       "id": "a6e801e509730f1e",
@@ -58635,6 +58645,37 @@
       ],
       "added_at": "2026-10-26T06:15:53+00:00",
       "updated_at": "2026-10-26T06:15:53+00:00"
+    },
+    {
+      "id": "eaca5e7fa41b913d",
+      "published_at": "2026-10-25T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "スタークス株式会社",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "9eec88cb1db0f163",
+          "relationship": "affects",
+          "evidence_url": "https://haju.jp/shop/information/haju20261201",
+          "evidence_urls": [
+            "https://haju.jp/shop/information/haju20261201"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "starx.co.jp",
+          "url": "https://starx.co.jp/news/1024.html"
+        }
+      ],
+      "added_at": "2026-12-03T04:16:08+00:00",
+      "updated_at": "2026-12-03T04:16:08+00:00"
     },
     {
       "id": "a64ea8ddbcc2a6ee",
