@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-03T04:16:08+00:00",
-  "total": 1870,
+  "updated_at": "2026-12-03T05:16:18+00:00",
+  "total": 1874,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-03"
@@ -306,7 +306,7 @@
     },
     {
       "date": "2026-11-18",
-      "count": 45
+      "count": 46
     },
     {
       "date": "2026-11-19",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 2
+      "count": 4
     }
   ],
   "incidents": [
@@ -478,6 +478,60 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-02T22:16:06+00:00",
       "updated_at": "2026-12-03T00:16:15+00:00"
+    },
+    {
+      "id": "6ab6cfc01916138f",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "オペレーションシェアードサービス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003672/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "トイザらス公式アプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-03T05:16:17+00:00",
+      "updated_at": "2026-12-03T05:16:17+00:00"
+    },
+    {
+      "id": "78cf6f8c39443752",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "パル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF031UU0T01C26A2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "PAL CLOSET",
+      "service_aliases": [],
+      "added_at": "2026-12-03T05:16:17+00:00",
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "1dcea421fc22ca3a",
@@ -609,8 +663,9 @@
         {
           "incident_id": "78ccab1615144a0e",
           "relationship": "affects",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/nttdata-kyoto-bank-ldpf-data-breach-10638-202612/",
+          "evidence_url": "https://act1.co.jp/2026-12-03-01/",
           "evidence_urls": [
+            "https://act1.co.jp/2026-12-03-01/",
             "https://rocket-boys.co.jp/security-measures-lab/nttdata-kyoto-bank-ldpf-data-breach-10638-202612/"
           ]
         }
@@ -622,7 +677,7 @@
         }
       ],
       "added_at": "2026-12-02T22:16:06+00:00",
-      "updated_at": "2026-12-02T22:16:06+00:00"
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "b76ac7cc57096426",
@@ -782,6 +837,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2ZlRU8yeDZ6bmpUZ3RRbHdaWkY0VVJGY1lvUVRfMUVxMzRERlh5WXRDUXhwbjdJbXFFbVE4bUVhZk1mNjJJb3Y1V1czRDREUUlKZlU0azBVMTBPUmhMbFZ0X21fZXNOZW5nTnJpRHhORUpnaGFHaG1mb0RNT1AwSDRLTG5uSjgwcGF5ZXlDSlNEQQ?oc=5"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.aoki-style.com/shop/topics/3126"
         }
       ],
       "affected_system": null,
@@ -789,7 +848,7 @@
       "affected_service": "AOKI及びORIHICA公式オンラインショップ",
       "service_aliases": [],
       "added_at": "2026-12-02T10:15:28+00:00",
-      "updated_at": "2026-12-02T22:16:06+00:00"
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "35aa20a7afbe6055",
@@ -856,12 +915,20 @@
         {
           "name": "NHKニュース",
           "url": "https://news.web.nhk/newsweb/na/nd-20261202de85339"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/119276"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC032X50T01C26A2000000/"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-02T17:16:38+00:00",
-      "updated_at": "2026-12-02T17:16:38+00:00"
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "14128100a11015a0",
@@ -987,6 +1054,14 @@
       "confidence_score": 30,
       "related": [
         {
+          "incident_id": "33a0ec5ed3c52783",
+          "relationship": "same_organization",
+          "evidence_url": "https://royalcanin.jp/media/uploads/2026/11/Notice_Apology_Customer-Data.pdf",
+          "evidence_urls": [
+            "https://royalcanin.jp/media/uploads/2026/11/Notice_Apology_Customer-Data.pdf"
+          ]
+        },
+        {
           "incident_id": "8cf67a97b55e1d57",
           "relationship": "affected_by",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/royalcanin-comsbi-line-data-breach-2026/",
@@ -1025,7 +1100,7 @@
         }
       ],
       "added_at": "2026-12-02T21:16:14+00:00",
-      "updated_at": "2026-12-02T21:16:14+00:00"
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "30a6941bfb534a80",
@@ -1062,6 +1137,43 @@
       "service_aliases": [],
       "added_at": "2026-12-01T04:16:18+00:00",
       "updated_at": "2026-12-01T04:16:18+00:00"
+    },
+    {
+      "id": "4146cd634ab80c4f",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": "2026-11-30T15:00:00+00:00",
+      "organization": "電通東日本",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 950,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "671c427eadb6fc63",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/dentsu_east_japan_studio_form_data_breach_950_20261201/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/dentsu_east_japan_studio_form_data_breach_950_20261201/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://ssl.dentsu-east.jp/news/posts/e57-dAJH"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/dentsu_east_japan_studio_form_data_breach_950_20261201/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-02T22:16:06+00:00",
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "55082e341e91d07c",
@@ -1397,6 +1509,57 @@
       "updated_at": "2026-12-02T17:16:38+00:00"
     },
     {
+      "id": "efa3c0f1559eed87",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": "2026-11-30T15:00:00+00:00",
+      "organization": "東急レクリエーション",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://109cinemas.net/acrp-maintenance/"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003613/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/ba1ca0e4fdc2e0b58e511731d06d72b4507c7ee5"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/a735e64590df0651992a497484404cf6be35b72b"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261202de84952"
+        },
+        {
+          "name": "Impress Watch",
+          "url": "https://www.watch.impress.co.jp/docs/news/2161142.html"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/72d1a3f3-0ec9-4cd6-ba86-a6880e905dcc"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "オンラインチケット販売",
+      "service_aliases": [],
+      "added_at": "2026-12-02T01:14:35+00:00",
+      "updated_at": "2026-12-03T05:16:17+00:00"
+    },
+    {
       "id": "f9946137410768ab",
       "published_at": "2026-11-30T15:00:00+00:00",
       "disclosed_at": null,
@@ -1632,50 +1795,51 @@
       "updated_at": "2026-12-02T22:16:06+00:00"
     },
     {
-      "id": "efa3c0f1559eed87",
+      "id": "f3aad17712af6e22",
       "published_at": "2026-11-30T15:00:00+00:00",
       "disclosed_at": "2026-11-30T15:00:00+00:00",
-      "organization": "東急レクリエーション",
-      "incident_type": "unauthorized access",
+      "organization": "株式会社ツムラ",
+      "incident_type": "data leak",
       "incident_categories": [
+        "data leak",
         "unauthorized access"
       ],
-      "potential_records": null,
+      "potential_records": 53010,
       "confidence": "medium",
       "confidence_score": 50,
-      "related": [],
-      "sources": [
+      "related": [
         {
-          "name": "ITmedia",
-          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003613/"
+          "incident_id": "15e3f49b51019cdf",
+          "relationship": "affected_by",
+          "evidence_url": "https://cybersecurity-jp.com/news/119277",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/119277"
+          ]
         },
         {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/ba1ca0e4fdc2e0b58e511731d06d72b4507c7ee5"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/a735e64590df0651992a497484404cf6be35b72b"
-        },
-        {
-          "name": "NHKニュース",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261202de84952"
-        },
-        {
-          "name": "Impress Watch",
-          "url": "https://www.watch.impress.co.jp/docs/news/2161142.html"
-        },
-        {
-          "name": "BigGo ファイナンス",
-          "url": "https://finance.biggo.jp/news/72d1a3f3-0ec9-4cd6-ba86-a6880e905dcc"
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://cybersecurity-jp.com/news/119277",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/119277",
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2REODAzMEF1VDJjcmcxRkYxYWZCcExRZVQtVVlOdHBMNTBqSnJ1QjhwMllNcktaT3h2T1RzbG50Ti1wa2d4Y3drMHBFeG5SdzN4OGFEY1h0YTY5Ml8zV0VpVVVLYUxLQW43SFo5MTNTUFU0R21tTlROOXhaMHhUamZpLXdVUi16QkJTd2FIWTYxdw?oc=5"
+          ]
         }
       ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "affected_service": "オンラインチケット販売",
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2REODAzMEF1VDJjcmcxRkYxYWZCcExRZVQtVVlOdHBMNTBqSnJ1QjhwMllNcktaT3h2T1RzbG50Ti1wa2d4Y3drMHBFeG5SdzN4OGFEY1h0YTY5Ml8zV0VpVVVLYUxLQW43SFo5MTNTUFU0R21tTlROOXhaMHhUamZpLXdVUi16QkJTd2FIWTYxdw?oc=5"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/119277"
+        }
+      ],
+      "affected_service": "ツムラの医療関係者向けWebサイトの利用者",
       "service_aliases": [],
-      "added_at": "2026-12-02T01:14:35+00:00",
-      "updated_at": "2026-12-02T16:16:38+00:00"
+      "added_at": "2026-12-02T08:16:27+00:00",
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "05470d5478037924",
@@ -1853,39 +2017,6 @@
       "updated_at": "2026-12-01T15:16:10+00:00"
     },
     {
-      "id": "4146cd634ab80c4f",
-      "published_at": "2026-11-30T15:00:00+00:00",
-      "disclosed_at": "2026-11-30T15:00:00+00:00",
-      "organization": "電通東日本",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 950,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "671c427eadb6fc63",
-          "relationship": "affected_by",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/dentsu_east_japan_studio_form_data_breach_950_20261201/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/dentsu_east_japan_studio_form_data_breach_950_20261201/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/dentsu_east_japan_studio_form_data_breach_950_20261201/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "added_at": "2026-12-02T22:16:06+00:00",
-      "updated_at": "2026-12-02T22:16:06+00:00"
-    },
-    {
       "id": "b62ba8893b657d44",
       "published_at": "2026-11-30T15:00:00+00:00",
       "disclosed_at": null,
@@ -1953,40 +2084,6 @@
         }
       ],
       "affected_service": "K-Chat",
-      "service_aliases": [],
-      "added_at": "2026-12-02T08:16:27+00:00",
-      "updated_at": "2026-12-02T08:16:27+00:00"
-    },
-    {
-      "id": "f3aad17712af6e22",
-      "published_at": "2026-11-30T15:00:00+00:00",
-      "disclosed_at": "2026-11-30T15:00:00+00:00",
-      "organization": "株式会社ツムラ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 53010,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "8cf67a97b55e1d57",
-          "relationship": "affected_by",
-          "evidence_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2REODAzMEF1VDJjcmcxRkYxYWZCcExRZVQtVVlOdHBMNTBqSnJ1QjhwMllNcktaT3h2T1RzbG50Ti1wa2d4Y3drMHBFeG5SdzN4OGFEY1h0YTY5Ml8zV0VpVVVLYUxLQW43SFo5MTNTUFU0R21tTlROOXhaMHhUamZpLXdVUi16QkJTd2FIWTYxdw?oc=5",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2REODAzMEF1VDJjcmcxRkYxYWZCcExRZVQtVVlOdHBMNTBqSnJ1QjhwMllNcktaT3h2T1RzbG50Ti1wa2d4Y3drMHBFeG5SdzN4OGFEY1h0YTY5Ml8zV0VpVVVLYUxLQW43SFo5MTNTUFU0R21tTlROOXhaMHhUamZpLXdVUi16QkJTd2FIWTYxdw?oc=5"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2REODAzMEF1VDJjcmcxRkYxYWZCcExRZVQtVVlOdHBMNTBqSnJ1QjhwMllNcktaT3h2T1RzbG50Ti1wa2d4Y3drMHBFeG5SdzN4OGFEY1h0YTY5Ml8zV0VpVVVLYUxLQW43SFo5MTNTUFU0R21tTlROOXhaMHhUamZpLXdVUi16QkJTd2FIWTYxdw?oc=5"
-        }
-      ],
-      "affected_service": "ツムラの医療関係者向けWebサイトの利用者",
       "service_aliases": [],
       "added_at": "2026-12-02T08:16:27+00:00",
       "updated_at": "2026-12-02T08:16:27+00:00"
@@ -2853,8 +2950,9 @@
         {
           "incident_id": "8311850b080ac186",
           "relationship": "affected_by",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/nttdata-kyoto-bank-ldpf-data-breach-10638-202612/",
+          "evidence_url": "https://act1.co.jp/2026-12-03-01/",
           "evidence_urls": [
+            "https://act1.co.jp/2026-12-03-01/",
             "https://rocket-boys.co.jp/security-measures-lab/nttdata-kyoto-bank-ldpf-data-breach-10638-202612/"
           ]
         }
@@ -2893,7 +2991,7 @@
         "LDPf"
       ],
       "added_at": "2026-12-02T11:16:53+00:00",
-      "updated_at": "2026-12-02T22:16:06+00:00"
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "b1073892e2236fd0",
@@ -4604,12 +4702,16 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC014AP0R01C26A2000000/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/6dcc07bbb5171925b8df807c02b85f4b8e34510e"
         }
       ],
       "affected_service": "食べチョク",
       "service_aliases": [],
       "added_at": "2026-11-30T10:16:12+00:00",
-      "updated_at": "2026-12-02T22:16:06+00:00"
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "d99f26b5dc8a8ef1",
@@ -5588,6 +5690,43 @@
       "updated_at": "2026-11-29T22:15:52+00:00"
     },
     {
+      "id": "698238847e3969b1",
+      "published_at": "2026-11-25T15:00:00+00:00",
+      "disclosed_at": "2026-11-25T15:00:00+00:00",
+      "organization": "FPパートナー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 46273,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "b449cb8c3f853e47",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/fp-partner-secure-samba-insurance-data-leak-46273/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/fp-partner-secure-samba-insurance-data-leak-46273/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.fpp.jp/articles/release-jp/detail_896.html"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/fp-partner-secure-samba-insurance-data-leak-46273/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-02T11:16:53+00:00",
+      "updated_at": "2026-12-03T05:16:17+00:00"
+    },
+    {
       "id": "7c5e2fcbc216d190",
       "published_at": "2026-11-25T15:00:00+00:00",
       "disclosed_at": "2026-11-25T15:00:00+00:00",
@@ -6073,39 +6212,6 @@
       ],
       "added_at": "2026-12-02T04:16:34+00:00",
       "updated_at": "2026-12-02T04:16:34+00:00"
-    },
-    {
-      "id": "698238847e3969b1",
-      "published_at": "2026-11-25T15:00:00+00:00",
-      "disclosed_at": "2026-11-25T15:00:00+00:00",
-      "organization": "FPパートナー",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 46273,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "b449cb8c3f853e47",
-          "relationship": "affected_by",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/fp-partner-secure-samba-insurance-data-leak-46273/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/fp-partner-secure-samba-insurance-data-leak-46273/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/fp-partner-secure-samba-insurance-data-leak-46273/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "added_at": "2026-12-02T11:16:53+00:00",
-      "updated_at": "2026-12-02T11:16:53+00:00"
     },
     {
       "id": "96389c68e1bd321a",
@@ -13436,6 +13542,50 @@
       "updated_at": "2026-12-02T03:16:16+00:00"
     },
     {
+      "id": "33a0ec5ed3c52783",
+      "published_at": "2026-11-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ロイヤルカナン ジャポン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 189517,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "aa9bc3fcfc85d71d",
+          "relationship": "affected_by",
+          "evidence_url": "https://royalcanin.jp/media/uploads/2026/11/Notice_Apology_Customer-Data.pdf",
+          "evidence_urls": [
+            "https://royalcanin.jp/media/uploads/2026/11/Notice_Apology_Customer-Data.pdf"
+          ]
+        },
+        {
+          "incident_id": "c1419542f27be857",
+          "relationship": "same_organization",
+          "evidence_url": "https://royalcanin.jp/media/uploads/2026/11/Notice_Apology_Customer-Data.pdf",
+          "evidence_urls": [
+            "https://royalcanin.jp/media/uploads/2026/11/Notice_Apology_Customer-Data.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://royalcanin.jp/media/uploads/2026/11/Notice_Apology_Customer-Data.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "LINE公式アカウント「ロイヤルカナン 食事療法食」",
+      "service_aliases": [],
+      "added_at": "2026-12-03T05:16:17+00:00",
+      "updated_at": "2026-12-03T05:16:17+00:00"
+    },
+    {
       "id": "356549be3a98ed12",
       "published_at": "2026-11-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -20263,6 +20413,14 @@
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2REODAzMEF1VDJjcmcxRkYxYWZCcExRZVQtVVlOdHBMNTBqSnJ1QjhwMllNcktaT3h2T1RzbG50Ti1wa2d4Y3drMHBFeG5SdzN4OGFEY1h0YTY5Ml8zV0VpVVVLYUxLQW43SFo5MTNTUFU0R21tTlROOXhaMHhUamZpLXdVUi16QkJTd2FIWTYxdw?oc=5"
           ]
+        },
+        {
+          "incident_id": "f3aad17712af6e22",
+          "relationship": "affects",
+          "evidence_url": "https://cybersecurity-jp.com/news/119277",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/119277"
+          ]
         }
       ],
       "sources": [
@@ -20311,7 +20469,7 @@
         }
       ],
       "added_at": "2026-11-17T11:16:33+00:00",
-      "updated_at": "2026-12-02T08:16:27+00:00"
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "18a371b6c319d3a5",
@@ -22665,8 +22823,9 @@
         {
           "incident_id": "f3aad17712af6e22",
           "relationship": "affects",
-          "evidence_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2REODAzMEF1VDJjcmcxRkYxYWZCcExRZVQtVVlOdHBMNTBqSnJ1QjhwMllNcktaT3h2T1RzbG50Ti1wa2d4Y3drMHBFeG5SdzN4OGFEY1h0YTY5Ml8zV0VpVVVLYUxLQW43SFo5MTNTUFU0R21tTlROOXhaMHhUamZpLXdVUi16QkJTd2FIWTYxdw?oc=5",
+          "evidence_url": "https://cybersecurity-jp.com/news/119277",
           "evidence_urls": [
+            "https://cybersecurity-jp.com/news/119277",
             "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV2REODAzMEF1VDJjcmcxRkYxYWZCcExRZVQtVVlOdHBMNTBqSnJ1QjhwMllNcktaT3h2T1RzbG50Ti1wa2d4Y3drMHBFeG5SdzN4OGFEY1h0YTY5Ml8zV0VpVVVLYUxLQW43SFo5MTNTUFU0R21tTlROOXhaMHhUamZpLXdVUi16QkJTd2FIWTYxdw?oc=5"
           ]
         },
@@ -22788,7 +22947,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-12-02T21:16:14+00:00"
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
@@ -27060,6 +27219,45 @@
       "updated_at": "2026-11-21T01:16:22+00:00"
     },
     {
+      "id": "5a1e847417d3694b",
+      "published_at": "2026-11-10T15:00:00+00:00",
+      "disclosed_at": "2026-11-12T15:00:00+00:00",
+      "organization": "八重洲地下街",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 72985,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "aa9bc3fcfc85d71d",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/yaechika-toppan-comsbi-line-data-breach-72985-202611/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/yaechika-toppan-comsbi-line-data-breach-72985-202611/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.yaechika.com/information/392340/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/yaechika-toppan-comsbi-line-data-breach-72985-202611/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "LINE公式アカウント「ヤエチカ(八重洲地下街)」",
+      "service_aliases": [],
+      "added_at": "2026-12-02T11:16:53+00:00",
+      "updated_at": "2026-12-03T05:16:17+00:00"
+    },
+    {
       "id": "600545e2cdc0914b",
       "published_at": "2026-11-10T15:00:00+00:00",
       "disclosed_at": null,
@@ -28473,41 +28671,6 @@
       "upstream_status": "outside_japan",
       "added_at": "2026-11-18T01:17:02+00:00",
       "updated_at": "2026-11-30T01:16:23+00:00"
-    },
-    {
-      "id": "5a1e847417d3694b",
-      "published_at": "2026-11-10T15:00:00+00:00",
-      "disclosed_at": "2026-11-12T15:00:00+00:00",
-      "organization": "八重洲地下街",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 72985,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "aa9bc3fcfc85d71d",
-          "relationship": "affected_by",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/yaechika-toppan-comsbi-line-data-breach-72985-202611/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/yaechika-toppan-comsbi-line-data-breach-72985-202611/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/yaechika-toppan-comsbi-line-data-breach-72985-202611/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "LINE公式アカウント「ヤエチカ(八重洲地下街)」",
-      "service_aliases": [],
-      "added_at": "2026-12-02T11:16:53+00:00",
-      "updated_at": "2026-12-02T11:16:53+00:00"
     },
     {
       "id": "909cfe24afcf8d43",
@@ -60393,6 +60556,14 @@
           ]
         },
         {
+          "incident_id": "33a0ec5ed3c52783",
+          "relationship": "affects",
+          "evidence_url": "https://royalcanin.jp/media/uploads/2026/11/Notice_Apology_Customer-Data.pdf",
+          "evidence_urls": [
+            "https://royalcanin.jp/media/uploads/2026/11/Notice_Apology_Customer-Data.pdf"
+          ]
+        },
+        {
           "incident_id": "39dc60a57ae2e4d9",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/mtg_style_comsbi_saas_26757_54465_data_breach_202611/",
@@ -60611,7 +60782,7 @@
         }
       ],
       "added_at": "2026-10-27T07:15:28+00:00",
-      "updated_at": "2026-12-02T11:16:53+00:00"
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "af7b771bb23be504",
@@ -75294,9 +75465,10 @@
       "published_at": "2026-10-14T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "三井住友DS投信直販ネット",
-      "incident_type": "other",
+      "incident_type": "unauthorized access",
       "incident_categories": [
-        "other"
+        "other",
+        "unauthorized access"
       ],
       "potential_records": null,
       "confidence": "high",
@@ -75321,7 +75493,7 @@
         }
       ],
       "added_at": "2026-10-19T09:06:44+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "37955bf0ddd48074",
@@ -83546,12 +83718,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/897ed92ac3d223aad4f6031ab14e044f72c20a74?source=rss"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/897ed92ac3d223aad4f6031ab14e044f72c20a74"
         }
       ],
       "affected_service": "マイクロソフト365",
       "service_aliases": [],
       "added_at": "2026-12-01T05:16:22+00:00",
-      "updated_at": "2026-12-01T15:16:10+00:00"
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "25fd83ac16efb188",
@@ -84958,6 +85134,31 @@
       "updated_at": "2026-11-12T07:15:39+00:00"
     },
     {
+      "id": "a82cf3dbf3fc6543",
+      "published_at": "2026-08-17T15:00:00+00:00",
+      "disclosed_at": "2026-08-17T15:00:00+00:00",
+      "organization": "原田産業株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 414,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.haradacorp.co.jp/admin/temp/%E3%80%8E%E3%83%93%E3%83%BC%E3%83%AB%E3%81%AE%E7%B8%81%E5%81%B4%E3%80%8F%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E5%A0%B1%E5%91%8A%EF%BC%88%E6%9C%80%E7%B5%82%E5%A0%B1%EF%BC%89.pdf"
+        }
+      ],
+      "affected_service": "ECサイト:「ビールの縁側」",
+      "service_aliases": [],
+      "added_at": "2026-12-03T05:16:17+00:00",
+      "updated_at": "2026-12-03T05:16:17+00:00"
+    },
+    {
       "id": "455dfcc71bfc29e8",
       "published_at": "2026-08-16T15:00:00+00:00",
       "disclosed_at": null,
@@ -85068,8 +85269,8 @@
         "ransomware"
       ],
       "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
+      "confidence": "high",
+      "confidence_score": 90,
       "related": [
         {
           "incident_id": "2b37a3ec593fdde3",
@@ -85082,6 +85283,10 @@
       ],
       "sources": [
         {
+          "name": "legalagent list",
+          "url": "https://www.ryomo.co.jp/news/202609_02.html"
+        },
+        {
           "name": "news.google.com",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0Q3bWJDaFFwWU03SWtfMHlBc1N6TzRLSEwxVXpxNk1RWHdsS25VZmhsNGVKdUdCN19TN1QwY0hVV3BHUDdSdUVFYWl1UzJhWkRwem42VldfMWRXWndkZXJtNFBQMndQZGFGUnctcXhwdnNoNFpUbmxxa2lVTm1CeUZzYTkwX1VrSmh2N29kal93bk5vOWlWZTdWUnpUMmxRbFN5bVRwNUZvdw?oc=5"
         },
@@ -85091,7 +85296,7 @@
         }
       ],
       "added_at": "2026-11-16T01:15:40+00:00",
-      "updated_at": "2026-11-16T01:15:40+00:00"
+      "updated_at": "2026-12-03T05:16:17+00:00"
     },
     {
       "id": "f6e739d2d64628d4",
@@ -85675,10 +85880,10 @@
     "ae3a089e043e2b07": "ca35872041127442",
     "910809cd1ec196fa": "ca35872041127442",
     "5d515273ad570e8c": "c54d7b0032b3bb85",
-    "a59615ac9ca4686f": "2cd643706e47a750",
     "79d152078edb29b5": "0eba91331516b1bd",
     "94be2eff533e75cd": "0eba91331516b1bd",
     "75c3c3d843e6809b": "0eba91331516b1bd",
+    "a59615ac9ca4686f": "2cd643706e47a750",
     "c583ae374858d441": "e1f29bc909e7426f",
     "f59a711d4476a7fe": "e350657755c1d562",
     "ee164d48a3308456": "7cffff947ec394ec",
