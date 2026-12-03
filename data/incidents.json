@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-02T23:16:17+00:00",
-  "total": 1862,
+  "updated_at": "2026-12-03T00:16:15+00:00",
+  "total": 1868,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-03"
@@ -270,11 +270,11 @@
     },
     {
       "date": "2026-11-09",
-      "count": 42
+      "count": 43
     },
     {
       "date": "2026-11-10",
-      "count": 55
+      "count": 56
     },
     {
       "date": "2026-11-11",
@@ -330,7 +330,7 @@
     },
     {
       "date": "2026-11-24",
-      "count": 23
+      "count": 24
     },
     {
       "date": "2026-11-25",
@@ -358,11 +358,11 @@
     },
     {
       "date": "2026-12-01",
-      "count": 25
+      "count": 26
     },
     {
       "date": "2026-12-02",
-      "count": 13
+      "count": 15
     },
     {
       "date": "2026-12-03",
@@ -380,8 +380,8 @@
         "data leak"
       ],
       "potential_records": 5110000,
-      "confidence": "medium",
-      "confidence_score": 50,
+      "confidence": "high",
+      "confidence_score": 90,
       "related": [
         {
           "incident_id": "8cf67a97b55e1d57",
@@ -394,6 +394,10 @@
       ],
       "sources": [
         {
+          "name": "legalagent list",
+          "url": "https://corp.raksul.com/news/press/20261202_raksul_karte_notion/"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC02BXL0S6A201C2000000/"
         },
@@ -404,10 +408,34 @@
       ],
       "affected_system": null,
       "date_basis": "ingestion",
-      "affected_service": "ネット印刷サービス",
+      "affected_service": "ネット印刷サービス / ダンボールワン / ペライチ / ラクスル",
       "service_aliases": [],
+      "affected_services": [
+        "ネット印刷サービス",
+        "ダンボールワン",
+        "ペライチ",
+        "ラクスル"
+      ],
+      "service_details": [
+        {
+          "name": "ネット印刷サービス",
+          "aliases": []
+        },
+        {
+          "name": "ダンボールワン",
+          "aliases": []
+        },
+        {
+          "name": "ペライチ",
+          "aliases": []
+        },
+        {
+          "name": "ラクスル",
+          "aliases": []
+        }
+      ],
       "added_at": "2026-12-02T16:16:38+00:00",
-      "updated_at": "2026-12-02T22:16:06+00:00"
+      "updated_at": "2026-12-03T00:16:15+00:00"
     },
     {
       "id": "cab6c1d9d22b4418",
@@ -420,8 +448,8 @@
         "unauthorized access"
       ],
       "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
+      "confidence": "high",
+      "confidence_score": 90,
       "related": [
         {
           "incident_id": "bffa94823c6b63ba",
@@ -434,6 +462,10 @@
       ],
       "sources": [
         {
+          "name": "legalagent list",
+          "url": "https://www.city.nagasaki.lg.jp/page/93581.html"
+        },
+        {
           "name": "NCC長崎文化放送",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mNFJaOE9ER19DUFNzNXlpaXlnS0RtV25QbkZPNmd2T2sxSlFYdnc1Y1VCemRuenRJYy00TUdSd09LM3o3RkNqVXM0Rnd6M0pDQlhxWjlhME8?oc=5"
         },
@@ -445,7 +477,7 @@
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-02T22:16:06+00:00",
-      "updated_at": "2026-12-02T22:16:06+00:00"
+      "updated_at": "2026-12-03T00:16:15+00:00"
     },
     {
       "id": "1dcea421fc22ca3a",
@@ -547,6 +579,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/fukoku-life-mypage-cyberattack-data-breach-520000/"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf"
         }
       ],
       "affected_system": null,
@@ -554,7 +590,7 @@
       "affected_service": "フコク生命お客さまマイページ",
       "service_aliases": [],
       "added_at": "2026-12-02T10:15:28+00:00",
-      "updated_at": "2026-12-02T10:15:28+00:00"
+      "updated_at": "2026-12-03T00:16:15+00:00"
     },
     {
       "id": "8311850b080ac186",
@@ -886,6 +922,58 @@
       "updated_at": "2026-12-02T12:16:49+00:00"
     },
     {
+      "id": "8c9c25922f46f5b1",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "U-NEXT",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "京都新聞デジタル",
+          "url": "https://www.kyoto-np.co.jp/articles/-/1837033"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-03T00:16:15+00:00",
+      "updated_at": "2026-12-03T00:16:15+00:00"
+    },
+    {
+      "id": "9f6204ee08845a19",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": "2026-12-01T15:00:00+00:00",
+      "organization": "宮崎三菱自動車販売",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/miyazaki-mitsubishi-motor-sales-microsoft3uthorized-access-10028-emails/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "Microsoft 365",
+      "service_aliases": [],
+      "added_at": "2026-12-03T00:16:15+00:00",
+      "updated_at": "2026-12-03T00:16:15+00:00"
+    },
+    {
       "id": "c1419542f27be857",
       "published_at": "2026-12-01T15:00:00+00:00",
       "disclosed_at": null,
@@ -1044,6 +1132,46 @@
       "updated_at": "2026-12-01T15:16:10+00:00"
     },
     {
+      "id": "60d974782b7a8d67",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "肥後銀行",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 288035,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.nikkinonline.com/article/444248",
+          "evidence_urls": [
+            "https://www.nikkinonline.com/article/444248"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.higobank.co.jp/article/newsrelease/files/2a2fcc21764d06bbbc45b87d880c2930f48ea650.pdf"
+        },
+        {
+          "name": "ニッキンONLINE",
+          "url": "https://www.nikkinonline.com/article/444248"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "アプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-01T15:16:10+00:00",
+      "updated_at": "2026-12-03T00:16:15+00:00"
+    },
+    {
       "id": "69f1f083bd221711",
       "published_at": "2026-11-30T15:00:00+00:00",
       "disclosed_at": null,
@@ -1110,6 +1238,10 @@
           "url": "https://act1.co.jp/2026-12-01-04/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.kanken.or.jp/topics/2026/120115865.html"
+        },
+        {
           "name": "Security NEXT",
           "url": "https://www.security-next.com/193641"
         }
@@ -1117,7 +1249,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-01T05:16:22+00:00",
-      "updated_at": "2026-12-02T21:16:14+00:00"
+      "updated_at": "2026-12-03T00:16:15+00:00"
     },
     {
       "id": "8a0854c59148e30a",
@@ -1637,6 +1769,32 @@
       "updated_at": "2026-12-01T09:16:07+00:00"
     },
     {
+      "id": "12e6cbdabf653297",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": "2026-11-30T15:00:00+00:00",
+      "organization": "外為どっとコム",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/gaitame-nextneo-cyberattack-202612/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "外貨ネクストネオ",
+      "service_aliases": [],
+      "added_at": "2026-12-03T00:16:15+00:00",
+      "updated_at": "2026-12-03T00:16:15+00:00"
+    },
+    {
       "id": "1e8b801fb4058620",
       "published_at": "2026-11-30T15:00:00+00:00",
       "disclosed_at": null,
@@ -1726,42 +1884,6 @@
       "date_basis": "first_disclosure",
       "added_at": "2026-12-02T22:16:06+00:00",
       "updated_at": "2026-12-02T22:16:06+00:00"
-    },
-    {
-      "id": "60d974782b7a8d67",
-      "published_at": "2026-11-30T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "肥後銀行",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 288035,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "8cf67a97b55e1d57",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.nikkinonline.com/article/444248",
-          "evidence_urls": [
-            "https://www.nikkinonline.com/article/444248"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "ニッキンONLINE",
-          "url": "https://www.nikkinonline.com/article/444248"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "affected_service": "アプリ",
-      "service_aliases": [],
-      "added_at": "2026-12-01T15:16:10+00:00",
-      "updated_at": "2026-12-01T15:16:10+00:00"
     },
     {
       "id": "b62ba8893b657d44",
@@ -2231,6 +2353,10 @@
           "url": "https://cybersecurity-jp.com/news/119255"
         },
         {
+          "name": "legalagent list",
+          "url": "https://runnet.jp/form12/pub/runnet/info261201"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC309SL0Q6A131C2000000/"
         },
@@ -2260,7 +2386,7 @@
       "affected_service": "RUNNET",
       "service_aliases": [],
       "added_at": "2026-11-30T15:16:12+00:00",
-      "updated_at": "2026-12-02T07:15:58+00:00"
+      "updated_at": "2026-12-03T00:16:15+00:00"
     },
     {
       "id": "7cdda1ed966fa405",
@@ -7707,12 +7833,16 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/119199"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/research_panel_third_report_data_breach_2026120/"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-24T07:16:31+00:00",
-      "updated_at": "2026-12-01T01:15:36+00:00"
+      "updated_at": "2026-12-03T00:16:15+00:00"
     },
     {
       "id": "5e412fef73c0c888",
@@ -8194,6 +8324,47 @@
       ],
       "added_at": "2026-11-29T22:15:52+00:00",
       "updated_at": "2026-11-30T18:16:42+00:00"
+    },
+    {
+      "id": "d812405ef72972a1",
+      "published_at": "2026-11-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ネオス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://news.neoscorp.jp/information-261202/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "OfficeAI社員 / OfficeBot",
+      "service_aliases": [],
+      "affected_services": [
+        "OfficeAI社員",
+        "OfficeBot"
+      ],
+      "service_details": [
+        {
+          "name": "OfficeAI社員",
+          "aliases": []
+        },
+        {
+          "name": "OfficeBot",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-03T00:16:15+00:00",
+      "updated_at": "2026-12-03T00:16:15+00:00"
     },
     {
       "id": "e9ae353ce36b7049",
@@ -11922,12 +12093,16 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/eco-action-point-data-breach/"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56956.html"
         }
       ],
       "affected_service": "エコ・アクション・ポイント",
       "service_aliases": [],
       "added_at": "2026-11-25T02:16:29+00:00",
-      "updated_at": "2026-11-27T02:16:39+00:00"
+      "updated_at": "2026-12-03T00:16:15+00:00"
     },
     {
       "id": "c97f351bcfbd0ee3",
@@ -19897,12 +20072,16 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/kobayashi-pharmaceutical-karte-data-breach-60000-2026/"
+        },
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-02-04/"
         }
       ],
       "affected_system": null,
       "date_basis": "first_disclosure",
       "added_at": "2026-12-01T11:16:02+00:00",
-      "updated_at": "2026-12-02T01:14:35+00:00"
+      "updated_at": "2026-12-03T00:16:15+00:00"
     },
     {
       "id": "078c49bf61f96ae1",
@@ -28650,6 +28829,33 @@
       "updated_at": "2026-11-30T01:16:23+00:00"
     },
     {
+      "id": "17b4bab54cedd298",
+      "published_at": "2026-11-09T15:00:00+00:00",
+      "disclosed_at": "2026-11-19T15:00:00+00:00",
+      "organization": "Dynabook",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 230000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56957.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "保守パック Web",
+      "service_aliases": [],
+      "added_at": "2026-12-03T00:16:15+00:00",
+      "updated_at": "2026-12-03T00:16:15+00:00"
+    },
+    {
       "id": "31d19cc3b6395daa",
       "published_at": "2026-11-09T15:00:00+00:00",
       "disclosed_at": null,
@@ -30918,6 +31124,33 @@
       "updated_at": "2026-11-17T23:16:16+00:00"
     },
     {
+      "id": "3f04165998f18a7f",
+      "published_at": "2026-11-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ラクスル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 3929,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://corp.raksul.com/news/press/20261202_raksul_karte_notion/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "Notion AI",
+      "service_aliases": [],
+      "added_at": "2026-12-03T00:16:15+00:00",
+      "updated_at": "2026-12-03T00:16:15+00:00"
+    },
+    {
       "id": "468104271cd2f851",
       "published_at": "2026-11-08T15:00:00+00:00",
       "disclosed_at": null,
@@ -31042,6 +31275,10 @@
           "url": "https://www.kanagawa-u.ac.jp/news/article0101_05129"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.kanagawa-u.ac.jp/magistralstaff_menu/news/article0101_04968"
+        },
+        {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/119006"
         }
@@ -31049,7 +31286,7 @@
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-11-20T06:17:27+00:00",
-      "updated_at": "2026-12-01T04:16:18+00:00"
+      "updated_at": "2026-12-03T00:16:15+00:00"
     },
     {
       "id": "73760e3f9e89e045",
@@ -43685,6 +43922,10 @@
           "url": "https://www.sofmap.com/contents/?id=info&sid=261102b"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.sofmap.co.jp/media/2726"
+        },
+        {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/118117"
         },
@@ -43710,7 +43951,7 @@
         }
       ],
       "added_at": "2026-11-04T01:16:30+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-03T00:16:15+00:00"
     },
     {
       "id": "c43cf10975841a94",
@@ -82135,6 +82376,10 @@
           "url": "https://www.idcf.jp/news/topics/20261018001"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.idcf.jp/news/topics/20261009001"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzMzV1bmQ4ZTlGa0k2dl9teUctVjgxLWhFS3didDc2Tm9BVkRGTzJfeVhyTkhWOUdmR0pUdWRsQ1pWVnVGQ2NhNWdNX19RdDdkMUdpVUxvTDdDc2FqQ0o4SWEzMU9XWU9Qc0pyZXhZT3JqUGRucWFuSC1MY3dfazg?oc=5"
         },
@@ -82162,7 +82407,7 @@
       "affected_system": "IDCF cloud · East Japan region 1",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T15:15:09+00:00",
-      "updated_at": "2026-12-02T20:16:02+00:00"
+      "updated_at": "2026-12-03T00:16:15+00:00"
     },
     {
       "id": "22f2beedd630c831",
