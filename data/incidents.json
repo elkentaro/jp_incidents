@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-03T06:25:09+00:00",
-  "total": 1877,
+  "updated_at": "2026-12-03T07:16:23+00:00",
+  "total": 1880,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-03"
@@ -154,7 +154,7 @@
     },
     {
       "date": "2026-10-11",
-      "count": 17
+      "count": 18
     },
     {
       "date": "2026-10-12",
@@ -338,7 +338,7 @@
     },
     {
       "date": "2026-11-26",
-      "count": 23
+      "count": 24
     },
     {
       "date": "2026-11-27",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 5
+      "count": 6
     }
   ],
   "incidents": [
@@ -444,6 +444,42 @@
       ],
       "added_at": "2026-12-02T16:16:38+00:00",
       "updated_at": "2026-12-03T06:15:03+00:00"
+    },
+    {
+      "id": "ad3f94368f20d24f",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "厚生労働省",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 6508,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "d3f8753ec87b615e",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.mhlw.go.jp/stf/newpage_77767.html",
+          "evidence_urls": [
+            "https://www.mhlw.go.jp/stf/newpage_77767.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77767.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "共育プロジェクト",
+      "service_aliases": [],
+      "added_at": "2026-12-03T07:16:23+00:00",
+      "updated_at": "2026-12-03T07:16:23+00:00"
     },
     {
       "id": "cab6c1d9d22b4418",
@@ -3625,7 +3661,8 @@
       "organization": "栃木県",
       "incident_type": "data leak",
       "incident_categories": [
-        "data leak"
+        "data leak",
+        "unauthorized access"
       ],
       "potential_records": 13015,
       "confidence": "high",
@@ -3654,6 +3691,10 @@
           "url": "https://www.pref.tochigi.lg.jp/c09/houdou/houdou/nikkanarena.html"
         },
         {
+          "name": "栃木県 / Tochigi",
+          "url": "https://www.pref.tochigi.lg.jp/c09/houdou/houdou/nikkanarenadainihou.html"
+        },
+        {
           "name": "下野新聞社",
           "url": "https://www.shimotsuke.co.jp/articles/-/1467604"
         },
@@ -3667,7 +3708,7 @@
       "affected_service": "日環アリーナ栃木",
       "service_aliases": [],
       "added_at": "2026-11-27T16:17:36+00:00",
-      "updated_at": "2026-11-30T03:16:11+00:00"
+      "updated_at": "2026-12-03T07:16:23+00:00"
     },
     {
       "id": "551e8a32cad7717d",
@@ -3743,6 +3784,10 @@
           "url": "https://rocket-boys.co.jp/security-measures-lab/anrakutei-cyberattack-personal-data-breach-560000/"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.anrakutei.co.jp/ir/2026/20261202_01.pdf"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261202590749.pdf"
         },
@@ -3770,7 +3815,7 @@
       "affected_system": null,
       "date_basis": "discovery",
       "added_at": "2026-12-02T07:15:58+00:00",
-      "updated_at": "2026-12-02T16:16:38+00:00"
+      "updated_at": "2026-12-03T07:16:23+00:00"
     },
     {
       "id": "710c5a81bd44b773",
@@ -3990,6 +4035,10 @@
         {
           "name": "BigGo ファイナンス",
           "url": "https://finance.biggo.jp/news/5da2db80-62bc-42f7-8b6f-d756738212a1"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/f791dd19e77cc409da6178926e37e3d6f35b448f"
         }
       ],
       "affected_system": null,
@@ -3997,7 +4046,7 @@
       "affected_service": "ニュース検定",
       "service_aliases": [],
       "added_at": "2026-12-02T08:16:27+00:00",
-      "updated_at": "2026-12-02T16:16:38+00:00"
+      "updated_at": "2026-12-03T07:16:23+00:00"
     },
     {
       "id": "041aa27bfc2ed2ef",
@@ -6356,6 +6405,47 @@
       "service_aliases": [],
       "added_at": "2026-11-26T05:16:15+00:00",
       "updated_at": "2026-11-26T05:16:15+00:00"
+    },
+    {
+      "id": "98a047e62160d827",
+      "published_at": "2026-11-25T15:00:00+00:00",
+      "disclosed_at": "2026-11-30T15:00:00+00:00",
+      "organization": "日本農薬",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1833,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/nichino-adeka-ai-app-cyberattack-data-breach-1833-20261201/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "レイミーの AI 病害虫雑草診断 / AcroSeeker",
+      "service_aliases": [],
+      "affected_services": [
+        "レイミーの AI 病害虫雑草診断",
+        "AcroSeeker"
+      ],
+      "service_details": [
+        {
+          "name": "レイミーの AI 病害虫雑草診断",
+          "aliases": []
+        },
+        {
+          "name": "AcroSeeker",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-03T07:16:23+00:00",
+      "updated_at": "2026-12-03T07:16:23+00:00"
     },
     {
       "id": "a5d4ac7d8ab27750",
@@ -15106,6 +15196,14 @@
       "confidence_score": 30,
       "related": [
         {
+          "incident_id": "2a5d4462900eedda",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.city.higashihiroshima.lg.jp/bosai/3/osirase/46328.html",
+          "evidence_urls": [
+            "https://www.city.higashihiroshima.lg.jp/bosai/3/osirase/46328.html"
+          ]
+        },
+        {
           "incident_id": "f5c387e1400f8fed",
           "relationship": "same_organization",
           "evidence_url": "https://www.chugoku-np.co.jp/articles/-/926569",
@@ -15129,7 +15227,7 @@
       "affected_service": "ルクミー",
       "service_aliases": [],
       "added_at": "2026-11-18T20:16:16+00:00",
-      "updated_at": "2026-11-22T01:16:08+00:00"
+      "updated_at": "2026-12-03T07:16:23+00:00"
     },
     {
       "id": "1bca2043ef5d915a",
@@ -19502,12 +19600,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/f687ac541a9d0c958da173f6801055b409000c44"
+        },
+        {
+          "name": "Infoseek",
+          "url": "https://news.infoseek.co.jp/article/itmedia_news_202611302000003539/"
         }
       ],
       "affected_service": "日経IDサービス",
       "service_aliases": [],
       "added_at": "2026-11-29T01:15:57+00:00",
-      "updated_at": "2026-12-01T10:16:05+00:00"
+      "updated_at": "2026-12-03T07:16:23+00:00"
     },
     {
       "id": "d318d48ee62aac20",
@@ -25937,8 +26039,9 @@
       "published_at": "2026-11-11T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "オープングループ",
-      "incident_type": "unauthorized access",
+      "incident_type": "data leak",
       "incident_categories": [
+        "data leak",
         "unauthorized access"
       ],
       "potential_records": null,
@@ -25953,6 +26056,10 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261117582184.pdf"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261203591308.pdf"
         }
       ],
       "affected_system": null,
@@ -25960,7 +26067,7 @@
       "affected_service": "BizRobo!mini",
       "service_aliases": [],
       "added_at": "2026-11-18T07:15:49+00:00",
-      "updated_at": "2026-11-19T02:15:42+00:00"
+      "updated_at": "2026-12-03T07:16:23+00:00"
     },
     {
       "id": "760f1c70559f530f",
@@ -29138,6 +29245,10 @@
         {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56957.html"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/dynabook-maintenance-pack-web-data-breach-230000/"
         }
       ],
       "affected_system": null,
@@ -29145,7 +29256,7 @@
       "affected_service": "保守パック Web",
       "service_aliases": [],
       "added_at": "2026-12-03T00:16:15+00:00",
-      "updated_at": "2026-12-03T00:16:15+00:00"
+      "updated_at": "2026-12-03T07:16:23+00:00"
     },
     {
       "id": "31d19cc3b6395daa",
@@ -63822,6 +63933,14 @@
           "evidence_urls": [
             "https://scan.netsecurity.ne.jp/article/2026/10/26/56565.html"
           ]
+        },
+        {
+          "incident_id": "ad3f94368f20d24f",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.mhlw.go.jp/stf/newpage_77767.html",
+          "evidence_urls": [
+            "https://www.mhlw.go.jp/stf/newpage_77767.html"
+          ]
         }
       ],
       "sources": [
@@ -63837,7 +63956,7 @@
       "affected_service": "1FEdu",
       "service_aliases": [],
       "added_at": "2026-10-26T00:08:36+00:00",
-      "updated_at": "2026-11-18T15:16:38+00:00"
+      "updated_at": "2026-12-03T07:16:23+00:00"
     },
     {
       "id": "d5f93575720de536",
@@ -70796,6 +70915,14 @@
           "evidence_urls": [
             "https://www.chugoku-np.co.jp/articles/-/926569"
           ]
+        },
+        {
+          "incident_id": "2a5d4462900eedda",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.city.higashihiroshima.lg.jp/bosai/3/osirase/46328.html",
+          "evidence_urls": [
+            "https://www.city.higashihiroshima.lg.jp/bosai/3/osirase/46328.html"
+          ]
         }
       ],
       "sources": [
@@ -70805,7 +70932,7 @@
         }
       ],
       "added_at": "2026-10-21T03:55:40+00:00",
-      "updated_at": "2026-11-18T20:16:16+00:00"
+      "updated_at": "2026-12-03T07:16:23+00:00"
     },
     {
       "id": "f8122967435d2bb4",
@@ -79077,6 +79204,14 @@
           ]
         },
         {
+          "incident_id": "2a5d4462900eedda",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.higashihiroshima.lg.jp/bosai/3/osirase/46328.html",
+          "evidence_urls": [
+            "https://www.city.higashihiroshima.lg.jp/bosai/3/osirase/46328.html"
+          ]
+        },
+        {
           "incident_id": "2addd531b34f4660",
           "relationship": "affects",
           "evidence_url": "https://newsdig.tbs.co.jp/articles/nbc/3031156",
@@ -79609,7 +79744,7 @@
       "affected_service": "SpeeCAN RAIDEN",
       "service_aliases": [],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-01T23:15:58+00:00"
+      "updated_at": "2026-12-03T07:16:23+00:00"
     },
     {
       "id": "196233ffeb2e2379",
@@ -81093,6 +81228,57 @@
       "date_basis": "existing_record",
       "added_at": "2026-10-19T09:06:44+00:00",
       "updated_at": "2026-11-12T08:18:15+00:00"
+    },
+    {
+      "id": "2a5d4462900eedda",
+      "published_at": "2026-10-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東広島市",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "0a08a3f6bcd30b82",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.higashihiroshima.lg.jp/bosai/3/osirase/46328.html",
+          "evidence_urls": [
+            "https://www.city.higashihiroshima.lg.jp/bosai/3/osirase/46328.html"
+          ]
+        },
+        {
+          "incident_id": "130d77193af46ef6",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.city.higashihiroshima.lg.jp/bosai/3/osirase/46328.html",
+          "evidence_urls": [
+            "https://www.city.higashihiroshima.lg.jp/bosai/3/osirase/46328.html"
+          ]
+        },
+        {
+          "incident_id": "f5c387e1400f8fed",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.city.higashihiroshima.lg.jp/bosai/3/osirase/46328.html",
+          "evidence_urls": [
+            "https://www.city.higashihiroshima.lg.jp/bosai/3/osirase/46328.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "東広島市",
+          "url": "https://www.city.higashihiroshima.lg.jp/bosai/3/osirase/46328.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "防災メール配信システム",
+      "service_aliases": [],
+      "added_at": "2026-12-03T07:16:23+00:00",
+      "updated_at": "2026-12-03T07:16:23+00:00"
     },
     {
       "id": "46088d7d6853841e",
