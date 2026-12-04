@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-04T20:24:17+00:00",
-  "total": 1986,
+  "updated_at": "2026-12-04T21:16:29+00:00",
+  "total": 1990,
   "date_range": {
     "start": "2024-11-25",
-    "end": "2026-12-04"
+    "end": "2026-12-05"
   },
   "daily_counts_90d": [
     {
@@ -126,7 +126,7 @@
     },
     {
       "date": "2026-10-06",
-      "count": 11
+      "count": 12
     },
     {
       "date": "2026-10-07",
@@ -362,14 +362,47 @@
     },
     {
       "date": "2026-12-04",
-      "count": 16
+      "count": 18
     },
     {
       "date": "2026-12-05",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "39da633ad151034e",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社KKTイノベート",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "c18e54cb9abd1cae",
+          "relationship": "affected_by",
+          "evidence_url": "https://kkti.jp/info/410/",
+          "evidence_urls": [
+            "https://kkti.jp/info/410/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "kkti.jp",
+          "url": "https://kkti.jp/info/410/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-04T21:16:29+00:00",
+      "updated_at": "2026-12-04T21:16:29+00:00"
+    },
     {
       "id": "2b99d6e30070ec31",
       "published_at": "2026-12-03T15:00:00+00:00",
@@ -652,6 +685,61 @@
       "updated_at": "2026-12-04T20:13:29+00:00"
     },
     {
+      "id": "2156afae512f1356",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "熊本県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 48,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "c18e54cb9abd1cae",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV3NJTFZBUFZEUkl6SmtwVGlnNHN3RlRzRTgtcGw4YWpadzJEVDFfREFpSVVUR09BNkM0ZV9ycy1KSXRFaGdURk9VYzFEWmdWaVFrOUNOQU5XRmFRcjRzdWhvTDlQbFpTVGhNOGY1V2RURnRvR0JvLVk2S29HNTQ?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV3NJTFZBUFZEUkl6SmtwVGlnNHN3RlRzRTgtcGw4YWpadzJEVDFfREFpSVVUR09BNkM0ZV9ycy1KSXRFaGdURk9VYzFEWmdWaVFrOUNOQU5XRmFRcjRzdWhvTDlQbFpTVGhNOGY1V2RURnRvR0JvLVk2S29HNTQ?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV3NJTFZBUFZEUkl6SmtwVGlnNHN3RlRzRTgtcGw4YWpadzJEVDFfREFpSVVUR09BNkM0ZV9ycy1KSXRFaGdURk9VYzFEWmdWaVFrOUNOQU5XRmFRcjRzdWhvTDlQbFpTVGhNOGY1V2RURnRvR0JvLVk2S29HNTQ?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "男女参画・協働推進課 / 地域振興課 / 子ども未来課",
+      "service_aliases": [],
+      "affected_services": [
+        "男女参画・協働推進課",
+        "地域振興課",
+        "子ども未来課"
+      ],
+      "service_details": [
+        {
+          "name": "男女参画・協働推進課",
+          "aliases": []
+        },
+        {
+          "name": "地域振興課",
+          "aliases": []
+        },
+        {
+          "name": "子ども未来課",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-04T21:16:29+00:00",
+      "updated_at": "2026-12-04T21:16:29+00:00"
+    },
+    {
       "id": "40608c63c98c26ed",
       "published_at": "2026-12-03T15:00:00+00:00",
       "disclosed_at": "2026-12-03T15:00:00+00:00",
@@ -859,6 +947,37 @@
       "service_aliases": [],
       "added_at": "2026-12-04T10:14:51+00:00",
       "updated_at": "2026-12-04T10:14:51+00:00"
+    },
+    {
+      "id": "82ad6411b0dd6642",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "公益社団法人岐阜県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html",
+          "evidence_urls": [
+            "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "岐阜県 / Gifu",
+          "url": "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html"
+        }
+      ],
+      "added_at": "2026-12-04T21:16:29+00:00",
+      "updated_at": "2026-12-04T21:16:29+00:00"
     },
     {
       "id": "86142f88928228b4",
@@ -1640,6 +1759,10 @@
         {
           "name": "沖縄タイムス社",
           "url": "https://www.okinawatimes.co.jp/articles/-/1981390"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFD04B1Y0U6A201C2000000/"
         }
       ],
       "affected_system": null,
@@ -1661,7 +1784,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-04T20:13:29+00:00"
+      "updated_at": "2026-12-04T21:16:29+00:00"
     },
     {
       "id": "02afd03c16b806d9",
@@ -3749,6 +3872,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC04BY20U6A201C2000000/"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/e95b22f0-5335-4407-9bb1-fc58ece3f469"
         }
       ],
       "affected_system": null,
@@ -3756,7 +3883,7 @@
       "affected_service": "店舗別注システム",
       "service_aliases": [],
       "added_at": "2026-12-04T10:14:51+00:00",
-      "updated_at": "2026-12-04T15:29:36+00:00"
+      "updated_at": "2026-12-04T21:16:29+00:00"
     },
     {
       "id": "417529f7bc53d12f",
@@ -10305,6 +10432,14 @@
           "evidence_urls": [
             "https://www.pref.saitama.lg.jp/a0709/news/page/news2026120401.html"
           ]
+        },
+        {
+          "incident_id": "82ad6411b0dd6642",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html",
+          "evidence_urls": [
+            "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html"
+          ]
         }
       ],
       "sources": [
@@ -10314,7 +10449,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-04T15:14:11+00:00"
+      "updated_at": "2026-12-04T21:16:29+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -41113,6 +41248,14 @@
           ]
         },
         {
+          "incident_id": "2156afae512f1356",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV3NJTFZBUFZEUkl6SmtwVGlnNHN3RlRzRTgtcGw4YWpadzJEVDFfREFpSVVUR09BNkM0ZV9ycy1KSXRFaGdURk9VYzFEWmdWaVFrOUNOQU5XRmFRcjRzdWhvTDlQbFpTVGhNOGY1V2RURnRvR0JvLVk2S29HNTQ?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DV3NJTFZBUFZEUkl6SmtwVGlnNHN3RlRzRTgtcGw4YWpadzJEVDFfREFpSVVUR09BNkM0ZV9ycy1KSXRFaGdURk9VYzFEWmdWaVFrOUNOQU5XRmFRcjRzdWhvTDlQbFpTVGhNOGY1V2RURnRvR0JvLVk2S29HNTQ?oc=5"
+          ]
+        },
+        {
           "incident_id": "2607d48d1715f162",
           "relationship": "affects",
           "evidence_url": "https://news.yahoo.co.jp/articles/fba0808eafd4ccafda5e360c3045df7ffafd4da4",
@@ -41126,6 +41269,14 @@
           "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43ODhLb3hGSFBlcUt1MDB3YVo2STM4VXNlcm5nZUpvem00cHZpZDhQZGtfM2hqS3ptRjBMM0o0U21CZU1IMlFnTzdJOHBCbm1qWEZWUVhxemMyTEVuOEtsZXg2ZDN4UGQ1dlp4WnNHbFpBVGVlR05VTjEyVXJwbjQ?oc=5",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMif0FVX3lxTE43ODhLb3hGSFBlcUt1MDB3YVo2STM4VXNlcm5nZUpvem00cHZpZDhQZGtfM2hqS3ptRjBMM0o0U21CZU1IMlFnTzdJOHBCbm1qWEZWUVhxemMyTEVuOEtsZXg2ZDN4UGQ1dlp4WnNHbFpBVGVlR05VTjEyVXJwbjQ?oc=5"
+          ]
+        },
+        {
+          "incident_id": "39da633ad151034e",
+          "relationship": "affects",
+          "evidence_url": "https://kkti.jp/info/410/",
+          "evidence_urls": [
+            "https://kkti.jp/info/410/"
           ]
         },
         {
@@ -41216,7 +41367,7 @@
         "テケト"
       ],
       "added_at": "2026-11-08T10:15:44+00:00",
-      "updated_at": "2026-11-27T07:16:23+00:00"
+      "updated_at": "2026-12-04T21:16:29+00:00"
     },
     {
       "id": "c89b09432d3c8d61",
@@ -66182,6 +66333,10 @@
           "url": "https://www2.sagawa-exp.co.jp/information/detail/426/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www2.sagawa-exp.co.jp/information/detail/421/"
+        },
+        {
           "name": "秋田魁新報電子版",
           "url": "https://www.sakigake.jp/news/article/20261022AK0034/"
         },
@@ -66209,7 +66364,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-04T00:14:24+00:00"
+      "updated_at": "2026-12-04T21:16:29+00:00"
     },
     {
       "id": "4220c745782e4b6d",
@@ -86658,6 +86813,14 @@
           ]
         },
         {
+          "incident_id": "5b2a44fa3aece0e5",
+          "relationship": "affects",
+          "evidence_url": "https://www.lycorp.co.jp/ja/privacy-security/announcement/020892/",
+          "evidence_urls": [
+            "https://www.lycorp.co.jp/ja/privacy-security/announcement/020892/"
+          ]
+        },
+        {
           "incident_id": "5b69a2e6da7f8b43",
           "relationship": "affects",
           "evidence_url": "https://www.jmam.co.jp/assets/images/topics/toki-labo_20261009.pdf",
@@ -86735,7 +86898,7 @@
       "affected_system": "Commune community platform",
       "date_basis": "occurrence_start",
       "added_at": "2026-10-20T07:24:24+00:00",
-      "updated_at": "2026-12-04T17:15:58+00:00"
+      "updated_at": "2026-12-04T21:16:29+00:00"
     },
     {
       "id": "6f75c587190a7da1",
@@ -87097,6 +87260,39 @@
       "date_basis": "existing_record",
       "added_at": "2026-10-19T09:06:44+00:00",
       "updated_at": "2026-11-12T07:15:39+00:00"
+    },
+    {
+      "id": "5b2a44fa3aece0e5",
+      "published_at": "2026-10-05T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "LINEヤフー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 1750,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "5361b8a858516f2f",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.lycorp.co.jp/ja/privacy-security/announcement/020892/",
+          "evidence_urls": [
+            "https://www.lycorp.co.jp/ja/privacy-security/announcement/020892/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.lycorp.co.jp/ja/privacy-security/announcement/020892/"
+        }
+      ],
+      "affected_service": "DS.LAB",
+      "service_aliases": [],
+      "added_at": "2026-12-04T21:16:29+00:00",
+      "updated_at": "2026-12-04T21:16:29+00:00"
     },
     {
       "id": "20f9a1cae6506b65",
