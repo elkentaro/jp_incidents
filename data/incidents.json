@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-04T20:13:29+00:00",
+  "updated_at": "2026-12-04T20:24:17+00:00",
   "total": 1986,
   "date_range": {
     "start": "2024-11-25",
@@ -558,6 +558,46 @@
       "updated_at": "2026-12-04T20:13:29+00:00"
     },
     {
+      "id": "e0ae0aa7f080e1b1",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "熊本市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 72000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "b62ba8893b657d44",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.kumamoto.jp/kiji00374124/index.html",
+          "evidence_urls": [
+            "https://www.city.kumamoto.jp/kiji00374124/index.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "熊本市 / Kumamoto",
+          "url": "https://www.city.kumamoto.jp/kiji00374124/index.html"
+        },
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42SzJQam40Z2ZmdVJzWjlMZUxzT05heHU1ZkhsSFc0d3o1WFdwQlJZNGw5emN6LWdIcVlfbHUxcmRiSE1jTnN5ZXFRQ19Cb19GZEI5akhONnpiUQ?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "ふるさと納税",
+      "service_aliases": [],
+      "added_at": "2026-12-04T15:14:11+00:00",
+      "updated_at": "2026-12-04T20:24:17+00:00"
+    },
+    {
       "id": "20e3dec0040ca009",
       "published_at": "2026-12-03T15:00:00+00:00",
       "disclosed_at": null,
@@ -783,34 +823,6 @@
       ],
       "added_at": "2026-12-04T00:14:24+00:00",
       "updated_at": "2026-12-04T00:14:24+00:00"
-    },
-    {
-      "id": "e0ae0aa7f080e1b1",
-      "published_at": "2026-12-03T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "熊本市",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 72000,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "TBS NEWS DIG",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42SzJQam40Z2ZmdVJzWjlMZUxzT05heHU1ZkhsSFc0d3o1WFdwQlJZNGw5emN6LWdIcVlfbHUxcmRiSE1jTnN5ZXFRQ19Cb19GZEI5akhONnpiUQ?oc=5"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "affected_service": "ふるさと納税",
-      "service_aliases": [],
-      "upstream_status": "unknown",
-      "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-04T15:14:11+00:00"
     },
     {
       "id": "418f83762cafe3db",
@@ -3337,6 +3349,14 @@
           "evidence_urls": [
             "https://www.tku.co.jp/news/?news_id=20261201-00000012"
           ]
+        },
+        {
+          "incident_id": "e0ae0aa7f080e1b1",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.kumamoto.jp/kiji00374124/index.html",
+          "evidence_urls": [
+            "https://www.city.kumamoto.jp/kiji00374124/index.html"
+          ]
         }
       ],
       "sources": [
@@ -3360,7 +3380,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-01T21:15:58+00:00",
-      "updated_at": "2026-12-04T10:14:51+00:00"
+      "updated_at": "2026-12-04T20:24:17+00:00"
     },
     {
       "id": "ba3e02cdebfa84f8",
