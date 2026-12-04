@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-04T15:49:28+00:00",
+  "updated_at": "2026-12-04T15:59:35+00:00",
   "total": 1980,
   "date_range": {
     "start": "2024-11-25",
@@ -544,7 +544,24 @@
       "potential_records": null,
       "confidence": "medium",
       "confidence_score": 50,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "61ae21551c726eee",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/46c1229209f453a4c4a514326370f58e60cbcb80",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/46c1229209f453a4c4a514326370f58e60cbcb80"
+          ]
+        },
+        {
+          "incident_id": "89317549083d282f",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/46c1229209f453a4c4a514326370f58e60cbcb80",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/46c1229209f453a4c4a514326370f58e60cbcb80"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "Yahoo!ニュース",
@@ -553,8 +570,10 @@
       ],
       "affected_system": null,
       "date_basis": "first_disclosure",
+      "affected_service": "TSUKUMO通販サイト",
+      "service_aliases": [],
       "added_at": "2026-12-04T15:49:28+00:00",
-      "updated_at": "2026-12-04T15:49:28+00:00"
+      "updated_at": "2026-12-04T15:59:35+00:00"
     },
     {
       "id": "41e413983676cdcf",
@@ -1524,6 +1543,10 @@
         {
           "name": "中部電力 / Chubu Electric Power",
           "url": "https://miraiz.chuden.co.jp/info/press/1218795_1938.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/821b917ca31e07d0b4227755595e536bd3646c29"
         }
       ],
       "affected_system": null,
@@ -1545,7 +1568,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-04T15:29:36+00:00"
+      "updated_at": "2026-12-04T15:59:35+00:00"
     },
     {
       "id": "02afd03c16b806d9",
@@ -4954,6 +4977,14 @@
           ]
         },
         {
+          "incident_id": "40608c63c98c26ed",
+          "relationship": "affects",
+          "evidence_url": "https://news.yahoo.co.jp/articles/46c1229209f453a4c4a514326370f58e60cbcb80",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/46c1229209f453a4c4a514326370f58e60cbcb80"
+          ]
+        },
+        {
           "incident_id": "dc20898b95624d9e",
           "relationship": "affects",
           "evidence_url": "https://www.nikkei.com/article/DGXZQOUF03BSA0T01C26A2000000/",
@@ -4975,7 +5006,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-30T11:16:20+00:00",
-      "updated_at": "2026-12-04T15:14:11+00:00"
+      "updated_at": "2026-12-04T15:59:35+00:00"
     },
     {
       "id": "b1073892e2236fd0",
@@ -11366,12 +11397,16 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261204592040.pdf"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261204de86628"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-04T12:16:43+00:00",
-      "updated_at": "2026-12-04T13:16:58+00:00"
+      "updated_at": "2026-12-04T15:59:35+00:00"
     },
     {
       "id": "7003c08b4e166bf2",
@@ -23918,6 +23953,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "40608c63c98c26ed",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/46c1229209f453a4c4a514326370f58e60cbcb80",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/46c1229209f453a4c4a514326370f58e60cbcb80"
+          ]
+        },
+        {
           "incident_id": "4aa0b50acb6d2b97",
           "relationship": "same_organization",
           "evidence_url": "https://news.web.nhk/newsweb/na/nd-20261113de75739",
@@ -23981,7 +24024,7 @@
       "affected_service": "リフォームの管理システム",
       "service_aliases": [],
       "added_at": "2026-11-14T02:16:04+00:00",
-      "updated_at": "2026-11-25T11:16:14+00:00"
+      "updated_at": "2026-12-04T15:59:35+00:00"
     },
     {
       "id": "67d60cb194872fa5",
