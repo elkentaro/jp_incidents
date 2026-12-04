@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-04T15:29:36+00:00",
-  "total": 1977,
+  "updated_at": "2026-12-04T15:39:45+00:00",
+  "total": 1979,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-04"
@@ -154,7 +154,7 @@
     },
     {
       "date": "2026-10-13",
-      "count": 42
+      "count": 43
     },
     {
       "date": "2026-10-14",
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 29
+      "count": 30
     },
     {
       "date": "2026-12-04",
@@ -674,8 +674,10 @@
       ],
       "affected_system": null,
       "date_basis": "occurrence",
+      "affected_service": "通販サイト",
+      "service_aliases": [],
       "added_at": "2026-12-04T15:29:36+00:00",
-      "updated_at": "2026-12-04T15:29:36+00:00"
+      "updated_at": "2026-12-04T15:39:45+00:00"
     },
     {
       "id": "e0ae0aa7f080e1b1",
@@ -1562,6 +1564,41 @@
       "service_aliases": [],
       "added_at": "2026-12-03T09:16:33+00:00",
       "updated_at": "2026-12-03T23:16:05+00:00"
+    },
+    {
+      "id": "02cfd837f0684cbe",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "北陸電力",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "fa6c90af8f34017d",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/4d08deb2fba2874ddf4c88a3bd5c15c958983d35",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/4d08deb2fba2874ddf4c88a3bd5c15c958983d35"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/4d08deb2fba2874ddf4c88a3bd5c15c958983d35"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "ほくリンク",
+      "service_aliases": [],
+      "added_at": "2026-12-04T15:39:45+00:00",
+      "updated_at": "2026-12-04T15:39:45+00:00"
     },
     {
       "id": "08916d84661f47ae",
@@ -28232,6 +28269,37 @@
       "updated_at": "2026-12-03T06:15:03+00:00"
     },
     {
+      "id": "14ba02cf79d5634c",
+      "published_at": "2026-11-11T15:00:00+00:00",
+      "disclosed_at": "2026-12-03T15:00:00+00:00",
+      "organization": "東京大学",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2001,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "東京大学",
+          "url": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00075.html"
+        },
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-04-10/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "課題管理システム",
+      "service_aliases": [],
+      "added_at": "2026-12-04T09:13:22+00:00",
+      "updated_at": "2026-12-04T15:39:45+00:00"
+    },
+    {
       "id": "2501b5ff1c217ae6",
       "published_at": "2026-11-11T15:00:00+00:00",
       "disclosed_at": "2026-11-11T15:00:00+00:00",
@@ -29605,33 +29673,6 @@
       "service_aliases": [],
       "added_at": "2026-11-16T10:15:49+00:00",
       "updated_at": "2026-11-21T01:16:22+00:00"
-    },
-    {
-      "id": "14ba02cf79d5634c",
-      "published_at": "2026-11-11T15:00:00+00:00",
-      "disclosed_at": "2026-12-03T15:00:00+00:00",
-      "organization": "東京大学",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 2001,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [],
-      "sources": [
-        {
-          "name": "株式会社アクト",
-          "url": "https://act1.co.jp/2026-12-04-10/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "課題管理システム",
-      "service_aliases": [],
-      "added_at": "2026-12-04T09:13:22+00:00",
-      "updated_at": "2026-12-04T09:23:34+00:00"
     },
     {
       "id": "320cd3e3b8cbaa45",
@@ -47830,6 +47871,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "02cfd837f0684cbe",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/4d08deb2fba2874ddf4c88a3bd5c15c958983d35",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/4d08deb2fba2874ddf4c88a3bd5c15c958983d35"
+          ]
+        },
+        {
           "incident_id": "e0bf7f8e71d6ba85",
           "relationship": "affected_by",
           "evidence_url": "https://newsdig.tbs.co.jp/articles/tut/3057917?display=1",
@@ -47864,7 +47913,7 @@
       "affected_service": "ほくリンク",
       "service_aliases": [],
       "added_at": "2026-11-02T13:16:55+00:00",
-      "updated_at": "2026-12-04T09:13:22+00:00"
+      "updated_at": "2026-12-04T15:39:45+00:00"
     },
     {
       "id": "14733f1165b3b833",
@@ -83490,6 +83539,51 @@
       ],
       "added_at": "2026-10-19T09:06:44+00:00",
       "updated_at": "2026-10-20T07:24:24+00:00"
+    },
+    {
+      "id": "bc96a96ca2edfc11",
+      "published_at": "2026-10-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "鳥取市",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/9980afe226efbf8e298fa9960b107225c586208c"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "防災情報統合管理システム / とっとり地域ぼうさいメール / 職員参集メール",
+      "service_aliases": [],
+      "affected_services": [
+        "防災情報統合管理システム",
+        "とっとり地域ぼうさいメール",
+        "職員参集メール"
+      ],
+      "service_details": [
+        {
+          "name": "防災情報統合管理システム",
+          "aliases": []
+        },
+        {
+          "name": "とっとり地域ぼうさいメール",
+          "aliases": []
+        },
+        {
+          "name": "職員参集メール",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-04T15:39:45+00:00",
+      "updated_at": "2026-12-04T15:39:45+00:00"
     },
     {
       "id": "e1f29bc909e7426f",
