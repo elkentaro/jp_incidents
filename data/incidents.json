@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-04T11:16:21+00:00",
-  "total": 1959,
+  "updated_at": "2026-12-04T12:16:43+00:00",
+  "total": 1963,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-04"
@@ -110,7 +110,7 @@
     },
     {
       "date": "2026-10-01",
-      "count": 7
+      "count": 8
     },
     {
       "date": "2026-10-02",
@@ -322,7 +322,7 @@
     },
     {
       "date": "2026-11-23",
-      "count": 3
+      "count": 4
     },
     {
       "date": "2026-11-24",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-04",
-      "count": 8
+      "count": 9
     }
   ],
   "incidents": [
@@ -386,8 +386,9 @@
         {
           "incident_id": "4eff9c512313004a",
           "relationship": "affected_by",
-          "evidence_url": "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00160969.html",
+          "evidence_url": "https://newsdig.tbs.co.jp/articles/hbc/3133886?display=1",
           "evidence_urls": [
+            "https://newsdig.tbs.co.jp/articles/hbc/3133886?display=1",
             "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00160969.html"
           ]
         }
@@ -400,6 +401,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/ad28f2e9ce957607fd2853165fb65b92920548e5"
+        },
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/hbc/3133886?display=1"
         }
       ],
       "affected_system": null,
@@ -407,7 +412,78 @@
       "affected_service": "空家データベース",
       "service_aliases": [],
       "added_at": "2026-12-04T02:16:25+00:00",
-      "updated_at": "2026-12-04T05:16:07+00:00"
+      "updated_at": "2026-12-04T12:16:43+00:00"
+    },
+    {
+      "id": "2b99d6e30070ec31",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "オートバックスセブン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 38510,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/d9e1a4c1-a341-4bb0-bb48-c65a12efc7ac"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/e3143cbf5b84ef3ec84bfcd5227b464df344c248"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "オートスタイル",
+      "service_aliases": [],
+      "added_at": "2026-12-04T10:14:51+00:00",
+      "updated_at": "2026-12-04T12:16:43+00:00"
+    },
+    {
+      "id": "41e413983676cdcf",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "LINEヤフー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "47NEWS",
+          "url": "https://www.47news.jp/15331308.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "ヤフーメール / スポーツナビ",
+      "service_aliases": [],
+      "affected_services": [
+        "ヤフーメール",
+        "スポーツナビ"
+      ],
+      "service_details": [
+        {
+          "name": "ヤフーメール",
+          "aliases": []
+        },
+        {
+          "name": "スポーツナビ",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-04T12:16:43+00:00",
+      "updated_at": "2026-12-04T12:16:43+00:00"
     },
     {
       "id": "775f21fb00e15c07",
@@ -473,33 +549,6 @@
       ],
       "added_at": "2026-12-04T00:14:24+00:00",
       "updated_at": "2026-12-04T00:14:24+00:00"
-    },
-    {
-      "id": "2b99d6e30070ec31",
-      "published_at": "2026-12-03T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "オートバックスセブン",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 38510,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [],
-      "sources": [
-        {
-          "name": "BigGo ファイナンス",
-          "url": "https://finance.biggo.jp/news/d9e1a4c1-a341-4bb0-bb48-c65a12efc7ac"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "affected_service": "オートスタイル",
-      "service_aliases": [],
-      "added_at": "2026-12-04T10:14:51+00:00",
-      "updated_at": "2026-12-04T10:14:51+00:00"
     },
     {
       "id": "418f83762cafe3db",
@@ -3717,6 +3766,39 @@
       "updated_at": "2026-11-30T15:16:12+00:00"
     },
     {
+      "id": "4cfb7875c054b34e",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": "2026-12-02T15:00:00+00:00",
+      "organization": "ビジネスエンジニアリング",
+      "incident_type": "ransomware",
+      "incident_categories": [
+        "ransomware",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-04-07/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/b-en-g-ransomware-erp-supply-chain-service-outage-2026/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/119364"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-04T02:16:25+00:00",
+      "updated_at": "2026-12-04T12:16:43+00:00"
+    },
+    {
       "id": "50b3c4481bf77623",
       "published_at": "2026-11-29T15:00:00+00:00",
       "disclosed_at": null,
@@ -4355,35 +4437,6 @@
       "date_basis": "publication",
       "added_at": "2026-12-01T04:16:18+00:00",
       "updated_at": "2026-12-01T04:16:18+00:00"
-    },
-    {
-      "id": "4cfb7875c054b34e",
-      "published_at": "2026-11-29T15:00:00+00:00",
-      "disclosed_at": "2026-12-02T15:00:00+00:00",
-      "organization": "ビジネスエンジニアリング",
-      "incident_type": "ransomware",
-      "incident_categories": [
-        "ransomware",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/b-en-g-ransomware-erp-supply-chain-service-outage-2026/"
-        },
-        {
-          "name": "Cybersecurity.jp",
-          "url": "https://cybersecurity-jp.com/news/119364"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "added_at": "2026-12-04T02:16:25+00:00",
-      "updated_at": "2026-12-04T09:13:22+00:00"
     },
     {
       "id": "4f521ebc35c62152",
@@ -10861,6 +10914,31 @@
       "updated_at": "2026-12-02T12:16:49+00:00"
     },
     {
+      "id": "de852fd62dd8d640",
+      "published_at": "2026-11-22T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "クルーズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261204592040.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-04T12:16:43+00:00",
+      "updated_at": "2026-12-04T12:16:43+00:00"
+    },
+    {
       "id": "7003c08b4e166bf2",
       "published_at": "2026-11-22T15:00:00+00:00",
       "disclosed_at": "2026-11-23T15:00:00+00:00",
@@ -11302,6 +11380,10 @@
         {
           "name": "satimo list",
           "url": "https://www.valuehr.com/news/news_20261125.html"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261204592042.pdf"
         }
       ],
       "affected_system": null,
@@ -11309,7 +11391,7 @@
       "affected_service": "バリューカフェテリア®システム",
       "service_aliases": [],
       "added_at": "2026-11-27T06:16:39+00:00",
-      "updated_at": "2026-12-03T08:16:07+00:00"
+      "updated_at": "2026-12-04T12:16:43+00:00"
     },
     {
       "id": "8a9e909ca4e9411e",
@@ -17682,8 +17764,9 @@
         {
           "incident_id": "dae149fd6caf35ca",
           "relationship": "affects",
-          "evidence_url": "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00160969.html",
+          "evidence_url": "https://newsdig.tbs.co.jp/articles/hbc/3133886?display=1",
           "evidence_urls": [
+            "https://newsdig.tbs.co.jp/articles/hbc/3133886?display=1",
             "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00160969.html"
           ]
         }
@@ -17727,7 +17810,7 @@
         }
       ],
       "added_at": "2026-11-18T14:16:38+00:00",
-      "updated_at": "2026-12-04T02:16:25+00:00"
+      "updated_at": "2026-12-04T12:16:43+00:00"
     },
     {
       "id": "5dde8ab5b23c0c8f",
@@ -30189,6 +30272,10 @@
           "url": "https://cybersecurity-jp.com/news/118896"
         },
         {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261204592091/"
+        },
+        {
           "name": "PR TIMES",
           "url": "https://prtimes.jp/main/html/rd/p/000000009.000157986.html"
         },
@@ -30218,7 +30305,7 @@
       "affected_service": "テスト環境のシステム",
       "service_aliases": [],
       "added_at": "2026-11-17T21:16:22+00:00",
-      "updated_at": "2026-11-25T02:16:29+00:00"
+      "updated_at": "2026-12-04T12:16:43+00:00"
     },
     {
       "id": "cf1fdc0264e4b497",
@@ -40509,6 +40596,10 @@
           "url": "https://www.cscloud.co.jp/news/info/20261112-2/"
         },
         {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/cyber-security-cloud-github-data-breach-second-report-2026/"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261112575882.pdf"
         },
@@ -40534,7 +40625,7 @@
         }
       ],
       "added_at": "2026-11-12T06:16:07+00:00",
-      "updated_at": "2026-11-14T09:15:22+00:00"
+      "updated_at": "2026-12-04T12:16:43+00:00"
     },
     {
       "id": "ce7d32fd4e6c1d66",
@@ -86804,6 +86895,39 @@
       "updated_at": "2026-11-12T08:18:15+00:00"
     },
     {
+      "id": "bb55fff56e808dfc",
+      "published_at": "2026-09-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "湯元舘",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "1ebf63ac9a699be3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.yumotokan.co.jp/blog/2026/10/01/%E6%89%8B%E9%96%93%E3%81%84%E3%82%89%E3%81%9A%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7/",
+          "evidence_urls": [
+            "https://www.yumotokan.co.jp/blog/2026/10/01/%E6%89%8B%E9%96%93%E3%81%84%E3%82%89%E3%81%9A%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.yumotokan.co.jp/blog/2026/10/01/%E6%89%8B%E9%96%93%E3%81%84%E3%82%89%E3%81%9A%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-04T12:16:43+00:00",
+      "updated_at": "2026-12-04T12:16:43+00:00"
+    },
+    {
       "id": "d0e4bc24639234a2",
       "published_at": "2026-09-30T15:00:00+00:00",
       "disclosed_at": null,
@@ -87307,6 +87431,14 @@
           "evidence_urls": [
             "https://hana-hotel.com/news/infotmation/695.html"
           ]
+        },
+        {
+          "incident_id": "bb55fff56e808dfc",
+          "relationship": "affects",
+          "evidence_url": "https://www.yumotokan.co.jp/blog/2026/10/01/%E6%89%8B%E9%96%93%E3%81%84%E3%82%89%E3%81%9A%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7/",
+          "evidence_urls": [
+            "https://www.yumotokan.co.jp/blog/2026/10/01/%E6%89%8B%E9%96%93%E3%81%84%E3%82%89%E3%81%9A%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7/"
+          ]
         }
       ],
       "sources": [
@@ -87316,7 +87448,7 @@
         }
       ],
       "added_at": "2026-12-04T03:16:03+00:00",
-      "updated_at": "2026-12-04T10:14:51+00:00"
+      "updated_at": "2026-12-04T12:16:43+00:00"
     },
     {
       "id": "a37ef3b50ea8591e",
@@ -88578,6 +88710,32 @@
       "service_aliases": [],
       "added_at": "2026-11-25T14:16:34+00:00",
       "updated_at": "2026-12-01T11:16:02+00:00"
+    },
+    {
+      "id": "09e59a79897cd9e7",
+      "published_at": "2026-06-18T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "フェースグループ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "ransomware",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.faith-gr.co.jp/news/2026/system-failure_20260821.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-04T12:16:43+00:00",
+      "updated_at": "2026-12-04T12:16:43+00:00"
     },
     {
       "id": "8fc4e1588f0f6581",
