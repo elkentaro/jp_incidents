@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-04T03:16:03+00:00",
-  "total": 1939,
+  "updated_at": "2026-12-04T04:17:02+00:00",
+  "total": 1941,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-04"
@@ -126,7 +126,7 @@
     },
     {
       "date": "2026-10-05",
-      "count": 7
+      "count": 8
     },
     {
       "date": "2026-10-06",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 24
+      "count": 25
     },
     {
       "date": "2026-12-04",
@@ -540,6 +540,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "427930738ffc28e8",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEcjVtWWIzc3BsMXRsdElOMTBuMGluajRWWkt4OFNVVFFPZVNBeHRoVEJXQUc3T0dhOWZBVm1GX1J4T3hoWHg5aTg3WXB0ZmtnaDlRbm5IWFYycDBPU1QtT2NjQQ?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEcjVtWWIzc3BsMXRsdElOMTBuMGluajRWWkt4OFNVVFFPZVNBeHRoVEJXQUc3T0dhOWZBVm1GX1J4T3hoWHg5aTg3WXB0ZmtnaDlRbm5IWFYycDBPU1QtT2NjQQ?oc=5"
+          ]
+        },
+        {
           "incident_id": "4a65158d375c84ba",
           "relationship": "affects",
           "evidence_url": "https://www.city.sakai.lg.jp/shisei/koho/hodo/hodoteikyoshiryo/kakohodo/r8/r812/081203_01.html",
@@ -599,7 +607,7 @@
       "affected_service": "BIZ MANAGER",
       "service_aliases": [],
       "added_at": "2026-12-03T06:25:09+00:00",
-      "updated_at": "2026-12-04T03:16:03+00:00"
+      "updated_at": "2026-12-04T04:17:02+00:00"
     },
     {
       "id": "4a65158d375c84ba",
@@ -1389,6 +1397,42 @@
       "date_basis": "publication",
       "added_at": "2026-12-03T08:16:07+00:00",
       "updated_at": "2026-12-03T08:16:07+00:00"
+    },
+    {
+      "id": "427930738ffc28e8",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "兵庫県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 24,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "3e6810ebff2fafb8",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEcjVtWWIzc3BsMXRsdElOMTBuMGluajRWWkt4OFNVVFFPZVNBeHRoVEJXQUc3T0dhOWZBVm1GX1J4T3hoWHg5aTg3WXB0ZmtnaDlRbm5IWFYycDBPU1QtT2NjQQ?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEcjVtWWIzc3BsMXRsdElOMTBuMGluajRWWkt4OFNVVFFPZVNBeHRoVEJXQUc3T0dhOWZBVm1GX1J4T3hoWHg5aTg3WXB0ZmtnaDlRbm5IWFYycDBPU1QtT2NjQQ?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "兵庫県",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEcjVtWWIzc3BsMXRsdElOMTBuMGluajRWWkt4OFNVVFFPZVNBeHRoVEJXQUc3T0dhOWZBVm1GX1J4T3hoWHg5aTg3WXB0ZmtnaDlRbm5IWFYycDBPU1QtT2NjQQ?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "県立淡路佐野運動公園",
+      "service_aliases": [],
+      "added_at": "2026-12-04T04:17:02+00:00",
+      "updated_at": "2026-12-04T04:17:02+00:00"
     },
     {
       "id": "84b6c5f92a9e8364",
@@ -86091,6 +86135,28 @@
       ],
       "added_at": "2026-10-27T00:15:41+00:00",
       "updated_at": "2026-11-12T07:15:39+00:00"
+    },
+    {
+      "id": "656008fbe5fdd8bd",
+      "published_at": "2026-10-04T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "小池酸素工業株式会社",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://koike-japan.com/pages/1?b_id=206&detail=1&r_id=524"
+        }
+      ],
+      "added_at": "2026-12-04T04:17:02+00:00",
+      "updated_at": "2026-12-04T04:17:02+00:00"
     },
     {
       "id": "1084e14066d4c826",
