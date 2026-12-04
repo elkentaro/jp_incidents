@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-04T05:58:58+00:00",
-  "total": 1944,
+  "updated_at": "2026-12-04T07:16:23+00:00",
+  "total": 1948,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-04"
@@ -42,7 +42,7 @@
     },
     {
       "date": "2026-09-14",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-09-15",
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 27
+      "count": 28
     },
     {
       "date": "2026-12-02",
@@ -362,11 +362,11 @@
     },
     {
       "date": "2026-12-03",
-      "count": 25
+      "count": 26
     },
     {
       "date": "2026-12-04",
-      "count": 4
+      "count": 5
     }
   ],
   "incidents": [
@@ -437,6 +437,33 @@
       ],
       "added_at": "2026-12-04T00:14:24+00:00",
       "updated_at": "2026-12-04T00:14:24+00:00"
+    },
+    {
+      "id": "d375f0b12d85cae3",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社リクルート",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 16420,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://cszebra.zexy.net/id/login/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "zebra",
+      "service_aliases": [],
+      "added_at": "2026-12-04T07:16:23+00:00",
+      "updated_at": "2026-12-04T07:16:23+00:00"
     },
     {
       "id": "dcf0a5f27e83990c",
@@ -576,6 +603,14 @@
           ]
         },
         {
+          "incident_id": "88d72968d68b8b3b",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzVFM1BnU3dPTnp1YjNzaGJybXBQZFFuXzdQSkZXNnJjNWYzLTByX21idEZCTmhLenJ0blhhdmo1Sk9HX2pJRi05MU5DOUNybWFaLUhScWxTRkhac3psakpZLTYyS1FWOFE1cDNuNEFzSGN5T1JpLTI5b2xlTXRLOVJUbjh0SVU?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzVFM1BnU3dPTnp1YjNzaGJybXBQZFFuXzdQSkZXNnJjNWYzLTByX21idEZCTmhLenJ0blhhdmo1Sk9HX2pJRi05MU5DOUNybWFaLUhScWxTRkhac3psakpZLTYyS1FWOFE1cDNuNEFzSGN5T1JpLTI5b2xlTXRLOVJUbjh0SVU?oc=5"
+          ]
+        },
+        {
           "incident_id": "924d142581d78e7d",
           "relationship": "affects",
           "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iZC1XbXBCWnlndDdPWEJDU1ZrQ1hjSU9ZOHRaVlR3Q0R5bHVPT0Z4MEhzMG16amducHQySFhqc1ctTDdFX1M4MUY2bHMyYVJRNjlFTjNFN2FGS0FVbVd4ZTU4UHVFZVlFaFlleHpuUHdaaV9lSzdWR0ZvRDJ3cjA?oc=5",
@@ -611,7 +646,7 @@
       "affected_service": "BIZ MANAGER",
       "service_aliases": [],
       "added_at": "2026-12-03T06:25:09+00:00",
-      "updated_at": "2026-12-04T04:17:02+00:00"
+      "updated_at": "2026-12-04T07:16:23+00:00"
     },
     {
       "id": "4a65158d375c84ba",
@@ -1252,6 +1287,53 @@
       "service_aliases": [],
       "added_at": "2026-12-03T05:16:17+00:00",
       "updated_at": "2026-12-03T09:16:33+00:00"
+    },
+    {
+      "id": "88d72968d68b8b3b",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "広島県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 52,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "3e6810ebff2fafb8",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzVFM1BnU3dPTnp1YjNzaGJybXBQZFFuXzdQSkZXNnJjNWYzLTByX21idEZCTmhLenJ0blhhdmo1Sk9HX2pJRi05MU5DOUNybWFaLUhScWxTRkhac3psakpZLTYyS1FWOFE1cDNuNEFzSGN5T1JpLTI5b2xlTXRLOVJUbjh0SVU?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzVFM1BnU3dPTnp1YjNzaGJybXBQZFFuXzdQSkZXNnJjNWYzLTByX21idEZCTmhLenJ0blhhdmo1Sk9HX2pJRi05MU5DOUNybWFaLUhScWxTRkhac3psakpZLTYyS1FWOFE1cDNuNEFzSGN5T1JpLTI5b2xlTXRLOVJUbjh0SVU?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日テレNEWS NNN",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzVFM1BnU3dPTnp1YjNzaGJybXBQZFFuXzdQSkZXNnJjNWYzLTByX21idEZCTmhLenJ0blhhdmo1Sk9HX2pJRi05MU5DOUNybWFaLUhScWxTRkhac3psakpZLTYyS1FWOFE1cDNuNEFzSGN5T1JpLTI5b2xlTXRLOVJUbjh0SVU?oc=5"
+        }
+      ],
+      "affected_service": "広島県総合グランド / フィットネス教室",
+      "service_aliases": [],
+      "affected_services": [
+        "広島県総合グランド",
+        "フィットネス教室"
+      ],
+      "service_details": [
+        {
+          "name": "広島県総合グランド",
+          "aliases": []
+        },
+        {
+          "name": "フィットネス教室",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-04T07:16:23+00:00",
+      "updated_at": "2026-12-04T07:16:23+00:00"
     },
     {
       "id": "9cbb27e1b50848b1",
@@ -3201,6 +3283,41 @@
       "updated_at": "2026-12-01T15:16:10+00:00"
     },
     {
+      "id": "299e4e6ffa33a4fc",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "GMO Makeshop",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 33,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.makeshop.jp/main/support/maintenance/info_detail.html/20261130190435.html",
+          "evidence_urls": [
+            "https://www.makeshop.jp/main/support/maintenance/info_detail.html/20261130190435.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.makeshop.jp/main/support/maintenance/info_detail.html/20261130190435.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "makeshop管理画面",
+      "service_aliases": [],
+      "added_at": "2026-12-04T07:16:23+00:00",
+      "updated_at": "2026-12-04T07:16:23+00:00"
+    },
+    {
       "id": "cd600d1e613dc7d6",
       "published_at": "2026-11-30T15:00:00+00:00",
       "disclosed_at": "2026-11-30T15:00:00+00:00",
@@ -3735,6 +3852,10 @@
           "url": "https://novaist.jp/articles/view-card-data-breach/"
         },
         {
+          "name": "ビューカード",
+          "url": "https://www.jreast.co.jp/card/news/pdf/20261202.pdf"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/6c71dbbbe71e3e7255940b90118acb2fea34eec8?source=rss"
         },
@@ -3764,7 +3885,7 @@
       "affected_service": "VIEW's NET",
       "service_aliases": [],
       "added_at": "2026-12-02T08:16:27+00:00",
-      "updated_at": "2026-12-03T09:16:33+00:00"
+      "updated_at": "2026-12-04T07:16:23+00:00"
     },
     {
       "id": "bc3a717b77ae2fa7",
@@ -5178,6 +5299,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/f791dd19e77cc409da6178926e37e3d6f35b448f"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.newskentei.jp/pdf/20261202_owabi.pdf"
         }
       ],
       "affected_system": null,
@@ -5185,7 +5310,7 @@
       "affected_service": "ニュース検定",
       "service_aliases": [],
       "added_at": "2026-12-02T08:16:27+00:00",
-      "updated_at": "2026-12-03T07:16:23+00:00"
+      "updated_at": "2026-12-04T07:16:23+00:00"
     },
     {
       "id": "86389222f3185570",
@@ -11556,11 +11681,24 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "3f13c29535679c33",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.daieisangyo.co.jp/news/3218",
+          "evidence_urls": [
+            "https://www.daieisangyo.co.jp/news/3218"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "legalagent list",
           "url": "https://www.daieisangyo.co.jp/news/3243"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.daieisangyo.co.jp/news/3218"
         }
       ],
       "affected_system": null,
@@ -11568,7 +11706,7 @@
       "affected_service": "Grand Inn Canalside",
       "service_aliases": [],
       "added_at": "2026-11-21T09:15:57+00:00",
-      "updated_at": "2026-11-21T09:15:57+00:00"
+      "updated_at": "2026-12-04T07:16:23+00:00"
     },
     {
       "id": "9999284484caf35c",
@@ -23645,6 +23783,14 @@
           ]
         },
         {
+          "incident_id": "299e4e6ffa33a4fc",
+          "relationship": "affects",
+          "evidence_url": "https://www.makeshop.jp/main/support/maintenance/info_detail.html/20261130190435.html",
+          "evidence_urls": [
+            "https://www.makeshop.jp/main/support/maintenance/info_detail.html/20261130190435.html"
+          ]
+        },
+        {
           "incident_id": "29dde3abfdd971bd",
           "relationship": "affects",
           "evidence_url": "https://camp-fire.jp/news/2026/11/17/campfire",
@@ -24915,7 +25061,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-12-04T05:58:58+00:00"
+      "updated_at": "2026-12-04T07:16:23+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
@@ -34168,6 +34314,10 @@
         {
           "name": "satimo list",
           "url": "https://ceg.co.jp/news/corporate_release20261203/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZmZPeUphdU1CS0F3YVJGWklRdG9Xc2ctQ2dOajc4SU9fQnI1VVZ1QkFKb01zWENMaWp1MUVnbTNFZ0hRTmNZSWI2UHExREJZd1lQTmRzQjJpVWx2ZElVV1RRVlJEa2FHX1JBb2RhY29kVkYwa0Zvbkh4YnN3aEk1UW02OTdVT0tNdWk5bFMxUUhoTE0zZlpMT0hJMDNHaHBWR3YxU0xmMlFfVkg0Sndr?oc=5"
         }
       ],
       "affected_system": null,
@@ -34175,7 +34325,7 @@
       "affected_service": "TSUTAYA DISCAS",
       "service_aliases": [],
       "added_at": "2026-12-04T01:26:11+00:00",
-      "updated_at": "2026-12-04T01:26:11+00:00"
+      "updated_at": "2026-12-04T07:16:23+00:00"
     },
     {
       "id": "f675def102ae30f3",
@@ -87558,6 +87708,38 @@
       "updated_at": "2026-12-03T10:16:29+00:00"
     },
     {
+      "id": "3f13c29535679c33",
+      "published_at": "2026-09-13T15:00:00+00:00",
+      "disclosed_at": "2026-10-12T15:00:00+00:00",
+      "organization": "株式会社ホテリエ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 7919,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "8dce8d51322f6011",
+          "relationship": "affects",
+          "evidence_url": "https://www.daieisangyo.co.jp/news/3218",
+          "evidence_urls": [
+            "https://www.daieisangyo.co.jp/news/3218"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "hotel.inc",
+          "url": "https://hotel.inc/wp-content/uploads/2026/10/20261007_apology_ja.pdf"
+        }
+      ],
+      "added_at": "2026-12-04T07:16:23+00:00",
+      "updated_at": "2026-12-04T07:16:23+00:00"
+    },
+    {
       "id": "039b0d596a42de95",
       "published_at": "2026-09-12T15:00:00+00:00",
       "disclosed_at": "2026-10-22T15:00:00+00:00",
@@ -88355,12 +88537,16 @@
         {
           "name": "Westeria list",
           "url": "https://westeria.jp/security-incidents/cases/murauchi-2026/"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://murauchi.com/static-pages/privacy/pressrelease.html"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-03T22:15:59+00:00",
-      "updated_at": "2026-12-03T22:15:59+00:00"
+      "updated_at": "2026-12-04T07:16:23+00:00"
     },
     {
       "id": "d7c88268fb86c8ce",
