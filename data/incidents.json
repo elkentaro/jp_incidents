@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-04T01:26:11+00:00",
-  "total": 1927,
+  "updated_at": "2026-12-04T02:16:25+00:00",
+  "total": 1930,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-04"
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026-11-30",
-      "count": 31
+      "count": 32
     },
     {
       "date": "2026-12-01",
@@ -362,14 +362,49 @@
     },
     {
       "date": "2026-12-03",
-      "count": 21
+      "count": 22
     },
     {
       "date": "2026-12-04",
-      "count": 3
+      "count": 4
     }
   ],
   "incidents": [
+    {
+      "id": "dae149fd6caf35ca",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "北海道北広島市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "4eff9c512313004a",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00160969.html",
+          "evidence_urls": [
+            "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00160969.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "北海道北広島市",
+          "url": "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00160969.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "空家データベース",
+      "service_aliases": [],
+      "added_at": "2026-12-04T02:16:25+00:00",
+      "updated_at": "2026-12-04T02:16:25+00:00"
+    },
     {
       "id": "8b7923a23c1c1b6f",
       "published_at": "2026-12-03T15:00:00+00:00",
@@ -505,6 +540,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "5538b4783dad5314",
+          "relationship": "affects",
+          "evidence_url": "https://news.ntv.co.jp/category/society/ht44af8bc1b13a4a0f81de8dabb41069ec",
+          "evidence_urls": [
+            "https://news.ntv.co.jp/category/society/ht44af8bc1b13a4a0f81de8dabb41069ec"
+          ]
+        },
+        {
           "incident_id": "7b281bdb874fea73",
           "relationship": "affects",
           "evidence_url": "https://www.pref.fukuoka.lg.jp/press-release/kurumesougousupoutsusennta.html",
@@ -540,7 +583,7 @@
       "affected_service": "BIZ MANAGER",
       "service_aliases": [],
       "added_at": "2026-12-03T06:25:09+00:00",
-      "updated_at": "2026-12-04T01:15:55+00:00"
+      "updated_at": "2026-12-04T02:16:25+00:00"
     },
     {
       "id": "643800415cc9be2c",
@@ -1018,6 +1061,42 @@
       "updated_at": "2026-12-03T12:16:57+00:00"
     },
     {
+      "id": "5538b4783dad5314",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "広島県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 52,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "3e6810ebff2fafb8",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.ntv.co.jp/category/society/ht44af8bc1b13a4a0f81de8dabb41069ec",
+          "evidence_urls": [
+            "https://news.ntv.co.jp/category/society/ht44af8bc1b13a4a0f81de8dabb41069ec"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日テレNEWS NNN",
+          "url": "https://news.ntv.co.jp/category/society/ht44af8bc1b13a4a0f81de8dabb41069ec"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "フィットネス教室",
+      "service_aliases": [],
+      "added_at": "2026-12-04T02:16:25+00:00",
+      "updated_at": "2026-12-04T02:16:25+00:00"
+    },
+    {
       "id": "71a9ddc5d241702d",
       "published_at": "2026-12-02T15:00:00+00:00",
       "disclosed_at": null,
@@ -1133,6 +1212,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/b3ea21825069ebdc10928ee8c2b62941fd26529e"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/4975bccadf1ac8c04299348ff980f7f826ea2a93"
         }
       ],
       "affected_system": null,
@@ -1140,7 +1223,7 @@
       "affected_service": "庁内の業務管理などを行なうグループウェアシステム",
       "service_aliases": [],
       "added_at": "2026-12-03T18:16:40+00:00",
-      "updated_at": "2026-12-03T23:16:05+00:00"
+      "updated_at": "2026-12-04T02:16:25+00:00"
     },
     {
       "id": "dc20898b95624d9e",
@@ -4065,6 +4148,31 @@
       "service_aliases": [],
       "added_at": "2026-12-01T15:16:10+00:00",
       "updated_at": "2026-12-01T15:16:10+00:00"
+    },
+    {
+      "id": "4cfb7875c054b34e",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "disclosed_at": "2026-12-02T15:00:00+00:00",
+      "organization": "ビジネスエンジニアリング",
+      "incident_type": "ransomware",
+      "incident_categories": [
+        "ransomware",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/b-en-g-ransomware-erp-supply-chain-service-outage-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-04T02:16:25+00:00",
+      "updated_at": "2026-12-04T02:16:25+00:00"
     },
     {
       "id": "83b5b0f606804f90",
@@ -16829,7 +16937,16 @@
       "potential_records": 290664,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "dae149fd6caf35ca",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00160969.html",
+          "evidence_urls": [
+            "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00160969.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "satimo list",
@@ -16869,7 +16986,7 @@
         }
       ],
       "added_at": "2026-11-18T14:16:38+00:00",
-      "updated_at": "2026-11-19T02:15:42+00:00"
+      "updated_at": "2026-12-04T02:16:25+00:00"
     },
     {
       "id": "5dde8ab5b23c0c8f",
@@ -16897,6 +17014,10 @@
         {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56975.html"
+        },
+        {
+          "name": "GameBusiness.jp",
+          "url": "https://www.gamebusiness.jp/article/2026/12/03/28975.html"
         }
       ],
       "affected_system": null,
@@ -16904,7 +17025,7 @@
       "affected_service": "marble ASP",
       "service_aliases": [],
       "added_at": "2026-12-03T09:16:33+00:00",
-      "updated_at": "2026-12-04T00:14:24+00:00"
+      "updated_at": "2026-12-04T02:16:25+00:00"
     },
     {
       "id": "62de74da8e91370f",
@@ -18373,12 +18494,16 @@
         {
           "name": "フォースタートアップス",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LTEhRREN0UFNEZlUwUzVic1lVTms1TE5QOHYyTHJlQVdwWnBxaVduaDlRX2dxSjc3V0lMS1lyRzNfYjEyRm9GZkpOczRlUTQzZmxj?oc=5"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/forstartups-startup-db-karte-data-breach/"
         }
       ],
       "affected_service": "STARTUP DB",
       "service_aliases": [],
       "added_at": "2026-12-03T17:14:11+00:00",
-      "updated_at": "2026-12-03T17:14:11+00:00"
+      "updated_at": "2026-12-04T02:16:25+00:00"
     },
     {
       "id": "a8bb09961e22c09c",
@@ -85808,6 +85933,10 @@
           "url": "https://gmo-research.ai/pressroom/notice/notice-20261014"
         },
         {
+          "name": "legalagent list",
+          "url": "https://gmo-research.ai/pressroom/notice/notice-20261005"
+        },
+        {
           "name": "satimo list",
           "url": "https://gmo-research.ai/pressroom/notice/notice-20261111"
         },
@@ -85823,7 +85952,7 @@
       "affected_service": "infoQ",
       "service_aliases": [],
       "added_at": "2026-11-12T22:15:17+00:00",
-      "updated_at": "2026-12-03T17:24:00+00:00"
+      "updated_at": "2026-12-04T02:16:25+00:00"
     },
     {
       "id": "bfd94bf02ecd6e1e",
@@ -87484,6 +87613,10 @@
         {
           "name": "legalagent list",
           "url": "https://www.sakura.ad.jp/corporate/information/newsreleases/2026/09/10/1968225692/"
+        },
+        {
+          "name": "Westeria list",
+          "url": "https://westeria.jp/security-incidents/cases/sakura-internet-2026/"
         }
       ],
       "affected_system": null,
@@ -87505,7 +87638,7 @@
         }
       ],
       "added_at": "2026-12-03T12:16:57+00:00",
-      "updated_at": "2026-12-03T12:16:57+00:00"
+      "updated_at": "2026-12-04T02:16:25+00:00"
     },
     {
       "id": "f6e739d2d64628d4",
