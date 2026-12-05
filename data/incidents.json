@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-05T02:14:47+00:00",
+  "updated_at": "2026-12-05T02:25:09+00:00",
   "total": 1999,
   "date_range": {
     "start": "2024-11-25",
@@ -83938,7 +83938,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "d98e354253973fa4",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.lixil.co.jp/announce/notice-info-leak.htm",
+          "evidence_urls": [
+            "https://www.lixil.co.jp/announce/notice-info-leak.htm"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "satimo list",
@@ -83946,7 +83955,7 @@
         }
       ],
       "added_at": "2026-10-20T01:15:21+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-05T02:25:09+00:00"
     },
     {
       "id": "d5103cbd7b15a648",
@@ -87224,6 +87233,14 @@
           ]
         },
         {
+          "incident_id": "d98e354253973fa4",
+          "relationship": "affects",
+          "evidence_url": "https://www.lixil.co.jp/announce/notice-info-leak.htm",
+          "evidence_urls": [
+            "https://www.lixil.co.jp/announce/notice-info-leak.htm"
+          ]
+        },
+        {
           "incident_id": "f24a395d87931409",
           "relationship": "affects",
           "evidence_url": "https://www.calbee.co.jp/notice/pdf/69-54565.pdf",
@@ -87261,7 +87278,7 @@
       "affected_system": "Commune community platform",
       "date_basis": "occurrence_start",
       "added_at": "2026-10-20T07:24:24+00:00",
-      "updated_at": "2026-12-04T21:16:29+00:00"
+      "updated_at": "2026-12-05T02:25:09+00:00"
     },
     {
       "id": "6f75c587190a7da1",
@@ -87548,7 +87565,24 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "5361b8a858516f2f",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.lixil.co.jp/announce/notice-info-leak.htm",
+          "evidence_urls": [
+            "https://www.lixil.co.jp/announce/notice-info-leak.htm"
+          ]
+        },
+        {
+          "incident_id": "cd409ce9cda6b92c",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.lixil.co.jp/announce/notice-info-leak.htm",
+          "evidence_urls": [
+            "https://www.lixil.co.jp/announce/notice-info-leak.htm"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "legalagent list",
@@ -87557,8 +87591,24 @@
       ],
       "affected_system": null,
       "date_basis": "discovery",
+      "affected_service": "すまいひろば / 猫壁ひろば",
+      "service_aliases": [],
+      "affected_services": [
+        "すまいひろば",
+        "猫壁ひろば"
+      ],
+      "service_details": [
+        {
+          "name": "すまいひろば",
+          "aliases": []
+        },
+        {
+          "name": "猫壁ひろば",
+          "aliases": []
+        }
+      ],
       "added_at": "2026-12-05T02:14:47+00:00",
-      "updated_at": "2026-12-05T02:14:47+00:00"
+      "updated_at": "2026-12-05T02:25:09+00:00"
     },
     {
       "id": "f27a78f8cd01fe21",
