@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-05T12:16:52+00:00",
-  "total": 2007,
+  "updated_at": "2026-12-05T13:17:11+00:00",
+  "total": 2008,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-05"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 6
+      "count": 7
     }
   ],
   "incidents": [
@@ -570,6 +570,41 @@
       "date_basis": "publication",
       "added_at": "2026-12-05T12:16:51+00:00",
       "updated_at": "2026-12-05T12:16:51+00:00"
+    },
+    {
+      "id": "ea312fb4bc7761b5",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "群馬県渋川市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 547,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "e0bf7f8e71d6ba85",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDbmtUdkdMTTQtaHBBaE5aaEpvXzFfUFlDdmtvdU9tZmo5U1dCLWhob1gyZW1QcjRPZE1TZjVlR05pLU44TUFZckZoWGdsYi13c2FyV2prYUdUUQ?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDbmtUdkdMTTQtaHBBaE5aaEpvXzFfUFlDdmtvdU9tZmo5U1dCLWhob1gyZW1QcjRPZE1TZjVlR05pLU44TUFZckZoWGdsYi13c2FyV2prYUdUUQ?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "上毛新聞電子版",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDbmtUdkdMTTQtaHBBaE5aaEpvXzFfUFlDdmtvdU9tZmo5U1dCLWhob1gyZW1QcjRPZE1TZjVlR05pLU44TUFZckZoWGdsYi13c2FyV2prYUdUUQ?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "マイナンバーカード交付予約・管理システム",
+      "service_aliases": [],
+      "added_at": "2026-12-05T13:17:11+00:00",
+      "updated_at": "2026-12-05T13:17:11+00:00"
     },
     {
       "id": "2b99d6e30070ec31",
@@ -58111,6 +58146,14 @@
           ]
         },
         {
+          "incident_id": "ea312fb4bc7761b5",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDbmtUdkdMTTQtaHBBaE5aaEpvXzFfUFlDdmtvdU9tZmo5U1dCLWhob1gyZW1QcjRPZE1TZjVlR05pLU44TUFZckZoWGdsYi13c2FyV2prYUdUUQ?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDbmtUdkdMTTQtaHBBaE5aaEpvXzFfUFlDdmtvdU9tZmo5U1dCLWhob1gyZW1QcjRPZE1TZjVlR05pLU44TUFZckZoWGdsYi13c2FyV2prYUdUUQ?oc=5"
+          ]
+        },
+        {
           "incident_id": "eaa556d3ab0bbd61",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/tokyo-global-gateway-arara-email-leak-14143/",
@@ -58303,7 +58346,7 @@
         }
       ],
       "added_at": "2026-10-29T01:16:22+00:00",
-      "updated_at": "2026-12-04T15:14:11+00:00"
+      "updated_at": "2026-12-05T13:17:11+00:00"
     },
     {
       "id": "e9aee8b5e4ee9ebb",
