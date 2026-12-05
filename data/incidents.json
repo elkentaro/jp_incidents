@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-05T21:16:02+00:00",
+  "updated_at": "2026-12-05T22:15:53+00:00",
   "total": 2009,
   "date_range": {
     "start": "2024-11-25",
@@ -154,7 +154,7 @@
     },
     {
       "date": "2026-10-14",
-      "count": 42
+      "count": 43
     },
     {
       "date": "2026-10-15",
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 30
+      "count": 29
     },
     {
       "date": "2026-12-02",
@@ -1784,6 +1784,10 @@
           "url": "https://act1.co.jp/2026-12-04-01/"
         },
         {
+          "name": "www.tohogas.co.jp",
+          "url": "https://www.tohogas.co.jp/news/pdf/press_1203_01.pdf"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/59ba4bade21bc3f7b669b7f8395a35081b9e5e24"
         },
@@ -1815,7 +1819,7 @@
         "トーホービズネックス"
       ],
       "added_at": "2026-12-03T12:16:57+00:00",
-      "updated_at": "2026-12-04T05:16:07+00:00"
+      "updated_at": "2026-12-05T22:15:53+00:00"
     },
     {
       "id": "9428ceaa7ab271d2",
@@ -2146,11 +2150,19 @@
         "data leak",
         "unauthorized access"
       ],
-      "potential_records": null,
+      "potential_records": 1790000,
       "confidence": "medium",
       "confidence_score": 50,
       "related": [],
       "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://109cinemas.net/acrp-maintenance/"
+        },
+        {
+          "name": "株式会社東急レクリエーション",
+          "url": "https://www.tokyu-rec.co.jp/news/6051/"
+        },
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/c63f37444e860d76956f6673df34360ed4a89d1b"
@@ -2178,10 +2190,24 @@
       ],
       "affected_system": null,
       "date_basis": "publication",
-      "affected_service": "オンラインチケット",
+      "affected_service": "オンラインチケット / オンラインチケット販売",
       "service_aliases": [],
+      "affected_services": [
+        "オンラインチケット",
+        "オンラインチケット販売"
+      ],
+      "service_details": [
+        {
+          "name": "オンラインチケット",
+          "aliases": []
+        },
+        {
+          "name": "オンラインチケット販売",
+          "aliases": []
+        }
+      ],
       "added_at": "2026-12-03T09:16:33+00:00",
-      "updated_at": "2026-12-03T23:16:05+00:00"
+      "updated_at": "2026-12-05T22:15:53+00:00"
     },
     {
       "id": "02cfd837f0684cbe",
@@ -4200,61 +4226,6 @@
       "service_aliases": [],
       "added_at": "2026-12-04T15:14:11+00:00",
       "updated_at": "2026-12-04T15:14:11+00:00"
-    },
-    {
-      "id": "efa3c0f1559eed87",
-      "published_at": "2026-11-30T15:00:00+00:00",
-      "disclosed_at": "2026-11-30T15:00:00+00:00",
-      "organization": "東急レクリエーション",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "high",
-      "confidence_score": 90,
-      "related": [],
-      "sources": [
-        {
-          "name": "satimo list",
-          "url": "https://109cinemas.net/acrp-maintenance/"
-        },
-        {
-          "name": "legalagent list",
-          "url": "https://www.tokyu-rec.co.jp/news/6065/"
-        },
-        {
-          "name": "ITmedia",
-          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003613/"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/ba1ca0e4fdc2e0b58e511731d06d72b4507c7ee5"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/a735e64590df0651992a497484404cf6be35b72b"
-        },
-        {
-          "name": "NHKニュース",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261202de84952"
-        },
-        {
-          "name": "Impress Watch",
-          "url": "https://www.watch.impress.co.jp/docs/news/2161142.html"
-        },
-        {
-          "name": "BigGo ファイナンス",
-          "url": "https://finance.biggo.jp/news/72d1a3f3-0ec9-4cd6-ba86-a6880e905dcc"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "affected_service": "オンラインチケット販売",
-      "service_aliases": [],
-      "added_at": "2026-12-02T01:14:35+00:00",
-      "updated_at": "2026-12-04T01:15:55+00:00"
     },
     {
       "id": "f3aad17712af6e22",
@@ -82140,6 +82111,83 @@
       "updated_at": "2026-11-12T08:18:15+00:00"
     },
     {
+      "id": "e7029a3cadb1b7be",
+      "published_at": "2026-10-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社トレードワークス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 364,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "093b08f043768430",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTG1GVVBVaXJDeGlObks3blU1UERUZm52d3pTbW5jeVRuT3k4a0luaXVaYnNoVHlHa1o0eFhFbWZuZ0wxaXJKQ3BpVjhFcU9QLUlnWDUzYk5rdUJPYmZwVEFFWGJybXRFM1I1UGllNmUxZ2JiTG95cXg1WW0tZTN0TVk1dm5Jc2Q2?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTG1GVVBVaXJDeGlObks3blU1UERUZm52d3pTbW5jeVRuT3k4a0luaXVaYnNoVHlHa1o0eFhFbWZuZ0wxaXJKQ3BpVjhFcU9QLUlnWDUzYk5rdUJPYmZwVEFFWGJybXRFM1I1UGllNmUxZ2JiTG95cXg1WW0tZTN0TVk1dm5Jc2Q2?oc=5"
+          ]
+        },
+        {
+          "incident_id": "c54d7b0032b3bb85",
+          "relationship": "affects",
+          "evidence_url": "https://www.sanyonews.jp/article/2007889?rct=global_syuyo_c&kw=61",
+          "evidence_urls": [
+            "https://internet.watch.impress.co.jp/docs/news/2149845.html",
+            "https://news.jp/i/1485269971590709777",
+            "https://news.yahoo.co.jp/articles/77880155a35f0bfa9c105fa32aa1a02f12c31105",
+            "https://www.47news.jp/15112360.html",
+            "https://www.iwaicosmo.co.jp/info/2026/10201710.html",
+            "https://www.iwaicosmo.co.jp/news/2026/10161410.html",
+            "https://www.jiji.com/jc/article?k=2026102001170&g=eco",
+            "https://www.saga-s.co.jp/articles/-/1814238",
+            "https://www.sanyonews.jp/article/2007889?kw=~hamotiron",
+            "https://www.sanyonews.jp/article/2007889?rct=global_syuyo_c&kw=61",
+            "https://www.security-next.com/191717",
+            "https://www.shinmai.co.jp/news/article/gfkn2026102001001745"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "pdf.irpocket.com",
+          "url": "https://pdf.irpocket.com/C3997/xoA3/IjHJ/LeLI/QUZU.pdf"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261102562920.pdf"
+        },
+        {
+          "name": "Supporting incident notice",
+          "url": "https://www.iwaicosmo.co.jp/news/2026/10161410.html"
+        },
+        {
+          "name": "Supporting incident notice",
+          "url": "https://www.nikkei.com/article/DGXZQOUB1692W0W6A011C2000000/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/77880155a35f0bfa9c105fa32aa1a02f12c31105"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.iwaicosmo.co.jp/info/2026/10201710.html"
+        },
+        {
+          "name": "INTERNET Watch",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2149845.html"
+        }
+      ],
+      "affected_system": "岩井コスモ証券向けインターネット取引システム",
+      "date_basis": "discovery",
+      "added_at": "2026-10-20T07:24:24+00:00",
+      "updated_at": "2026-12-05T22:15:53+00:00"
+    },
+    {
       "id": "3150f01a132d2054",
       "published_at": "2026-10-13T15:00:00+00:00",
       "disclosed_at": null,
@@ -82171,71 +82219,6 @@
       "service_aliases": [],
       "added_at": "2026-10-27T07:15:28+00:00",
       "updated_at": "2026-11-12T08:18:15+00:00"
-    },
-    {
-      "id": "e7029a3cadb1b7be",
-      "published_at": "2026-10-13T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "株式会社トレードワークス",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 364,
-      "confidence": "high",
-      "confidence_score": 80,
-      "related": [
-        {
-          "incident_id": "c54d7b0032b3bb85",
-          "relationship": "affects",
-          "evidence_url": "https://www.sanyonews.jp/article/2007889?rct=global_syuyo_c&kw=61",
-          "evidence_urls": [
-            "https://internet.watch.impress.co.jp/docs/news/2149845.html",
-            "https://news.jp/i/1485269971590709777",
-            "https://news.yahoo.co.jp/articles/77880155a35f0bfa9c105fa32aa1a02f12c31105",
-            "https://www.47news.jp/15112360.html",
-            "https://www.iwaicosmo.co.jp/info/2026/10201710.html",
-            "https://www.iwaicosmo.co.jp/news/2026/10161410.html",
-            "https://www.jiji.com/jc/article?k=2026102001170&g=eco",
-            "https://www.saga-s.co.jp/articles/-/1814238",
-            "https://www.sanyonews.jp/article/2007889?kw=~hamotiron",
-            "https://www.sanyonews.jp/article/2007889?rct=global_syuyo_c&kw=61",
-            "https://www.security-next.com/191717",
-            "https://www.shinmai.co.jp/news/article/gfkn2026102001001745"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "日本取引所グループ TDnet / JPX TDnet",
-          "url": "https://www.release.tdnet.info/inbs/140120261102562920.pdf"
-        },
-        {
-          "name": "Supporting incident notice",
-          "url": "https://www.iwaicosmo.co.jp/news/2026/10161410.html"
-        },
-        {
-          "name": "Supporting incident notice",
-          "url": "https://www.nikkei.com/article/DGXZQOUB1692W0W6A011C2000000/"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/77880155a35f0bfa9c105fa32aa1a02f12c31105"
-        },
-        {
-          "name": "satimo list",
-          "url": "https://www.iwaicosmo.co.jp/info/2026/10201710.html"
-        },
-        {
-          "name": "INTERNET Watch",
-          "url": "https://internet.watch.impress.co.jp/docs/news/2149845.html"
-        }
-      ],
-      "affected_system": "岩井コスモ証券向けインターネット取引システム",
-      "date_basis": "discovery",
-      "added_at": "2026-10-20T07:24:24+00:00",
-      "updated_at": "2026-12-05T12:16:51+00:00"
     },
     {
       "id": "281fc6dce97782ef",
@@ -82453,6 +82436,39 @@
       ],
       "added_at": "2026-10-19T09:06:44+00:00",
       "updated_at": "2026-10-20T07:24:24+00:00"
+    },
+    {
+      "id": "093b08f043768430",
+      "published_at": "2026-10-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "岩井コスモ証券",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "other",
+        "unauthorized access"
+      ],
+      "potential_records": 5,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "e7029a3cadb1b7be",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTG1GVVBVaXJDeGlObks3blU1UERUZm52d3pTbW5jeVRuT3k4a0luaXVaYnNoVHlHa1o0eFhFbWZuZ0wxaXJKQ3BpVjhFcU9QLUlnWDUzYk5rdUJPYmZwVEFFWGJybXRFM1I1UGllNmUxZ2JiTG95cXg1WW0tZTN0TVk1dm5Jc2Q2?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTG1GVVBVaXJDeGlObks3blU1UERUZm52d3pTbW5jeVRuT3k4a0luaXVaYnNoVHlHa1o0eFhFbWZuZ0wxaXJKQ3BpVjhFcU9QLUlnWDUzYk5rdUJPYmZwVEFFWGJybXRFM1I1UGllNmUxZ2JiTG95cXg1WW0tZTN0TVk1dm5Jc2Q2?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTG1GVVBVaXJDeGlObks3blU1UERUZm52d3pTbW5jeVRuT3k4a0luaXVaYnNoVHlHa1o0eFhFbWZuZ0wxaXJKQ3BpVjhFcU9QLUlnWDUzYk5rdUJPYmZwVEFFWGJybXRFM1I1UGllNmUxZ2JiTG95cXg1WW0tZTN0TVk1dm5Jc2Q2?oc=5"
+        }
+      ],
+      "added_at": "2026-12-05T22:15:53+00:00",
+      "updated_at": "2026-12-05T22:15:53+00:00"
     },
     {
       "id": "4b0c2400aef40738",
@@ -91552,8 +91568,8 @@
     "79d152078edb29b5": "0eba91331516b1bd",
     "94be2eff533e75cd": "0eba91331516b1bd",
     "75c3c3d843e6809b": "0eba91331516b1bd",
-    "a59615ac9ca4686f": "2cd643706e47a750",
     "5d515273ad570e8c": "c54d7b0032b3bb85",
+    "a59615ac9ca4686f": "2cd643706e47a750",
     "c583ae374858d441": "e1f29bc909e7426f",
     "ee164d48a3308456": "7cffff947ec394ec",
     "ae9282b91546de03": "b2b47aa569e15218",
@@ -91609,6 +91625,7 @@
     "eabeef8122751e9d": "8132159128c70bb6",
     "1ab3d4097c2748bd": "9fa62f7bc43145a4",
     "532866f8c50536f2": "7cdda1ed966fa405",
+    "efa3c0f1559eed87": "02afd03c16b806d9",
     "7daf0e2792d37f25": "6f75c587190a7da1",
     "5538b4783dad5314": "88d72968d68b8b3b",
     "cfc1701c27ff92d9": "0a08a3f6bcd30b82",
