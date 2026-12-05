@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-05T04:17:01+00:00",
-  "total": 1999,
+  "updated_at": "2026-12-05T05:16:03+00:00",
+  "total": 2000,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-05"
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-02",
-      "count": 17
+      "count": 18
     },
     {
       "date": "2026-12-03",
@@ -1384,6 +1384,14 @@
           ]
         },
         {
+          "incident_id": "a94e148d50374d13",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000360693.html",
+          "evidence_urls": [
+            "https://www.city.kyoto.lg.jp/bunshi/page/0000360693.html"
+          ]
+        },
+        {
           "incident_id": "ed504866370521c3",
           "relationship": "affects",
           "evidence_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004402/1004450/1014361.html",
@@ -1427,7 +1435,7 @@
       "affected_service": "BIZ MANAGER",
       "service_aliases": [],
       "added_at": "2026-12-03T06:25:09+00:00",
-      "updated_at": "2026-12-05T02:14:47+00:00"
+      "updated_at": "2026-12-05T05:16:03+00:00"
     },
     {
       "id": "4a65158d375c84ba",
@@ -2726,6 +2734,40 @@
       "service_aliases": [],
       "added_at": "2026-12-03T00:16:15+00:00",
       "updated_at": "2026-12-03T06:15:03+00:00"
+    },
+    {
+      "id": "a94e148d50374d13",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "京都市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2808,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3e6810ebff2fafb8",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000360693.html",
+          "evidence_urls": [
+            "https://www.city.kyoto.lg.jp/bunshi/page/0000360693.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000360693.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-05T05:16:03+00:00",
+      "updated_at": "2026-12-05T05:16:03+00:00"
     },
     {
       "id": "b76ac7cc57096426",
