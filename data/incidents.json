@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-06T09:16:08+00:00",
-  "total": 2030,
+  "updated_at": "2026-12-06T11:16:17+00:00",
+  "total": 2033,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-06"
@@ -302,7 +302,7 @@
     },
     {
       "date": "2026-11-20",
-      "count": 52
+      "count": 55
     },
     {
       "date": "2026-11-21",
@@ -14019,6 +14019,39 @@
       "updated_at": "2026-11-25T01:15:59+00:00"
     },
     {
+      "id": "6bed619307115b35",
+      "published_at": "2026-11-19T15:00:00+00:00",
+      "disclosed_at": "2026-11-25T15:00:00+00:00",
+      "organization": "パレスホテル東京",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "1431c88024713e6e",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/palace-hotel-tokyo-zentis-osaka-cendyn-data-breach-8255-2026/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/palace-hotel-tokyo-zentis-osaka-cendyn-data-breach-8255-2026/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/palace-hotel-tokyo-zentis-osaka-cendyn-data-breach-8255-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-06T11:16:17+00:00",
+      "updated_at": "2026-12-06T11:16:17+00:00"
+    },
+    {
       "id": "8dce8d51322f6011",
       "published_at": "2026-11-19T15:00:00+00:00",
       "disclosed_at": null,
@@ -15429,6 +15462,50 @@
       "updated_at": "2026-11-22T01:16:08+00:00"
     },
     {
+      "id": "1431c88024713e6e",
+      "published_at": "2026-11-19T15:00:00+00:00",
+      "disclosed_at": "2026-11-25T15:00:00+00:00",
+      "organization": "Cendyn",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "3d2f59628689a17b",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/palace-hotel-tokyo-zentis-osaka-cendyn-data-breach-8255-2026/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/palace-hotel-tokyo-zentis-osaka-cendyn-data-breach-8255-2026/"
+          ]
+        },
+        {
+          "incident_id": "6bed619307115b35",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/palace-hotel-tokyo-zentis-osaka-cendyn-data-breach-8255-2026/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/palace-hotel-tokyo-zentis-osaka-cendyn-data-breach-8255-2026/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/palace-hotel-tokyo-zentis-osaka-cendyn-data-breach-8255-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "eInsight CRM",
+      "service_aliases": [],
+      "added_at": "2026-12-06T11:16:17+00:00",
+      "updated_at": "2026-12-06T11:16:17+00:00"
+    },
+    {
       "id": "39dbfc4d94558cdb",
       "published_at": "2026-11-19T15:00:00+00:00",
       "disclosed_at": null,
@@ -15466,6 +15543,39 @@
       "service_aliases": [],
       "added_at": "2026-11-20T17:16:08+00:00",
       "updated_at": "2026-12-02T22:16:06+00:00"
+    },
+    {
+      "id": "3d2f59628689a17b",
+      "published_at": "2026-11-19T15:00:00+00:00",
+      "disclosed_at": "2026-11-25T15:00:00+00:00",
+      "organization": "Zentis Osaka",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "1431c88024713e6e",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/palace-hotel-tokyo-zentis-osaka-cendyn-data-breach-8255-2026/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/palace-hotel-tokyo-zentis-osaka-cendyn-data-breach-8255-2026/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/palace-hotel-tokyo-zentis-osaka-cendyn-data-breach-8255-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-06T11:16:17+00:00",
+      "updated_at": "2026-12-06T11:16:17+00:00"
     },
     {
       "id": "5e3369d0f5e8fd34",
