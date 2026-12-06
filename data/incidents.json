@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-06T01:16:22+00:00",
-  "total": 2009,
+  "updated_at": "2026-12-06T02:16:21+00:00",
+  "total": 2025,
   "date_range": {
     "start": "2024-11-25",
-    "end": "2026-12-05"
+    "end": "2026-12-06"
   },
   "daily_counts_90d": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "date": "2026-09-11",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-09-12",
@@ -266,11 +266,11 @@
     },
     {
       "date": "2026-11-11",
-      "count": 42
+      "count": 43
     },
     {
       "date": "2026-11-12",
-      "count": 42
+      "count": 43
     },
     {
       "date": "2026-11-13",
@@ -298,7 +298,7 @@
     },
     {
       "date": "2026-11-19",
-      "count": 36
+      "count": 37
     },
     {
       "date": "2026-11-20",
@@ -346,11 +346,11 @@
     },
     {
       "date": "2026-12-01",
-      "count": 29
+      "count": 31
     },
     {
       "date": "2026-12-02",
-      "count": 19
+      "count": 20
     },
     {
       "date": "2026-12-03",
@@ -358,18 +358,52 @@
     },
     {
       "date": "2026-12-04",
-      "count": 19
+      "count": 26
     },
     {
       "date": "2026-12-05",
-      "count": 7
+      "count": 8
     },
     {
       "date": "2026-12-06",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "71ed073a42f080a5",
+      "published_at": "2026-12-05T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "山口県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://y-kango.or.jp/news/%E7%A0%94%E4%BF%AE%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cmanaable%EF%BC%88%E3%83%9E%E3%83%8A%E3%83%96%E3%83%AB%EF%BC%89%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2/",
+          "evidence_urls": [
+            "https://y-kango.or.jp/news/%E7%A0%94%E4%BF%AE%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cmanaable%EF%BC%88%E3%83%9E%E3%83%8A%E3%83%96%E3%83%AB%EF%BC%89%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://y-kango.or.jp/news/%E7%A0%94%E4%BF%AE%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cmanaable%EF%BC%88%E3%83%9E%E3%83%8A%E3%83%96%E3%83%AB%EF%BC%89%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
+    },
     {
       "id": "39da633ad151034e",
       "published_at": "2026-12-04T15:00:00+00:00",
@@ -428,6 +462,40 @@
       "service_aliases": [],
       "added_at": "2026-12-05T02:14:47+00:00",
       "updated_at": "2026-12-05T02:14:47+00:00"
+    },
+    {
+      "id": "be835761fb50d587",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "福岡県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://fukuoka-kango.or.jp/information/2645/detail",
+          "evidence_urls": [
+            "https://fukuoka-kango.or.jp/information/2645/detail"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://fukuoka-kango.or.jp/information/2645/detail"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "56a4a2277c37a97e",
@@ -668,6 +736,49 @@
       "updated_at": "2026-12-05T04:17:01+00:00"
     },
     {
+      "id": "36fbb0ad38f87a09",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "三越伊勢丹",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 1350,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.mistore.jp/shopping/information/i00492_info.html",
+          "evidence_urls": [
+            "https://www.mistore.jp/shopping/information/i00492_info.html"
+          ]
+        },
+        {
+          "incident_id": "c332cbe40a4c7b28",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.mistore.jp/shopping/information/i00492_info.html",
+          "evidence_urls": [
+            "https://www.mistore.jp/shopping/information/i00492_info.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.mistore.jp/shopping/information/i00492_info.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "三越伊勢丹オンラインストアのWebサポート機能",
+      "service_aliases": [],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
+    },
+    {
       "id": "418f83762cafe3db",
       "published_at": "2026-12-03T15:00:00+00:00",
       "disclosed_at": null,
@@ -777,6 +888,112 @@
       "updated_at": "2026-12-05T11:16:50+00:00"
     },
     {
+      "id": "82ad6411b0dd6642",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "公益社団法人岐阜県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html",
+          "evidence_urls": [
+            "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://gifu-kango.or.jp/wp/wp-content/uploads/2026/12/%E3%83%9E%E3%83%8A%E3%83%96%E3%83%AB%EF%BC%88%E7%AC%AC%E5%9B%9B%E5%A0%B1%EF%BC%89.pdf"
+        },
+        {
+          "name": "岐阜県 / Gifu",
+          "url": "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html"
+        }
+      ],
+      "added_at": "2026-12-04T21:16:29+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
+    },
+    {
+      "id": "a38a6120cfc265f0",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "和木町",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "0a08a3f6bcd30b82",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.town.waki.lg.jp/soshiki/1/10052.html",
+          "evidence_urls": [
+            "https://www.town.waki.lg.jp/soshiki/1/10052.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.town.waki.lg.jp/soshiki/1/10052.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "防災メール",
+      "service_aliases": [],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
+    },
+    {
+      "id": "a82b2e5d10cdd73d",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "紀の川市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3e6810ebff2fafb8",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.kinokawa.lg.jp/045/01/announce.html",
+          "evidence_urls": [
+            "https://www.city.kinokawa.lg.jp/045/01/announce.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.kinokawa.lg.jp/045/01/announce.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "施設運営管理システム",
+      "service_aliases": [],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
+    },
+    {
       "id": "dae149fd6caf35ca",
       "published_at": "2026-12-03T15:00:00+00:00",
       "disclosed_at": null,
@@ -840,6 +1057,10 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162195.html"
         },
         {
+          "name": "legalagent list",
+          "url": "https://about.janpara.co.jp/985/"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/b4abafba78db73c07e26b4cc1469ac5e61f0683d"
         }
@@ -849,7 +1070,7 @@
       "affected_service": "通販サイト",
       "service_aliases": [],
       "added_at": "2026-12-04T15:29:36+00:00",
-      "updated_at": "2026-12-04T20:13:29+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "e0ae0aa7f080e1b1",
@@ -1282,13 +1503,14 @@
       "updated_at": "2026-12-04T00:14:24+00:00"
     },
     {
-      "id": "82ad6411b0dd6642",
+      "id": "1fb0105a5369b349",
       "published_at": "2026-12-03T15:00:00+00:00",
       "disclosed_at": null,
-      "organization": "公益社団法人岐阜県看護協会",
+      "organization": "兵庫県看護協会",
       "incident_type": "data leak",
       "incident_categories": [
-        "data leak"
+        "data leak",
+        "unauthorized access"
       ],
       "potential_records": null,
       "confidence": "medium",
@@ -1297,20 +1519,60 @@
         {
           "incident_id": "971ab24928fe6ab3",
           "relationship": "affected_by",
-          "evidence_url": "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html",
+          "evidence_url": "https://www.hna.or.jp/news/training/entry-4683.html",
           "evidence_urls": [
-            "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html"
+            "https://www.hna.or.jp/news/training/entry-4683.html"
           ]
         }
       ],
       "sources": [
         {
-          "name": "岐阜県 / Gifu",
-          "url": "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html"
+          "name": "legalagent list",
+          "url": "https://www.hna.or.jp/news/training/entry-4683.html"
         }
       ],
-      "added_at": "2026-12-04T21:16:29+00:00",
-      "updated_at": "2026-12-04T21:16:29+00:00"
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
+    },
+    {
+      "id": "5cfc9d8b9ea065d0",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "西宮市消防局",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "aea229161a1e59ef",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.fdma.go.jp/pressrelease/houdou/items/20261204_kouiki_cyousei_fuseisyutoku_01.pdf",
+          "evidence_urls": [
+            "https://www.fdma.go.jp/pressrelease/houdou/items/20261204_kouiki_cyousei_fuseisyutoku_01.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.fdma.go.jp/pressrelease/houdou/items/20261204_kouiki_cyousei_fuseisyutoku_01.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "モバイル端末管理サービス(MDM)",
+      "service_aliases": [
+        "モバイル端末管理サービス",
+        "MDM"
+      ],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "86142f88928228b4",
@@ -1409,6 +1671,42 @@
       "updated_at": "2026-12-03T23:16:05+00:00"
     },
     {
+      "id": "de10a8eb002a43fb",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "公益社団法人千葉県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.cna.or.jp/news/page_519.html",
+          "evidence_urls": [
+            "https://www.cna.or.jp/news/page_519.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.cna.or.jp/news/page_519.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "研修の申込・受講管理",
+      "service_aliases": [],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
+    },
+    {
       "id": "fbd74a629c41fa2a",
       "published_at": "2026-12-03T15:00:00+00:00",
       "disclosed_at": null,
@@ -1442,6 +1740,41 @@
       "updated_at": "2026-12-03T23:16:05+00:00"
     },
     {
+      "id": "fe99ecd9bebef3bb",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "小平市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 1397,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "c18e54cb9abd1cae",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.kodaira.tokyo.jp/kurashi/131/131484.html",
+          "evidence_urls": [
+            "https://www.city.kodaira.tokyo.jp/kurashi/131/131484.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.kodaira.tokyo.jp/kurashi/131/131484.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "多摩六都ヤング・ダンスフェスティバル",
+      "service_aliases": [],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
+    },
+    {
       "id": "02afd03c16b806d9",
       "published_at": "2026-12-02T15:00:00+00:00",
       "disclosed_at": null,
@@ -1459,6 +1792,14 @@
         {
           "name": "satimo list",
           "url": "https://109cinemas.net/acrp-maintenance/"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.tokyu-rec.co.jp/news/6083/"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://109cinemas.net/acrp-maintenance/files/info-1208.html"
         },
         {
           "name": "株式会社東急レクリエーション",
@@ -1508,7 +1849,7 @@
         }
       ],
       "added_at": "2026-12-03T09:16:33+00:00",
-      "updated_at": "2026-12-06T00:16:15+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "125467c33b6a6363",
@@ -1646,6 +1987,14 @@
           ]
         },
         {
+          "incident_id": "a82b2e5d10cdd73d",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.kinokawa.lg.jp/045/01/announce.html",
+          "evidence_urls": [
+            "https://www.city.kinokawa.lg.jp/045/01/announce.html"
+          ]
+        },
+        {
           "incident_id": "a94e148d50374d13",
           "relationship": "affects",
           "evidence_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000360693.html",
@@ -1705,7 +2054,7 @@
       "affected_service": "BIZ MANAGER",
       "service_aliases": [],
       "added_at": "2026-12-03T06:25:09+00:00",
-      "updated_at": "2026-12-05T11:16:50+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "4a65158d375c84ba",
@@ -2990,6 +3339,33 @@
       "updated_at": "2026-12-03T06:15:03+00:00"
     },
     {
+      "id": "83e7d7060b2dc150",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "富澤商店",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 38224,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://official.tomiz.com/news/notice/1572/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "富澤商店卸オンラインショップ",
+      "service_aliases": [],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
+    },
+    {
       "id": "9f6204ee08845a19",
       "published_at": "2026-12-01T15:00:00+00:00",
       "disclosed_at": "2026-12-01T15:00:00+00:00",
@@ -3963,6 +4339,10 @@
           "url": "https://www.kanken.or.jp/topics/2026/120115865.html"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.kanken.or.jp/topics/2026/120415920.html"
+        },
+        {
           "name": "Security NEXT",
           "url": "https://www.security-next.com/193641"
         }
@@ -3970,7 +4350,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-01T05:16:22+00:00",
-      "updated_at": "2026-12-03T00:16:15+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "8a0854c59148e30a",
@@ -4119,6 +4499,44 @@
       "service_aliases": [],
       "added_at": "2026-12-01T22:16:11+00:00",
       "updated_at": "2026-12-01T22:16:11+00:00"
+    },
+    {
+      "id": "c508581e78eb0cd0",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": "2026-12-02T15:00:00+00:00",
+      "organization": "ボートレース多摩川",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 64913,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "f3f63fd0b354c9be",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1pGN0dVS0t3VzEya1VtX0lpZWpXbHdnWDlWNTV1S0hPNnFzS2VFcDNBMXNSaHZXT3BXZ09lbHFtWXpzMnEyQnRiRWJSaEQ2NnZwc3ZMSGljTEhEUkdzRGhDbzhSdVBGcDZIalZRODNtVVR1RkFtSGlDWGdwYjA3cHU4ZTBmcEdnMVVtQ01OaTBHYy05by1Cc0tEU29HQjA?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1pGN0dVS0t3VzEya1VtX0lpZWpXbHdnWDlWNTV1S0hPNnFzS2VFcDNBMXNSaHZXT3BXZ09lbHFtWXpzMnEyQnRiRWJSaEQ2NnZwc3ZMSGljTEhEUkdzRGhDbzhSdVBGcDZIalZRODNtVVR1RkFtSGlDWGdwYjA3cHU4ZTBmcEdnMVVtQ01OaTBHYy05by1Cc0tEU29HQjA?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ボートレース多摩川",
+          "url": "https://www.boatrace-tamagawa.com/modules/news/?news_id=008100"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1pGN0dVS0t3VzEya1VtX0lpZWpXbHdnWDlWNTV1S0hPNnFzS2VFcDNBMXNSaHZXT3BXZ09lbHFtWXpzMnEyQnRiRWJSaEQ2NnZwc3ZMSGljTEhEUkdzRGhDbzhSdVBGcDZIalZRODNtVVR1RkFtSGlDWGdwYjA3cHU4ZTBmcEdnMVVtQ01OaTBHYy05by1Cc0tEU29HQjA?oc=5"
+        }
+      ],
+      "affected_service": "是政式ポイント生活",
+      "service_aliases": [],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "de48d362a4635322",
@@ -4707,6 +5125,38 @@
       "service_aliases": [],
       "added_at": "2026-12-02T08:16:27+00:00",
       "updated_at": "2026-12-02T08:16:27+00:00"
+    },
+    {
+      "id": "f3f63fd0b354c9be",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": "2026-12-01T15:00:00+00:00",
+      "organization": "株式会社クレアンスメアード",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "c508581e78eb0cd0",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1pGN0dVS0t3VzEya1VtX0lpZWpXbHdnWDlWNTV1S0hPNnFzS2VFcDNBMXNSaHZXT3BXZ09lbHFtWXpzMnEyQnRiRWJSaEQ2NnZwc3ZMSGljTEhEUkdzRGhDbzhSdVBGcDZIalZRODNtVVR1RkFtSGlDWGdwYjA3cHU4ZTBmcEdnMVVtQ01OaTBHYy05by1Cc0tEU29HQjA?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1pGN0dVS0t3VzEya1VtX0lpZWpXbHdnWDlWNTV1S0hPNnFzS2VFcDNBMXNSaHZXT3BXZ09lbHFtWXpzMnEyQnRiRWJSaEQ2NnZwc3ZMSGljTEhEUkdzRGhDbzhSdVBGcDZIalZRODNtVVR1RkFtSGlDWGdwYjA3cHU4ZTBmcEdnMVVtQ01OaTBHYy05by1Cc0tEU29HQjA?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1pGN0dVS0t3VzEya1VtX0lpZWpXbHdnWDlWNTV1S0hPNnFzS2VFcDNBMXNSaHZXT3BXZ09lbHFtWXpzMnEyQnRiRWJSaEQ2NnZwc3ZMSGljTEhEUkdzRGhDbzhSdVBGcDZIalZRODNtVVR1RkFtSGlDWGdwYjA3cHU4ZTBmcEdnMVVtQ01OaTBHYy05by1Cc0tEU29HQjA?oc=5"
+        }
+      ],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "0023e404c866e622",
@@ -5326,6 +5776,10 @@
           "url": "https://web.pref.hyogo.lg.jp/kk20/press/20261204-2.html"
         },
         {
+          "name": "legalagent list",
+          "url": "https://web.pref.hyogo.lg.jp/kk20/tabechokurouei.html"
+        },
+        {
           "name": "兵庫県",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nbkJoRWpNQkRwSmVvcU1OX0I4RXhOWkFIQ3h2NF84dG9fa0tYdEtzX2w3QkdKZUp5VlpzdnVDWjI0UlRBR2FlSjJXSjZHaHZuRTVnbXRDY0tDRFA5cnRGUWpwMA?oc=5"
         }
@@ -5333,7 +5787,7 @@
       "affected_service": "ふるさと納税ポータルサイト「食べチョク」",
       "service_aliases": [],
       "added_at": "2026-12-04T10:14:51+00:00",
-      "updated_at": "2026-12-04T17:15:58+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "8a08c193752a19a2",
@@ -10935,6 +11389,14 @@
       "confidence_score": 30,
       "related": [
         {
+          "incident_id": "1fb0105a5369b349",
+          "relationship": "affects",
+          "evidence_url": "https://www.hna.or.jp/news/training/entry-4683.html",
+          "evidence_urls": [
+            "https://www.hna.or.jp/news/training/entry-4683.html"
+          ]
+        },
+        {
           "incident_id": "3c0cb40b3a0bad44",
           "relationship": "affects",
           "evidence_url": "https://www.pref.okayama.lg.jp/page/1069436.html",
@@ -10951,11 +11413,35 @@
           ]
         },
         {
+          "incident_id": "71ed073a42f080a5",
+          "relationship": "affects",
+          "evidence_url": "https://y-kango.or.jp/news/%E7%A0%94%E4%BF%AE%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cmanaable%EF%BC%88%E3%83%9E%E3%83%8A%E3%83%96%E3%83%AB%EF%BC%89%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2/",
+          "evidence_urls": [
+            "https://y-kango.or.jp/news/%E7%A0%94%E4%BF%AE%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cmanaable%EF%BC%88%E3%83%9E%E3%83%8A%E3%83%96%E3%83%AB%EF%BC%89%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2/"
+          ]
+        },
+        {
           "incident_id": "82ad6411b0dd6642",
           "relationship": "affects",
           "evidence_url": "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html",
           "evidence_urls": [
             "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html"
+          ]
+        },
+        {
+          "incident_id": "be835761fb50d587",
+          "relationship": "affects",
+          "evidence_url": "https://fukuoka-kango.or.jp/information/2645/detail",
+          "evidence_urls": [
+            "https://fukuoka-kango.or.jp/information/2645/detail"
+          ]
+        },
+        {
+          "incident_id": "de10a8eb002a43fb",
+          "relationship": "affects",
+          "evidence_url": "https://www.cna.or.jp/news/page_519.html",
+          "evidence_urls": [
+            "https://www.cna.or.jp/news/page_519.html"
           ]
         }
       ],
@@ -10966,7 +11452,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-05T02:14:47+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -12221,6 +12707,10 @@
           "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261204592040/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://crooz.co.jp/wp-content/uploads/2026/12/%E3%80%90%E9%81%A9%E6%99%82%E9%96%8B%E7%A4%BA%E3%80%9120261204_%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261204592040.pdf"
         },
@@ -12236,7 +12726,7 @@
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-04T12:16:43+00:00",
-      "updated_at": "2026-12-05T02:14:47+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "7003c08b4e166bf2",
@@ -15700,6 +16190,33 @@
       "updated_at": "2026-11-21T01:16:22+00:00"
     },
     {
+      "id": "bb59fbe8fce17846",
+      "published_at": "2026-11-18T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日清紡ホールディングス株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 4807,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.nisshinbo.co.jp/pd/index.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "お問い合わせフォーム",
+      "service_aliases": [],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
+    },
+    {
       "id": "bb8e95db5a3e6193",
       "published_at": "2026-11-18T15:00:00+00:00",
       "disclosed_at": "2026-11-18T15:00:00+00:00",
@@ -18717,7 +19234,16 @@
       "potential_records": null,
       "confidence": "medium",
       "confidence_score": 30,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "36fbb0ad38f87a09",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.mistore.jp/shopping/information/i00492_info.html",
+          "evidence_urls": [
+            "https://www.mistore.jp/shopping/information/i00492_info.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "合同会社ロケットボーイズ",
@@ -18729,7 +19255,7 @@
       "affected_service": "三越伊勢丹オンラインストア",
       "service_aliases": [],
       "added_at": "2026-11-20T07:15:59+00:00",
-      "updated_at": "2026-11-20T07:15:59+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "eafab0d5bc35266d",
@@ -21608,6 +22134,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/phone_appli_karte_qant_web_126600_data_exposure_2026/"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://phoneappli.net/2026/12/20261204-news.html"
         }
       ],
       "affected_system": null,
@@ -21615,7 +22145,7 @@
       "affected_service": "QANT Web",
       "service_aliases": [],
       "added_at": "2026-11-24T10:16:07+00:00",
-      "updated_at": "2026-11-24T10:16:07+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "b0d51947e0683fdd",
@@ -23759,6 +24289,10 @@
           "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261204591707/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://nulab.com/ja/info/20261204_cacoo_04/"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261116581044.pdf"
         },
@@ -23788,7 +24322,7 @@
       "affected_service": "Cacoo",
       "service_aliases": [],
       "added_at": "2026-11-16T05:16:04+00:00",
-      "updated_at": "2026-12-04T17:15:58+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "307eba6e291c0389",
@@ -24001,12 +24535,24 @@
           "evidence_urls": [
             "https://www.noe-j.co.jp/news/%E5%BD%93%E7%A4%BE%E5%88%A9%E7%94%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E3%81%94%E4%BA%88%E7%B4%84/"
           ]
+        },
+        {
+          "incident_id": "e4a22264c4a454f3",
+          "relationship": "affects",
+          "evidence_url": "https://www.matsuya.com/asakusa/notice/2026/1203/8435-2/",
+          "evidence_urls": [
+            "https://www.matsuya.com/asakusa/notice/2026/1203/8435-2/"
+          ]
         }
       ],
       "sources": [
         {
           "name": "satimo list",
           "url": "https://appleworld.co.jp/news/cp6xtywu279"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://appleworld.co.jp/news/3lykpchjc"
         },
         {
           "name": "合同会社ロケットボーイズ",
@@ -24022,7 +24568,7 @@
       "affected_service": "旅行会社向け予約手配システム「Rikisha Easy REZ!」",
       "service_aliases": [],
       "added_at": "2026-11-15T01:15:27+00:00",
-      "updated_at": "2026-12-04T00:14:24+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "104978daf47e55c0",
@@ -25617,6 +26163,14 @@
           ]
         },
         {
+          "incident_id": "36fbb0ad38f87a09",
+          "relationship": "affects",
+          "evidence_url": "https://www.mistore.jp/shopping/information/i00492_info.html",
+          "evidence_urls": [
+            "https://www.mistore.jp/shopping/information/i00492_info.html"
+          ]
+        },
+        {
           "incident_id": "3c35d3e4d5283288",
           "relationship": "affects",
           "evidence_url": "https://cybersecurity-jp.com/news/119099",
@@ -26847,7 +27401,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-12-05T02:14:47+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
@@ -30042,6 +30596,36 @@
       "updated_at": "2026-11-13T09:15:19+00:00"
     },
     {
+      "id": "afe532319cf3577a",
+      "published_at": "2026-11-11T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "北里大学",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 241,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.kitasato-u.ac.jp/jp/news/20261204-05.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "講義サイト(pharm2026)",
+      "service_aliases": [
+        "講義サイト",
+        "pharm2026",
+        "一般教育部物理学単位が薬学部の物理学講義で使用している講義サイト"
+      ],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
+    },
+    {
       "id": "b7ef8900f059e064",
       "published_at": "2026-11-11T15:00:00+00:00",
       "disclosed_at": null,
@@ -31803,6 +32387,41 @@
       ],
       "added_at": "2026-11-11T09:15:59+00:00",
       "updated_at": "2026-11-21T01:16:22+00:00"
+    },
+    {
+      "id": "e4a22264c4a454f3",
+      "published_at": "2026-11-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "松屋",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 360,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "078c49bf61f96ae1",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.matsuya.com/asakusa/notice/2026/1203/8435-2/",
+          "evidence_urls": [
+            "https://www.matsuya.com/asakusa/notice/2026/1203/8435-2/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.matsuya.com/asakusa/notice/2026/1203/8435-2/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "Rikisha Easy REZ!",
+      "service_aliases": [],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "e8869a011b42a736",
@@ -41905,6 +42524,14 @@
           "evidence_urls": [
             "https://cybersecurity-jp.com/news/119851"
           ]
+        },
+        {
+          "incident_id": "fe99ecd9bebef3bb",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.kodaira.tokyo.jp/kurashi/131/131484.html",
+          "evidence_urls": [
+            "https://www.city.kodaira.tokyo.jp/kurashi/131/131484.html"
+          ]
         }
       ],
       "sources": [
@@ -41946,7 +42573,7 @@
         "テケト"
       ],
       "added_at": "2026-11-08T10:15:44+00:00",
-      "updated_at": "2026-12-05T12:16:51+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "c89b09432d3c8d61",
@@ -48150,11 +48777,24 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "5cfc9d8b9ea065d0",
+          "relationship": "affects",
+          "evidence_url": "https://www.fdma.go.jp/pressrelease/houdou/items/20261204_kouiki_cyousei_fuseisyutoku_01.pdf",
+          "evidence_urls": [
+            "https://www.fdma.go.jp/pressrelease/houdou/items/20261204_kouiki_cyousei_fuseisyutoku_01.pdf"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261116580960/"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.icubedsystems.com/news/post_20261116/"
         },
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
@@ -48174,7 +48814,7 @@
       "affected_service": "CLOMO MDM",
       "service_aliases": [],
       "added_at": "2026-11-16T10:15:49+00:00",
-      "updated_at": "2026-11-16T20:15:47+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "afc91125741205f2",
@@ -83467,6 +84107,14 @@
           ]
         },
         {
+          "incident_id": "a38a6120cfc265f0",
+          "relationship": "affects",
+          "evidence_url": "https://www.town.waki.lg.jp/soshiki/1/10052.html",
+          "evidence_urls": [
+            "https://www.town.waki.lg.jp/soshiki/1/10052.html"
+          ]
+        },
+        {
           "incident_id": "a7475b190ecd48f1",
           "relationship": "affects",
           "evidence_url": "https://www.city.koga.fukuoka.jp/news/d/6738",
@@ -83699,7 +84347,7 @@
       "affected_service": "SpeeCAN RAIDEN",
       "service_aliases": [],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-05T02:14:47+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "196233ffeb2e2379",
@@ -90041,6 +90689,33 @@
       "updated_at": "2026-11-18T17:16:21+00:00"
     },
     {
+      "id": "4207e3be4fda17ef",
+      "published_at": "2026-09-10T15:00:00+00:00",
+      "disclosed_at": "2026-09-15T15:00:00+00:00",
+      "organization": "Helpfeel",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 23620000,
+      "confidence": "medium",
+      "confidence_score": 35,
+      "related": [],
+      "sources": [
+        {
+          "name": "Westeria list",
+          "url": "https://westeria.jp/security-incidents/cases/gyazo-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "Gyazo",
+      "service_aliases": [],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-06T02:16:21+00:00"
+    },
+    {
       "id": "a178b5edf8848999",
       "published_at": "2026-09-09T15:00:00+00:00",
       "disclosed_at": "2026-11-08T15:00:00+00:00",
@@ -91093,10 +91768,14 @@
         "data leak"
       ],
       "potential_records": 3179454,
-      "confidence": "medium",
-      "confidence_score": 30,
+      "confidence": "high",
+      "confidence_score": 90,
       "related": [],
       "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://2rinkan.jp/annai/app-restart/"
+        },
         {
           "name": "legalagent list",
           "url": "https://2rinkan.jp/annai/20260423/"
@@ -91107,7 +91786,7 @@
       "affected_service": "公式アプリ",
       "service_aliases": [],
       "added_at": "2026-12-02T22:16:06+00:00",
-      "updated_at": "2026-12-02T22:16:06+00:00"
+      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "16c96d334af3d492",
