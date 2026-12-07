@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-07T10:16:41+00:00",
-  "total": 2060,
+  "updated_at": "2026-12-07T11:16:19+00:00",
+  "total": 2062,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-07"
@@ -210,7 +210,7 @@
     },
     {
       "date": "2026-10-29",
-      "count": 43
+      "count": 44
     },
     {
       "date": "2026-10-30",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 5
+      "count": 6
     }
   ],
   "incidents": [
@@ -403,6 +403,42 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-07T00:16:12+00:00",
       "updated_at": "2026-12-07T00:16:12+00:00"
+    },
+    {
+      "id": "500b3fef61eabb9d",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "九州大学",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "671c427eadb6fc63",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.kyushu-u.ac.jp/ja/notices/view/3221",
+          "evidence_urls": [
+            "https://www.kyushu-u.ac.jp/ja/notices/view/3221"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "九州大学 / Kyushu University",
+          "url": "https://www.kyushu-u.ac.jp/ja/notices/view/3221"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "寄附講座ウェブサイト",
+      "service_aliases": [],
+      "added_at": "2026-12-07T11:16:19+00:00",
+      "updated_at": "2026-12-07T11:16:19+00:00"
     },
     {
       "id": "a1f0af6f77992be6",
@@ -4035,6 +4071,10 @@
           "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261201589463/"
         },
         {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261207592745/"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261201589463.pdf"
         },
@@ -4048,7 +4088,7 @@
       "affected_service": "社内文書管理システム",
       "service_aliases": [],
       "added_at": "2026-12-02T10:15:28+00:00",
-      "updated_at": "2026-12-07T10:16:41+00:00"
+      "updated_at": "2026-12-07T11:16:19+00:00"
     },
     {
       "id": "27cf7c3a446a547a",
@@ -55681,6 +55721,41 @@
       "updated_at": "2026-11-18T05:16:01+00:00"
     },
     {
+      "id": "d00190a56fb70615",
+      "published_at": "2026-10-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "九州大学",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 37023,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "e0bf7f8e71d6ba85",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.kyushu-u.ac.jp/ja/notices/view/3221",
+          "evidence_urls": [
+            "https://www.kyushu-u.ac.jp/ja/notices/view/3221"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "九州大学 / Kyushu University",
+          "url": "https://www.kyushu-u.ac.jp/ja/notices/view/3221"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "ANPIC",
+      "service_aliases": [],
+      "added_at": "2026-12-07T11:16:19+00:00",
+      "updated_at": "2026-12-07T11:16:19+00:00"
+    },
+    {
       "id": "dc30006ed60b8231",
       "published_at": "2026-10-28T15:00:00+00:00",
       "disclosed_at": "2026-11-19T15:00:00+00:00",
@@ -59873,6 +59948,14 @@
           ]
         },
         {
+          "incident_id": "d00190a56fb70615",
+          "relationship": "affects",
+          "evidence_url": "https://www.kyushu-u.ac.jp/ja/notices/view/3221",
+          "evidence_urls": [
+            "https://www.kyushu-u.ac.jp/ja/notices/view/3221"
+          ]
+        },
+        {
           "incident_id": "d034681f0ee00efd",
           "relationship": "affects",
           "evidence_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xZ2lCbk1rbmlwQlkwb09SVW5EVmtxa3VRUGs5aXpzTXUyUFozWnJ4MnVlVjZwVHJmcTFqSTd3bUZXZUtqek51STloUG51cVo2eWZZVFhsa3RlbE1vZVJKTXNhMVRweVliS3BtNQ?oc=5",
@@ -60338,7 +60421,7 @@
         }
       ],
       "added_at": "2026-10-29T01:16:22+00:00",
-      "updated_at": "2026-12-06T03:16:34+00:00"
+      "updated_at": "2026-12-07T11:16:19+00:00"
     },
     {
       "id": "e9aee8b5e4ee9ebb",
@@ -82021,6 +82104,14 @@
           ]
         },
         {
+          "incident_id": "500b3fef61eabb9d",
+          "relationship": "affects",
+          "evidence_url": "https://www.kyushu-u.ac.jp/ja/notices/view/3221",
+          "evidence_urls": [
+            "https://www.kyushu-u.ac.jp/ja/notices/view/3221"
+          ]
+        },
+        {
           "incident_id": "600545e2cdc0914b",
           "relationship": "affects",
           "evidence_url": "https://www.odakyu.jp/support/makhce0000003mqi-att/makhce0000003mqp.pdf",
@@ -82482,7 +82573,7 @@
       "affected_system": "Studio cloud environment",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T11:10:22+00:00",
-      "updated_at": "2026-12-07T10:16:41+00:00"
+      "updated_at": "2026-12-07T11:16:19+00:00"
     },
     {
       "id": "7a4c57d5a37c3971",
@@ -93090,6 +93181,10 @@
         {
           "name": "Westeria list",
           "url": "https://westeria.jp/security-incidents/cases/sakura-internet-2026/"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.sakura.ad.jp/corporate/information/newsreleases/2026/08/19/1968225633/"
         }
       ],
       "affected_system": null,
@@ -93111,7 +93206,7 @@
         }
       ],
       "added_at": "2026-12-03T12:16:57+00:00",
-      "updated_at": "2026-12-04T02:16:25+00:00"
+      "updated_at": "2026-12-07T11:16:19+00:00"
     },
     {
       "id": "f6e739d2d64628d4",
@@ -94006,10 +94101,6 @@
     "ae9282b91546de03": "b2b47aa569e15218",
     "c583ae374858d441": "e1f29bc909e7426f",
     "f59a711d4476a7fe": "e350657755c1d562",
-    "09c388ae90754d2c": "bc565046df2e88d6",
-    "497516621efc79c2": "bc565046df2e88d6",
-    "c5b12d5da9f4290f": "bc565046df2e88d6",
-    "b4ddb9afcf984268": "bc565046df2e88d6",
     "8b7d9b3cba0b6490": "933d34557d02f202",
     "792c9e594566f60a": "aa9bc3fcfc85d71d",
     "4cc0594ace8794e0": "2639da70d5b68f2c",
@@ -94063,6 +94154,10 @@
     "cfc1701c27ff92d9": "0a08a3f6bcd30b82",
     "e80bff11b2197b98": "d596ddaea3a9b78e",
     "c0c4c7ae495d6d81": "671c427eadb6fc63",
-    "63843e6e286f4c91": "6e3ef96c70be6891"
+    "63843e6e286f4c91": "6e3ef96c70be6891",
+    "09c388ae90754d2c": "bc565046df2e88d6",
+    "497516621efc79c2": "bc565046df2e88d6",
+    "c5b12d5da9f4290f": "bc565046df2e88d6",
+    "b4ddb9afcf984268": "bc565046df2e88d6"
   }
 }
