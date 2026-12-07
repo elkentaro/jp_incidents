@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-07T02:16:25+00:00",
-  "total": 2047,
+  "updated_at": "2026-12-07T03:16:23+00:00",
+  "total": 2049,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-07"
@@ -270,7 +270,7 @@
     },
     {
       "date": "2026-11-13",
-      "count": 81
+      "count": 82
     },
     {
       "date": "2026-11-14",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 1
+      "count": 2
     }
   ],
   "incidents": [
@@ -403,6 +403,42 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-07T00:16:12+00:00",
       "updated_at": "2026-12-07T00:16:12+00:00"
+    },
+    {
+      "id": "fd3720a1fc87bad6",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日本経済新聞社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1646,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "1084e14066d4c826",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.co.jp/nikkeiinfo/news/information/1547.html",
+          "evidence_urls": [
+            "https://www.nikkei.co.jp/nikkeiinfo/news/information/1547.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.nikkei.co.jp/nikkeiinfo/news/information/1547.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "グーグルワークスペース",
+      "service_aliases": [],
+      "added_at": "2026-12-07T03:16:23+00:00",
+      "updated_at": "2026-12-07T03:16:23+00:00"
     },
     {
       "id": "0522ff5ba3714ddf",
@@ -920,6 +956,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/41f6d5a2d42d65ea00c001fcd2be27aca8256468"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/"
         }
       ],
       "affected_system": null,
@@ -927,7 +967,7 @@
       "affected_service": "Josys",
       "service_aliases": [],
       "added_at": "2026-12-07T00:16:12+00:00",
-      "updated_at": "2026-12-07T02:16:25+00:00"
+      "updated_at": "2026-12-07T03:16:23+00:00"
     },
     {
       "id": "36fbb0ad38f87a09",
@@ -13841,6 +13881,10 @@
           "url": "https://cybersecurity-jp.com/news/119848"
         },
         {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/valuehr-health-checkup-data-breach-128926-20261204/"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261204592042.pdf"
         },
@@ -13858,7 +13902,7 @@
       "affected_service": "バリューカフェテリア®システム",
       "service_aliases": [],
       "added_at": "2026-11-27T06:16:39+00:00",
-      "updated_at": "2026-12-05T12:16:51+00:00"
+      "updated_at": "2026-12-07T03:16:23+00:00"
     },
     {
       "id": "8a9e909ca4e9411e",
@@ -27682,6 +27726,14 @@
           ]
         },
         {
+          "incident_id": "a7ae2db3c9bf99d5",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/vook-karte-data-breach-after-contract-termination-202612/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/vook-karte-data-breach-after-contract-termination-202612/"
+          ]
+        },
+        {
           "incident_id": "a7b7f83b618baa46",
           "relationship": "affects",
           "evidence_url": "https://www.susanoo-m.com/news/detail/id=21277",
@@ -28234,7 +28286,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-12-07T00:16:12+00:00"
+      "updated_at": "2026-12-07T03:16:23+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
@@ -28465,6 +28517,42 @@
       "date_basis": "discovery",
       "added_at": "2026-11-20T06:17:27+00:00",
       "updated_at": "2026-11-20T16:16:05+00:00"
+    },
+    {
+      "id": "a7ae2db3c9bf99d5",
+      "published_at": "2026-11-12T15:00:00+00:00",
+      "disclosed_at": "2026-12-03T15:00:00+00:00",
+      "organization": "株式会社Vook",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/vook-karte-data-breach-after-contract-termination-202612/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/vook-karte-data-breach-after-contract-termination-202612/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/vook-karte-data-breach-after-contract-termination-202612/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "Vook",
+      "service_aliases": [],
+      "added_at": "2026-12-07T03:16:23+00:00",
+      "updated_at": "2026-12-07T03:16:23+00:00"
     },
     {
       "id": "a82d90aaa15a47e6",
@@ -90103,7 +90191,16 @@
       "potential_records": 6353,
       "confidence": "medium",
       "confidence_score": 50,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "fd3720a1fc87bad6",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.co.jp/nikkeiinfo/news/information/1547.html",
+          "evidence_urls": [
+            "https://www.nikkei.co.jp/nikkeiinfo/news/information/1547.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "ASCII.jp",
@@ -90133,7 +90230,7 @@
       "affected_service": "マイクロソフト365",
       "service_aliases": [],
       "added_at": "2026-12-01T05:16:22+00:00",
-      "updated_at": "2026-12-03T05:16:17+00:00"
+      "updated_at": "2026-12-07T03:16:23+00:00"
     },
     {
       "id": "25fd83ac16efb188",
