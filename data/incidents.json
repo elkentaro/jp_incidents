@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-07T17:16:28+00:00",
-  "total": 2068,
+  "updated_at": "2026-12-07T18:16:46+00:00",
+  "total": 2076,
   "date_range": {
     "start": "2024-11-25",
-    "end": "2026-12-07"
+    "end": "2026-12-08"
   },
   "daily_counts_90d": [
     {
@@ -154,7 +154,7 @@
     },
     {
       "date": "2026-10-16",
-      "count": 40
+      "count": 41
     },
     {
       "date": "2026-10-17",
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 30
+      "count": 32
     },
     {
       "date": "2026-12-04",
@@ -362,14 +362,74 @@
     },
     {
       "date": "2026-12-07",
-      "count": 10
+      "count": 13
     },
     {
       "date": "2026-12-08",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "b60af7358a007103",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "厚生労働省",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77887.html"
+        },
+        {
+          "name": "47NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53cDNjNGFicWRSUkFmNnZ4clhFb0JTdnNjcDFnTjUtU2J6UVRIcHVUTzQxVkQ1cUY1U1psNWpUbDlBdmRBN19xUXlZNA?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "認定臨床研究審査委員会申請・情報公開システム / 再生医療等の各種申請等のオンライン手続サイト(e-再生医療) / 利益相反管理データベース / 研究倫理審査委員会報告システム / 臨床研究等提出・公開システム",
+      "service_aliases": [],
+      "affected_services": [
+        "認定臨床研究審査委員会申請・情報公開システム",
+        "再生医療等の各種申請等のオンライン手続サイト(e-再生医療)",
+        "利益相反管理データベース",
+        "研究倫理審査委員会報告システム",
+        "臨床研究等提出・公開システム"
+      ],
+      "service_details": [
+        {
+          "name": "認定臨床研究審査委員会申請・情報公開システム",
+          "aliases": []
+        },
+        {
+          "name": "再生医療等の各種申請等のオンライン手続サイト(e-再生医療)",
+          "aliases": []
+        },
+        {
+          "name": "利益相反管理データベース",
+          "aliases": []
+        },
+        {
+          "name": "研究倫理審査委員会報告システム",
+          "aliases": []
+        },
+        {
+          "name": "臨床研究等提出・公開システム",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-07T18:16:45+00:00",
+      "updated_at": "2026-12-07T18:16:45+00:00"
+    },
     {
       "id": "4a7ff997aaf44170",
       "published_at": "2026-12-06T15:00:00+00:00",
@@ -480,6 +540,56 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-07T06:16:00+00:00",
       "updated_at": "2026-12-07T06:16:00+00:00"
+    },
+    {
+      "id": "aa1d501ed1d8d19f",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "港区",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 426,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "6006cf4124823a19",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.minato.tokyo.jp/kodomokatei/kodomokatei1207.html",
+          "evidence_urls": [
+            "https://www.city.minato.tokyo.jp/kodomokatei/kodomokatei1207.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "港区 / Minato",
+          "url": "https://www.city.minato.tokyo.jp/kodomokatei/kodomokatei1207.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "産前産後家事・育児支援サービス / ひとり親家庭ホームヘルプサービス",
+      "service_aliases": [],
+      "affected_services": [
+        "産前産後家事・育児支援サービス",
+        "ひとり親家庭ホームヘルプサービス"
+      ],
+      "service_details": [
+        {
+          "name": "産前産後家事・育児支援サービス",
+          "aliases": []
+        },
+        {
+          "name": "ひとり親家庭ホームヘルプサービス",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-07T18:16:45+00:00",
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "cc4710a34800e85c",
@@ -661,12 +771,16 @@
         {
           "name": "亜州日報",
           "url": "https://japan.ajunews.com/view/20261207140470610"
+        },
+        {
+          "name": "매일경제",
+          "url": "https://www.mk.co.kr/jp/business/12227689"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-07T04:16:21+00:00",
-      "updated_at": "2026-12-07T17:16:28+00:00"
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "61219f82718a20be",
@@ -690,6 +804,18 @@
         {
           "name": "47NEWS",
           "url": "https://www.47news.jp/15343963.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/32e3f1b3981a8413a7ca8af43750604a4b3f0c0f"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/d44fc93d-3b3a-4aba-ae42-673f0f518d14"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/189098"
         }
       ],
       "affected_system": null,
@@ -697,7 +823,7 @@
       "affected_service": "SEIBU PRINCE CLUB",
       "service_aliases": [],
       "added_at": "2026-12-07T17:16:28+00:00",
-      "updated_at": "2026-12-07T17:16:28+00:00"
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "9a6faa985909245d",
@@ -717,6 +843,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/3af1085628a8e258357601cf7e9054d3174f4060"
+        },
+        {
+          "name": "INTERNET Watch",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2162645.html"
         }
       ],
       "affected_system": null,
@@ -724,7 +854,7 @@
       "affected_service": "アルファメール2",
       "service_aliases": [],
       "added_at": "2026-12-07T17:16:28+00:00",
-      "updated_at": "2026-12-07T17:16:28+00:00"
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "e42e9a81358bb0c8",
@@ -744,6 +874,18 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/462306a7b4cde2e7a0a1ac6cf3d4c2de3dde3fd3"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/32e3f1b3981a8413a7ca8af43750604a4b3f0c0f"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/189098"
+        },
+        {
+          "name": "朝日新聞",
+          "url": "https://www.asahi.com/articles/ASVD73RWPVD7ULFA025M.html"
         }
       ],
       "affected_system": null,
@@ -751,7 +893,81 @@
       "affected_service": "西武・プリンスホテルズワールドワイドの会員サイト",
       "service_aliases": [],
       "added_at": "2026-12-07T17:16:28+00:00",
-      "updated_at": "2026-12-07T17:16:28+00:00"
+      "updated_at": "2026-12-07T18:16:45+00:00"
+    },
+    {
+      "id": "51a4bd199c9d493f",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "スカラコミュニケーションズ",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "ee4cbc624164ebfa",
+          "relationship": "affects",
+          "evidence_url": "https://www.nikkinonline.com/article/445846",
+          "evidence_urls": [
+            "https://www.nikkinonline.com/article/445846"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ニッキンONLINE",
+          "url": "https://www.nikkinonline.com/article/445846"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-07T18:16:45+00:00",
+      "updated_at": "2026-12-07T18:16:45+00:00"
+    },
+    {
+      "id": "ee4cbc624164ebfa",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": "2026-12-06T15:00:00+00:00",
+      "organization": "損保ジャパン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "51a4bd199c9d493f",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.nikkinonline.com/article/445846",
+          "evidence_urls": [
+            "https://www.nikkinonline.com/article/445846"
+          ]
+        },
+        {
+          "incident_id": "b8347963d4368d00",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkinonline.com/article/445846",
+          "evidence_urls": [
+            "https://www.nikkinonline.com/article/445846"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ニッキンONLINE",
+          "url": "https://www.nikkinonline.com/article/445846"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-07T18:16:45+00:00",
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "0522ff5ba3714ddf",
@@ -2801,16 +3017,21 @@
       ],
       "affected_system": null,
       "date_basis": "publication",
-      "affected_service": "オンラインチケット / 109シネマズ シネマポイント会員情報 / オンラインチケット販売",
+      "affected_service": "オンラインチケット / 109シネマズ シネマポイント会員 / 109シネマズ シネマポイント会員情報 / オンラインチケット販売",
       "service_aliases": [],
       "affected_services": [
         "オンラインチケット",
+        "109シネマズ シネマポイント会員",
         "109シネマズ シネマポイント会員情報",
         "オンラインチケット販売"
       ],
       "service_details": [
         {
           "name": "オンラインチケット",
+          "aliases": []
+        },
+        {
+          "name": "109シネマズ シネマポイント会員",
           "aliases": []
         },
         {
@@ -2823,7 +3044,7 @@
         }
       ],
       "added_at": "2026-12-03T09:16:33+00:00",
-      "updated_at": "2026-12-07T02:16:25+00:00"
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "02cfd837f0684cbe",
@@ -2857,6 +3078,10 @@
           "url": "https://www.rikuden.co.jp/hokulink/attach/oshirase20261204-1.pdf"
         },
         {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-07-04/"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/4d08deb2fba2874ddf4c88a3bd5c15c958983d35"
         },
@@ -2874,7 +3099,7 @@
       "affected_service": "ほくリンク",
       "service_aliases": [],
       "added_at": "2026-12-04T15:39:45+00:00",
-      "updated_at": "2026-12-07T00:16:12+00:00"
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "125467c33b6a6363",
@@ -3374,6 +3599,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "543fac3e26b9fc5d",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.mhlw.go.jp/stf/newpage_77767.html",
+          "evidence_urls": [
+            "https://www.mhlw.go.jp/stf/newpage_77767.html"
+          ]
+        },
+        {
           "incident_id": "d3f8753ec87b615e",
           "relationship": "same_organization",
           "evidence_url": "https://www.mhlw.go.jp/stf/newpage_77767.html",
@@ -3425,7 +3658,7 @@
       "affected_service": "共育プロジェクト",
       "service_aliases": [],
       "added_at": "2026-12-03T07:16:23+00:00",
-      "updated_at": "2026-12-04T15:49:28+00:00"
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "ca29b36ca1ba80ed",
@@ -3588,6 +3821,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/931c28474d32eecc24f7b2d0390bcafc2bc62db1"
+        },
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-07-02/"
         }
       ],
       "affected_system": null,
@@ -3609,7 +3846,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-06T13:17:31+00:00"
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "fb2f2162c0c10838",
@@ -4027,6 +4264,40 @@
       "updated_at": "2026-12-03T08:16:07+00:00"
     },
     {
+      "id": "4150e22988637f65",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社コクーンエイト",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "543fac3e26b9fc5d",
+          "relationship": "affects",
+          "evidence_url": "https://www.mhlw.go.jp/stf/newpage_77767.html",
+          "evidence_urls": [
+            "https://www.mhlw.go.jp/stf/newpage_77767.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.mhlw.go.jp",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77767.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-07T18:16:45+00:00",
+      "updated_at": "2026-12-07T18:16:45+00:00"
+    },
+    {
       "id": "427930738ffc28e8",
       "published_at": "2026-12-02T15:00:00+00:00",
       "disclosed_at": null,
@@ -4061,6 +4332,48 @@
       "service_aliases": [],
       "added_at": "2026-12-04T04:17:02+00:00",
       "updated_at": "2026-12-04T04:17:02+00:00"
+    },
+    {
+      "id": "543fac3e26b9fc5d",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社博報堂",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "4150e22988637f65",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.mhlw.go.jp/stf/newpage_77767.html",
+          "evidence_urls": [
+            "https://www.mhlw.go.jp/stf/newpage_77767.html"
+          ]
+        },
+        {
+          "incident_id": "ad3f94368f20d24f",
+          "relationship": "affects",
+          "evidence_url": "https://www.mhlw.go.jp/stf/newpage_77767.html",
+          "evidence_urls": [
+            "https://www.mhlw.go.jp/stf/newpage_77767.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.mhlw.go.jp",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77767.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-07T18:16:45+00:00",
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "84b6c5f92a9e8364",
@@ -18395,6 +18708,14 @@
           ]
         },
         {
+          "incident_id": "aa1d501ed1d8d19f",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.minato.tokyo.jp/kodomokatei/kodomokatei1207.html",
+          "evidence_urls": [
+            "https://www.city.minato.tokyo.jp/kodomokatei/kodomokatei1207.html"
+          ]
+        },
+        {
           "incident_id": "ed6c5f4e2b6ceef7",
           "relationship": "affects",
           "evidence_url": "https://www.city.chuo.lg.jp/a0020/kosodate/kosodate/hitorioya/kashitsuke/homehelp1204.html",
@@ -18412,7 +18733,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-19T08:17:17+00:00",
-      "updated_at": "2026-12-04T15:14:11+00:00"
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "78368eb07f53ad8c",
@@ -31481,12 +31802,16 @@
         {
           "name": "legalagent list",
           "url": "https://www.city.koka.lg.jp/item/45076.htm"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193816"
         }
       ],
       "affected_service": "音声放送システム",
       "service_aliases": [],
       "added_at": "2026-11-12T21:15:22+00:00",
-      "updated_at": "2026-11-14T12:25:39+00:00"
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "289107dce97c57e4",
@@ -41029,7 +41354,16 @@
       "potential_records": 23356000,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "3f4daae49cf69615",
+          "relationship": "affects",
+          "evidence_url": "https://www.designphil.co.jp/information/news/entry-8739/",
+          "evidence_urls": [
+            "https://www.designphil.co.jp/information/news/entry-8739/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "legalagent list",
@@ -41051,7 +41385,7 @@
       "affected_service": "ショップサーブ",
       "service_aliases": [],
       "added_at": "2026-11-06T00:16:04+00:00",
-      "updated_at": "2026-12-07T07:16:38+00:00"
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "53104c066ce8eb19",
@@ -45293,6 +45627,14 @@
           "evidence_urls": [
             "https://cybersecurity-jp.com/news/118149"
           ]
+        },
+        {
+          "incident_id": "ee4cbc624164ebfa",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkinonline.com/article/445846",
+          "evidence_urls": [
+            "https://www.nikkinonline.com/article/445846"
+          ]
         }
       ],
       "sources": [
@@ -45324,7 +45666,7 @@
       "affected_service": "自動車保険の問い合わせや受付管理",
       "service_aliases": [],
       "added_at": "2026-11-05T07:17:31+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "cd71aceb5c7b95e3",
@@ -80391,6 +80733,39 @@
       "updated_at": "2026-11-12T08:18:15+00:00"
     },
     {
+      "id": "0e0b5778f725afd8",
+      "published_at": "2026-10-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "岐阜県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "671c427eadb6fc63",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.gifu.lg.jp/site/pressrelease/522624.html",
+          "evidence_urls": [
+            "https://www.pref.gifu.lg.jp/site/pressrelease/522624.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.pref.gifu.lg.jp/site/pressrelease/522624.html"
+        }
+      ],
+      "affected_service": "「GIFU新事業共創チャレンジプログラム」イベント告知ホームページ",
+      "service_aliases": [],
+      "added_at": "2026-12-07T18:16:45+00:00",
+      "updated_at": "2026-12-07T18:16:45+00:00"
+    },
+    {
       "id": "0e85b6a78789d2b4",
       "published_at": "2026-10-15T15:00:00+00:00",
       "disclosed_at": null,
@@ -82197,6 +82572,14 @@
           ]
         },
         {
+          "incident_id": "0e0b5778f725afd8",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.gifu.lg.jp/site/pressrelease/522624.html",
+          "evidence_urls": [
+            "https://www.pref.gifu.lg.jp/site/pressrelease/522624.html"
+          ]
+        },
+        {
           "incident_id": "0e5a5f861e9983dc",
           "relationship": "affects",
           "evidence_url": "https://www.kts-tv.co.jp/plus/single.html?id=277",
@@ -82796,7 +83179,7 @@
       "affected_system": "Studio cloud environment",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T11:10:22+00:00",
-      "updated_at": "2026-12-07T11:16:19+00:00"
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "7a4c57d5a37c3971",
@@ -93510,6 +93893,56 @@
       ],
       "added_at": "2026-10-21T00:07:38+00:00",
       "updated_at": "2026-11-17T02:16:00+00:00"
+    },
+    {
+      "id": "3f4daae49cf69615",
+      "published_at": "2026-08-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "デザインフィル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "5161f27853dab246",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.designphil.co.jp/information/news/entry-8739/",
+          "evidence_urls": [
+            "https://www.designphil.co.jp/information/news/entry-8739/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.designphil.co.jp/information/news/entry-8739/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ミドリオンラインストア / タッチアンドフロー オンラインショップ",
+      "service_aliases": [],
+      "affected_services": [
+        "ミドリオンラインストア",
+        "タッチアンドフロー オンラインショップ"
+      ],
+      "service_details": [
+        {
+          "name": "ミドリオンラインストア",
+          "aliases": []
+        },
+        {
+          "name": "タッチアンドフロー オンラインショップ",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-07T18:16:45+00:00",
+      "updated_at": "2026-12-07T18:16:45+00:00"
     },
     {
       "id": "15b3768a87b51871",
