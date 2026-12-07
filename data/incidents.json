@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-07T22:22:18+00:00",
+  "updated_at": "2026-12-07T23:21:44+00:00",
   "total": 2080,
   "date_range": {
     "start": "2024-11-25",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 3
+      "count": 2
     }
   ],
   "incidents": [
@@ -436,31 +436,6 @@
         }
       ],
       "added_at": "2026-12-07T18:16:45+00:00",
-      "updated_at": "2026-12-07T20:20:54+00:00"
-    },
-    {
-      "id": "bd291b1da53f1b71",
-      "published_at": "2026-12-07T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "八王子学園",
-      "incident_type": "ransomware",
-      "incident_categories": [
-        "ransomware",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "high",
-      "confidence_score": 90,
-      "related": [],
-      "sources": [
-        {
-          "name": "legalagent list",
-          "url": "https://www.hachioji.ed.jp/information/urgent/4997/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "added_at": "2026-12-07T20:20:54+00:00",
       "updated_at": "2026-12-07T20:20:54+00:00"
     },
     {
@@ -853,53 +828,6 @@
       "updated_at": "2026-12-07T19:33:00+00:00"
     },
     {
-      "id": "61219f82718a20be",
-      "published_at": "2026-12-06T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "西武・プリンスホテルズワールドワイド",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 2860000,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/3201f2a87a431ea5d33a83b2a5e603c1557c6b13"
-        },
-        {
-          "name": "47NEWS",
-          "url": "https://www.47news.jp/15343963.html"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/32e3f1b3981a8413a7ca8af43750604a4b3f0c0f"
-        },
-        {
-          "name": "BigGo ファイナンス",
-          "url": "https://finance.biggo.jp/news/d44fc93d-3b3a-4aba-ae42-673f0f518d14"
-        },
-        {
-          "name": "ビジネス+IT",
-          "url": "https://www.sbbit.jp/article/cont1/189098"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/c549e79175934c6de764a50d42562c1f5f5c0f8c"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "affected_service": "SEIBU PRINCE CLUB",
-      "service_aliases": [],
-      "added_at": "2026-12-07T17:16:28+00:00",
-      "updated_at": "2026-12-07T20:20:54+00:00"
-    },
-    {
       "id": "6e2e90f9768a690d",
       "published_at": "2026-12-06T15:00:00+00:00",
       "disclosed_at": null,
@@ -982,6 +910,10 @@
       "related": [],
       "sources": [
         {
+          "name": "西武ホールディングス",
+          "url": "https://ssl4.eir-parts.net/doc/9024/announcement/126932/00.pdf"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/462306a7b4cde2e7a0a1ac6cf3d4c2de3dde3fd3"
         },
@@ -1000,14 +932,32 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/c549e79175934c6de764a50d42562c1f5f5c0f8c"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/3201f2a87a431ea5d33a83b2a5e603c1557c6b13"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
-      "affected_service": "西武・プリンスホテルズワールドワイドの会員サイト",
+      "affected_service": "西武・プリンスホテルズワールドワイドの会員サイト / SEIBU PRINCE CLUB",
       "service_aliases": [],
+      "affected_services": [
+        "西武・プリンスホテルズワールドワイドの会員サイト",
+        "SEIBU PRINCE CLUB"
+      ],
+      "service_details": [
+        {
+          "name": "西武・プリンスホテルズワールドワイドの会員サイト",
+          "aliases": []
+        },
+        {
+          "name": "SEIBU PRINCE CLUB",
+          "aliases": []
+        }
+      ],
       "added_at": "2026-12-07T17:16:28+00:00",
-      "updated_at": "2026-12-07T20:20:54+00:00"
+      "updated_at": "2026-12-07T23:21:44+00:00"
     },
     {
       "id": "51a4bd199c9d493f",
@@ -1041,6 +991,40 @@
       "date_basis": "publication",
       "added_at": "2026-12-07T18:16:45+00:00",
       "updated_at": "2026-12-07T18:16:45+00:00"
+    },
+    {
+      "id": "e1ddf772ce5e1dce",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "PWM日本証券",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 42000,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "b4321187baf9f9bb",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pwm.co.jp/archives/176758",
+          "evidence_urls": [
+            "https://www.pwm.co.jp/archives/176758"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.pwm.co.jp",
+          "url": "https://www.pwm.co.jp/archives/176758"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-07T23:21:44+00:00",
+      "updated_at": "2026-12-07T23:21:44+00:00"
     },
     {
       "id": "ee4cbc624164ebfa",
@@ -5231,7 +5215,16 @@
       "potential_records": 42000,
       "confidence": "high",
       "confidence_score": 80,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "e1ddf772ce5e1dce",
+          "relationship": "affects",
+          "evidence_url": "https://www.pwm.co.jp/archives/176758",
+          "evidence_urls": [
+            "https://www.pwm.co.jp/archives/176758"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
@@ -5241,7 +5234,7 @@
       "affected_service": "KIZUNA-X",
       "service_aliases": [],
       "added_at": "2026-12-07T19:33:00+00:00",
-      "updated_at": "2026-12-07T19:33:00+00:00"
+      "updated_at": "2026-12-07T23:21:44+00:00"
     },
     {
       "id": "35aa20a7afbe6055",
@@ -94250,6 +94243,31 @@
       "updated_at": "2026-12-07T10:16:41+00:00"
     },
     {
+      "id": "bd291b1da53f1b71",
+      "published_at": "2026-07-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "八王子学園",
+      "incident_type": "ransomware",
+      "incident_categories": [
+        "ransomware",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.hachioji.ed.jp/information/urgent/4997/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-07T20:20:54+00:00",
+      "updated_at": "2026-12-07T23:21:44+00:00"
+    },
+    {
       "id": "d7c88268fb86c8ce",
       "published_at": "2026-07-12T15:00:00+00:00",
       "disclosed_at": "2026-07-12T15:00:00+00:00",
@@ -95037,6 +95055,7 @@
     "09c388ae90754d2c": "bc565046df2e88d6",
     "497516621efc79c2": "bc565046df2e88d6",
     "c5b12d5da9f4290f": "bc565046df2e88d6",
-    "b4ddb9afcf984268": "bc565046df2e88d6"
+    "b4ddb9afcf984268": "bc565046df2e88d6",
+    "61219f82718a20be": "e42e9a81358bb0c8"
   }
 }
