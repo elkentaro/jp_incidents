@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-07T19:33:00+00:00",
-  "total": 2077,
+  "updated_at": "2026-12-07T20:20:54+00:00",
+  "total": 2079,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-08"
@@ -362,11 +362,11 @@
     },
     {
       "date": "2026-12-07",
-      "count": 13
+      "count": 14
     },
     {
       "date": "2026-12-08",
-      "count": 1
+      "count": 2
     }
   ],
   "incidents": [
@@ -396,6 +396,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/3868f63b138d9031dbb48081c581cb2bdf94cd0a"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxbWgxemQwd2lLY19HRzVQYl9CbVBLQ2JHcFNIMThXQnFWR3VPcVZIM2hYdV9qRENqclRzMWpMTnc4c0FGRUU2Rmlmd1VoSEIydHh0YVFhMFhjWjg4QVIzd29zQzRweDBHUmJrNlVmSlVPNXZpTzRjckxRUWJXaFU?oc=5"
         }
       ],
       "affected_system": null,
@@ -432,7 +436,32 @@
         }
       ],
       "added_at": "2026-12-07T18:16:45+00:00",
-      "updated_at": "2026-12-07T19:33:00+00:00"
+      "updated_at": "2026-12-07T20:20:54+00:00"
+    },
+    {
+      "id": "bd291b1da53f1b71",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "八王子学園",
+      "incident_type": "ransomware",
+      "incident_categories": [
+        "ransomware",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.hachioji.ed.jp/information/urgent/4997/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-07T20:20:54+00:00",
+      "updated_at": "2026-12-07T20:20:54+00:00"
     },
     {
       "id": "4a7ff997aaf44170",
@@ -824,6 +853,10 @@
         {
           "name": "ビジネス+IT",
           "url": "https://www.sbbit.jp/article/cont1/189098"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/c549e79175934c6de764a50d42562c1f5f5c0f8c"
         }
       ],
       "affected_system": null,
@@ -831,7 +864,43 @@
       "affected_service": "SEIBU PRINCE CLUB",
       "service_aliases": [],
       "added_at": "2026-12-07T17:16:28+00:00",
-      "updated_at": "2026-12-07T18:16:45+00:00"
+      "updated_at": "2026-12-07T20:20:54+00:00"
+    },
+    {
+      "id": "6e2e90f9768a690d",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "斑鳩町",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 357,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "c18e54cb9abd1cae",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.47news.jp/15344193.html",
+          "evidence_urls": [
+            "https://www.47news.jp/15344193.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "47NEWS",
+          "url": "https://www.47news.jp/15344193.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "藤ノ木古墳発掘調査40周年記念シンポジウム",
+      "service_aliases": [],
+      "added_at": "2026-12-07T20:20:54+00:00",
+      "updated_at": "2026-12-07T20:20:54+00:00"
     },
     {
       "id": "9a6faa985909245d",
@@ -894,6 +963,10 @@
         {
           "name": "朝日新聞",
           "url": "https://www.asahi.com/articles/ASVD73RWPVD7ULFA025M.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/c549e79175934c6de764a50d42562c1f5f5c0f8c"
         }
       ],
       "affected_system": null,
@@ -901,7 +974,7 @@
       "affected_service": "西武・プリンスホテルズワールドワイドの会員サイト",
       "service_aliases": [],
       "added_at": "2026-12-07T17:16:28+00:00",
-      "updated_at": "2026-12-07T18:16:45+00:00"
+      "updated_at": "2026-12-07T20:20:54+00:00"
     },
     {
       "id": "51a4bd199c9d493f",
@@ -44444,6 +44517,14 @@
           ]
         },
         {
+          "incident_id": "6e2e90f9768a690d",
+          "relationship": "affects",
+          "evidence_url": "https://www.47news.jp/15344193.html",
+          "evidence_urls": [
+            "https://www.47news.jp/15344193.html"
+          ]
+        },
+        {
           "incident_id": "7b692fe407502f2a",
           "relationship": "affects",
           "evidence_url": "https://cybersecurity-jp.com/news/119851",
@@ -44547,7 +44628,7 @@
         "テケト"
       ],
       "added_at": "2026-11-08T10:15:44+00:00",
-      "updated_at": "2026-12-07T00:16:12+00:00"
+      "updated_at": "2026-12-07T20:20:54+00:00"
     },
     {
       "id": "c89b09432d3c8d61",
