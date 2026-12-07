@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-07T07:16:38+00:00",
-  "total": 2053,
+  "updated_at": "2026-12-07T08:16:46+00:00",
+  "total": 2055,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-07"
@@ -130,7 +130,7 @@
     },
     {
       "date": "2026-10-09",
-      "count": 12
+      "count": 13
     },
     {
       "date": "2026-10-10",
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-04",
-      "count": 31
+      "count": 32
     },
     {
       "date": "2026-12-05",
@@ -941,6 +941,30 @@
       "service_aliases": [],
       "added_at": "2026-12-05T13:17:11+00:00",
       "updated_at": "2026-12-05T13:17:11+00:00"
+    },
+    {
+      "id": "11ee785e49402a6b",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "新潟県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 2,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "新潟県 / Niigata",
+          "url": "https://www.pref.niigata.lg.jp/sec/ishikango/ikan-261207.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-07T08:16:46+00:00",
+      "updated_at": "2026-12-07T08:16:46+00:00"
     },
     {
       "id": "2b99d6e30070ec31",
@@ -88140,6 +88164,41 @@
       "updated_at": "2026-12-02T07:15:58+00:00"
     },
     {
+      "id": "fd1f97be5dd9166f",
+      "published_at": "2026-10-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "九州旅客鉄道株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 1300000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "17f68e95742d840e",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/10/09/202691009_mail_address_access_1.pdf",
+          "evidence_urls": [
+            "https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/10/09/202691009_mail_address_access_1.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/10/09/202691009_mail_address_access_1.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "JR九州Web会員向けのメールマガジン(JR九州メールマガジン)",
+      "service_aliases": [],
+      "added_at": "2026-12-07T08:16:46+00:00",
+      "updated_at": "2026-12-07T08:16:46+00:00"
+    },
+    {
       "id": "3ddf1e55a4cbea3b",
       "published_at": "2026-10-08T15:00:00+00:00",
       "disclosed_at": "2026-10-08T15:00:00+00:00",
@@ -88946,6 +89005,14 @@
             "https://www.flypeach.com/news/20261009",
             "https://www.idcf.jp/news/topics/20261007002"
           ]
+        },
+        {
+          "incident_id": "fd1f97be5dd9166f",
+          "relationship": "affects",
+          "evidence_url": "https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/10/09/202691009_mail_address_access_1.pdf",
+          "evidence_urls": [
+            "https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/10/09/202691009_mail_address_access_1.pdf"
+          ]
         }
       ],
       "sources": [
@@ -89017,7 +89084,7 @@
       "affected_system": "IDCF cloud · East Japan region 1",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T15:15:09+00:00",
-      "updated_at": "2026-12-04T13:16:58+00:00"
+      "updated_at": "2026-12-07T08:16:46+00:00"
     },
     {
       "id": "22f2beedd630c831",
@@ -93178,8 +93245,9 @@
       "published_at": "2026-06-18T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "ハンズホールディングス",
-      "incident_type": "unauthorized access",
+      "incident_type": "ransomware",
       "incident_categories": [
+        "ransomware",
         "unauthorized access"
       ],
       "potential_records": null,
@@ -93190,12 +93258,16 @@
         {
           "name": "legalagent list",
           "url": "https://www.hands-holdings.co.jp/news/news20260622/"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.hands-holdings.co.jp/news/news20260825/"
         }
       ],
       "affected_system": null,
       "date_basis": "discovery",
       "added_at": "2026-12-03T18:16:40+00:00",
-      "updated_at": "2026-12-03T18:16:40+00:00"
+      "updated_at": "2026-12-07T08:16:46+00:00"
     },
     {
       "id": "d88dcb2927564c67",
