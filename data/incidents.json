@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-07T03:16:23+00:00",
-  "total": 2049,
+  "updated_at": "2026-12-07T04:16:21+00:00",
+  "total": 2050,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-07"
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-02",
-      "count": 24
+      "count": 23
     },
     {
       "date": "2026-12-03",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 2
+      "count": 3
     }
   ],
   "incidents": [
@@ -439,6 +439,30 @@
       "service_aliases": [],
       "added_at": "2026-12-07T03:16:23+00:00",
       "updated_at": "2026-12-07T03:16:23+00:00"
+    },
+    {
+      "id": "3442dce8d46141ca",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "LGエナジーソリューション",
+      "incident_type": "other",
+      "incident_categories": [
+        "other"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Infoseek",
+          "url": "https://news.infoseek.co.jp/article/joongangilbo_358661/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-07T04:16:21+00:00",
+      "updated_at": "2026-12-07T04:16:21+00:00"
     },
     {
       "id": "0522ff5ba3714ddf",
@@ -1270,7 +1294,16 @@
       "potential_records": 79798,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "de4fa38ca8fe407b",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.sigma-global.com/jp/news/2026/12/06/012483/",
+          "evidence_urls": [
+            "https://www.sigma-global.com/jp/news/2026/12/06/012483/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "satimo list",
@@ -1301,7 +1334,7 @@
         }
       ],
       "added_at": "2026-12-07T02:16:25+00:00",
-      "updated_at": "2026-12-07T02:16:25+00:00"
+      "updated_at": "2026-12-07T04:16:21+00:00"
     },
     {
       "id": "a38a6120cfc265f0",
@@ -1891,7 +1924,7 @@
         "data leak",
         "unauthorized access"
       ],
-      "potential_records": null,
+      "potential_records": 16372,
       "confidence": "medium",
       "confidence_score": 30,
       "related": [],
@@ -1904,7 +1937,7 @@
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-07T00:16:12+00:00",
-      "updated_at": "2026-12-07T00:16:12+00:00"
+      "updated_at": "2026-12-07T04:16:21+00:00"
     },
     {
       "id": "5cfc9d8b9ea065d0",
@@ -4410,49 +4443,6 @@
       "updated_at": "2026-12-04T03:16:03+00:00"
     },
     {
-      "id": "63843e6e286f4c91",
-      "published_at": "2026-12-01T15:00:00+00:00",
-      "disclosed_at": "2026-12-03T15:00:00+00:00",
-      "organization": "エムスリー",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 61650,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "ad2d558b4e511115",
-          "relationship": "same_organization",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
-          ]
-        },
-        {
-          "incident_id": "f3f63fd0b354c9be",
-          "relationship": "affected_by",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "Point Club",
-      "service_aliases": [],
-      "added_at": "2026-12-07T02:16:25+00:00",
-      "updated_at": "2026-12-07T02:16:25+00:00"
-    },
-    {
       "id": "6e3ef96c70be6891",
       "published_at": "2026-12-01T15:00:00+00:00",
       "disclosed_at": "2026-12-03T15:00:00+00:00",
@@ -4470,7 +4460,8 @@
           "relationship": "same_organization",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
           "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/"
+            "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
+            "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
           ]
         },
         {
@@ -4478,7 +4469,8 @@
           "relationship": "affected_by",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
           "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/"
+            "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
+            "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
           ]
         }
       ],
@@ -4486,6 +4478,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
         }
       ],
       "affected_system": null,
@@ -4493,7 +4489,7 @@
       "affected_service": "Point Club",
       "service_aliases": [],
       "added_at": "2026-12-07T02:16:25+00:00",
-      "updated_at": "2026-12-07T02:16:25+00:00"
+      "updated_at": "2026-12-07T04:16:21+00:00"
     },
     {
       "id": "c1419542f27be857",
@@ -5748,19 +5744,12 @@
       "confidence_score": 30,
       "related": [
         {
-          "incident_id": "63843e6e286f4c91",
-          "relationship": "affects",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
-          ]
-        },
-        {
           "incident_id": "6e3ef96c70be6891",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
           "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/"
+            "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
+            "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
           ]
         },
         {
@@ -5787,7 +5776,7 @@
         }
       ],
       "added_at": "2026-12-06T02:16:21+00:00",
-      "updated_at": "2026-12-07T02:16:25+00:00"
+      "updated_at": "2026-12-07T04:16:21+00:00"
     },
     {
       "id": "0023e404c866e622",
@@ -51667,12 +51656,16 @@
         {
           "name": "LOGISTICS TODAY",
           "url": "https://www.logi-today.com/1018150"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTFNtaHl4UmVnMVFzV1ljU2hiekdYVHJaMGdxQXM4VVY2RnBXY1p4TzFnUk5SNU9WZTFMZS1JVVZfOGpORUJ0b05YOERPaTlKcVFkNHRGQmhrbXBSVGtIUGZrWDJLNUFRWDd4TjVEUlkzTWNyaG9hTjM3UEROTlFhQTR2ZDBHeEF1XzZ2ZjlHMDlNbEJfNWxJMlJn?oc=5"
         }
       ],
       "affected_service": "Shippio Platform",
       "service_aliases": [],
       "added_at": "2026-11-04T06:13:31+00:00",
-      "updated_at": "2026-11-18T05:16:01+00:00"
+      "updated_at": "2026-12-07T04:16:21+00:00"
     },
     {
       "id": "590917c47f5ba4f5",
@@ -82166,19 +82159,12 @@
       "confidence_score": 90,
       "related": [
         {
-          "incident_id": "63843e6e286f4c91",
-          "relationship": "same_organization",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
-          ]
-        },
-        {
           "incident_id": "6e3ef96c70be6891",
           "relationship": "same_organization",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
           "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/"
+            "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
+            "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
           ]
         }
       ],
@@ -82219,7 +82205,7 @@
       "affected_service": "MR君",
       "service_aliases": [],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-07T02:16:25+00:00"
+      "updated_at": "2026-12-07T04:16:21+00:00"
     },
     {
       "id": "cbdf6f7224141cb8",
@@ -90466,6 +90452,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "94b2600c8c743478",
+          "relationship": "affects",
+          "evidence_url": "https://www.sigma-global.com/jp/news/2026/12/06/012483/",
+          "evidence_urls": [
+            "https://www.sigma-global.com/jp/news/2026/12/06/012483/"
+          ]
+        },
+        {
           "incident_id": "b9ad267832dfcb4c",
           "relationship": "affects",
           "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/10/27/56573.html",
@@ -90489,7 +90483,7 @@
         }
       ],
       "added_at": "2026-10-27T00:15:41+00:00",
-      "updated_at": "2026-11-14T09:15:22+00:00"
+      "updated_at": "2026-12-07T04:16:21+00:00"
     },
     {
       "id": "f1d48c9239de81fa",
@@ -92549,6 +92543,47 @@
       "updated_at": "2026-12-06T03:16:34+00:00"
     },
     {
+      "id": "4d274099beef4930",
+      "published_at": "2026-08-08T15:00:00+00:00",
+      "disclosed_at": "2026-08-18T15:00:00+00:00",
+      "organization": "株式会社ワンオール",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 56700,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/fumiiro-nengajo-data-breach-56700-second-report-202612/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "ふみいろ年賀状 / ふみいろ喪中はがき",
+      "service_aliases": [],
+      "affected_services": [
+        "ふみいろ年賀状",
+        "ふみいろ喪中はがき"
+      ],
+      "service_details": [
+        {
+          "name": "ふみいろ年賀状",
+          "aliases": []
+        },
+        {
+          "name": "ふみいろ喪中はがき",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-07T04:16:21+00:00",
+      "updated_at": "2026-12-07T04:16:21+00:00"
+    },
+    {
       "id": "96eed71f0fef25ab",
       "published_at": "2026-08-08T15:00:00+00:00",
       "disclosed_at": "2026-08-16T15:00:00+00:00",
@@ -93505,6 +93540,7 @@
     "5538b4783dad5314": "88d72968d68b8b3b",
     "cfc1701c27ff92d9": "0a08a3f6bcd30b82",
     "e80bff11b2197b98": "d596ddaea3a9b78e",
-    "c0c4c7ae495d6d81": "671c427eadb6fc63"
+    "c0c4c7ae495d6d81": "671c427eadb6fc63",
+    "63843e6e286f4c91": "6e3ef96c70be6891"
   }
 }
