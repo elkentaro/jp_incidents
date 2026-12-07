@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-07T20:20:54+00:00",
-  "total": 2079,
+  "updated_at": "2026-12-07T22:22:18+00:00",
+  "total": 2080,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-08"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 2
+      "count": 3
     }
   ],
   "incidents": [
@@ -462,6 +462,39 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-07T20:20:54+00:00",
       "updated_at": "2026-12-07T20:20:54+00:00"
+    },
+    {
+      "id": "a00e47c50342b00a",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "えりも町",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "d42cdf2a89b95abb",
+          "relationship": "affected_by",
+          "evidence_url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12211/",
+          "evidence_urls": [
+            "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12211/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日経クロステック",
+          "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12211/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-07T22:22:18+00:00",
+      "updated_at": "2026-12-07T22:22:18+00:00"
     },
     {
       "id": "4a7ff997aaf44170",
@@ -19481,6 +19514,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/2ff1b90d3bcb6e345c8cbb56839454ee07e22d01"
+        },
+        {
+          "name": "日経クロステック",
+          "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12211/"
         }
       ],
       "affected_system": null,
@@ -19488,7 +19525,7 @@
       "affected_service": "災害時避難行動要支援者システム",
       "service_aliases": [],
       "added_at": "2026-11-19T01:15:50+00:00",
-      "updated_at": "2026-11-21T01:16:22+00:00"
+      "updated_at": "2026-12-07T22:22:18+00:00"
     },
     {
       "id": "2880d200bc56b5c0",
@@ -23612,6 +23649,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/2ff1b90d3bcb6e345c8cbb56839454ee07e22d01"
+        },
+        {
+          "name": "日経クロステック",
+          "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12211/"
         }
       ],
       "affected_system": null,
@@ -23619,7 +23660,7 @@
       "affected_service": "固定資産税に関する情報",
       "service_aliases": [],
       "added_at": "2026-11-20T00:17:39+00:00",
-      "updated_at": "2026-11-21T01:16:22+00:00"
+      "updated_at": "2026-12-07T22:22:18+00:00"
     },
     {
       "id": "462c096ee7be4ff0",
@@ -48396,6 +48437,14 @@
           ]
         },
         {
+          "incident_id": "a00e47c50342b00a",
+          "relationship": "affects",
+          "evidence_url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12211/",
+          "evidence_urls": [
+            "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12211/"
+          ]
+        },
+        {
           "incident_id": "e62e228a3b0d8078",
           "relationship": "affects",
           "evidence_url": "https://www.e-rumoi.jp/soumu/page11_00252.html",
@@ -48421,7 +48470,7 @@
       "affected_system": null,
       "date_basis": "discovery",
       "added_at": "2026-11-19T01:15:50+00:00",
-      "updated_at": "2026-11-22T02:15:52+00:00"
+      "updated_at": "2026-12-07T22:22:18+00:00"
     },
     {
       "id": "df8ab3e2aea96fe2",
