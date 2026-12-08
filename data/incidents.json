@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-08T11:21:40+00:00",
-  "total": 2102,
+  "updated_at": "2026-12-08T12:20:18+00:00",
+  "total": 2105,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-08"
@@ -322,7 +322,7 @@
     },
     {
       "date": "2026-11-27",
-      "count": 38
+      "count": 39
     },
     {
       "date": "2026-11-28",
@@ -362,11 +362,11 @@
     },
     {
       "date": "2026-12-07",
-      "count": 16
+      "count": 17
     },
     {
       "date": "2026-12-08",
-      "count": 9
+      "count": 10
     }
   ],
   "incidents": [
@@ -562,6 +562,42 @@
       ],
       "added_at": "2026-12-08T09:16:06+00:00",
       "updated_at": "2026-12-08T09:16:06+00:00"
+    },
+    {
+      "id": "5535d5837ec23e03",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "香川県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 845,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/493acd36df5597024075512a1e1c763f8e277fc1",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/493acd36df5597024075512a1e1c763f8e277fc1"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/493acd36df5597024075512a1e1c763f8e277fc1"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "研修管理システム「マナブル」",
+      "service_aliases": [],
+      "added_at": "2026-12-08T12:20:18+00:00",
+      "updated_at": "2026-12-08T12:20:18+00:00"
     },
     {
       "id": "a00e47c50342b00a",
@@ -1226,6 +1262,31 @@
       "updated_at": "2026-12-07T10:16:41+00:00"
     },
     {
+      "id": "e9a1daef6a3f98c7",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "新潟県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 6529,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "新潟県 / Niigata",
+          "url": "https://www.pref.niigata.lg.jp/sec/kodomokatei/0873307.html"
+        }
+      ],
+      "affected_service": "ハートマッチにいがた",
+      "service_aliases": [],
+      "added_at": "2026-12-08T12:20:18+00:00",
+      "updated_at": "2026-12-08T12:20:18+00:00"
+    },
+    {
       "id": "fd3720a1fc87bad6",
       "published_at": "2026-12-06T15:00:00+00:00",
       "disclosed_at": null,
@@ -1827,6 +1888,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120274"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC086D50Y6A201C2000000/"
         }
       ],
       "affected_system": null,
@@ -1834,7 +1899,7 @@
       "affected_service": "オンラインストアの業務システム",
       "service_aliases": [],
       "added_at": "2026-12-08T04:20:25+00:00",
-      "updated_at": "2026-12-08T08:16:39+00:00"
+      "updated_at": "2026-12-08T12:20:18+00:00"
     },
     {
       "id": "5cea1ef142b3783a",
@@ -4199,6 +4264,10 @@
           "url": "https://www.palgroup.co.jp/important_/important.html?c=20261208"
         },
         {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/952e70b88b3e43dcb723b3876508feffd61b7d90"
+        },
+        {
           "name": "株式会社パルグループホールディングス",
           "url": "https://www.palgroup.holdings/news/%e5%bd%93%e7%a4%be%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b-%e5%80%8b%e4%ba%ba%e6%83%85%e5%a0%b1/"
         },
@@ -4221,6 +4290,10 @@
         {
           "name": "株式会社アクト",
           "url": "https://act1.co.jp/2026-12-03-07/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120362"
         }
       ],
       "affected_system": null,
@@ -4228,7 +4301,7 @@
       "affected_service": "PAL CLOSET",
       "service_aliases": [],
       "added_at": "2026-12-03T05:16:17+00:00",
-      "updated_at": "2026-12-08T09:16:06+00:00"
+      "updated_at": "2026-12-08T12:20:18+00:00"
     },
     {
       "id": "7d8a2820347ccc1f",
@@ -10690,6 +10763,32 @@
       "updated_at": "2026-12-01T22:16:11+00:00"
     },
     {
+      "id": "dab9d9ef41a32752",
+      "published_at": "2026-11-26T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京都",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 1,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "東京都 / Tokyo Metropolitan Government",
+          "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120803"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "建設局第六建設事務所庶務課",
+      "service_aliases": [],
+      "added_at": "2026-12-08T12:20:18+00:00",
+      "updated_at": "2026-12-08T12:20:18+00:00"
+    },
+    {
       "id": "eaa922489c486d57",
       "published_at": "2026-11-26T15:00:00+00:00",
       "disclosed_at": "2026-11-26T15:00:00+00:00",
@@ -13897,6 +13996,14 @@
           ]
         },
         {
+          "incident_id": "5535d5837ec23e03",
+          "relationship": "affects",
+          "evidence_url": "https://news.yahoo.co.jp/articles/493acd36df5597024075512a1e1c763f8e277fc1",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/493acd36df5597024075512a1e1c763f8e277fc1"
+          ]
+        },
+        {
           "incident_id": "640d7df500c27324",
           "relationship": "affects",
           "evidence_url": "https://www.pref.saitama.lg.jp/a0709/news/page/news2026120401.html",
@@ -13952,7 +14059,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-08T01:21:15+00:00"
+      "updated_at": "2026-12-08T12:20:18+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -27574,6 +27681,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/118611"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://chatplus.jp/news/news20261208/"
         }
       ],
       "affected_system": null,
@@ -27600,7 +27711,7 @@
         }
       ],
       "added_at": "2026-11-17T11:16:33+00:00",
-      "updated_at": "2026-12-08T09:16:06+00:00"
+      "updated_at": "2026-12-08T12:20:18+00:00"
     },
     {
       "id": "18a371b6c319d3a5",
@@ -85277,7 +85388,8 @@
       "incident_type": "data leak",
       "incident_categories": [
         "data leak",
-        "other"
+        "other",
+        "unauthorized access"
       ],
       "potential_records": null,
       "confidence": "high",
@@ -85339,6 +85451,10 @@
           "url": "https://wasabi-inc.biz/help/news/20261016-03/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://wasabi-inc.biz/help/news/20261018-02/"
+        },
+        {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/117406"
         },
@@ -85348,7 +85464,7 @@
         }
       ],
       "added_at": "2026-10-19T09:06:44+00:00",
-      "updated_at": "2026-12-06T14:16:33+00:00"
+      "updated_at": "2026-12-08T12:20:18+00:00"
     },
     {
       "id": "59a8d027c7572826",
@@ -90133,10 +90249,14 @@
         {
           "name": "satimo list",
           "url": "https://www.kissei.co.jp/news/uploaded/a27c14480ec8ef4006ea00c419a4e82e.pdf"
+        },
+        {
+          "name": "読売新聞",
+          "url": "https://www.yomiuri.co.jp/economy/20261208-GYT1T00209/"
         }
       ],
       "added_at": "2026-10-22T12:54:42+00:00",
-      "updated_at": "2026-12-08T01:21:15+00:00"
+      "updated_at": "2026-12-08T12:20:18+00:00"
     },
     {
       "id": "8e0cae045c5f5427",
