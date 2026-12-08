@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-08T02:21:47+00:00",
+  "updated_at": "2026-12-08T03:21:24+00:00",
   "total": 2088,
   "date_range": {
     "start": "2024-11-25",
@@ -1193,12 +1193,16 @@
         {
           "name": "ニッキンONLINE",
           "url": "https://www.nikkinonline.com/article/445846"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/sompo-japan-scala-i-entry-data-breach-20261207/"
         }
       ],
       "affected_system": null,
       "date_basis": "first_disclosure",
       "added_at": "2026-12-07T18:16:45+00:00",
-      "updated_at": "2026-12-07T18:16:45+00:00"
+      "updated_at": "2026-12-08T03:21:24+00:00"
     },
     {
       "id": "0522ff5ba3714ddf",
@@ -1503,6 +1507,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/4683ae97280f529eaa638d21eda3b195abfd2a6b"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/jta-membership-data-breach-6000-two-factor-authentication-2026/"
         }
       ],
       "affected_system": null,
@@ -1510,7 +1518,7 @@
       "affected_service": "JTA-membership",
       "service_aliases": [],
       "added_at": "2026-12-05T12:16:51+00:00",
-      "updated_at": "2026-12-07T00:16:12+00:00"
+      "updated_at": "2026-12-08T03:21:24+00:00"
     },
     {
       "id": "a7cdc1638fb07138",
@@ -82045,6 +82053,64 @@
       "updated_at": "2026-12-02T17:16:38+00:00"
     },
     {
+      "id": "b33c610a44897a30",
+      "published_at": "2026-10-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ファンケル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 830000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3ee7391c2b47fc4b",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/fancl-skin-check-scope-data-breach-202611/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/fancl-skin-check-scope-data-breach-202611/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.fancl.jp/news/pdf/20261016_1.pdf"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261016552454.pdf"
+        },
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PSmd6QmZuQUhwMi1qbFVjSEpzSHM3UGFrbnlHbnY5N2lPb3J4bDhEMHRaWXVmTm54TmFaWGswN19EUEt4eHBWMjgtYVdTU3JPMzRHbV9LOA?oc=5"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxTHVzUmV1MlVIMUpfejZYVE5VYmVZbG9ReEVuOUVxQ0FTaUQ2bEVoQ0hSb1JGaTBwaHRMaEgzT05ESjlnTUtqTC1DU1RreVFsbjVESFJUdlI0bVFTdkppU1JvT0UtMW5zLXFZVA?oc=5"
+        },
+        {
+          "name": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iclZyZHdVRkk5dEd2R01ELU5vUi0wYmVIS1JwS21uQUE0dUtna0tCTlRrNWZhQnhWMkRhRVBUcmYtMVNUSmlSRnNTNEFhTUVNdTJqZ3BTcTA4a3NDWUw4U0NRZ1g4Nms?oc=5"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ycFlSTmw1bEN5TmdRU1hmX3h3R2lJZ2VMMlByQi1FSTVsdVd4ZS1fR002S3dOYXlzeVlrSjVRdDhxS2VwaE1tc3BkNEVzZHNobWpJdTA0Z01pWWpXSXkw?oc=5"
+        },
+        {
+          "name": "innovaTopia",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92VzVtRGxkY3NLc3p3TkJIbS1qVDNqZnl5aVNNaDBaOTliWURuVzJoSkx1UHlDVzcwbmhMLTFyX3hTZ0NFXzExR1NuLVNieDRuN2tIaVhpeHhWdklHM3NJWE9KUWZ4Mm5DQ084UXdVZ3ZFWUE?oc=5"
+        }
+      ],
+      "affected_service": "EC サイト",
+      "service_aliases": [],
+      "added_at": "2026-10-19T08:49:15+00:00",
+      "updated_at": "2026-12-08T03:21:24+00:00"
+    },
+    {
       "id": "b60cecb4ce8f7164",
       "published_at": "2026-10-15T15:00:00+00:00",
       "disclosed_at": "2026-10-15T15:00:00+00:00",
@@ -82469,58 +82535,6 @@
       ],
       "added_at": "2026-10-23T08:33:10+00:00",
       "updated_at": "2026-11-12T08:18:15+00:00"
-    },
-    {
-      "id": "b33c610a44897a30",
-      "published_at": "2026-10-15T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "ファンケル",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 830000,
-      "confidence": "high",
-      "confidence_score": 80,
-      "related": [
-        {
-          "incident_id": "3ee7391c2b47fc4b",
-          "relationship": "same_organization",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/fancl-skin-check-scope-data-breach-202611/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/fancl-skin-check-scope-data-breach-202611/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "日本取引所グループ TDnet / JPX TDnet",
-          "url": "https://www.release.tdnet.info/inbs/140120261016552454.pdf"
-        },
-        {
-          "name": "TBS NEWS DIG",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PSmd6QmZuQUhwMi1qbFVjSEpzSHM3UGFrbnlHbnY5N2lPb3J4bDhEMHRaWXVmTm54TmFaWGswN19EUEt4eHBWMjgtYVdTU3JPMzRHbV9LOA?oc=5"
-        },
-        {
-          "name": "日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxTHVzUmV1MlVIMUpfejZYVE5VYmVZbG9ReEVuOUVxQ0FTaUQ2bEVoQ0hSb1JGaTBwaHRMaEgzT05ESjlnTUtqTC1DU1RreVFsbjVESFJUdlI0bVFTdkppU1JvT0UtMW5zLXFZVA?oc=5"
-        },
-        {
-          "name": "朝日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iclZyZHdVRkk5dEd2R01ELU5vUi0wYmVIS1JwS21uQUE0dUtna0tCTlRrNWZhQnhWMkRhRVBUcmYtMVNUSmlSRnNTNEFhTUVNdTJqZ3BTcTA4a3NDWUw4U0NRZ1g4Nms?oc=5"
-        },
-        {
-          "name": "NHKニュース",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ycFlSTmw1bEN5TmdRU1hmX3h3R2lJZ2VMMlByQi1FSTVsdVd4ZS1fR002S3dOYXlzeVlrSjVRdDhxS2VwaE1tc3BkNEVzZHNobWpJdTA0Z01pWWpXSXkw?oc=5"
-        },
-        {
-          "name": "innovaTopia",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92VzVtRGxkY3NLc3p3TkJIbS1qVDNqZnl5aVNNaDBaOTliWURuVzJoSkx1UHlDVzcwbmhMLTFyX3hTZ0NFXzExR1NuLVNieDRuN2tIaVhpeHhWdklHM3NJWE9KUWZ4Mm5DQ084UXdVZ3ZFWUE?oc=5"
-        }
-      ],
-      "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-04T09:13:22+00:00"
     },
     {
       "id": "8ffddfc96aa3ce97",
@@ -92052,8 +92066,10 @@
           "url": "https://www.syogyo.jp/news/2026/10/post_045038"
         }
       ],
+      "affected_service": "EC サイト",
+      "service_aliases": [],
       "added_at": "2026-10-21T03:47:34+00:00",
-      "updated_at": "2026-11-27T08:16:20+00:00"
+      "updated_at": "2026-12-08T03:21:24+00:00"
     },
     {
       "id": "380a65dd227f231b",
