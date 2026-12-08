@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-08T18:16:23+00:00",
-  "total": 2119,
+  "updated_at": "2026-12-08T19:24:06+00:00",
+  "total": 2121,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-08"
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 32
+      "count": 33
     },
     {
       "date": "2026-12-04",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 11
+      "count": 12
     },
     {
       "date": "2026-12-09",
@@ -677,6 +677,30 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-07T22:22:18+00:00",
       "updated_at": "2026-12-07T22:22:18+00:00"
+    },
+    {
+      "id": "c4008442afc5c929",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "コンタクトレンズのアイシティ",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news090.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-08T19:24:06+00:00",
+      "updated_at": "2026-12-08T19:24:06+00:00"
     },
     {
       "id": "045397c343201359",
@@ -4660,6 +4684,31 @@
       ],
       "added_at": "2026-12-02T16:16:38+00:00",
       "updated_at": "2026-12-03T06:15:03+00:00"
+    },
+    {
+      "id": "a08d87f0a184b713",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "disclosed_at": "2026-12-07T15:00:00+00:00",
+      "organization": "株式会社モンベル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 4390000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "株式会社モンベル",
+          "url": "https://www.montbell.jp/"
+        }
+      ],
+      "affected_service": "モンベル・ウェブサイト",
+      "service_aliases": [],
+      "added_at": "2026-12-08T19:24:06+00:00",
+      "updated_at": "2026-12-08T19:24:06+00:00"
     },
     {
       "id": "ad3f94368f20d24f",
@@ -93180,12 +93229,16 @@
         {
           "name": "satimo list",
           "url": "https://www.whiteessence.co.jp/news/?action=detail&id=56"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.whiteessence.com/news/news/20261005/"
         }
       ],
       "affected_service": "予約サイト",
       "service_aliases": [],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-04T15:14:11+00:00"
+      "updated_at": "2026-12-08T19:24:06+00:00"
     },
     {
       "id": "1084e14066d4c826",
@@ -95034,6 +95087,37 @@
       "updated_at": "2026-10-27T01:15:59+00:00"
     },
     {
+      "id": "4207e3be4fda17ef",
+      "published_at": "2026-09-10T15:00:00+00:00",
+      "disclosed_at": "2026-09-15T15:00:00+00:00",
+      "organization": "Helpfeel",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 23620000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://corp.helpfeel.com/news/news-20260927-01"
+        },
+        {
+          "name": "Westeria list",
+          "url": "https://westeria.jp/security-incidents/cases/gyazo-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "Gyazo",
+      "service_aliases": [],
+      "added_at": "2026-12-06T02:16:21+00:00",
+      "updated_at": "2026-12-08T19:24:06+00:00"
+    },
+    {
       "id": "e2ae86b0e7881c56",
       "published_at": "2026-09-10T15:00:00+00:00",
       "disclosed_at": "2026-11-16T15:00:00+00:00",
@@ -95059,33 +95143,6 @@
       "service_aliases": [],
       "added_at": "2026-11-18T17:16:21+00:00",
       "updated_at": "2026-11-18T17:16:21+00:00"
-    },
-    {
-      "id": "4207e3be4fda17ef",
-      "published_at": "2026-09-10T15:00:00+00:00",
-      "disclosed_at": "2026-09-15T15:00:00+00:00",
-      "organization": "Helpfeel",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 23620000,
-      "confidence": "medium",
-      "confidence_score": 35,
-      "related": [],
-      "sources": [
-        {
-          "name": "Westeria list",
-          "url": "https://westeria.jp/security-incidents/cases/gyazo-2026/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "occurrence",
-      "affected_service": "Gyazo",
-      "service_aliases": [],
-      "added_at": "2026-12-06T02:16:21+00:00",
-      "updated_at": "2026-12-06T02:16:21+00:00"
     },
     {
       "id": "a178b5edf8848999",
