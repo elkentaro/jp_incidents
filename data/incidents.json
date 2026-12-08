@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-08T21:15:46+00:00",
-  "total": 2125,
+  "updated_at": "2026-12-08T22:16:05+00:00",
+  "total": 2126,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-08"
+    "end": "2026-12-09"
   },
   "daily_counts_90d": [
     {
@@ -366,10 +366,46 @@
     },
     {
       "date": "2026-12-09",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "88e1a374ce423b7b",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "三重県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.mie.lg.jp/TOPICS/m0344000066.htm",
+          "evidence_urls": [
+            "https://www.pref.mie.lg.jp/TOPICS/m0344000066.htm"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "三重県 / Mie",
+          "url": "https://www.pref.mie.lg.jp/TOPICS/m0344000066.htm"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "看護職員等向け研修",
+      "service_aliases": [],
+      "added_at": "2026-12-08T22:16:04+00:00",
+      "updated_at": "2026-12-08T22:16:04+00:00"
+    },
     {
       "id": "70c6012c98aa7668",
       "published_at": "2026-12-07T15:00:00+00:00",
@@ -14385,6 +14421,14 @@
           ]
         },
         {
+          "incident_id": "88e1a374ce423b7b",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.mie.lg.jp/TOPICS/m0344000066.htm",
+          "evidence_urls": [
+            "https://www.pref.mie.lg.jp/TOPICS/m0344000066.htm"
+          ]
+        },
+        {
           "incident_id": "a7cdc1638fb07138",
           "relationship": "affects",
           "evidence_url": "https://www.nurse-saitama.jp/topics/33751",
@@ -14416,7 +14460,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-08T12:20:18+00:00"
+      "updated_at": "2026-12-08T22:16:04+00:00"
     },
     {
       "id": "e08e68693adeeae4",
