@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-08T03:21:24+00:00",
-  "total": 2088,
+  "updated_at": "2026-12-08T04:20:25+00:00",
+  "total": 2090,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-08"
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 13
+      "count": 14
     },
     {
       "date": "2026-12-06",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 4
+      "count": 5
     }
   ],
   "incidents": [
@@ -526,6 +526,45 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-07T22:22:18+00:00",
       "updated_at": "2026-12-07T22:22:18+00:00"
+    },
+    {
+      "id": "045397c343201359",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "多摩六都科学館",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 560,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "c18e54cb9abd1cae",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.tamarokuto.or.jp/blog/rokuto-report/2026/12/08/teket_report_2/",
+          "evidence_urls": [
+            "https://www.tamarokuto.or.jp/blog/rokuto-report/2026/12/08/teket_report_2/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "多摩六都科学館",
+          "url": "https://www.tamarokuto.or.jp/blog/rokuto-report/2026/12/08/teket_report_2/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "teket(テケト)",
+      "service_aliases": [
+        "teket",
+        "テケト"
+      ],
+      "added_at": "2026-12-08T04:20:25+00:00",
+      "updated_at": "2026-12-08T04:20:25+00:00"
     },
     {
       "id": "a3c5ac80c89e93e0",
@@ -1335,12 +1374,16 @@
         {
           "name": "satimo list",
           "url": "https://nhn-techorus.com/support/detail/QsLiJWT9"
+        },
+        {
+          "name": "gamebiz【ゲームビズ】",
+          "url": "https://gamebiz.jp/news/436448"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-08T02:21:47+00:00",
-      "updated_at": "2026-12-08T02:21:47+00:00"
+      "updated_at": "2026-12-08T04:20:25+00:00"
     },
     {
       "id": "71ed073a42f080a5",
@@ -1458,6 +1501,33 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-04T21:16:29+00:00",
       "updated_at": "2026-12-04T21:16:29+00:00"
+    },
+    {
+      "id": "56f852a00e2449c0",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "disclosed_at": "2026-12-06T15:00:00+00:00",
+      "organization": "ユナイテッドアローズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/united-arrows-order-management-data-breach-20261207/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "オンラインストアの業務システム",
+      "service_aliases": [],
+      "added_at": "2026-12-08T04:20:25+00:00",
+      "updated_at": "2026-12-08T04:20:25+00:00"
     },
     {
       "id": "5cea1ef142b3783a",
@@ -44868,6 +44938,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "045397c343201359",
+          "relationship": "affects",
+          "evidence_url": "https://www.tamarokuto.or.jp/blog/rokuto-report/2026/12/08/teket_report_2/",
+          "evidence_urls": [
+            "https://www.tamarokuto.or.jp/blog/rokuto-report/2026/12/08/teket_report_2/"
+          ]
+        },
+        {
           "incident_id": "17bdcca1bd9b2abf",
           "relationship": "affects",
           "evidence_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzeTVZU1hsTHlLMEp0N3lHT2FNUVdtbnp2ZkpZZUpMZ3I3OHJjdVg1bHVvSEJhZ01jeEloWmdqd01LQWdCOUt4TWg0UUlMa3FqOU5hRTRKLWRmT3JEdHlnU2JlY3Z2QkVrUVE?oc=5",
@@ -45051,7 +45129,7 @@
         "テケト"
       ],
       "added_at": "2026-11-08T10:15:44+00:00",
-      "updated_at": "2026-12-07T20:20:54+00:00"
+      "updated_at": "2026-12-08T04:20:25+00:00"
     },
     {
       "id": "c89b09432d3c8d61",
