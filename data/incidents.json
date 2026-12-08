@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-08T00:21:58+00:00",
-  "total": 2081,
+  "updated_at": "2026-12-08T01:21:15+00:00",
+  "total": 2084,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-08"
@@ -230,7 +230,7 @@
     },
     {
       "date": "2026-11-04",
-      "count": 54
+      "count": 55
     },
     {
       "date": "2026-11-05",
@@ -338,7 +338,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 31
+      "count": 32
     },
     {
       "date": "2026-12-02",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 14
+      "count": 15
     },
     {
       "date": "2026-12-08",
@@ -508,6 +508,42 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-07T00:16:12+00:00",
       "updated_at": "2026-12-07T00:16:12+00:00"
+    },
+    {
+      "id": "4ade9608c9e16135",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "公益社団法人日本視能訓練士協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1677,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.jaco.or.jp/kaiin_info/40653/",
+          "evidence_urls": [
+            "https://www.jaco.or.jp/kaiin_info/40653/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.jaco.or.jp/kaiin_info/40653/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "研修の申込・受講管理",
+      "service_aliases": [],
+      "added_at": "2026-12-08T01:21:15+00:00",
+      "updated_at": "2026-12-08T01:21:15+00:00"
     },
     {
       "id": "500b3fef61eabb9d",
@@ -1132,6 +1168,10 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120189"
         }
       ],
       "affected_system": null,
@@ -1139,7 +1179,7 @@
       "affected_service": "applog",
       "service_aliases": [],
       "added_at": "2026-12-07T10:16:41+00:00",
-      "updated_at": "2026-12-07T17:16:28+00:00"
+      "updated_at": "2026-12-08T01:21:15+00:00"
     },
     {
       "id": "71ed073a42f080a5",
@@ -3254,6 +3294,10 @@
           "url": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261203.pdf"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261207.pdf"
+        },
+        {
           "name": "TBS NEWS DIG",
           "url": "https://newsdig.tbs.co.jp/articles/-/3132815?display=1"
         },
@@ -3283,7 +3327,7 @@
       "affected_service": "来店予約システム",
       "service_aliases": [],
       "added_at": "2026-12-04T09:13:22+00:00",
-      "updated_at": "2026-12-07T10:16:41+00:00"
+      "updated_at": "2026-12-08T01:21:15+00:00"
     },
     {
       "id": "339eceddb18e9b92",
@@ -4711,7 +4755,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "05b78b82abefb2c0",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/san-ai-obbli-unirita-data-leak-202612/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/san-ai-obbli-unirita-data-leak-202612/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "日本経済新聞",
@@ -4735,7 +4788,7 @@
       "affected_service": "社内文書管理システム",
       "service_aliases": [],
       "added_at": "2026-12-02T10:15:28+00:00",
-      "updated_at": "2026-12-07T11:16:19+00:00"
+      "updated_at": "2026-12-08T01:21:15+00:00"
     },
     {
       "id": "27cf7c3a446a547a",
@@ -5608,6 +5661,41 @@
       ],
       "added_at": "2026-12-02T21:16:14+00:00",
       "updated_at": "2026-12-03T05:16:17+00:00"
+    },
+    {
+      "id": "05b78b82abefb2c0",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": "2026-11-30T15:00:00+00:00",
+      "organization": "三愛オブリ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "1dcea421fc22ca3a",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/san-ai-obbli-unirita-data-leak-202612/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/san-ai-obbli-unirita-data-leak-202612/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/san-ai-obbli-unirita-data-leak-202612/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "請求書帳票システム",
+      "service_aliases": [],
+      "added_at": "2026-12-08T01:21:15+00:00",
+      "updated_at": "2026-12-08T01:21:15+00:00"
     },
     {
       "id": "0d5c0dd67d95f70a",
@@ -13172,6 +13260,14 @@
           ]
         },
         {
+          "incident_id": "4ade9608c9e16135",
+          "relationship": "affects",
+          "evidence_url": "https://www.jaco.or.jp/kaiin_info/40653/",
+          "evidence_urls": [
+            "https://www.jaco.or.jp/kaiin_info/40653/"
+          ]
+        },
+        {
           "incident_id": "640d7df500c27324",
           "relationship": "affects",
           "evidence_url": "https://www.pref.saitama.lg.jp/a0709/news/page/news2026120401.html",
@@ -13227,7 +13323,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-07T00:16:12+00:00"
+      "updated_at": "2026-12-08T01:21:15+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -46810,6 +46906,33 @@
       "updated_at": "2026-12-01T07:16:08+00:00"
     },
     {
+      "id": "9db88103fe71b4f0",
+      "published_at": "2026-11-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "一般財団法人日本エネルギー経済研究所",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://eneken.ieej.or.jp/press/press261207.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "メールシステム",
+      "service_aliases": [],
+      "added_at": "2026-12-08T01:21:15+00:00",
+      "updated_at": "2026-12-08T01:21:15+00:00"
+    },
+    {
       "id": "a174dff9d09a07c3",
       "published_at": "2026-11-03T15:00:00+00:00",
       "disclosed_at": null,
@@ -66977,6 +67100,51 @@
       "updated_at": "2026-11-12T08:18:15+00:00"
     },
     {
+      "id": "4aa0b50acb6d2b97",
+      "published_at": "2026-10-22T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ヤマダデンキ",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "61ae21551c726eee",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.web.nhk/newsweb/na/nd-20261113de75739",
+          "evidence_urls": [
+            "https://news.web.nhk/newsweb/na/nd-20261113de75739"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.yamada-holdings.jp/ir/press/2026/261207_1.pdf"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.yamada-denki.jp/information/pdf/261023_3.pdf"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/10/28/56609.html"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC079IP0X01C26A2000000/"
+        }
+      ],
+      "affected_service": "ヤマダビデオ",
+      "service_aliases": [],
+      "added_at": "2026-10-25T01:15:29+00:00",
+      "updated_at": "2026-12-08T01:21:15+00:00"
+    },
+    {
       "id": "4f9469d8ac7f711b",
       "published_at": "2026-10-22T15:00:00+00:00",
       "disclosed_at": null,
@@ -68308,6 +68476,10 @@
           "url": "https://www.yamada-denki.jp/information/pdf/261023_3.pdf"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.yamada-holdings.jp/ir/press/2026/261207_1.pdf"
+        },
+        {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/10/28/56609.html"
         },
@@ -68319,7 +68491,7 @@
       "affected_service": "スマホゴールド会員",
       "service_aliases": [],
       "added_at": "2026-10-25T01:15:29+00:00",
-      "updated_at": "2026-12-07T17:16:28+00:00"
+      "updated_at": "2026-12-08T01:21:15+00:00"
     },
     {
       "id": "f8455e161cc4bf17",
@@ -68719,47 +68891,6 @@
       "service_aliases": [],
       "added_at": "2026-10-25T01:15:29+00:00",
       "updated_at": "2026-10-26T13:16:27+00:00"
-    },
-    {
-      "id": "4aa0b50acb6d2b97",
-      "published_at": "2026-10-22T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "ヤマダデンキ",
-      "incident_type": "unauthorized access",
-      "incident_categories": [
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "61ae21551c726eee",
-          "relationship": "same_organization",
-          "evidence_url": "https://news.web.nhk/newsweb/na/nd-20261113de75739",
-          "evidence_urls": [
-            "https://news.web.nhk/newsweb/na/nd-20261113de75739"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "satimo list",
-          "url": "https://www.yamada-denki.jp/information/pdf/261023_3.pdf"
-        },
-        {
-          "name": "ScanNetSecurity",
-          "url": "https://scan.netsecurity.ne.jp/article/2026/10/28/56609.html"
-        },
-        {
-          "name": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOUC079IP0X01C26A2000000/"
-        }
-      ],
-      "affected_service": "ヤマダビデオ",
-      "service_aliases": [],
-      "added_at": "2026-10-25T01:15:29+00:00",
-      "updated_at": "2026-12-07T17:16:28+00:00"
     },
     {
       "id": "4add45d6c452184c",
@@ -89143,10 +89274,14 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/kissei-shoji-everest-ransomware-323gb-claim-20261017/"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.kissei.co.jp/news/uploaded/a27c14480ec8ef4006ea00c419a4e82e.pdf"
         }
       ],
       "added_at": "2026-10-22T12:54:42+00:00",
-      "updated_at": "2026-12-02T17:16:38+00:00"
+      "updated_at": "2026-12-08T01:21:15+00:00"
     },
     {
       "id": "8e0cae045c5f5427",
