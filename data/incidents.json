@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-08T08:16:39+00:00",
-  "total": 2097,
+  "updated_at": "2026-12-08T09:16:06+00:00",
+  "total": 2100,
   "date_range": {
     "start": "2024-11-25",
     "end": "2026-12-08"
@@ -266,7 +266,7 @@
     },
     {
       "date": "2026-11-13",
-      "count": 82
+      "count": 83
     },
     {
       "date": "2026-11-14",
@@ -338,7 +338,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 32
+      "count": 33
     },
     {
       "date": "2026-12-02",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 7
+      "count": 8
     }
   ],
   "incidents": [
@@ -522,6 +522,46 @@
       ],
       "added_at": "2026-12-07T18:16:45+00:00",
       "updated_at": "2026-12-08T00:21:58+00:00"
+    },
+    {
+      "id": "b611e3e60e7fff81",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社パルコデジタルマーケティング",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261208593210.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "PICTONA / SC コンシェルジュ",
+      "service_aliases": [],
+      "affected_services": [
+        "PICTONA",
+        "SC コンシェルジュ"
+      ],
+      "service_details": [
+        {
+          "name": "PICTONA",
+          "aliases": []
+        },
+        {
+          "name": "SC コンシェルジュ",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-08T09:16:06+00:00",
+      "updated_at": "2026-12-08T09:16:06+00:00"
     },
     {
       "id": "a00e47c50342b00a",
@@ -4030,6 +4070,57 @@
       "updated_at": "2026-12-04T01:15:55+00:00"
     },
     {
+      "id": "78cf6f8c39443752",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社パル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 9600000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "株式会社パル",
+          "url": "https://www.palgroup.co.jp/important_/important.html?c=20261208"
+        },
+        {
+          "name": "株式会社パルグループホールディングス",
+          "url": "https://www.palgroup.holdings/news/%e5%bd%93%e7%a4%be%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b-%e5%80%8b%e4%ba%ba%e6%83%85%e5%a0%b1/"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261208593063/"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261208593063.pdf"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF031UU0T01C26A2000000/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/pal-closet-unauthorized-access-data-breach-202612/"
+        },
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-03-07/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "PAL CLOSET",
+      "service_aliases": [],
+      "added_at": "2026-12-03T05:16:17+00:00",
+      "updated_at": "2026-12-08T09:16:06+00:00"
+    },
+    {
       "id": "7d8a2820347ccc1f",
       "published_at": "2026-12-02T15:00:00+00:00",
       "disclosed_at": null,
@@ -4623,41 +4714,6 @@
       "service_aliases": [],
       "added_at": "2026-12-03T12:16:57+00:00",
       "updated_at": "2026-12-04T05:16:07+00:00"
-    },
-    {
-      "id": "78cf6f8c39443752",
-      "published_at": "2026-12-02T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "パル",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOUF031UU0T01C26A2000000/"
-        },
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/pal-closet-unauthorized-access-data-breach-202612/"
-        },
-        {
-          "name": "株式会社アクト",
-          "url": "https://act1.co.jp/2026-12-03-07/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "affected_service": "PAL CLOSET",
-      "service_aliases": [],
-      "added_at": "2026-12-03T05:16:17+00:00",
-      "updated_at": "2026-12-03T09:16:33+00:00"
     },
     {
       "id": "88d72968d68b8b3b",
@@ -6927,6 +6983,33 @@
       "service_aliases": [],
       "added_at": "2026-12-01T11:16:02+00:00",
       "updated_at": "2026-12-02T16:16:38+00:00"
+    },
+    {
+      "id": "342aef5499f1e5bd",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ヤマイチエステート",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 21490,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261208593257.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "マンションの会員登録情報、資料請求情報、お問い合わせ情報及び採用応募者情報等",
+      "service_aliases": [],
+      "added_at": "2026-12-08T09:16:06+00:00",
+      "updated_at": "2026-12-08T09:16:06+00:00"
     },
     {
       "id": "2591b04ed8b671f9",
@@ -27325,6 +27408,14 @@
           ]
         },
         {
+          "incident_id": "6cbf2765793d1810",
+          "relationship": "affects",
+          "evidence_url": "https://cybersecurity-jp.com/news/120370",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/120370"
+          ]
+        },
+        {
           "incident_id": "96389c68e1bd321a",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/thk_chatplus_customer_information_leak_202611/",
@@ -27367,6 +27458,10 @@
           "url": "https://www.release.tdnet.info/inbs/140120261117582334.pdf"
         },
         {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261207592809.pdf"
+        },
+        {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/118611"
         }
@@ -27395,7 +27490,7 @@
         }
       ],
       "added_at": "2026-11-17T11:16:33+00:00",
-      "updated_at": "2026-12-03T05:16:17+00:00"
+      "updated_at": "2026-12-08T09:16:06+00:00"
     },
     {
       "id": "18a371b6c319d3a5",
@@ -31446,6 +31541,40 @@
       "service_aliases": [],
       "added_at": "2026-11-18T15:16:38+00:00",
       "updated_at": "2026-11-19T05:16:46+00:00"
+    },
+    {
+      "id": "6cbf2765793d1810",
+      "published_at": "2026-11-12T15:00:00+00:00",
+      "disclosed_at": "2026-11-12T15:00:00+00:00",
+      "organization": "エレコム",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 112053,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "15e3f49b51019cdf",
+          "relationship": "affected_by",
+          "evidence_url": "https://cybersecurity-jp.com/news/120370",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/120370"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120370"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-08T09:16:06+00:00",
+      "updated_at": "2026-12-08T09:16:06+00:00"
     },
     {
       "id": "77a23dba97c3a282",
@@ -87364,6 +87493,10 @@
           "url": "https://raiden.site.ktaiwork.jp/wp-content/uploads/sites/2/2026/10/2026_10_19AccessIncident.pdf"
         },
         {
+          "name": "legalagent list",
+          "url": "https://raiden.site.ktaiwork.jp/archives/4597"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CWkpnV1ZkWThJcmt5eFhGbGxrd29Da3FBT0c4eVBhbm4ySUFaZmNYbU1zYWQ3NFlvZU9McFJOVy1tMEdGajcyZTFRcDJpdFhiSW5ETjFLY3FZWXAtOTMzYWgybERvWGJpcnk3MkdXdklySU9NSk1USmlEeXhYaVk?oc=5"
         },
@@ -87390,10 +87523,33 @@
       ],
       "affected_system": "SpeeCAN RAIDEN / ライデン・スクール; NET119 / 119RAIDEN",
       "date_basis": "existing_record",
-      "affected_service": "SpeeCAN RAIDEN",
+      "affected_service": "SpeeCAN RAIDEN / 119RAIDEN / NET119",
       "service_aliases": [],
+      "affected_services": [
+        "SpeeCAN RAIDEN",
+        "119RAIDEN",
+        "NET119"
+      ],
+      "service_details": [
+        {
+          "name": "SpeeCAN RAIDEN",
+          "aliases": []
+        },
+        {
+          "name": "119RAIDEN",
+          "aliases": [
+            "fs119.ktaiwork.jpのURLのみが対象"
+          ]
+        },
+        {
+          "name": "NET119",
+          "aliases": [
+            "net119.speecan.jpとnet119fd.speecan.jpのURLが対象"
+          ]
+        }
+      ],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-08T02:21:47+00:00"
+      "updated_at": "2026-12-08T09:16:06+00:00"
     },
     {
       "id": "196233ffeb2e2379",
