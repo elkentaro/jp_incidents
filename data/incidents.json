@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-09T15:21:06+00:00",
-  "total": 2162,
+  "updated_at": "2026-12-09T18:22:26+00:00",
+  "total": 2165,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-09"
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-04",
-      "count": 32
+      "count": 34
     },
     {
       "date": "2026-12-05",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-09",
-      "count": 15
+      "count": 16
     },
     {
       "date": "2026-12-10",
@@ -423,20 +423,15 @@
       "potential_records": 924,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [
-        {
-          "incident_id": "6536bcf1e2da0110",
-          "relationship": "affects",
-          "evidence_url": "https://go2senkyo.com/seijika/195528/posts/1605204",
-          "evidence_urls": [
-            "https://go2senkyo.com/seijika/195528/posts/1605204"
-          ]
-        }
-      ],
+      "related": [],
       "sources": [
         {
           "name": "新・国民民主党",
           "url": "https://new-kokumin.jp/news/business/20261209_1"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/929f09a95a90d8bcbf98d936facb6c5377a0ad06"
         },
         {
           "name": "日本経済新聞",
@@ -453,6 +448,14 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/"
+        },
+        {
+          "name": "Infoseek",
+          "url": "https://news.infoseek.co.jp/article/asciijp_4459306/"
+        },
+        {
+          "name": "Infoseek",
+          "url": "https://news.infoseek.co.jp/amp/article/itmedia_news_202612092000003869/"
         }
       ],
       "affected_system": null,
@@ -460,7 +463,7 @@
       "affected_service": "党サポマイページ",
       "service_aliases": [],
       "added_at": "2026-12-09T05:16:31+00:00",
-      "updated_at": "2026-12-09T15:21:06+00:00"
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "3799b8499680e76d",
@@ -562,12 +565,16 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/curves-scala-i-entry-data-breach-328453-20261209/"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOCC09CCG0Z01C26A2000000/"
         }
       ],
       "affected_service": "広告の問い合わせ情報の管理",
       "service_aliases": [],
       "added_at": "2026-12-09T12:17:10+00:00",
-      "updated_at": "2026-12-09T15:21:06+00:00"
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "88e1a374ce423b7b",
@@ -732,6 +739,42 @@
       "updated_at": "2026-12-09T14:22:41+00:00"
     },
     {
+      "id": "5c44f91a648f2698",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "和歌山県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 8000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/2b659ba75295c8ad675554971ec545188fef49e7",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/2b659ba75295c8ad675554971ec545188fef49e7"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/2b659ba75295c8ad675554971ec545188fef49e7"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "研修管理システム",
+      "service_aliases": [],
+      "added_at": "2026-12-09T18:22:26+00:00",
+      "updated_at": "2026-12-09T18:22:26+00:00"
+    },
+    {
       "id": "9119083b85c603c4",
       "published_at": "2026-12-08T15:00:00+00:00",
       "disclosed_at": null,
@@ -764,6 +807,37 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-09T04:21:09+00:00",
       "updated_at": "2026-12-09T04:21:09+00:00"
+    },
+    {
+      "id": "93521cca6bc1c61f",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "DeSCヘルスケア",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "宮城県 / Miyagi",
+          "url": "https://www.pref.miyagi.jp/soshiki/kensui/kenzouapp-pl261209.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/9c6a2924e3b5af5ef8f29128613d250ffc749e0c"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "kencom",
+      "service_aliases": [],
+      "added_at": "2026-12-09T05:16:31+00:00",
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "01fe4ec2ab6e3c71",
@@ -827,40 +901,6 @@
       "updated_at": "2026-12-09T05:16:31+00:00"
     },
     {
-      "id": "6536bcf1e2da0110",
-      "published_at": "2026-12-08T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "小林さやか事務所",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 56,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "14c49dbf6a76b9a3",
-          "relationship": "affected_by",
-          "evidence_url": "https://go2senkyo.com/seijika/195528/posts/1605204",
-          "evidence_urls": [
-            "https://go2senkyo.com/seijika/195528/posts/1605204"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "選挙ドットコム",
-          "url": "https://go2senkyo.com/seijika/195528/posts/1605204"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "added_at": "2026-12-09T15:21:06+00:00",
-      "updated_at": "2026-12-09T15:21:06+00:00"
-    },
-    {
       "id": "823ab52c261e795f",
       "published_at": "2026-12-08T15:00:00+00:00",
       "disclosed_at": null,
@@ -896,31 +936,40 @@
       "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
-      "id": "93521cca6bc1c61f",
+      "id": "afc6fb3fe0182938",
       "published_at": "2026-12-08T15:00:00+00:00",
       "disclosed_at": null,
-      "organization": "DeSCヘルスケア",
+      "organization": "兵庫県立芸術文化センター",
       "incident_type": "data leak",
       "incident_categories": [
         "data leak",
         "unauthorized access"
       ],
-      "potential_records": null,
+      "potential_records": 630,
       "confidence": "medium",
       "confidence_score": 30,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "c18e54cb9abd1cae",
+          "relationship": "affected_by",
+          "evidence_url": "https://web.pref.hyogo.lg.jp/kk18/20261216teket.html",
+          "evidence_urls": [
+            "https://web.pref.hyogo.lg.jp/kk18/20261216teket.html"
+          ]
+        }
+      ],
       "sources": [
         {
-          "name": "宮城県 / Miyagi",
-          "url": "https://www.pref.miyagi.jp/soshiki/kensui/kenzouapp-pl261209.html"
+          "name": "兵庫県",
+          "url": "https://web.pref.hyogo.lg.jp/kk18/20261216teket.html"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
-      "affected_service": "kencom",
+      "affected_service": "チケット申込",
       "service_aliases": [],
-      "added_at": "2026-12-09T05:16:31+00:00",
-      "updated_at": "2026-12-09T05:16:31+00:00"
+      "added_at": "2026-12-09T18:22:26+00:00",
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "ec27cdc935c8e7f0",
@@ -2502,6 +2551,10 @@
         {
           "name": "東京電力ホールディングス / TEPCO",
           "url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC099M40Z01C26A2000000/"
         }
       ],
       "affected_system": null,
@@ -2509,7 +2562,7 @@
       "affected_service": "くらしサポートサイト",
       "service_aliases": [],
       "added_at": "2026-12-09T09:17:00+00:00",
-      "updated_at": "2026-12-09T09:17:00+00:00"
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "bd373b6004717ff6",
@@ -2539,6 +2592,10 @@
           "url": "https://act1.co.jp/2026-12-08-04/"
         },
         {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261209594077/"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261207592698.pdf"
         },
@@ -2564,7 +2621,7 @@
       "affected_service": "applog",
       "service_aliases": [],
       "added_at": "2026-12-07T10:16:41+00:00",
-      "updated_at": "2026-12-09T11:18:00+00:00"
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "e9ceeecacd3ab400",
@@ -3864,6 +3921,22 @@
           ]
         },
         {
+          "incident_id": "3ca7b14e701e8a6f",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/secom-bears-housekeeping-data-breach-360-20261208/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/secom-bears-housekeeping-data-breach-360-20261208/"
+          ]
+        },
+        {
+          "incident_id": "41a42108ded37165",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/secom-bears-housekeeping-data-breach-360-20261208/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/secom-bears-housekeeping-data-breach-360-20261208/"
+          ]
+        },
+        {
           "incident_id": "deed482520310979",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/bears-cyberattack-affected-municipalities-home-security-20261208/",
@@ -3905,7 +3978,7 @@
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-04T17:15:58+00:00",
-      "updated_at": "2026-12-09T07:16:23+00:00"
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "7e82692a10eb92d8",
@@ -4692,6 +4765,76 @@
       "date_basis": "publication",
       "added_at": "2026-12-06T02:16:21+00:00",
       "updated_at": "2026-12-06T02:16:21+00:00"
+    },
+    {
+      "id": "3ca7b14e701e8a6f",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": "2026-12-07T15:00:00+00:00",
+      "organization": "セコム",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 360,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "74dd39608c5991c4",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/secom-bears-housekeeping-data-breach-360-20261208/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/secom-bears-housekeeping-data-breach-360-20261208/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/secom-bears-housekeeping-data-breach-360-20261208/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "家事サポートサービス",
+      "service_aliases": [],
+      "added_at": "2026-12-09T18:22:26+00:00",
+      "updated_at": "2026-12-09T18:22:26+00:00"
+    },
+    {
+      "id": "41a42108ded37165",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": "2026-12-07T15:00:00+00:00",
+      "organization": "セコムホームサービス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "74dd39608c5991c4",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/secom-bears-housekeeping-data-breach-360-20261208/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/secom-bears-housekeeping-data-breach-360-20261208/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/secom-bears-housekeeping-data-breach-360-20261208/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "家事サポートサービス",
+      "service_aliases": [],
+      "added_at": "2026-12-09T18:22:26+00:00",
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "5cfc9d8b9ea065d0",
@@ -15396,6 +15539,14 @@
           ]
         },
         {
+          "incident_id": "5c44f91a648f2698",
+          "relationship": "affects",
+          "evidence_url": "https://news.yahoo.co.jp/articles/2b659ba75295c8ad675554971ec545188fef49e7",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/2b659ba75295c8ad675554971ec545188fef49e7"
+          ]
+        },
+        {
           "incident_id": "640d7df500c27324",
           "relationship": "affects",
           "evidence_url": "https://www.pref.saitama.lg.jp/a0709/news/page/news2026120401.html",
@@ -15479,7 +15630,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-09T11:18:00+00:00"
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -47292,6 +47443,14 @@
           ]
         },
         {
+          "incident_id": "afc6fb3fe0182938",
+          "relationship": "affects",
+          "evidence_url": "https://web.pref.hyogo.lg.jp/kk18/20261216teket.html",
+          "evidence_urls": [
+            "https://web.pref.hyogo.lg.jp/kk18/20261216teket.html"
+          ]
+        },
+        {
           "incident_id": "bf2e2e5ef81fe5ed",
           "relationship": "affects",
           "evidence_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GeG9VUm9mc2o1QzVUeTFXYzk2cHltTmNVcnY2UnFLSWxOYnBaYmRlX0JHTXJJMVlJYUFwNWpqcDlqTTFUQm52RDh6VnJ4cnFNakE?oc=5",
@@ -47363,7 +47522,7 @@
         "テケト"
       ],
       "added_at": "2026-11-08T10:15:44+00:00",
-      "updated_at": "2026-12-08T11:21:40+00:00"
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "c89b09432d3c8d61",
@@ -83034,6 +83193,10 @@
         },
         {
           "name": "JFA",
+          "url": "https://www.jfa.jp/news/00037132/"
+        },
+        {
+          "name": "JFA",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3aFlHUmhDM1EyajBVYllUNlE1VGFOS2kwODhfZGFzV0pmOTVFZTRHS1gyU2pkVElPbzhlWEZMbWF6bzdiMkdF?oc=5"
         },
         {
@@ -83054,7 +83217,7 @@
         }
       ],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-09T15:21:06+00:00"
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "d99e6979d2242d29",
@@ -88307,10 +88470,14 @@
         {
           "name": "山陽新聞",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mVFgyV1ZRMGpGSzBjODczdEdwZVZldEZtWnoyMnRQanlqVGtwMEdtWnk0ZkNMdVBKbm9PQzZIU2dhc1RGV2NMcDBCVVpVcGtxRTk5cVg1TzVjUi1sNGdJ?oc=5"
+        },
+        {
+          "name": "山陽新聞",
+          "url": "https://www.sanyonews.jp/article/2007889?kw=101020"
         }
       ],
       "added_at": "2026-12-05T22:15:53+00:00",
-      "updated_at": "2026-12-07T01:16:13+00:00"
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "4b0c2400aef40738",
@@ -94061,6 +94228,10 @@
           "url": "https://communeinc.com/ja/news/2026oct13"
         },
         {
+          "name": "Commune Inc.",
+          "url": "https://communeinc.com/ja/news/2026dec09"
+        },
+        {
           "name": "コミューン株式会社",
           "url": "https://communeinc.com/ja/news/2026oct09"
         },
@@ -94076,7 +94247,7 @@
       "affected_system": "Commune community platform",
       "date_basis": "occurrence_start",
       "added_at": "2026-10-20T07:24:24+00:00",
-      "updated_at": "2026-12-09T12:17:10+00:00"
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "6f75c587190a7da1",
@@ -96350,6 +96521,10 @@
         {
           "name": "satimo list",
           "url": "https://starts-pub.jp/info20260927"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://starts-pub.jp/info20261001"
         }
       ],
       "affected_system": null,
@@ -96357,7 +96532,7 @@
       "affected_service": "オズモール",
       "service_aliases": [],
       "added_at": "2026-12-03T17:14:11+00:00",
-      "updated_at": "2026-12-03T17:14:11+00:00"
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "cc5080b1ef87816f",
@@ -98590,6 +98765,10 @@
         {
           "name": "legalagent list",
           "url": "https://www.icomsoft.co.jp/news/info-news/entry-307"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.icomsoft.co.jp/news/info-news/entry-306"
         }
       ],
       "affected_system": null,
@@ -98611,7 +98790,7 @@
         }
       ],
       "added_at": "2026-12-03T17:14:11+00:00",
-      "updated_at": "2026-12-03T17:14:11+00:00"
+      "updated_at": "2026-12-09T18:22:26+00:00"
     },
     {
       "id": "2e68ea9149cf74c8",
@@ -98923,6 +99102,10 @@
         {
           "name": "東京ガス / Tokyo Gas",
           "url": "https://www.tokyo-gas.co.jp/news/important/20210426-03.html"
+        },
+        {
+          "name": "東京ガス / Tokyo Gas",
+          "url": "https://www.tokyo-gas.co.jp/news/important/20210130-01.pdf"
         }
       ],
       "affected_system": null,
@@ -98930,7 +99113,7 @@
       "affected_service": "恋愛ゲーム『ふろ恋 私だけの入浴執事』ウェブサイト",
       "service_aliases": [],
       "added_at": "2026-12-08T21:15:46+00:00",
-      "updated_at": "2026-12-08T21:15:46+00:00"
+      "updated_at": "2026-12-09T18:22:26+00:00"
     }
   ],
   "aliases": {
