@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-09T05:16:31+00:00",
-  "total": 2138,
+  "updated_at": "2026-12-09T06:23:09+00:00",
+  "total": 2139,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-09"
@@ -58,7 +58,7 @@
     },
     {
       "date": "2026-09-23",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-09-24",
@@ -1651,12 +1651,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/f829e276b9ceed5c64c93dbbbb179fe0fa153735"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/852c911f7688dd8f046d006a1ccbbb3d247cc484"
         }
       ],
       "affected_service": "ハートマッチにいがた",
       "service_aliases": [],
       "added_at": "2026-12-08T12:20:18+00:00",
-      "updated_at": "2026-12-08T20:16:12+00:00"
+      "updated_at": "2026-12-09T06:23:09+00:00"
     },
     {
       "id": "fd3720a1fc87bad6",
@@ -1801,6 +1805,10 @@
         {
           "name": "47NEWS",
           "url": "https://www.47news.jp/15344193.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/f61ed023c14c644f5ef8116cfbe2f2b20bb731b5"
         }
       ],
       "affected_system": null,
@@ -1808,7 +1816,7 @@
       "affected_service": "藤ノ木古墳発掘調査40周年記念シンポジウム",
       "service_aliases": [],
       "added_at": "2026-12-07T20:20:54+00:00",
-      "updated_at": "2026-12-07T20:20:54+00:00"
+      "updated_at": "2026-12-09T06:23:09+00:00"
     },
     {
       "id": "ae0710e3e07b43ad",
@@ -2137,12 +2145,16 @@
         {
           "name": "piyolog",
           "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003850/"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-08T02:21:47+00:00",
-      "updated_at": "2026-12-08T20:16:12+00:00"
+      "updated_at": "2026-12-09T06:23:09+00:00"
     },
     {
       "id": "a9c33eb5f3be288b",
@@ -2178,6 +2190,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/5936117f50f29662bd4e8ff40279f6fb3526dd8e"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003850/"
         }
       ],
       "affected_system": null,
@@ -2214,7 +2230,7 @@
         }
       ],
       "added_at": "2026-12-08T08:16:39+00:00",
-      "updated_at": "2026-12-09T04:21:09+00:00"
+      "updated_at": "2026-12-09T06:23:09+00:00"
     },
     {
       "id": "71ed073a42f080a5",
@@ -94990,6 +95006,14 @@
           ]
         },
         {
+          "incident_id": "5a79a05b05b2a542",
+          "relationship": "affects",
+          "evidence_url": "https://www.kur-hotel.co.jp/news/attention2/",
+          "evidence_urls": [
+            "https://www.kur-hotel.co.jp/news/attention2/"
+          ]
+        },
+        {
           "incident_id": "5db314d3df5dffec",
           "relationship": "affects",
           "evidence_url": "https://nikken-hotelmgt.co.jp/ueno/2026/09/29/news_2026_09/",
@@ -95045,7 +95069,7 @@
         }
       ],
       "added_at": "2026-12-04T03:16:03+00:00",
-      "updated_at": "2026-12-08T13:16:48+00:00"
+      "updated_at": "2026-12-09T06:23:09+00:00"
     },
     {
       "id": "39735353ff9e819d",
@@ -95221,6 +95245,40 @@
       "date_basis": "occurrence",
       "added_at": "2026-12-08T08:16:39+00:00",
       "updated_at": "2026-12-08T08:16:39+00:00"
+    },
+    {
+      "id": "5a79a05b05b2a542",
+      "published_at": "2026-09-22T15:00:00+00:00",
+      "disclosed_at": "2026-09-22T15:00:00+00:00",
+      "organization": "株式会社クア・アンド・ホテル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "1ebf63ac9a699be3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.kur-hotel.co.jp/news/attention2/",
+          "evidence_urls": [
+            "https://www.kur-hotel.co.jp/news/attention2/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.kur-hotel.co.jp/news/attention2/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-09T06:23:09+00:00",
+      "updated_at": "2026-12-09T06:23:09+00:00"
     },
     {
       "id": "86bf1f83f4b6e650",
