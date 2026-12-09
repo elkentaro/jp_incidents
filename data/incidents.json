@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-09T09:17:00+00:00",
-  "total": 2148,
+  "updated_at": "2026-12-09T11:18:00+00:00",
+  "total": 2154,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-09"
@@ -90,7 +90,7 @@
     },
     {
       "date": "2026-10-01",
-      "count": 11
+      "count": 12
     },
     {
       "date": "2026-10-02",
@@ -98,7 +98,7 @@
     },
     {
       "date": "2026-10-03",
-      "count": 3
+      "count": 4
     },
     {
       "date": "2026-10-04",
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 8
+      "count": 9
     },
     {
       "date": "2026-12-07",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-09",
-      "count": 9
+      "count": 11
     }
   ],
   "incidents": [
@@ -446,8 +446,9 @@
       "published_at": "2026-12-08T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "日刊スポーツホールディングス",
-      "incident_type": "unauthorized access",
+      "incident_type": "ransomware",
       "incident_categories": [
+        "ransomware",
         "unauthorized access"
       ],
       "potential_records": null,
@@ -470,6 +471,18 @@
         {
           "name": "Cybersecurity.jp news",
           "url": "https://cybersecurity-jp.com/news/120453"
+        },
+        {
+          "name": "朝日新聞",
+          "url": "https://www.asahi.com/articles/ASVD83PQBVD8UTIL02QM.html"
+        },
+        {
+          "name": "NOVAIST",
+          "url": "https://novaist.jp/articles/nikkan-sports-ransomware/"
+        },
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-09-01/"
         }
       ],
       "affected_system": null,
@@ -491,7 +504,7 @@
         }
       ],
       "added_at": "2026-12-09T04:21:09+00:00",
-      "updated_at": "2026-12-09T07:16:23+00:00"
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "88e1a374ce423b7b",
@@ -563,6 +576,42 @@
       "service_aliases": [],
       "added_at": "2026-12-09T02:21:03+00:00",
       "updated_at": "2026-12-09T02:21:03+00:00"
+    },
+    {
+      "id": "c1a2e8cd730ce101",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東北電力",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "ec9266555285ebe6",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.tohoku-epco.co.jp/news/normal/1249416_2558.html",
+          "evidence_urls": [
+            "https://www.tohoku-epco.co.jp/news/normal/1249416_2558.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "東北電力 / Tohoku Electric Power",
+          "url": "https://www.tohoku-epco.co.jp/news/normal/1249416_2558.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "よりそうeねっと",
+      "service_aliases": [],
+      "added_at": "2026-12-09T11:18:00+00:00",
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "9119083b85c603c4",
@@ -658,6 +707,41 @@
       "upstream_status": "outside_japan",
       "added_at": "2026-12-09T05:16:31+00:00",
       "updated_at": "2026-12-09T05:16:31+00:00"
+    },
+    {
+      "id": "823ab52c261e795f",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "茨城県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.ibaraki.jp/hokenfukushi/kodomo/hoiku/20261209press.html",
+          "evidence_urls": [
+            "https://www.pref.ibaraki.jp/hokenfukushi/kodomo/hoiku/20261209press.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "茨城県 / Ibaraki",
+          "url": "https://www.pref.ibaraki.jp/hokenfukushi/kodomo/hoiku/20261209press.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "研修受講管理システム「manaable(マナブル)」",
+      "service_aliases": [],
+      "added_at": "2026-12-09T11:18:00+00:00",
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "93521cca6bc1c61f",
@@ -2238,6 +2322,10 @@
           "url": "https://www.release.tdnet.info/inbs/140120261207592698.pdf"
         },
         {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261209594077.pdf"
+        },
+        {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/"
         },
@@ -2255,7 +2343,7 @@
       "affected_service": "applog",
       "service_aliases": [],
       "added_at": "2026-12-07T10:16:41+00:00",
-      "updated_at": "2026-12-08T11:21:40+00:00"
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "e9ceeecacd3ab400",
@@ -2325,6 +2413,51 @@
       "date_basis": "occurrence",
       "added_at": "2026-12-08T02:21:47+00:00",
       "updated_at": "2026-12-09T07:16:23+00:00"
+    },
+    {
+      "id": "4c13c8634dba3bec",
+      "published_at": "2026-12-05T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "まぐまぐ",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261209593926.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "メールマガジン発行者向け機能及びチケット販売サービス / チケット販売サービス / メールマガジン発行者向け機能",
+      "service_aliases": [],
+      "affected_services": [
+        "メールマガジン発行者向け機能及びチケット販売サービス",
+        "チケット販売サービス",
+        "メールマガジン発行者向け機能"
+      ],
+      "service_details": [
+        {
+          "name": "メールマガジン発行者向け機能及びチケット販売サービス",
+          "aliases": []
+        },
+        {
+          "name": "チケット販売サービス",
+          "aliases": []
+        },
+        {
+          "name": "メールマガジン発行者向け機能",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-09T11:18:00+00:00",
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "a9c33eb5f3be288b",
@@ -14814,6 +14947,14 @@
           "evidence_urls": [
             "https://www.tohoku-epco.co.jp/news/normal/1249387_2558.html"
           ]
+        },
+        {
+          "incident_id": "c1a2e8cd730ce101",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.tohoku-epco.co.jp/news/normal/1249416_2558.html",
+          "evidence_urls": [
+            "https://www.tohoku-epco.co.jp/news/normal/1249416_2558.html"
+          ]
         }
       ],
       "sources": [
@@ -14837,7 +14978,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-25T10:16:21+00:00",
-      "updated_at": "2026-11-25T15:16:10+00:00"
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "22746348f546d21b",
@@ -15026,6 +15167,14 @@
           ]
         },
         {
+          "incident_id": "823ab52c261e795f",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.ibaraki.jp/hokenfukushi/kodomo/hoiku/20261209press.html",
+          "evidence_urls": [
+            "https://www.pref.ibaraki.jp/hokenfukushi/kodomo/hoiku/20261209press.html"
+          ]
+        },
+        {
           "incident_id": "82ad6411b0dd6642",
           "relationship": "affects",
           "evidence_url": "https://www.pref.gifu.lg.jp/site/pressrelease/530598.html",
@@ -15085,7 +15234,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-09T09:17:00+00:00"
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -42871,10 +43020,14 @@
         {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/17/56805.html"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/yojiya_member_api_unauthorized_access_131557_confirmed_20261109-2/"
         }
       ],
       "added_at": "2026-11-09T20:16:13+00:00",
-      "updated_at": "2026-11-17T22:16:17+00:00"
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "30cd420408abcfa9",
@@ -86797,10 +86950,14 @@
         {
           "name": "legalagent list",
           "url": "https://incident-support.wasabi-inc.biz/news/14"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://wasabi-inc.biz/help/news/20261017-03/"
         }
       ],
       "added_at": "2026-10-19T09:06:44+00:00",
-      "updated_at": "2026-12-08T12:20:18+00:00"
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "59a8d027c7572826",
@@ -94209,8 +94366,8 @@
         "unauthorized access"
       ],
       "potential_records": 6353,
-      "confidence": "medium",
-      "confidence_score": 50,
+      "confidence": "high",
+      "confidence_score": 90,
       "related": [
         {
           "incident_id": "fd3720a1fc87bad6",
@@ -94223,12 +94380,12 @@
       ],
       "sources": [
         {
-          "name": "ASCII.jp",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfQjNVcFFRc1paT2J4bkI3a0ZzbmlLdkk5LWJ3OHNLNXo4MU5rUVlrc1ZUT1dlUmVlZGxqOVlGS0FNOWswZkptM25XRWQ3ZFFOcXpCeQ?oc=5"
-        },
-        {
           "name": "www.nikkei.co.jp",
           "url": "https://www.nikkei.co.jp/nikkeiinfo/news/information/1554.html"
+        },
+        {
+          "name": "ASCII.jp",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfQjNVcFFRc1paT2J4bkI3a0ZzbmlLdkk5LWJ3OHNLNXo4MU5rUVlrc1ZUT1dlUmVlZGxqOVlGS0FNOWswZkptM25XRWQ3ZFFOcXpCeQ?oc=5"
         },
         {
           "name": "Cybersecurity.jp",
@@ -94245,12 +94402,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/897ed92ac3d223aad4f6031ab14e044f72c20a74"
+        },
+        {
+          "name": "Infoseek",
+          "url": "https://news.infoseek.co.jp/article/asciijp_4456478/"
         }
       ],
       "affected_service": "マイクロソフト365",
       "service_aliases": [],
       "added_at": "2026-12-01T05:16:22+00:00",
-      "updated_at": "2026-12-07T03:16:23+00:00"
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "25fd83ac16efb188",
@@ -94354,6 +94515,42 @@
       "service_aliases": [],
       "added_at": "2026-11-12T22:15:17+00:00",
       "updated_at": "2026-12-04T02:16:25+00:00"
+    },
+    {
+      "id": "38bba47b6170bae3",
+      "published_at": "2026-10-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "シチズン時計株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 100000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "de4fa38ca8fe407b",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.citizen.co.jp/release/news/detail/2026/20261006.html",
+          "evidence_urls": [
+            "https://www.citizen.co.jp/release/news/detail/2026/20261006.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.citizen.co.jp/release/news/detail/2026/20261006.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "お問い合わせフォーム",
+      "service_aliases": [],
+      "added_at": "2026-12-09T11:18:00+00:00",
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "bfd94bf02ecd6e1e",
@@ -94488,6 +94685,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "38bba47b6170bae3",
+          "relationship": "affects",
+          "evidence_url": "https://www.citizen.co.jp/release/news/detail/2026/20261006.html",
+          "evidence_urls": [
+            "https://www.citizen.co.jp/release/news/detail/2026/20261006.html"
+          ]
+        },
+        {
           "incident_id": "94b2600c8c743478",
           "relationship": "affects",
           "evidence_url": "https://www.sigma-global.com/jp/news/2026/12/06/012483/",
@@ -94527,7 +94732,7 @@
         }
       ],
       "added_at": "2026-10-27T00:15:41+00:00",
-      "updated_at": "2026-12-08T20:16:12+00:00"
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "f1d48c9239de81fa",
@@ -94677,6 +94882,42 @@
       ],
       "added_at": "2026-10-21T21:19:02+00:00",
       "updated_at": "2026-11-17T01:16:38+00:00"
+    },
+    {
+      "id": "1ab610f942beb424",
+      "published_at": "2026-09-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "グランピングリゾート フェーリエンドルフ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "1ebf63ac9a699be3",
+          "relationship": "affected_by",
+          "evidence_url": "https://feriendorf.jp/tp_detail.php?id=101",
+          "evidence_urls": [
+            "https://feriendorf.jp/tp_detail.php?id=101"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://feriendorf.jp/tp_detail.php?id=101"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "予約管理システム「手間いらず」",
+      "service_aliases": [],
+      "added_at": "2026-12-09T11:18:00+00:00",
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "1f1b9497728d5c18",
@@ -95424,6 +95665,14 @@
           ]
         },
         {
+          "incident_id": "1ab610f942beb424",
+          "relationship": "affects",
+          "evidence_url": "https://feriendorf.jp/tp_detail.php?id=101",
+          "evidence_urls": [
+            "https://feriendorf.jp/tp_detail.php?id=101"
+          ]
+        },
+        {
           "incident_id": "1f1b9497728d5c18",
           "relationship": "affects",
           "evidence_url": "https://web.archive.org/web/20261020083150id_/https://www.gyokuhokan.jp/news/detail.html?id=2303",
@@ -95503,7 +95752,7 @@
         }
       ],
       "added_at": "2026-12-04T03:16:03+00:00",
-      "updated_at": "2026-12-09T06:23:09+00:00"
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "39735353ff9e819d",
@@ -96175,6 +96424,10 @@
           "url": "https://kingprinters.com/news/2026/oshirase_20260914-2"
         },
         {
+          "name": "legalagent list",
+          "url": "https://kingprinters.com/news/2026/oshirase_20260925"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/e9e7bb055998d538402eee6f385c79efb5251e3c"
         },
@@ -96184,7 +96437,7 @@
         }
       ],
       "added_at": "2026-11-09T09:16:47+00:00",
-      "updated_at": "2026-12-04T05:16:07+00:00"
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "fa9a151d86eb1c1d",
@@ -97271,6 +97524,32 @@
       ],
       "added_at": "2026-10-28T02:15:45+00:00",
       "updated_at": "2026-11-12T08:18:15+00:00"
+    },
+    {
+      "id": "bc5c3a0db0177ad1",
+      "published_at": "2026-07-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "タカラトミー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 155000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.takaratomy.co.jp/support/pdf/dmp20260728.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "デュエル・マスターズ サポートアプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-09T11:18:00+00:00",
+      "updated_at": "2026-12-09T11:18:00+00:00"
     },
     {
       "id": "576bb97fd9d583ab",
