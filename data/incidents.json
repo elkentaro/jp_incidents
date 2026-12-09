@@ -1,17 +1,13 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-09T14:22:41+00:00",
-  "total": 2161,
+  "updated_at": "2026-12-09T15:21:06+00:00",
+  "total": 2162,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-09"
   },
   "daily_counts_90d": [
-    {
-      "date": "2026-09-11",
-      "count": 2
-    },
     {
       "date": "2026-09-12",
       "count": 0
@@ -366,7 +362,11 @@
     },
     {
       "date": "2026-12-09",
-      "count": 14
+      "count": 15
+    },
+    {
+      "date": "2026-12-10",
+      "count": 0
     }
   ],
   "incidents": [
@@ -423,7 +423,16 @@
       "potential_records": 924,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "6536bcf1e2da0110",
+          "relationship": "affects",
+          "evidence_url": "https://go2senkyo.com/seijika/195528/posts/1605204",
+          "evidence_urls": [
+            "https://go2senkyo.com/seijika/195528/posts/1605204"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "新・国民民主党",
@@ -440,6 +449,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120509"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/"
         }
       ],
       "affected_system": null,
@@ -447,7 +460,7 @@
       "affected_service": "党サポマイページ",
       "service_aliases": [],
       "added_at": "2026-12-09T05:16:31+00:00",
-      "updated_at": "2026-12-09T14:22:41+00:00"
+      "updated_at": "2026-12-09T15:21:06+00:00"
     },
     {
       "id": "3799b8499680e76d",
@@ -513,6 +526,48 @@
       ],
       "added_at": "2026-12-09T04:21:09+00:00",
       "updated_at": "2026-12-09T11:18:00+00:00"
+    },
+    {
+      "id": "75c0f6c964a4f7b5",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "カーブスホールディングス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 328453,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "51a4bd199c9d493f",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261209593765.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261209593765/"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/curves-scala-i-entry-data-breach-328453-20261209/"
+        }
+      ],
+      "affected_service": "広告の問い合わせ情報の管理",
+      "service_aliases": [],
+      "added_at": "2026-12-09T12:17:10+00:00",
+      "updated_at": "2026-12-09T15:21:06+00:00"
     },
     {
       "id": "88e1a374ce423b7b",
@@ -620,40 +675,6 @@
       "service_aliases": [],
       "added_at": "2026-12-09T11:18:00+00:00",
       "updated_at": "2026-12-09T11:18:00+00:00"
-    },
-    {
-      "id": "75c0f6c964a4f7b5",
-      "published_at": "2026-12-08T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "カーブスホールディングス",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 328453,
-      "confidence": "high",
-      "confidence_score": 80,
-      "related": [
-        {
-          "incident_id": "51a4bd199c9d493f",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.release.tdnet.info/inbs/140120261209593765.pdf",
-          "evidence_urls": [
-            "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "日本取引所グループ TDnet / JPX TDnet",
-          "url": "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
-        }
-      ],
-      "affected_service": "広告の問い合わせ情報の管理",
-      "service_aliases": [],
-      "added_at": "2026-12-09T12:17:10+00:00",
-      "updated_at": "2026-12-09T13:17:33+00:00"
     },
     {
       "id": "3a1149985c8843c0",
@@ -804,6 +825,40 @@
       "upstream_status": "outside_japan",
       "added_at": "2026-12-09T05:16:31+00:00",
       "updated_at": "2026-12-09T05:16:31+00:00"
+    },
+    {
+      "id": "6536bcf1e2da0110",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "小林さやか事務所",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 56,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "14c49dbf6a76b9a3",
+          "relationship": "affected_by",
+          "evidence_url": "https://go2senkyo.com/seijika/195528/posts/1605204",
+          "evidence_urls": [
+            "https://go2senkyo.com/seijika/195528/posts/1605204"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "選挙ドットコム",
+          "url": "https://go2senkyo.com/seijika/195528/posts/1605204"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-09T15:21:06+00:00",
+      "updated_at": "2026-12-09T15:21:06+00:00"
     },
     {
       "id": "823ab52c261e795f",
@@ -2941,6 +2996,10 @@
           "url": "https://www.united-arrows.co.jp/news/16752/"
         },
         {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-08-08/"
+        },
+        {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120274"
         },
@@ -2954,7 +3013,7 @@
       "affected_service": "オンラインストアの業務システム",
       "service_aliases": [],
       "added_at": "2026-12-08T04:20:25+00:00",
-      "updated_at": "2026-12-09T01:16:12+00:00"
+      "updated_at": "2026-12-09T15:21:06+00:00"
     },
     {
       "id": "5cea1ef142b3783a",
@@ -82988,10 +83047,14 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/cc0313e722f2a7d20f2a877805114813ab2b2f56"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261209de89296"
         }
       ],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-09T14:22:41+00:00"
+      "updated_at": "2026-12-09T15:21:06+00:00"
     },
     {
       "id": "d99e6979d2242d29",
