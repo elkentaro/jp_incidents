@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-09T08:16:10+00:00",
-  "total": 2145,
+  "updated_at": "2026-12-09T09:17:00+00:00",
+  "total": 2148,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-09"
@@ -122,7 +122,7 @@
     },
     {
       "date": "2026-10-09",
-      "count": 13
+      "count": 14
     },
     {
       "date": "2026-10-10",
@@ -354,11 +354,11 @@
     },
     {
       "date": "2026-12-06",
-      "count": 7
+      "count": 8
     },
     {
       "date": "2026-12-07",
-      "count": 20
+      "count": 21
     },
     {
       "date": "2026-12-08",
@@ -397,6 +397,10 @@
         {
           "name": "練馬区 / Nerima",
           "url": "https://www.city.nerima.tokyo.jp/kusei/koho/hodo/r8/r812/20261209.html"
+        },
+        {
+          "name": "練馬区 / Nerima",
+          "url": "https://www.city.nerima.tokyo.jp/kosodatekyoiku/kodomo/oshirase/20261209ikuheru.html"
         }
       ],
       "affected_system": null,
@@ -404,7 +408,7 @@
       "affected_service": "育児支援ヘルパー事業",
       "service_aliases": [],
       "added_at": "2026-12-09T07:16:23+00:00",
-      "updated_at": "2026-12-09T07:16:23+00:00"
+      "updated_at": "2026-12-09T09:17:00+00:00"
     },
     {
       "id": "14c49dbf6a76b9a3",
@@ -1612,7 +1616,16 @@
       "potential_records": 2860000,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "5b42803ca8c63976",
+          "relationship": "affects",
+          "evidence_url": "https://cybersecurity-jp.com/news/120454",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/120454"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "西武ホールディングス",
@@ -1666,7 +1679,7 @@
         }
       ],
       "added_at": "2026-12-07T17:16:28+00:00",
-      "updated_at": "2026-12-08T02:21:47+00:00"
+      "updated_at": "2026-12-09T09:17:00+00:00"
     },
     {
       "id": "e53694f1ae615f97",
@@ -1742,12 +1755,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/a3acd5660bdfa2c2e231855f30c351690ec29c5c"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/bb5bb3450e428a8ac39ee1c68dc974f4073971f2"
         }
       ],
       "affected_service": "ハートマッチにいがた",
       "service_aliases": [],
       "added_at": "2026-12-08T12:20:18+00:00",
-      "updated_at": "2026-12-09T08:16:09+00:00"
+      "updated_at": "2026-12-09T09:17:00+00:00"
     },
     {
       "id": "fd3720a1fc87bad6",
@@ -1828,6 +1845,41 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-07T04:16:21+00:00",
       "updated_at": "2026-12-07T19:33:00+00:00"
+    },
+    {
+      "id": "5b42803ca8c63976",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": "2026-12-07T15:00:00+00:00",
+      "organization": "パスモ",
+      "incident_type": "other",
+      "incident_categories": [
+        "other"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "e42e9a81358bb0c8",
+          "relationship": "affected_by",
+          "evidence_url": "https://cybersecurity-jp.com/news/120454",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/120454"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cybersecurity.jp news",
+          "url": "https://cybersecurity-jp.com/news/120454"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "PASMOカードからAndroid版モバイルPASMOへの移行機能",
+      "service_aliases": [],
+      "added_at": "2026-12-09T09:17:00+00:00",
+      "updated_at": "2026-12-09T09:17:00+00:00"
     },
     {
       "id": "697b7665e6b119d6",
@@ -2128,6 +2180,33 @@
       "updated_at": "2026-12-06T03:16:34+00:00"
     },
     {
+      "id": "7850026190ffdf90",
+      "published_at": "2026-12-05T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京電力エナジーパートナー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 915976,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "東京電力ホールディングス / TEPCO",
+          "url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "くらしサポートサイト",
+      "service_aliases": [],
+      "added_at": "2026-12-09T09:17:00+00:00",
+      "updated_at": "2026-12-09T09:17:00+00:00"
+    },
+    {
       "id": "bd373b6004717ff6",
       "published_at": "2026-12-05T15:00:00+00:00",
       "disclosed_at": null,
@@ -2285,6 +2364,10 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003850/"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/c7440e4e-fa36-4ff1-903e-3236743291be"
         }
       ],
       "affected_system": null,
@@ -2321,7 +2404,7 @@
         }
       ],
       "added_at": "2026-12-08T08:16:39+00:00",
-      "updated_at": "2026-12-09T06:23:09+00:00"
+      "updated_at": "2026-12-09T09:17:00+00:00"
     },
     {
       "id": "71ed073a42f080a5",
@@ -9166,7 +9249,16 @@
       "potential_records": 4838,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "d79adea8b39130bb",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jreast.co.jp/card/news/pdf/20261009.pdf",
+          "evidence_urls": [
+            "https://www.jreast.co.jp/card/news/pdf/20261009.pdf"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "ITmedia",
@@ -9222,7 +9314,7 @@
       "affected_service": "VIEW's NET",
       "service_aliases": [],
       "added_at": "2026-12-02T08:16:27+00:00",
-      "updated_at": "2026-12-07T00:16:12+00:00"
+      "updated_at": "2026-12-09T09:17:00+00:00"
     },
     {
       "id": "b3c8dc224e66d271",
@@ -14986,10 +15078,14 @@
         {
           "name": "corp.manaable.com",
           "url": "https://corp.manaable.com/news/2026/news20261202.html"
+        },
+        {
+          "name": "千葉県 / Chiba",
+          "url": "https://www.pref.chiba.lg.jp/iryou/press/2026/mananaable.html"
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-09T08:16:09+00:00"
+      "updated_at": "2026-12-09T09:17:00+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -83867,6 +83963,10 @@
           "url": "https://www.yamato-hd.co.jp/important/info_260929_1.html"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.yamato-hd.co.jp/important/img/info_260929_1_1.pdf"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ONmpndWh0YUJmcXdycTA4NFpIOUxvLVkyTWp5NXFUSnBqb2hjMkROaklqRE1vVDJpTlc3V1E1emR4NlBZNUdrcjBxa2t4RUdXa3FBMkxpak9Nb0ctTDhiZC11Z0gyLWt4TDQ2TQ?oc=5"
         },
@@ -83891,8 +83991,10 @@
           "url": "https://westeria.jp/security-incidents/cases/yamato-2026/"
         }
       ],
+      "affected_service": "クロネコ代金後払いサービス",
+      "service_aliases": [],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-04T09:13:22+00:00"
+      "updated_at": "2026-12-09T09:17:00+00:00"
     },
     {
       "id": "b04366395682eecb",
@@ -83914,12 +84016,16 @@
           "url": "https://www.yellowhat.jp/information/yellowhat/202608.html"
         },
         {
+          "name": "satimo list",
+          "url": "https://contents.xj-storage.jp/xcontents/98820/4f6f6405/bf53/46c6/b275/ddb443b2d159/140120261015551164.pdf"
+        },
+        {
           "name": "NHKニュース",
           "url": "https://news.web.nhk/newsweb/na/nd-20261016de60437"
         }
       ],
       "added_at": "2026-10-21T03:32:11+00:00",
-      "updated_at": "2026-12-02T17:16:38+00:00"
+      "updated_at": "2026-12-09T09:17:00+00:00"
     },
     {
       "id": "b33c610a44897a30",
@@ -91648,6 +91754,49 @@
       "updated_at": "2026-11-12T08:18:15+00:00"
     },
     {
+      "id": "d79adea8b39130bb",
+      "published_at": "2026-10-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ビューカード",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 4030000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "17f68e95742d840e",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.jreast.co.jp/card/news/pdf/20261009.pdf",
+          "evidence_urls": [
+            "https://www.jreast.co.jp/card/news/pdf/20261009.pdf"
+          ]
+        },
+        {
+          "incident_id": "8a08c193752a19a2",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jreast.co.jp/card/news/pdf/20261009.pdf",
+          "evidence_urls": [
+            "https://www.jreast.co.jp/card/news/pdf/20261009.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.jreast.co.jp/card/news/pdf/20261009.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "VIEW’s NET",
+      "service_aliases": [],
+      "added_at": "2026-12-09T09:17:00+00:00",
+      "updated_at": "2026-12-09T09:17:00+00:00"
+    },
+    {
       "id": "f68ccb87f64b153d",
       "published_at": "2026-10-08T15:00:00+00:00",
       "disclosed_at": null,
@@ -92550,6 +92699,14 @@
           ]
         },
         {
+          "incident_id": "d79adea8b39130bb",
+          "relationship": "affects",
+          "evidence_url": "https://www.jreast.co.jp/card/news/pdf/20261009.pdf",
+          "evidence_urls": [
+            "https://www.jreast.co.jp/card/news/pdf/20261009.pdf"
+          ]
+        },
+        {
           "incident_id": "defd87e0d0cc4397",
           "relationship": "affects",
           "evidence_url": "https://news.ntv.co.jp/n/ytv/category/economy/ytd92671b0edec490493c2c567862d6165",
@@ -92644,7 +92801,7 @@
       "affected_system": "IDCF cloud · East Japan region 1",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T15:15:09+00:00",
-      "updated_at": "2026-12-09T07:16:23+00:00"
+      "updated_at": "2026-12-09T09:17:00+00:00"
     },
     {
       "id": "22f2beedd630c831",
@@ -96826,12 +96983,16 @@
           "url": "https://www.ryomo.co.jp/news/202609_02.html"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.ryomo.co.jp/news/202608_03.html"
+        },
+        {
           "name": "news.google.com",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0Q3bWJDaFFwWU03SWtfMHlBc1N6TzRLSEwxVXpxNk1RWHdsS25VZmhsNGVKdUdCN19TN1QwY0hVV3BHUDdSdUVFYWl1UzJhWkRwem42VldfMWRXWndkZXJtNFBQMndQZGFGUnctcXhwdnNoNFpUbmxxa2lVTm1CeUZzYTkwX1VrSmh2N29kal93bk5vOWlWZTdWUnpUMmxRbFN5bVRwNUZvdw?oc=5"
         }
       ],
       "added_at": "2026-11-16T01:15:40+00:00",
-      "updated_at": "2026-12-03T05:16:17+00:00"
+      "updated_at": "2026-12-09T09:17:00+00:00"
     },
     {
       "id": "3eecc6921ae230c4",
