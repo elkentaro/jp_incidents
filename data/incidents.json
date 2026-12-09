@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-09T12:17:10+00:00",
-  "total": 2158,
+  "updated_at": "2026-12-09T13:17:33+00:00",
+  "total": 2160,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-09"
@@ -90,7 +90,7 @@
     },
     {
       "date": "2026-10-01",
-      "count": 12
+      "count": 13
     },
     {
       "date": "2026-10-02",
@@ -118,7 +118,7 @@
     },
     {
       "date": "2026-10-08",
-      "count": 13
+      "count": 14
     },
     {
       "date": "2026-10-09",
@@ -630,7 +630,16 @@
       "potential_records": 328453,
       "confidence": "high",
       "confidence_score": 80,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "51a4bd199c9d493f",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261209593765.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
@@ -640,7 +649,7 @@
       "affected_service": "広告の問い合わせ情報の管理",
       "service_aliases": [],
       "added_at": "2026-12-09T12:17:10+00:00",
-      "updated_at": "2026-12-09T12:17:10+00:00"
+      "updated_at": "2026-12-09T13:17:33+00:00"
     },
     {
       "id": "9119083b85c603c4",
@@ -1540,6 +1549,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "75c0f6c964a4f7b5",
+          "relationship": "affects",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261209593765.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+          ]
+        },
+        {
           "incident_id": "ee4cbc624164ebfa",
           "relationship": "affects",
           "evidence_url": "https://www.nikkinonline.com/article/445846",
@@ -1561,7 +1578,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-07T18:16:45+00:00",
-      "updated_at": "2026-12-09T12:17:10+00:00"
+      "updated_at": "2026-12-09T13:17:33+00:00"
     },
     {
       "id": "9797864d76be3533",
@@ -92900,6 +92917,79 @@
       "updated_at": "2026-10-20T07:24:24+00:00"
     },
     {
+      "id": "85a98de5855bdb71",
+      "published_at": "2026-10-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社第一興商",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "other"
+      ],
+      "potential_records": 8724000,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "9ae2d6f7843fbeee",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.dkkaraoke.co.jp/news/newsletter/261008_2.html",
+          "evidence_urls": [
+            "https://www.dkkaraoke.co.jp/news/newsletter/261008_2.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.dkkaraoke.co.jp/news/newsletter/261008_2.html"
+        }
+      ],
+      "affected_service": "ビッグエコー関連 / B-GARAGE関連 / DKダイニング関連 / カラオケCLUB DAM関連 / バナナクラブ関連 / メガビッグ関連 / 従業員情報",
+      "service_aliases": [],
+      "affected_services": [
+        "ビッグエコー関連",
+        "B-GARAGE関連",
+        "DKダイニング関連",
+        "カラオケCLUB DAM関連",
+        "バナナクラブ関連",
+        "メガビッグ関連",
+        "従業員情報"
+      ],
+      "service_details": [
+        {
+          "name": "ビッグエコー関連",
+          "aliases": []
+        },
+        {
+          "name": "B-GARAGE関連",
+          "aliases": []
+        },
+        {
+          "name": "DKダイニング関連",
+          "aliases": []
+        },
+        {
+          "name": "カラオケCLUB DAM関連",
+          "aliases": []
+        },
+        {
+          "name": "バナナクラブ関連",
+          "aliases": []
+        },
+        {
+          "name": "メガビッグ関連",
+          "aliases": []
+        },
+        {
+          "name": "従業員情報",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-09T13:17:33+00:00",
+      "updated_at": "2026-12-09T13:17:33+00:00"
+    },
+    {
       "id": "0eba91331516b1bd",
       "published_at": "2026-10-06T15:00:00+00:00",
       "disclosed_at": null,
@@ -93147,6 +93237,10 @@
           "url": "https://www.idcf.jp/news/topics/20261007001?bid=gtop"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.idcf.jp/news/topics/20261014001"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzMzV1bmQ4ZTlGa0k2dl9teUctVjgxLWhFS3didDc2Tm9BVkRGTzJfeVhyTkhWOUdmR0pUdWRsQ1pWVnVGQ2NhNWdNX19RdDdkMUdpVUxvTDdDc2FqQ0o4SWEzMU9XWU9Qc0pyZXhZT3JqUGRucWFuSC1MY3dfazg?oc=5"
         },
@@ -93174,7 +93268,7 @@
       "affected_system": "IDCF cloud · East Japan region 1",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T15:15:09+00:00",
-      "updated_at": "2026-12-09T09:17:00+00:00"
+      "updated_at": "2026-12-09T13:17:33+00:00"
     },
     {
       "id": "22f2beedd630c831",
@@ -95527,6 +95621,37 @@
       "date_basis": "publication",
       "added_at": "2026-11-17T20:16:23+00:00",
       "updated_at": "2026-11-17T20:16:23+00:00"
+    },
+    {
+      "id": "9ae2d6f7843fbeee",
+      "published_at": "2026-09-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日本コロムビアグループ株式会社",
+      "incident_type": "other",
+      "incident_categories": [
+        "other"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "85a98de5855bdb71",
+          "relationship": "affects",
+          "evidence_url": "https://www.dkkaraoke.co.jp/news/newsletter/261008_2.html",
+          "evidence_urls": [
+            "https://www.dkkaraoke.co.jp/news/newsletter/261008_2.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.dkkaraoke.co.jp",
+          "url": "https://www.dkkaraoke.co.jp/news/newsletter/261008_2.html"
+        }
+      ],
+      "added_at": "2026-12-09T13:17:33+00:00",
+      "updated_at": "2026-12-09T13:17:33+00:00"
     },
     {
       "id": "0e5a5f861e9983dc",
