@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-09T06:23:09+00:00",
-  "total": 2139,
+  "updated_at": "2026-12-09T07:16:23+00:00",
+  "total": 2144,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-09"
@@ -114,7 +114,7 @@
     },
     {
       "date": "2026-10-07",
-      "count": 14
+      "count": 16
     },
     {
       "date": "2026-10-08",
@@ -322,7 +322,7 @@
     },
     {
       "date": "2026-11-28",
-      "count": 11
+      "count": 12
     },
     {
       "date": "2026-11-29",
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 33
+      "count": 34
     },
     {
       "date": "2026-12-04",
@@ -366,10 +366,46 @@
     },
     {
       "date": "2026-12-09",
-      "count": 7
+      "count": 8
     }
   ],
   "incidents": [
+    {
+      "id": "03635c9165cbfb15",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "練馬区",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 37,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "74dd39608c5991c4",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.nerima.tokyo.jp/kusei/koho/hodo/r8/r812/20261209.html",
+          "evidence_urls": [
+            "https://www.city.nerima.tokyo.jp/kusei/koho/hodo/r8/r812/20261209.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "練馬区 / Nerima",
+          "url": "https://www.city.nerima.tokyo.jp/kusei/koho/hodo/r8/r812/20261209.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "育児支援ヘルパー事業",
+      "service_aliases": [],
+      "added_at": "2026-12-09T07:16:23+00:00",
+      "updated_at": "2026-12-09T07:16:23+00:00"
+    },
     {
       "id": "14c49dbf6a76b9a3",
       "published_at": "2026-12-08T15:00:00+00:00",
@@ -388,6 +424,10 @@
         {
           "name": "新・国民民主党",
           "url": "https://new-kokumin.jp/news/business/20261209_1"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53NTVleUllbUc5VktZN201Ti1xWW83YmZiMWI4UnpRRlFJdUFKd2tFN0Q0cmo3NTBSN2ZNc3hkTFJVN29GaHNVYndNMUVwSWs0cmNVeVBUMWlMMjkyREN4NWdTTFloNTZFSFZCRQ?oc=5"
         }
       ],
       "affected_system": null,
@@ -395,7 +435,7 @@
       "affected_service": "党サポマイページ",
       "service_aliases": [],
       "added_at": "2026-12-09T05:16:31+00:00",
-      "updated_at": "2026-12-09T05:16:31+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "3799b8499680e76d",
@@ -422,6 +462,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTzQ5bnp4YTJhS1Z0ZXlaVkdHdzRkbVowVnpFMlp3OFRZb2ZSMjQ0XzRSMThHT2NVV0p3V3ZrRU9KOTNpVEUxZFJlalhBNm1PN3JkWVFfUDJaR2NVVlhYV1JqZDZEZjVHSGxwLTAzQnRtYkF1Z2l1LU03aFdwQU1feXhucWtWZENjRGRjU1k0SS1BRTN0LTZqTDYwMjZHTUhXV19DRzlnOFpEMmRPVWp6WFBlckMycFRFQ3Y2TA?oc=5"
+        },
+        {
+          "name": "Cybersecurity.jp news",
+          "url": "https://cybersecurity-jp.com/news/120453"
         }
       ],
       "affected_system": null,
@@ -443,7 +487,7 @@
         }
       ],
       "added_at": "2026-12-09T04:21:09+00:00",
-      "updated_at": "2026-12-09T05:16:31+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "88e1a374ce423b7b",
@@ -653,8 +697,9 @@
       "date_basis": "first_disclosure",
       "affected_service": "定期お届け便",
       "service_aliases": [],
+      "upstream_status": "outside_japan",
       "added_at": "2026-12-09T05:16:31+00:00",
-      "updated_at": "2026-12-09T05:16:31+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "70c6012c98aa7668",
@@ -888,6 +933,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/493acd36df5597024075512a1e1c763f8e277fc1"
+        },
+        {
+          "name": "KSBニュース",
+          "url": "https://news.ksb.co.jp/article/17115325"
         }
       ],
       "affected_system": null,
@@ -895,7 +944,7 @@
       "affected_service": "研修管理システム「マナブル」",
       "service_aliases": [],
       "added_at": "2026-12-08T12:20:18+00:00",
-      "updated_at": "2026-12-08T12:20:18+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "94395b5b9289612b",
@@ -2149,12 +2198,16 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003850/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120411"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-08T02:21:47+00:00",
-      "updated_at": "2026-12-09T06:23:09+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "a9c33eb5f3be288b",
@@ -3324,6 +3377,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "03635c9165cbfb15",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.nerima.tokyo.jp/kusei/koho/hodo/r8/r812/20261209.html",
+          "evidence_urls": [
+            "https://www.city.nerima.tokyo.jp/kusei/koho/hodo/r8/r812/20261209.html"
+          ]
+        },
+        {
           "incident_id": "deed482520310979",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/bears-cyberattack-affected-municipalities-home-security-20261208/",
@@ -3365,7 +3426,7 @@
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-04T17:15:58+00:00",
-      "updated_at": "2026-12-08T08:16:39+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "7e82692a10eb92d8",
@@ -4835,6 +4896,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/asteria-warp-contract-management-unauthoed-access-adn-password/"
+        },
+        {
+          "name": "Cybersecurity.jp news",
+          "url": "https://cybersecurity-jp.com/news/120452"
         }
       ],
       "affected_system": null,
@@ -4842,7 +4907,7 @@
       "affected_service": "契約管理システム",
       "service_aliases": [],
       "added_at": "2026-12-04T00:14:24+00:00",
-      "updated_at": "2026-12-09T01:16:12+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "6ab6cfc01916138f",
@@ -5117,12 +5182,22 @@
         {
           "name": "株式会社モンベル",
           "url": "https://www.montbell.jp/"
+        },
+        {
+          "name": "テクノエッジ TechnoEdge",
+          "url": "https://www.techno-edge.net/article/2026/12/09/5945.html"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120491"
         }
       ],
       "affected_service": "モンベル・ウェブサイト",
-      "service_aliases": [],
+      "service_aliases": [
+        "montbell.jp"
+      ],
       "added_at": "2026-12-08T19:24:06+00:00",
-      "updated_at": "2026-12-08T19:24:06+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "ad3f94368f20d24f",
@@ -5531,6 +5606,33 @@
       ],
       "added_at": "2026-12-03T12:16:57+00:00",
       "updated_at": "2026-12-03T12:16:57+00:00"
+    },
+    {
+      "id": "167ce01119d49571",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "南進貿易",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120414"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "旧通販サイト「バッテリーストア.com」",
+      "service_aliases": [],
+      "added_at": "2026-12-09T07:16:23+00:00",
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "71a9ddc5d241702d",
@@ -10136,6 +10238,10 @@
           "url": "https://www.jera.co.jp/news/notice/20261130_2616"
         },
         {
+          "name": "JERA",
+          "url": "https://www.jera.co.jp/news/notice/20261209_2629"
+        },
+        {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/jera-cyberattack-428-data-leak-202611/"
         },
@@ -10151,7 +10257,7 @@
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-11-29T06:16:04+00:00",
-      "updated_at": "2026-12-01T16:16:02+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "6ed8eda85315fd02",
@@ -10479,6 +10585,31 @@
       "updated_at": "2026-12-03T09:16:33+00:00"
     },
     {
+      "id": "ce1e60410932bcaa",
+      "published_at": "2026-11-27T15:00:00+00:00",
+      "disclosed_at": "2026-12-07T15:00:00+00:00",
+      "organization": "日本直販",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/nihonchokuhan-cyberattack-data-breach-18000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-09T07:16:23+00:00",
+      "updated_at": "2026-12-09T07:16:23+00:00"
+    },
+    {
       "id": "041aa27bfc2ed2ef",
       "published_at": "2026-11-26T15:00:00+00:00",
       "disclosed_at": "2026-11-26T15:00:00+00:00",
@@ -10520,6 +10651,10 @@
         {
           "name": "Security NEXT",
           "url": "https://www.security-next.com/193490"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120489"
         }
       ],
       "affected_system": null,
@@ -10527,7 +10662,7 @@
       "affected_service": "Microsoft 365",
       "service_aliases": [],
       "added_at": "2026-11-29T08:15:55+00:00",
-      "updated_at": "2026-12-09T00:16:01+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "0963568ef95855c5",
@@ -19292,12 +19427,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/b2c537d73c0b3b983b471e553a1c2b7de89221eb"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120490"
         }
       ],
       "affected_system": null,
       "date_basis": "first_disclosure",
       "added_at": "2026-11-20T13:17:33+00:00",
-      "updated_at": "2026-12-08T02:21:47+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "460d4d2bb13bb48c",
@@ -33501,10 +33640,14 @@
         {
           "name": "legalagent list",
           "url": "https://komehyohds.com/2026/11/30/%e5%bd%93%e7%a4%be%e3%82%b0%e3%83%ab%e3%83%bc%e3%83%97%e3%81%ae%e5%ad%90%e4%bc%9a%e7%a4%be%e3%81%8c%e5%88%a9%e7%94%a8%e3%81%99%e3%82%8b%e5%a4%96%e9%83%a8%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e5%a7%94/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/komehyo-karte-data-breach-393087-20261130/"
         }
       ],
       "added_at": "2026-12-04T05:58:58+00:00",
-      "updated_at": "2026-12-04T05:58:58+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "fcdbb399552bb37d",
@@ -87416,7 +87559,16 @@
       "potential_records": 697209,
       "confidence": "medium",
       "confidence_score": 50,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "9c2cb3a304411a35",
+          "relationship": "affects",
+          "evidence_url": "https://www.jrfs.co.jp/news/365",
+          "evidence_urls": [
+            "https://www.jrfs.co.jp/news/365"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "ScanNetSecurity",
@@ -87426,7 +87578,7 @@
       "affected_service": "トイポアプリ",
       "service_aliases": [],
       "added_at": "2026-10-28T02:15:45+00:00",
-      "updated_at": "2026-10-28T02:15:45+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "cce9bdde2676d4b4",
@@ -91281,10 +91433,14 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/e232043fdcbbef714c0fc2a4201d102da2bf6173"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120412"
         }
       ],
       "added_at": "2026-10-22T12:54:42+00:00",
-      "updated_at": "2026-12-08T13:16:48+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "8e0cae045c5f5427",
@@ -92264,6 +92420,14 @@
           ]
         },
         {
+          "incident_id": "423279f84961d6a9",
+          "relationship": "affects",
+          "evidence_url": "https://www.tokyoshusui.com/2026/10/09/news20261009/",
+          "evidence_urls": [
+            "https://www.tokyoshusui.com/2026/10/09/news20261009/"
+          ]
+        },
+        {
           "incident_id": "4b0c2400aef40738",
           "relationship": "affects",
           "evidence_url": "https://www.carenet.com/info/cg005972_index.html",
@@ -92434,7 +92598,7 @@
       "affected_system": "IDCF cloud · East Japan region 1",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T15:15:09+00:00",
-      "updated_at": "2026-12-07T08:16:46+00:00"
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "22f2beedd630c831",
@@ -92651,6 +92815,39 @@
       "service_aliases": [],
       "added_at": "2026-12-02T07:15:58+00:00",
       "updated_at": "2026-12-02T07:15:58+00:00"
+    },
+    {
+      "id": "9c2cb3a304411a35",
+      "published_at": "2026-10-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "JR九州フードサービス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 26900,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "b2ea0e525c16e077",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.jrfs.co.jp/news/365",
+          "evidence_urls": [
+            "https://www.jrfs.co.jp/news/365"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.jrfs.co.jp/news/365"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-09T07:16:23+00:00",
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "ab396cc15cad6c1f",
@@ -92883,6 +93080,40 @@
       "service_aliases": [],
       "added_at": "2026-11-17T19:16:58+00:00",
       "updated_at": "2026-11-27T13:17:14+00:00"
+    },
+    {
+      "id": "423279f84961d6a9",
+      "published_at": "2026-10-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京酒粋",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "17f68e95742d840e",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.tokyoshusui.com/2026/10/09/news20261009/",
+          "evidence_urls": [
+            "https://www.tokyoshusui.com/2026/10/09/news20261009/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.tokyoshusui.com/2026/10/09/news20261009/"
+        }
+      ],
+      "affected_service": "メールマガジン配信",
+      "service_aliases": [],
+      "added_at": "2026-12-09T07:16:23+00:00",
+      "updated_at": "2026-12-09T07:16:23+00:00"
     },
     {
       "id": "5361b8a858516f2f",
