@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-09T02:21:03+00:00",
-  "total": 2131,
+  "updated_at": "2026-12-09T04:21:09+00:00",
+  "total": 2133,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-09"
@@ -366,10 +366,36 @@
     },
     {
       "date": "2026-12-09",
-      "count": 2
+      "count": 4
     }
   ],
   "incidents": [
+    {
+      "id": "3799b8499680e76d",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日刊スポーツホールディングス",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ",
+          "url": "https://www.nikkansports.com/info/news/202612080001718.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "新聞製作システム",
+      "service_aliases": [],
+      "added_at": "2026-12-09T04:21:09+00:00",
+      "updated_at": "2026-12-09T04:21:09+00:00"
+    },
     {
       "id": "88e1a374ce423b7b",
       "published_at": "2026-12-08T15:00:00+00:00",
@@ -440,6 +466,40 @@
       "service_aliases": [],
       "added_at": "2026-12-09T02:21:03+00:00",
       "updated_at": "2026-12-09T02:21:03+00:00"
+    },
+    {
+      "id": "9119083b85c603c4",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "MS&ADインシュアランスグループホールディングス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 60000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUB040RY0U6A201C2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUB040RY0U6A201C2000000/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUB040RY0U6A201C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-09T04:21:09+00:00",
+      "updated_at": "2026-12-09T04:21:09+00:00"
     },
     {
       "id": "26dfe6c2658b2c0b",
@@ -1984,6 +2044,10 @@
         {
           "name": "piyolog",
           "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/5936117f50f29662bd4e8ff40279f6fb3526dd8e"
         }
       ],
       "affected_system": null,
@@ -2020,7 +2084,7 @@
         }
       ],
       "added_at": "2026-12-08T08:16:39+00:00",
-      "updated_at": "2026-12-08T20:16:12+00:00"
+      "updated_at": "2026-12-09T04:21:09+00:00"
     },
     {
       "id": "71ed073a42f080a5",
@@ -2861,6 +2925,10 @@
         {
           "name": "ビジネス+IT",
           "url": "https://www.sbbit.jp/article/cont1/189068"
+        },
+        {
+          "name": "Impress Watch",
+          "url": "https://www.watch.impress.co.jp/docs/news/2162877.html"
         }
       ],
       "affected_system": null,
@@ -2868,7 +2936,7 @@
       "affected_service": "Josys",
       "service_aliases": [],
       "added_at": "2026-12-07T00:16:12+00:00",
-      "updated_at": "2026-12-09T01:16:12+00:00"
+      "updated_at": "2026-12-09T04:21:09+00:00"
     },
     {
       "id": "36fbb0ad38f87a09",
@@ -30238,6 +30306,14 @@
           ]
         },
         {
+          "incident_id": "9119083b85c603c4",
+          "relationship": "affects",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUB040RY0U6A201C2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUB040RY0U6A201C2000000/"
+          ]
+        },
+        {
           "incident_id": "9199dce14118f317",
           "relationship": "affects",
           "evidence_url": "https://about.goldwin.co.jp/news/page-41040",
@@ -30920,7 +30996,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-12-08T08:16:39+00:00"
+      "updated_at": "2026-12-09T04:21:09+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
