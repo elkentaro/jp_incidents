@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-09T04:21:09+00:00",
-  "total": 2133,
+  "updated_at": "2026-12-09T05:16:31+00:00",
+  "total": 2138,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-09"
@@ -362,14 +362,41 @@
     },
     {
       "date": "2026-12-08",
-      "count": 13
+      "count": 14
     },
     {
       "date": "2026-12-09",
-      "count": 4
+      "count": 7
     }
   ],
   "incidents": [
+    {
+      "id": "14c49dbf6a76b9a3",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "新・国民民主党",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 924,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "新・国民民主党",
+          "url": "https://new-kokumin.jp/news/business/20261209_1"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "党サポマイページ",
+      "service_aliases": [],
+      "added_at": "2026-12-09T05:16:31+00:00",
+      "updated_at": "2026-12-09T05:16:31+00:00"
+    },
     {
       "id": "3799b8499680e76d",
       "published_at": "2026-12-08T15:00:00+00:00",
@@ -387,14 +414,36 @@
         {
           "name": "日刊スポーツ",
           "url": "https://www.nikkansports.com/info/news/202612080001718.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/13b982f833e1b58d72b82aafa9111d7ce6c77d37"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTzQ5bnp4YTJhS1Z0ZXlaVkdHdzRkbVowVnpFMlp3OFRZb2ZSMjQ0XzRSMThHT2NVV0p3V3ZrRU9KOTNpVEUxZFJlalhBNm1PN3JkWVFfUDJaR2NVVlhYV1JqZDZEZjVHSGxwLTAzQnRtYkF1Z2l1LU03aFdwQU1feXhucWtWZENjRGRjU1k0SS1BRTN0LTZqTDYwMjZHTUhXV19DRzlnOFpEMmRPVWp6WFBlckMycFRFQ3Y2TA?oc=5"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
-      "affected_service": "新聞製作システム",
+      "affected_service": "新聞製作システム / テレビ・ラジオ番組表作成システム",
       "service_aliases": [],
+      "affected_services": [
+        "新聞製作システム",
+        "テレビ・ラジオ番組表作成システム"
+      ],
+      "service_details": [
+        {
+          "name": "新聞製作システム",
+          "aliases": []
+        },
+        {
+          "name": "テレビ・ラジオ番組表作成システム",
+          "aliases": []
+        }
+      ],
       "added_at": "2026-12-09T04:21:09+00:00",
-      "updated_at": "2026-12-09T04:21:09+00:00"
+      "updated_at": "2026-12-09T05:16:31+00:00"
     },
     {
       "id": "88e1a374ce423b7b",
@@ -502,6 +551,60 @@
       "updated_at": "2026-12-09T04:21:09+00:00"
     },
     {
+      "id": "254581f33b3831b3",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ケルヒャー ジャパン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONmFIYzF5ZVpOWi1qN1Jqbi05UTBpN0t6MzBBMkNkSzlHckdRcWREMXVUbThxOUlIY2kyRVpYbko5VTJfMzF1b0hEZjluWEhjSFZQeUkxbTczdGR0X0R1SThfY2xvMXFVY2VMUnBCTGJDUVhvdnpVSHRuNy0wZklsYUNROU82bjR1Vy05UGc3dzRpTk1TdzVBNS0wakw?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "公式オンラインショップの商品レビュー収集・管理システム",
+      "service_aliases": [],
+      "upstream_status": "outside_japan",
+      "added_at": "2026-12-09T05:16:31+00:00",
+      "updated_at": "2026-12-09T05:16:31+00:00"
+    },
+    {
+      "id": "93521cca6bc1c61f",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "DeSCヘルスケア",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "宮城県 / Miyagi",
+          "url": "https://www.pref.miyagi.jp/soshiki/kensui/kenzouapp-pl261209.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "kencom",
+      "service_aliases": [],
+      "added_at": "2026-12-09T05:16:31+00:00",
+      "updated_at": "2026-12-09T05:16:31+00:00"
+    },
+    {
       "id": "26dfe6c2658b2c0b",
       "published_at": "2026-12-07T15:00:00+00:00",
       "disclosed_at": null,
@@ -525,6 +628,33 @@
       "date_basis": "discovery",
       "added_at": "2026-12-09T01:16:12+00:00",
       "updated_at": "2026-12-09T01:16:12+00:00"
+    },
+    {
+      "id": "2b511bb907a371b8",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": "2026-12-07T15:00:00+00:00",
+      "organization": "ロクシタン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/loccitane-ordergroove-subscription-data-breach-202612/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "定期お届け便",
+      "service_aliases": [],
+      "added_at": "2026-12-09T05:16:31+00:00",
+      "updated_at": "2026-12-09T05:16:31+00:00"
     },
     {
       "id": "70c6012c98aa7668",
@@ -85467,6 +85597,10 @@
         {
           "name": "legalagent list",
           "url": "https://www.tokyometro.jp/info/files/3aef5fe666b10b7986117276c4907f66_1.pdf"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.tokyometro.jp/info/files/9172e2efa7222d15f8d4f601b6385457.pdf"
         }
       ],
       "affected_system": null,
@@ -85474,7 +85608,7 @@
       "affected_service": "メトポ会員向けサービス",
       "service_aliases": [],
       "added_at": "2026-12-07T17:16:28+00:00",
-      "updated_at": "2026-12-07T17:16:28+00:00"
+      "updated_at": "2026-12-09T05:16:31+00:00"
     },
     {
       "id": "cbdf6f7224141cb8",
@@ -97152,6 +97286,32 @@
       ],
       "added_at": "2026-11-28T07:20:12+00:00",
       "updated_at": "2026-11-28T07:20:12+00:00"
+    },
+    {
+      "id": "3afdfe9d36400979",
+      "published_at": "2026-05-05T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "アイサンテクノロジー",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.aisantec.co.jp/information/4188/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "コーポレートサイト",
+      "service_aliases": [],
+      "added_at": "2026-12-09T05:16:31+00:00",
+      "updated_at": "2026-12-09T05:16:31+00:00"
     },
     {
       "id": "015309c6e79fa6fb",
