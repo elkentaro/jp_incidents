@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-09T01:16:12+00:00",
-  "total": 2130,
+  "updated_at": "2026-12-09T02:21:03+00:00",
+  "total": 2131,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-09"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-09",
-      "count": 1
+      "count": 2
     }
   ],
   "incidents": [
@@ -405,6 +405,41 @@
       "service_aliases": [],
       "added_at": "2026-12-08T22:16:04+00:00",
       "updated_at": "2026-12-08T22:16:04+00:00"
+    },
+    {
+      "id": "ab2cfc602ec66291",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "宮城県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.miyagi.jp/soshiki/iryoujinzai/press-20261209.html",
+          "evidence_urls": [
+            "https://www.pref.miyagi.jp/soshiki/iryoujinzai/press-20261209.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "宮城県 / Miyagi",
+          "url": "https://www.pref.miyagi.jp/soshiki/iryoujinzai/press-20261209.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "看護職員向け研修事業等",
+      "service_aliases": [],
+      "added_at": "2026-12-09T02:21:03+00:00",
+      "updated_at": "2026-12-09T02:21:03+00:00"
     },
     {
       "id": "26dfe6c2658b2c0b",
@@ -1761,12 +1796,16 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/sompo-japan-scala-i-entry-data-breach-20261207/"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf?la=ja-JP"
         }
       ],
       "affected_system": null,
       "date_basis": "first_disclosure",
       "added_at": "2026-12-07T18:16:45+00:00",
-      "updated_at": "2026-12-08T03:21:24+00:00"
+      "updated_at": "2026-12-09T02:21:03+00:00"
     },
     {
       "id": "0522ff5ba3714ddf",
@@ -4658,6 +4697,10 @@
           "url": "https://news.yahoo.co.jp/articles/952e70b88b3e43dcb723b3876508feffd61b7d90"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.palcloset.jp/display/article/detail/?acd=261208all_001"
+        },
+        {
           "name": "株式会社パルグループホールディングス",
           "url": "https://www.palgroup.holdings/news/%e5%bd%93%e7%a4%be%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b-%e5%80%8b%e4%ba%ba%e6%83%85%e5%a0%b1/"
         },
@@ -4695,7 +4738,7 @@
       "affected_service": "PAL CLOSET",
       "service_aliases": [],
       "added_at": "2026-12-03T05:16:17+00:00",
-      "updated_at": "2026-12-08T13:16:48+00:00"
+      "updated_at": "2026-12-09T02:21:03+00:00"
     },
     {
       "id": "7d8a2820347ccc1f",
@@ -14520,6 +14563,14 @@
           ]
         },
         {
+          "incident_id": "ab2cfc602ec66291",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.miyagi.jp/soshiki/iryoujinzai/press-20261209.html",
+          "evidence_urls": [
+            "https://www.pref.miyagi.jp/soshiki/iryoujinzai/press-20261209.html"
+          ]
+        },
+        {
           "incident_id": "be835761fb50d587",
           "relationship": "affects",
           "evidence_url": "https://fukuoka-kango.or.jp/information/2645/detail",
@@ -14543,7 +14594,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-08T22:16:04+00:00"
+      "updated_at": "2026-12-09T02:21:03+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -53071,6 +53122,10 @@
           "url": "https://www.nomura-ir.co.jp/ja/news/news/news20261106/main/00/link/20261106.pdf"
         },
         {
+          "name": "野村ホールディングス / Nomura",
+          "url": "https://www.nomuraholdings.com/jp/news/topics/20261209.html"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/b9e45983a72b11d143643fe20eb593b7e0db38ce"
         },
@@ -53098,7 +53153,7 @@
       "affected_service": "機関Navi",
       "service_aliases": [],
       "added_at": "2026-11-04T02:15:58+00:00",
-      "updated_at": "2026-11-17T00:16:13+00:00"
+      "updated_at": "2026-12-09T02:21:03+00:00"
     },
     {
       "id": "d56f89db8ff00015",
