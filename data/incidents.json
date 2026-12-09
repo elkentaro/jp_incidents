@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-09T22:20:31+00:00",
-  "total": 2172,
+  "updated_at": "2026-12-09T23:20:52+00:00",
+  "total": 2174,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-09"
+    "end": "2026-12-10"
   },
   "daily_counts_90d": [
     {
@@ -362,14 +362,49 @@
     },
     {
       "date": "2026-12-09",
-      "count": 19
+      "count": 20
     },
     {
       "date": "2026-12-10",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "be3ffd3f06b1590c",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "朝日新聞社",
+      "incident_type": "other",
+      "incident_categories": [
+        "other"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "3799b8499680e76d",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.asahi.com/corporate/article/17116591",
+          "evidence_urls": [
+            "https://www.asahi.com/corporate/article/17116591"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.asahi.com/corporate/article/17116591"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "テレビ面・ラジオ面",
+      "service_aliases": [],
+      "added_at": "2026-12-09T23:20:52+00:00",
+      "updated_at": "2026-12-09T23:20:52+00:00"
+    },
     {
       "id": "03635c9165cbfb15",
       "published_at": "2026-12-08T15:00:00+00:00",
@@ -478,7 +513,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "be3ffd3f06b1590c",
+          "relationship": "affects",
+          "evidence_url": "https://www.asahi.com/corporate/article/17116591",
+          "evidence_urls": [
+            "https://www.asahi.com/corporate/article/17116591"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "日刊スポーツ",
@@ -528,7 +572,7 @@
         }
       ],
       "added_at": "2026-12-09T04:21:09+00:00",
-      "updated_at": "2026-12-09T11:18:00+00:00"
+      "updated_at": "2026-12-09T23:20:52+00:00"
     },
     {
       "id": "75c0f6c964a4f7b5",
@@ -559,6 +603,10 @@
           "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261209593765/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://pdf.irpocket.com/C7085/xoA3/Bj3y/ed3R/cbCd.pdf"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
         },
@@ -574,7 +622,7 @@
       "affected_service": "広告の問い合わせ情報の管理",
       "service_aliases": [],
       "added_at": "2026-12-09T12:17:10+00:00",
-      "updated_at": "2026-12-09T18:22:26+00:00"
+      "updated_at": "2026-12-09T23:20:52+00:00"
     },
     {
       "id": "88e1a374ce423b7b",
@@ -682,6 +730,33 @@
       "service_aliases": [],
       "added_at": "2026-12-09T11:18:00+00:00",
       "updated_at": "2026-12-09T11:18:00+00:00"
+    },
+    {
+      "id": "fef0f9676b7cef2a",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "北陸電力送配電",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 339,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.rikuden.co.jp/nw_press/attach/26120901.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "B ルートサービス申込システム",
+      "service_aliases": [],
+      "added_at": "2026-12-09T23:20:52+00:00",
+      "updated_at": "2026-12-09T23:20:52+00:00"
     },
     {
       "id": "13b61d9595bbc2be",
@@ -2671,6 +2746,10 @@
           "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261209593926/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://contents.xj-storage.jp/xcontents/AS95422/33cd3a31/abe3/45cb/8331/bc7df33dfe77/140120261209593926.pdf"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261209593926.pdf"
         }
@@ -2699,7 +2778,7 @@
         }
       ],
       "added_at": "2026-12-09T11:18:00+00:00",
-      "updated_at": "2026-12-09T19:34:29+00:00"
+      "updated_at": "2026-12-09T23:20:52+00:00"
     },
     {
       "id": "7850026190ffdf90",
@@ -2764,6 +2843,10 @@
           "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261209594077/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.oro.com/ja/pressrelease/2026/2026120902.html"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261207592698.pdf"
         },
@@ -2789,7 +2872,7 @@
       "affected_service": "applog",
       "service_aliases": [],
       "added_at": "2026-12-07T10:16:41+00:00",
-      "updated_at": "2026-12-09T18:22:26+00:00"
+      "updated_at": "2026-12-09T23:20:52+00:00"
     },
     {
       "id": "e9ceeecacd3ab400",
@@ -11102,6 +11185,10 @@
         },
         {
           "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/jera-cyberattack-506-personal-data-power-plant-information-20261209/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/jera-cyberattack-428-data-leak-202611/"
         },
         {
@@ -11120,7 +11207,7 @@
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-11-29T06:16:04+00:00",
-      "updated_at": "2026-12-09T19:34:29+00:00"
+      "updated_at": "2026-12-09T23:20:52+00:00"
     },
     {
       "id": "6ed8eda85315fd02",
@@ -83432,6 +83519,10 @@
           "url": "https://www.jfa.jp/news/00037132/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.jfa.jp/about_jfa/news/00037132/"
+        },
+        {
           "name": "JFA",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3aFlHUmhDM1EyajBVYllUNlE1VGFOS2kwODhfZGFzV0pmOTVFZTRHS1gyU2pkVElPbzhlWEZMbWF6bzdiMkdF?oc=5"
         },
@@ -83453,7 +83544,7 @@
         }
       ],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-09T18:22:26+00:00"
+      "updated_at": "2026-12-09T23:20:52+00:00"
     },
     {
       "id": "d99e6979d2242d29",
@@ -86564,6 +86655,10 @@
           "url": "https://studio.design/ja/security/notice/2026-10-incident"
         },
         {
+          "name": "legalagent list",
+          "url": "https://studio.design/ja/whats-new/unauthorized-access-2026-10-report"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mUk1CaU45UHZXYTBrRk1EZ0lOb3M5TEtBZW9Ga3J6a2VramRlNTROaHBUeUU4NkFtRVVMLU14Wk1NUW5fTFdQTTFiRlM0d0E3dWplbnFZbkFUVzFVV0RmQmk0RkFvSW1kQkcyMA?oc=5"
         },
@@ -86591,7 +86686,7 @@
       "affected_system": "Studio cloud environment",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T11:10:22+00:00",
-      "updated_at": "2026-12-07T18:16:45+00:00"
+      "updated_at": "2026-12-09T23:20:52+00:00"
     },
     {
       "id": "7a4c57d5a37c3971",
@@ -99441,8 +99536,8 @@
     "79d152078edb29b5": "0eba91331516b1bd",
     "94be2eff533e75cd": "0eba91331516b1bd",
     "75c3c3d843e6809b": "0eba91331516b1bd",
-    "5d515273ad570e8c": "c54d7b0032b3bb85",
     "a59615ac9ca4686f": "2cd643706e47a750",
+    "5d515273ad570e8c": "c54d7b0032b3bb85",
     "ee164d48a3308456": "7cffff947ec394ec",
     "ae9282b91546de03": "b2b47aa569e15218",
     "c583ae374858d441": "e1f29bc909e7426f",
