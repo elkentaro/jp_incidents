@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-09T07:16:23+00:00",
-  "total": 2144,
+  "updated_at": "2026-12-09T08:16:10+00:00",
+  "total": 2145,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-09"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-09",
-      "count": 8
+      "count": 9
     }
   ],
   "incidents": [
@@ -593,6 +593,40 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-09T04:21:09+00:00",
       "updated_at": "2026-12-09T04:21:09+00:00"
+    },
+    {
+      "id": "01fe4ec2ab6e3c71",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "兵庫県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 261,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1famRRQzV1aFU0RmpWYVA5OHRTR0pFS3lseHRnTGlTcHRHSEt2bzFmRlZ0SnNrc0xHazdxdHZJcXZ5aWVESkRPV2FoajZESFlDVWtnM1ZXdms5X0ozNnpNa21lYw?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1famRRQzV1aFU0RmpWYVA5OHRTR0pFS3lseHRnTGlTcHRHSEt2bzFmRlZ0SnNrc0xHazdxdHZJcXZ5aWVESkRPV2FoajZESFlDVWtnM1ZXdms5X0ozNnpNa21lYw?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "兵庫県",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1famRRQzV1aFU0RmpWYVA5OHRTR0pFS3lseHRnTGlTcHRHSEt2bzFmRlZ0SnNrc0xHazdxdHZJcXZ5aWVESkRPV2FoajZESFlDVWtnM1ZXdms5X0ozNnpNa21lYw?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-09T08:16:09+00:00",
+      "updated_at": "2026-12-09T08:16:09+00:00"
     },
     {
       "id": "254581f33b3831b3",
@@ -1704,12 +1738,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/852c911f7688dd8f046d006a1ccbbb3d247cc484"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/a3acd5660bdfa2c2e231855f30c351690ec29c5c"
         }
       ],
       "affected_service": "ハートマッチにいがた",
       "service_aliases": [],
       "added_at": "2026-12-08T12:20:18+00:00",
-      "updated_at": "2026-12-09T06:23:09+00:00"
+      "updated_at": "2026-12-09T08:16:09+00:00"
     },
     {
       "id": "fd3720a1fc87bad6",
@@ -14840,6 +14878,14 @@
       "confidence_score": 30,
       "related": [
         {
+          "incident_id": "01fe4ec2ab6e3c71",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1famRRQzV1aFU0RmpWYVA5OHRTR0pFS3lseHRnTGlTcHRHSEt2bzFmRlZ0SnNrc0xHazdxdHZJcXZ5aWVESkRPV2FoajZESFlDVWtnM1ZXdms5X0ozNnpNa21lYw?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1famRRQzV1aFU0RmpWYVA5OHRTR0pFS3lseHRnTGlTcHRHSEt2bzFmRlZ0SnNrc0xHazdxdHZJcXZ5aWVESkRPV2FoajZESFlDVWtnM1ZXdms5X0ozNnpNa21lYw?oc=5"
+          ]
+        },
+        {
           "incident_id": "1fb0105a5369b349",
           "relationship": "affects",
           "evidence_url": "https://www.hna.or.jp/news/training/entry-4683.html",
@@ -14943,7 +14989,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-09T02:21:03+00:00"
+      "updated_at": "2026-12-09T08:16:09+00:00"
     },
     {
       "id": "e08e68693adeeae4",
