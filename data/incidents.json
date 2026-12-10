@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-10T04:22:09+00:00",
-  "total": 2185,
+  "updated_at": "2026-12-10T06:22:22+00:00",
+  "total": 2186,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-10"
@@ -366,10 +366,46 @@
     },
     {
       "date": "2026-12-10",
-      "count": 3
+      "count": 4
     }
   ],
   "incidents": [
+    {
+      "id": "976d514d5cf334b0",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "滋賀県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 14000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.shiga.lg.jp/ef00/press-release/35717.html",
+          "evidence_urls": [
+            "https://www.pref.shiga.lg.jp/ef00/press-release/35717.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "滋賀県 / Shiga",
+          "url": "https://www.pref.shiga.lg.jp/ef00/press-release/35717.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "看護職員等向け研修事業",
+      "service_aliases": [],
+      "added_at": "2026-12-10T06:22:22+00:00",
+      "updated_at": "2026-12-10T06:22:22+00:00"
+    },
     {
       "id": "be3ffd3f06b1590c",
       "published_at": "2026-12-09T15:00:00+00:00",
@@ -2964,6 +3000,10 @@
         {
           "name": "ビジネス+IT",
           "url": "https://www.sbbit.jp/article/cont1/189170"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120555"
         }
       ],
       "affected_system": null,
@@ -2971,7 +3011,7 @@
       "affected_service": "くらしサポートサイト",
       "service_aliases": [],
       "added_at": "2026-12-09T09:17:00+00:00",
-      "updated_at": "2026-12-10T04:22:09+00:00"
+      "updated_at": "2026-12-10T06:22:22+00:00"
     },
     {
       "id": "bd373b6004717ff6",
@@ -16242,6 +16282,14 @@
           ]
         },
         {
+          "incident_id": "976d514d5cf334b0",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.shiga.lg.jp/ef00/press-release/35717.html",
+          "evidence_urls": [
+            "https://www.pref.shiga.lg.jp/ef00/press-release/35717.html"
+          ]
+        },
+        {
           "incident_id": "a7cdc1638fb07138",
           "relationship": "affects",
           "evidence_url": "https://www.nurse-saitama.jp/topics/33751",
@@ -16293,7 +16341,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-10T01:23:08+00:00"
+      "updated_at": "2026-12-10T06:22:22+00:00"
     },
     {
       "id": "e08e68693adeeae4",
