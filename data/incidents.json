@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-10T10:16:48+00:00",
-  "total": 2205,
+  "updated_at": "2026-12-10T11:22:15+00:00",
+  "total": 2207,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-10"
@@ -302,7 +302,7 @@
     },
     {
       "date": "2026-11-24",
-      "count": 27
+      "count": 28
     },
     {
       "date": "2026-11-25",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 5
+      "count": 6
     }
   ],
   "incidents": [
@@ -405,6 +405,33 @@
       "service_aliases": [],
       "added_at": "2026-12-10T06:22:22+00:00",
       "updated_at": "2026-12-10T06:22:22+00:00"
+    },
+    {
+      "id": "9fd54706bb6b79b9",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": "2026-12-09T15:00:00+00:00",
+      "organization": "クリエーションライン株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/creationline-tech-blog-cyberattack-data-breach-20261210/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "公式技術ブログ「tech-blog」",
+      "service_aliases": [],
+      "added_at": "2026-12-10T11:22:15+00:00",
+      "updated_at": "2026-12-10T11:22:15+00:00"
     },
     {
       "id": "be3ffd3f06b1590c",
@@ -3285,9 +3312,10 @@
         {
           "incident_id": "a9c33eb5f3be288b",
           "relationship": "affects",
-          "evidence_url": "https://news.yahoo.co.jp/articles/cbc14a46ced21f47fb94311912f0423d9d92ca5f",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/cygames-nhn-techorus-game-data-leak-aws-migration-2026/",
           "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/cbc14a46ced21f47fb94311912f0423d9d92ca5f"
+            "https://news.yahoo.co.jp/articles/cbc14a46ced21f47fb94311912f0423d9d92ca5f",
+            "https://rocket-boys.co.jp/security-measures-lab/cygames-nhn-techorus-game-data-leak-aws-migration-2026/"
           ]
         },
         {
@@ -3340,15 +3368,16 @@
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-08T02:21:47+00:00",
-      "updated_at": "2026-12-09T19:34:29+00:00"
+      "updated_at": "2026-12-10T11:22:15+00:00"
     },
     {
       "id": "a9c33eb5f3be288b",
       "published_at": "2026-12-05T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "Cygames",
-      "incident_type": "unauthorized access",
+      "incident_type": "data leak",
       "incident_categories": [
+        "data leak",
         "unauthorized access"
       ],
       "potential_records": null,
@@ -3358,9 +3387,10 @@
         {
           "incident_id": "e9ceeecacd3ab400",
           "relationship": "affected_by",
-          "evidence_url": "https://news.yahoo.co.jp/articles/cbc14a46ced21f47fb94311912f0423d9d92ca5f",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/cygames-nhn-techorus-game-data-leak-aws-migration-2026/",
           "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/cbc14a46ced21f47fb94311912f0423d9d92ca5f"
+            "https://news.yahoo.co.jp/articles/cbc14a46ced21f47fb94311912f0423d9d92ca5f",
+            "https://rocket-boys.co.jp/security-measures-lab/cygames-nhn-techorus-game-data-leak-aws-migration-2026/"
           ]
         }
       ],
@@ -3424,7 +3454,7 @@
         }
       ],
       "added_at": "2026-12-08T08:16:39+00:00",
-      "updated_at": "2026-12-10T03:21:42+00:00"
+      "updated_at": "2026-12-10T11:22:15+00:00"
     },
     {
       "id": "71ed073a42f080a5",
@@ -17772,6 +17802,31 @@
       ],
       "added_at": "2026-11-25T09:16:11+00:00",
       "updated_at": "2026-11-26T11:16:22+00:00"
+    },
+    {
+      "id": "5ab6dd6242c2fa5d",
+      "published_at": "2026-11-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社インターエデュ・ドットコム",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 117103,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261210594821.pdf"
+        }
+      ],
+      "affected_service": "インターエデュ会員",
+      "service_aliases": [],
+      "added_at": "2026-12-10T11:22:15+00:00",
+      "updated_at": "2026-12-10T11:22:15+00:00"
     },
     {
       "id": "39150e95d028faf6",
@@ -46591,6 +46646,10 @@
         {
           "name": "TBS NEWS DIG",
           "url": "https://newsdig.tbs.co.jp/articles/tuy/3148322?display=1"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/9948bb2a5e9964aff26c921f5144d9eaf1e147ea"
         }
       ],
       "affected_system": null,
@@ -46612,7 +46671,7 @@
         }
       ],
       "added_at": "2026-12-10T07:20:59+00:00",
-      "updated_at": "2026-12-10T09:16:24+00:00"
+      "updated_at": "2026-12-10T11:22:15+00:00"
     },
     {
       "id": "581973ec197708b9",
