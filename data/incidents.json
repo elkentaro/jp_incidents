@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-10T09:16:24+00:00",
-  "total": 2197,
+  "updated_at": "2026-12-10T10:16:48+00:00",
+  "total": 2205,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-10"
@@ -118,7 +118,7 @@
     },
     {
       "date": "2026-10-09",
-      "count": 14
+      "count": 15
     },
     {
       "date": "2026-10-10",
@@ -154,7 +154,7 @@
     },
     {
       "date": "2026-10-18",
-      "count": 6
+      "count": 7
     },
     {
       "date": "2026-10-19",
@@ -306,7 +306,7 @@
     },
     {
       "date": "2026-11-25",
-      "count": 37
+      "count": 38
     },
     {
       "date": "2026-11-26",
@@ -330,11 +330,11 @@
     },
     {
       "date": "2026-12-01",
-      "count": 34
+      "count": 35
     },
     {
       "date": "2026-12-02",
-      "count": 24
+      "count": 25
     },
     {
       "date": "2026-12-03",
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-04",
-      "count": 34
+      "count": 35
     },
     {
       "date": "2026-12-05",
@@ -362,11 +362,11 @@
     },
     {
       "date": "2026-12-09",
-      "count": 24
+      "count": 25
     },
     {
       "date": "2026-12-10",
-      "count": 4
+      "count": 5
     }
   ],
   "incidents": [
@@ -494,6 +494,56 @@
       "service_aliases": [],
       "added_at": "2026-12-10T02:22:27+00:00",
       "updated_at": "2026-12-10T02:22:27+00:00"
+    },
+    {
+      "id": "b91266785a677040",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "土佐市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 474,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "0a08a3f6bcd30b82",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=6644",
+          "evidence_urls": [
+            "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=6644"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=6644"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "119RAIDEN(災害連絡メール) / NET119(聴覚・言語障がい者向け緊急通報システム)",
+      "service_aliases": [],
+      "affected_services": [
+        "119RAIDEN(災害連絡メール)",
+        "NET119(聴覚・言語障がい者向け緊急通報システム)"
+      ],
+      "service_details": [
+        {
+          "name": "119RAIDEN(災害連絡メール)",
+          "aliases": []
+        },
+        {
+          "name": "NET119(聴覚・言語障がい者向け緊急通報システム)",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-10T10:16:48+00:00",
+      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "03635c9165cbfb15",
@@ -1305,6 +1355,42 @@
       "upstream_status": "outside_japan",
       "added_at": "2026-12-09T05:16:31+00:00",
       "updated_at": "2026-12-09T05:16:31+00:00"
+    },
+    {
+      "id": "7f59fff6ffee9920",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "洋菓子舗ウエスト",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 5783,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "557c85f6d895d50b",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.ginza-west.com/hpgen/HPB/entries/280.html",
+          "evidence_urls": [
+            "https://www.ginza-west.com/hpgen/HPB/entries/280.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.ginza-west.com/hpgen/HPB/entries/280.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "自社通販サイト",
+      "service_aliases": [],
+      "added_at": "2026-12-10T10:16:48+00:00",
+      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "823ab52c261e795f",
@@ -4310,6 +4396,39 @@
       "updated_at": "2026-12-09T20:21:12+00:00"
     },
     {
+      "id": "31d9d1b525a30c95",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "台東区",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "74dd39608c5991c4",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/nenrei/ninshinki/soudan_shien/attakahando.html",
+          "evidence_urls": [
+            "https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/nenrei/ninshinki/soudan_shien/attakahando.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "台東区 / Taito",
+          "url": "https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/nenrei/ninshinki/soudan_shien/attakahando.html"
+        }
+      ],
+      "affected_service": "産前産後支援ヘルパー あったかハンド",
+      "service_aliases": [],
+      "added_at": "2026-12-10T10:16:48+00:00",
+      "updated_at": "2026-12-10T10:16:48+00:00"
+    },
+    {
       "id": "36fbb0ad38f87a09",
       "published_at": "2026-12-03T15:00:00+00:00",
       "disclosed_at": null,
@@ -4597,6 +4716,14 @@
           ]
         },
         {
+          "incident_id": "31d9d1b525a30c95",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/nenrei/ninshinki/soudan_shien/attakahando.html",
+          "evidence_urls": [
+            "https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/nenrei/ninshinki/soudan_shien/attakahando.html"
+          ]
+        },
+        {
           "incident_id": "3ca7b14e701e8a6f",
           "relationship": "affects",
           "evidence_url": "https://www.secom.co.jp/news/20261208.html",
@@ -4655,7 +4782,7 @@
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-04T17:15:58+00:00",
-      "updated_at": "2026-12-10T01:23:08+00:00"
+      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "7e82692a10eb92d8",
@@ -8203,6 +8330,45 @@
       "updated_at": "2026-12-03T06:15:03+00:00"
     },
     {
+      "id": "b490ae97c8880f96",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日産証券",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 21,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261209593631.pdf"
+        }
+      ],
+      "affected_service": "ゴールド・バンキング / プラチナ・バンキング",
+      "service_aliases": [],
+      "affected_services": [
+        "ゴールド・バンキング",
+        "プラチナ・バンキング"
+      ],
+      "service_details": [
+        {
+          "name": "ゴールド・バンキング",
+          "aliases": []
+        },
+        {
+          "name": "プラチナ・バンキング",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-10T10:16:48+00:00",
+      "updated_at": "2026-12-10T10:16:48+00:00"
+    },
+    {
       "id": "35aa20a7afbe6055",
       "published_at": "2026-12-01T15:00:00+00:00",
       "disclosed_at": null,
@@ -8628,6 +8794,40 @@
       "date_basis": "publication",
       "added_at": "2026-12-01T09:16:07+00:00",
       "updated_at": "2026-12-04T00:14:24+00:00"
+    },
+    {
+      "id": "11cde1039e3476be",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "徳島県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 8400,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "5132d5e78b41b9cf",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/gakkokyoiku/7318428/",
+          "evidence_urls": [
+            "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/gakkokyoiku/7318428/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/gakkokyoiku/7318428/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-10T10:16:48+00:00",
+      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "30a6941bfb534a80",
@@ -16359,6 +16559,41 @@
       "date_basis": "publication",
       "added_at": "2026-11-25T06:16:06+00:00",
       "updated_at": "2026-11-25T06:16:06+00:00"
+    },
+    {
+      "id": "73438b927e666f9e",
+      "published_at": "2026-11-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "Daiki Suisan",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 3885,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "e0bf7f8e71d6ba85",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.daiki-suisan.co.jp/files/optionallink/00000175_file.pdf",
+          "evidence_urls": [
+            "https://www.daiki-suisan.co.jp/files/optionallink/00000175_file.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.daiki-suisan.co.jp/files/optionallink/00000175_file.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "メール配信",
+      "service_aliases": [],
+      "added_at": "2026-12-10T10:16:48+00:00",
+      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "853d59c30e1e4723",
@@ -39637,6 +39872,14 @@
           ]
         },
         {
+          "incident_id": "7f59fff6ffee9920",
+          "relationship": "affects",
+          "evidence_url": "https://www.ginza-west.com/hpgen/HPB/entries/280.html",
+          "evidence_urls": [
+            "https://www.ginza-west.com/hpgen/HPB/entries/280.html"
+          ]
+        },
+        {
           "incident_id": "a8bb09961e22c09c",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/hankoya_store_goqsystem_data_breach_56031_2026/",
@@ -39728,7 +39971,7 @@
       "affected_service": "GoQSystem",
       "service_aliases": [],
       "added_at": "2026-11-15T18:16:24+00:00",
-      "updated_at": "2026-12-10T02:22:27+00:00"
+      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "56636d764be8e3f0",
@@ -64050,6 +64293,14 @@
           ]
         },
         {
+          "incident_id": "73438b927e666f9e",
+          "relationship": "affects",
+          "evidence_url": "https://www.daiki-suisan.co.jp/files/optionallink/00000175_file.pdf",
+          "evidence_urls": [
+            "https://www.daiki-suisan.co.jp/files/optionallink/00000175_file.pdf"
+          ]
+        },
+        {
           "incident_id": "73760e3f9e89e045",
           "relationship": "affects",
           "evidence_url": "https://news.yahoo.co.jp/articles/639cce05cc08c305b89f7f511c6842404ab19155",
@@ -65307,7 +65558,7 @@
         }
       ],
       "added_at": "2026-10-29T01:16:22+00:00",
-      "updated_at": "2026-12-10T07:20:59+00:00"
+      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "e9aee8b5e4ee9ebb",
@@ -76540,6 +76791,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "11cde1039e3476be",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/gakkokyoiku/7318428/",
+          "evidence_urls": [
+            "https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/gakkokyoiku/7318428/"
+          ]
+        },
+        {
           "incident_id": "9f04a00959566f37",
           "relationship": "affects",
           "evidence_url": "https://www.city.shibuya.tokyo.jp/kusei/koho/shibuya-portal/unauthorized_access_202611.html",
@@ -76611,7 +76870,7 @@
         }
       ],
       "added_at": "2026-10-21T08:05:23+00:00",
-      "updated_at": "2026-12-10T02:22:27+00:00"
+      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "53ec72ba13cb644f",
@@ -83648,10 +83907,14 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvd0NuS2tfSEJaWUJFeE9YZE5YWVZEVGNSbjZvcTVfWDNjejJIOU5WTEN3NWJYdWVxcFZycW5VY1VtRXZSaUNDb1pxZVFIbDVzdWhhajdlTy1vcFdPM0xqemxpN0xVUnViaDd3NVlHa08wSnFNNUhUUWxBSVVlUWs?oc=5"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.marinemesse.or.jp/news/eXnelHyr"
         }
       ],
       "added_at": "2026-10-19T09:55:20+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
+      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "c09d173f94c9bf65",
@@ -84194,6 +84457,42 @@
       ],
       "added_at": "2026-10-21T07:35:32+00:00",
       "updated_at": "2026-10-22T01:18:03+00:00"
+    },
+    {
+      "id": "0937e31afc24c97a",
+      "published_at": "2026-10-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "秋田県里親支援センターTOMONY",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 19,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "671c427eadb6fc63",
+          "relationship": "affected_by",
+          "evidence_url": "https://tomo-ny.com/news/typZnqZQ",
+          "evidence_urls": [
+            "https://tomo-ny.com/news/typZnqZQ"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://tomo-ny.com/news/typZnqZQ"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "お問い合わせフォーム",
+      "service_aliases": [],
+      "added_at": "2026-12-10T10:16:48+00:00",
+      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "954016a6d336964c",
@@ -86950,6 +87249,14 @@
           ]
         },
         {
+          "incident_id": "0937e31afc24c97a",
+          "relationship": "affects",
+          "evidence_url": "https://tomo-ny.com/news/typZnqZQ",
+          "evidence_urls": [
+            "https://tomo-ny.com/news/typZnqZQ"
+          ]
+        },
+        {
           "incident_id": "0e0b5778f725afd8",
           "relationship": "affects",
           "evidence_url": "https://www.pref.gifu.lg.jp/site/pressrelease/522624.html",
@@ -87561,7 +87868,7 @@
       "affected_system": "Studio cloud environment",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T11:10:22+00:00",
-      "updated_at": "2026-12-09T23:20:52+00:00"
+      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "7a4c57d5a37c3971",
@@ -90718,6 +91025,14 @@
           ]
         },
         {
+          "incident_id": "b91266785a677040",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=6644",
+          "evidence_urls": [
+            "https://www.city.tosa.lg.jp/life/detail.php?hdnKey=6644"
+          ]
+        },
+        {
           "incident_id": "c3c714cbe8bd5506",
           "relationship": "affects",
           "evidence_url": "https://www.city.taito.lg.jp/kusei/sanka/sns/taitomail/teishi20261013.html",
@@ -90969,7 +91284,7 @@
         }
       ],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-10T02:22:27+00:00"
+      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "196233ffeb2e2379",
@@ -93779,6 +94094,42 @@
       "updated_at": "2026-10-30T00:18:40+00:00"
     },
     {
+      "id": "5d97f8b002ef3d55",
+      "published_at": "2026-10-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "公益財団法⼈日本ＩＣＴテレコムユーザー協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "17f68e95742d840e",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.jtua.or.jp/jtua_news/44237/",
+          "evidence_urls": [
+            "https://www.jtua.or.jp/jtua_news/44237/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.jtua.or.jp/jtua_news/44237/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "eラーニング受講者への案内メール送信機能",
+      "service_aliases": [],
+      "added_at": "2026-12-10T10:16:48+00:00",
+      "updated_at": "2026-12-10T10:16:48+00:00"
+    },
+    {
       "id": "797e6963e69e339f",
       "published_at": "2026-10-08T15:00:00+00:00",
       "disclosed_at": null,
@@ -94607,6 +94958,14 @@
           ]
         },
         {
+          "incident_id": "5d97f8b002ef3d55",
+          "relationship": "affects",
+          "evidence_url": "https://www.jtua.or.jp/jtua_news/44237/",
+          "evidence_urls": [
+            "https://www.jtua.or.jp/jtua_news/44237/"
+          ]
+        },
+        {
           "incident_id": "6319549c8488a3fa",
           "relationship": "affects",
           "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/10/19/56496.html",
@@ -94780,7 +95139,7 @@
       "affected_system": "IDCF cloud · East Japan region 1",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T15:15:09+00:00",
-      "updated_at": "2026-12-09T13:17:33+00:00"
+      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "22f2beedd630c831",
