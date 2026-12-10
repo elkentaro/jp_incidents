@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-10T06:22:22+00:00",
-  "total": 2186,
+  "updated_at": "2026-12-10T07:20:59+00:00",
+  "total": 2189,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-10"
@@ -230,7 +230,7 @@
     },
     {
       "date": "2026-11-06",
-      "count": 55
+      "count": 56
     },
     {
       "date": "2026-11-07",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-09",
-      "count": 21
+      "count": 22
     },
     {
       "date": "2026-12-10",
@@ -663,6 +663,33 @@
       ],
       "added_at": "2026-12-09T04:21:09+00:00",
       "updated_at": "2026-12-09T23:20:52+00:00"
+    },
+    {
+      "id": "3da19b9576f55b3e",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社学研プロダクツサポート",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2625279,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "株式会社学研ホールディングス",
+          "url": "https://www.gakken.co.jp/ja/news/20269370289940480.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "Gakken ID",
+      "service_aliases": [],
+      "added_at": "2026-12-10T07:20:59+00:00",
+      "updated_at": "2026-12-10T07:20:59+00:00"
     },
     {
       "id": "75c0f6c964a4f7b5",
@@ -3004,6 +3031,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120555"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/953c2f5dfb453340d393898ed9b2b051cd55b4b6"
         }
       ],
       "affected_system": null,
@@ -3011,7 +3042,7 @@
       "affected_service": "くらしサポートサイト",
       "service_aliases": [],
       "added_at": "2026-12-09T09:17:00+00:00",
-      "updated_at": "2026-12-10T06:22:22+00:00"
+      "updated_at": "2026-12-10T07:20:59+00:00"
     },
     {
       "id": "bd373b6004717ff6",
@@ -46062,6 +46093,56 @@
       "updated_at": "2026-11-06T21:40:24+00:00"
     },
     {
+      "id": "1583762f17e5b832",
+      "published_at": "2026-11-05T15:00:00+00:00",
+      "disclosed_at": "2026-11-05T15:00:00+00:00",
+      "organization": "尾花沢市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 47,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "e0bf7f8e71d6ba85",
+          "relationship": "affected_by",
+          "evidence_url": "https://newsdig.tbs.co.jp/articles/-/3148322?display=1",
+          "evidence_urls": [
+            "https://newsdig.tbs.co.jp/articles/-/3148322?display=1"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3148322?display=1"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "スマート申請システム / マイナンバーカード交付予約・管理システム",
+      "service_aliases": [],
+      "affected_services": [
+        "スマート申請システム",
+        "マイナンバーカード交付予約・管理システム"
+      ],
+      "service_details": [
+        {
+          "name": "スマート申請システム",
+          "aliases": []
+        },
+        {
+          "name": "マイナンバーカード交付予約・管理システム",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-10T07:20:59+00:00",
+      "updated_at": "2026-12-10T07:20:59+00:00"
+    },
+    {
       "id": "581973ec197708b9",
       "published_at": "2026-11-05T15:00:00+00:00",
       "disclosed_at": null,
@@ -62907,6 +62988,14 @@
           ]
         },
         {
+          "incident_id": "1583762f17e5b832",
+          "relationship": "affects",
+          "evidence_url": "https://newsdig.tbs.co.jp/articles/-/3148322?display=1",
+          "evidence_urls": [
+            "https://newsdig.tbs.co.jp/articles/-/3148322?display=1"
+          ]
+        },
+        {
           "incident_id": "159ee4476f56ff51",
           "relationship": "affects",
           "evidence_url": "https://www.shimotsuke.co.jp/articles/-/1466798",
@@ -64988,7 +65077,7 @@
         }
       ],
       "added_at": "2026-10-29T01:16:22+00:00",
-      "updated_at": "2026-12-08T14:16:37+00:00"
+      "updated_at": "2026-12-10T07:20:59+00:00"
     },
     {
       "id": "e9aee8b5e4ee9ebb",
@@ -99912,6 +100001,33 @@
       "date_basis": "occurrence",
       "added_at": "2026-12-03T06:15:03+00:00",
       "updated_at": "2026-12-03T06:15:03+00:00"
+    },
+    {
+      "id": "c12d5d4ea0644f0d",
+      "published_at": "2025-12-04T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "カインズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 17127,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOCC104GY0Q6A211C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "カインズリフォーム",
+      "service_aliases": [],
+      "added_at": "2026-12-10T07:20:59+00:00",
+      "updated_at": "2026-12-10T07:20:59+00:00"
     },
     {
       "id": "50e3c3a150987291",
