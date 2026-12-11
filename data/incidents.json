@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-11T03:16:20+00:00",
-  "total": 2216,
+  "updated_at": "2026-12-11T04:16:41+00:00",
+  "total": 2217,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-11"
@@ -138,7 +138,7 @@
     },
     {
       "date": "2026-10-15",
-      "count": 30
+      "count": 31
     },
     {
       "date": "2026-10-16",
@@ -6244,6 +6244,10 @@
           "url": "https://109cinemas.net/acrp-maintenance/files/info-1208.html"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.tokyu-rec.co.jp/news/6147/"
+        },
+        {
           "name": "株式会社東急レクリエーション",
           "url": "https://www.tokyu-rec.co.jp/news/6051/"
         },
@@ -6301,7 +6305,7 @@
         }
       ],
       "added_at": "2026-12-03T09:16:33+00:00",
-      "updated_at": "2026-12-07T18:16:45+00:00"
+      "updated_at": "2026-12-11T04:16:41+00:00"
     },
     {
       "id": "02cfd837f0684cbe",
@@ -49379,6 +49383,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "378956f58d36ab81",
+          "relationship": "same_organization",
+          "evidence_url": "https://corporate.kakaku.com/news/20261210",
+          "evidence_urls": [
+            "https://corporate.kakaku.com/news/20261210"
+          ]
+        },
+        {
           "incident_id": "e0bf7f8e71d6ba85",
           "relationship": "affected_by",
           "evidence_url": "https://prtimes.jp/main/html/rd/p/000001064.000001455.html",
@@ -49445,7 +49457,7 @@
         }
       ],
       "added_at": "2026-11-05T15:15:51+00:00",
-      "updated_at": "2026-11-16T12:16:35+00:00"
+      "updated_at": "2026-12-11T04:16:41+00:00"
     },
     {
       "id": "ca7f37d2cd544aab",
@@ -58633,6 +58645,36 @@
       "updated_at": "2026-11-14T09:15:22+00:00"
     },
     {
+      "id": "09472e409edb5d47",
+      "published_at": "2026-10-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "広南病院",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 124,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.kohnan-sendai.or.jp/news/patient/jyouhou.html"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/193164"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "看護部の問い合わせフォーム",
+      "service_aliases": [],
+      "added_at": "2026-12-10T21:21:09+00:00",
+      "updated_at": "2026-12-11T04:16:41+00:00"
+    },
+    {
       "id": "0b0acaaeb4439273",
       "published_at": "2026-10-29T15:00:00+00:00",
       "disclosed_at": null,
@@ -59868,32 +59910,6 @@
       ],
       "added_at": "2026-11-02T19:15:40+00:00",
       "updated_at": "2026-11-12T07:15:39+00:00"
-    },
-    {
-      "id": "09472e409edb5d47",
-      "published_at": "2026-10-29T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "広南病院",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 124,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "Security NEXT",
-          "url": "https://www.security-next.com/193164"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "看護部の問い合わせフォーム",
-      "service_aliases": [],
-      "added_at": "2026-12-10T21:21:09+00:00",
-      "updated_at": "2026-12-10T21:21:09+00:00"
     },
     {
       "id": "318211f49e54b88e",
@@ -87548,6 +87564,42 @@
       ],
       "added_at": "2026-10-19T09:06:44+00:00",
       "updated_at": "2026-12-03T05:16:17+00:00"
+    },
+    {
+      "id": "378956f58d36ab81",
+      "published_at": "2026-10-14T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "カカクコム",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 85000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "c8e69c216a70e86b",
+          "relationship": "same_organization",
+          "evidence_url": "https://corporate.kakaku.com/news/20261210",
+          "evidence_urls": [
+            "https://corporate.kakaku.com/news/20261210"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://corporate.kakaku.com/news/20261210"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "食べログ",
+      "service_aliases": [],
+      "added_at": "2026-12-11T04:16:41+00:00",
+      "updated_at": "2026-12-11T04:16:41+00:00"
     },
     {
       "id": "37955bf0ddd48074",
