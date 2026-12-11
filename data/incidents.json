@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-11T02:20:07+00:00",
-  "total": 2214,
+  "updated_at": "2026-12-11T03:16:20+00:00",
+  "total": 2216,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-11"
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 16
+      "count": 17
     },
     {
       "date": "2026-12-09",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 10
+      "count": 11
     },
     {
       "date": "2026-12-11",
@@ -427,6 +427,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/d620c51bc774f386a725c984b40549ff4d0ccb2e"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/animate-online-shop-data-breach-9873-20261210/"
         }
       ],
       "affected_system": null,
@@ -434,7 +438,7 @@
       "affected_service": "アニメイト通販",
       "service_aliases": [],
       "added_at": "2026-12-11T00:21:54+00:00",
-      "updated_at": "2026-12-11T02:20:07+00:00"
+      "updated_at": "2026-12-11T03:16:20+00:00"
     },
     {
       "id": "976d514d5cf334b0",
@@ -547,6 +551,56 @@
       "updated_at": "2026-12-10T23:21:43+00:00"
     },
     {
+      "id": "688ac257ce163bd7",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": "2026-12-09T15:00:00+00:00",
+      "organization": "ジュピターショップチャンネル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 50770,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/jupiter-shop-channel-cyberattack-data-breach-51411-2026/"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC107OC0Q6A211C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "ショップチャンネルECサイト / CanauBi / うちのね、",
+      "service_aliases": [],
+      "affected_services": [
+        "ショップチャンネルECサイト",
+        "CanauBi",
+        "うちのね、"
+      ],
+      "service_details": [
+        {
+          "name": "ショップチャンネルECサイト",
+          "aliases": []
+        },
+        {
+          "name": "CanauBi",
+          "aliases": []
+        },
+        {
+          "name": "うちのね、",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-10T21:21:09+00:00",
+      "updated_at": "2026-12-11T03:16:20+00:00"
+    },
+    {
       "id": "a35a60de1dedfc0c",
       "published_at": "2026-12-09T15:00:00+00:00",
       "disclosed_at": "2026-12-09T15:00:00+00:00",
@@ -629,6 +683,41 @@
       "updated_at": "2026-12-09T23:20:52+00:00"
     },
     {
+      "id": "e8499b0ebf0e240e",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "新・国民民主党",
+      "incident_type": "other",
+      "incident_categories": [
+        "other"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "14c49dbf6a76b9a3",
+          "relationship": "same_organization",
+          "evidence_url": "https://mainichi.jp/articles/20261210/kyd/00m/010/015000c",
+          "evidence_urls": [
+            "https://mainichi.jp/articles/20261210/kyd/00m/010/015000c"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "url": "https://mainichi.jp/articles/20261210/kyd/00m/010/015000c"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "党公式サイト",
+      "service_aliases": [],
+      "added_at": "2026-12-11T03:16:20+00:00",
+      "updated_at": "2026-12-11T03:16:20+00:00"
+    },
+    {
       "id": "63cc13c528555540",
       "published_at": "2026-12-09T15:00:00+00:00",
       "disclosed_at": null,
@@ -654,52 +743,6 @@
       "service_aliases": [],
       "added_at": "2026-12-10T04:22:09+00:00",
       "updated_at": "2026-12-10T04:22:09+00:00"
-    },
-    {
-      "id": "688ac257ce163bd7",
-      "published_at": "2026-12-09T15:00:00+00:00",
-      "disclosed_at": "2026-12-09T15:00:00+00:00",
-      "organization": "ジュピターショップチャンネル",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 50770,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/jupiter-shop-channel-cyberattack-data-breach-51411-2026/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "affected_service": "ショップチャンネルECサイト / CanauBi / うちのね、",
-      "service_aliases": [],
-      "affected_services": [
-        "ショップチャンネルECサイト",
-        "CanauBi",
-        "うちのね、"
-      ],
-      "service_details": [
-        {
-          "name": "ショップチャンネルECサイト",
-          "aliases": []
-        },
-        {
-          "name": "CanauBi",
-          "aliases": []
-        },
-        {
-          "name": "うちのね、",
-          "aliases": []
-        }
-      ],
-      "added_at": "2026-12-10T21:21:09+00:00",
-      "updated_at": "2026-12-10T21:21:09+00:00"
     },
     {
       "id": "8c654ab235aa9a8b",
@@ -837,7 +880,16 @@
       "potential_records": 924,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "e8499b0ebf0e240e",
+          "relationship": "same_organization",
+          "evidence_url": "https://mainichi.jp/articles/20261210/kyd/00m/010/015000c",
+          "evidence_urls": [
+            "https://mainichi.jp/articles/20261210/kyd/00m/010/015000c"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "新・国民民主党",
@@ -877,7 +929,7 @@
       "affected_service": "党サポマイページ",
       "service_aliases": [],
       "added_at": "2026-12-09T05:16:31+00:00",
-      "updated_at": "2026-12-09T18:22:26+00:00"
+      "updated_at": "2026-12-11T03:16:20+00:00"
     },
     {
       "id": "312b1be1ccba0a0b",
@@ -2292,6 +2344,40 @@
       ],
       "added_at": "2026-12-08T04:20:25+00:00",
       "updated_at": "2026-12-08T04:20:25+00:00"
+    },
+    {
+      "id": "3aed70e5fecc153f",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": "2026-12-07T15:00:00+00:00",
+      "organization": "オーケーエム",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 560,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "1f7eee629ae2c0fe",
+          "relationship": "affected_by",
+          "evidence_url": "https://act1.co.jp/2026-12-09-08/",
+          "evidence_urls": [
+            "https://act1.co.jp/2026-12-09-08/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-09-08/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-11T03:16:20+00:00",
+      "updated_at": "2026-12-11T03:16:20+00:00"
     },
     {
       "id": "a3c5ac80c89e93e0",
@@ -18747,6 +18833,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "3aed70e5fecc153f",
+          "relationship": "affects",
+          "evidence_url": "https://act1.co.jp/2026-12-09-08/",
+          "evidence_urls": [
+            "https://act1.co.jp/2026-12-09-08/"
+          ]
+        },
+        {
           "incident_id": "4efc20cc50a323ab",
           "relationship": "affects",
           "evidence_url": "https://mitsui-kinzoku.com/20261124_important_notice.pdf",
@@ -18798,7 +18892,7 @@
       "affected_service": "infoCMS",
       "service_aliases": [],
       "added_at": "2026-11-24T03:16:32+00:00",
-      "updated_at": "2026-11-30T22:16:07+00:00"
+      "updated_at": "2026-12-11T03:16:20+00:00"
     },
     {
       "id": "5f0ecbb9513a9ca8",
@@ -20083,6 +20177,10 @@
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/26/56907.html"
         },
         {
+          "name": "satimo list",
+          "url": "https://corp.zozo.com/information/20261209-08200122/"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC20APN0Q6A121C2000000/"
         },
@@ -20126,7 +20224,7 @@
         }
       ],
       "added_at": "2026-11-20T13:17:33+00:00",
-      "updated_at": "2026-11-26T00:16:31+00:00"
+      "updated_at": "2026-12-11T03:16:20+00:00"
     },
     {
       "id": "c1063fe52dd6a95a",
@@ -101046,6 +101144,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOCC104GY0Q6A211C2000000/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/cainz-reform-cyberattack-data-breach-17127-20261210/"
         }
       ],
       "affected_system": null,
@@ -101053,7 +101155,7 @@
       "affected_service": "カインズリフォーム",
       "service_aliases": [],
       "added_at": "2026-12-10T07:20:59+00:00",
-      "updated_at": "2026-12-10T07:20:59+00:00"
+      "updated_at": "2026-12-11T03:16:20+00:00"
     },
     {
       "id": "50e3c3a150987291",
