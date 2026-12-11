@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-11T10:16:27+00:00",
-  "total": 2228,
+  "updated_at": "2026-12-11T11:16:35+00:00",
+  "total": 2229,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-11"
@@ -338,7 +338,7 @@
     },
     {
       "date": "2026-12-04",
-      "count": 35
+      "count": 36
     },
     {
       "date": "2026-12-05",
@@ -396,6 +396,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/4034a071d4a3194d38abb23c95f1fc9fd46a8381"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120706"
         }
       ],
       "affected_system": null,
@@ -406,7 +410,7 @@
         "カルテ"
       ],
       "added_at": "2026-12-11T06:19:11+00:00",
-      "updated_at": "2026-12-11T06:19:11+00:00"
+      "updated_at": "2026-12-11T11:16:35+00:00"
     },
     {
       "id": "6f06d4f17280966e",
@@ -3771,16 +3775,21 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261209593926.pdf"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261211595597.pdf"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
-      "affected_service": "メールマガジン発行者向け機能及びチケット販売サービス / チケット販売サービス / メールマガジン発行者向け機能",
+      "affected_service": "メールマガジン発行者向け機能及びチケット販売サービス / チケット販売サービス / メールマガジン発行者向け機能 / 短縮URLサービス「i.mag2.jp」",
       "service_aliases": [],
       "affected_services": [
         "メールマガジン発行者向け機能及びチケット販売サービス",
         "チケット販売サービス",
-        "メールマガジン発行者向け機能"
+        "メールマガジン発行者向け機能",
+        "短縮URLサービス「i.mag2.jp」"
       ],
       "service_details": [
         {
@@ -3794,10 +3803,14 @@
         {
           "name": "メールマガジン発行者向け機能",
           "aliases": []
+        },
+        {
+          "name": "短縮URLサービス「i.mag2.jp」",
+          "aliases": []
         }
       ],
       "added_at": "2026-12-09T11:18:00+00:00",
-      "updated_at": "2026-12-09T23:20:52+00:00"
+      "updated_at": "2026-12-11T11:16:35+00:00"
     },
     {
       "id": "7850026190ffdf90",
@@ -6361,6 +6374,42 @@
       "service_aliases": [],
       "added_at": "2026-12-04T13:16:58+00:00",
       "updated_at": "2026-12-04T13:16:58+00:00"
+    },
+    {
+      "id": "c01f430e9d10a8ca",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "奈良県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1600,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.nara.lg.jp/n082/press/p006026.html",
+          "evidence_urls": [
+            "https://www.pref.nara.lg.jp/n082/press/p006026.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "奈良県 / Nara",
+          "url": "https://www.pref.nara.lg.jp/n082/press/p006026.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "研修管理システム「manaable(マナブル)」",
+      "service_aliases": [],
+      "added_at": "2026-12-11T11:16:35+00:00",
+      "updated_at": "2026-12-11T11:16:35+00:00"
     },
     {
       "id": "d375f0b12d85cae3",
@@ -17608,6 +17657,14 @@
           ]
         },
         {
+          "incident_id": "c01f430e9d10a8ca",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.nara.lg.jp/n082/press/p006026.html",
+          "evidence_urls": [
+            "https://www.pref.nara.lg.jp/n082/press/p006026.html"
+          ]
+        },
+        {
           "incident_id": "de10a8eb002a43fb",
           "relationship": "affects",
           "evidence_url": "https://www.cna.or.jp/news/page_519.html",
@@ -17624,10 +17681,14 @@
         {
           "name": "千葉県 / Chiba",
           "url": "https://www.pref.chiba.lg.jp/iryou/press/2026/mananaable.html"
+        },
+        {
+          "name": "仙台市 / Sendai",
+          "url": "https://www.city.sendai.jp/kenkosesaku-zoshin/kisyahappyo/20261211.html"
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-11T09:16:32+00:00"
+      "updated_at": "2026-12-11T11:16:35+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -101672,6 +101733,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/cainz-reform-cyberattack-data-breach-17127-20261210/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120668"
         }
       ],
       "affected_system": null,
@@ -101679,7 +101744,7 @@
       "affected_service": "カインズリフォーム",
       "service_aliases": [],
       "added_at": "2026-12-10T07:20:59+00:00",
-      "updated_at": "2026-12-11T03:16:20+00:00"
+      "updated_at": "2026-12-11T11:16:35+00:00"
     },
     {
       "id": "50e3c3a150987291",
