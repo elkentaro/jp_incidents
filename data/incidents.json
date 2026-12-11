@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-11T12:16:16+00:00",
-  "total": 2232,
+  "updated_at": "2026-12-11T13:17:04+00:00",
+  "total": 2235,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-11"
@@ -262,7 +262,7 @@
     },
     {
       "date": "2026-11-15",
-      "count": 16
+      "count": 17
     },
     {
       "date": "2026-11-16",
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 23
+      "count": 24
     },
     {
       "date": "2026-12-08",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 15
+      "count": 16
     },
     {
       "date": "2026-12-11",
@@ -642,7 +642,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "715a0ecd92fc0a80",
+          "relationship": "affects",
+          "evidence_url": "https://www.waseda.jp/top/news/125221",
+          "evidence_urls": [
+            "https://www.waseda.jp/top/news/125221"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "NTT西日本 / NTT WEST",
@@ -654,7 +663,7 @@
       "affected_service": "証明書発行サービス",
       "service_aliases": [],
       "added_at": "2026-12-11T09:16:32+00:00",
-      "updated_at": "2026-12-11T09:16:32+00:00"
+      "updated_at": "2026-12-11T13:17:03+00:00"
     },
     {
       "id": "688ac257ce163bd7",
@@ -709,6 +718,39 @@
       ],
       "added_at": "2026-12-10T21:21:09+00:00",
       "updated_at": "2026-12-11T06:19:11+00:00"
+    },
+    {
+      "id": "715a0ecd92fc0a80",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "早稲田大学",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "2f5f9255e6e9762c",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.waseda.jp/top/news/125221",
+          "evidence_urls": [
+            "https://www.waseda.jp/top/news/125221"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "早稲田大学 / Waseda University",
+          "url": "https://www.waseda.jp/top/news/125221"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-11T13:17:03+00:00",
+      "updated_at": "2026-12-11T13:17:03+00:00"
     },
     {
       "id": "976d514d5cf334b0",
@@ -3753,6 +3795,33 @@
       "updated_at": "2026-12-08T20:16:12+00:00"
     },
     {
+      "id": "b0b612de0adf310c",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "京都マラソン実行委員会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 4457,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "京都市 / Kyoto",
+          "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000360969.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "京都マラソンアプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-11T13:17:03+00:00",
+      "updated_at": "2026-12-11T13:17:03+00:00"
+    },
+    {
       "id": "e1ddf772ce5e1dce",
       "published_at": "2026-12-06T15:00:00+00:00",
       "disclosed_at": null,
@@ -6742,8 +6811,9 @@
       "published_at": "2026-12-02T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "北陸電力",
-      "incident_type": "unauthorized access",
+      "incident_type": "data leak",
       "incident_categories": [
+        "data leak",
         "unauthorized access"
       ],
       "potential_records": null,
@@ -6777,6 +6847,10 @@
           "url": "https://www.rikuden.co.jp/hokulink/attach/oshirase20261203.pdf"
         },
         {
+          "name": "北陸電力 / Hokuriku Electric Power",
+          "url": "https://www.rikuden.co.jp/press/attach/26121101.pdf?1796968805"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/4d08deb2fba2874ddf4c88a3bd5c15c958983d35"
         },
@@ -6794,7 +6868,7 @@
       "affected_service": "ほくリンク",
       "service_aliases": [],
       "added_at": "2026-12-04T15:39:45+00:00",
-      "updated_at": "2026-12-08T14:16:37+00:00"
+      "updated_at": "2026-12-11T13:17:03+00:00"
     },
     {
       "id": "0f12dfabdeba2035",
@@ -30009,6 +30083,50 @@
       "service_aliases": [],
       "added_at": "2026-11-17T08:16:10+00:00",
       "updated_at": "2026-11-17T11:16:33+00:00"
+    },
+    {
+      "id": "55a385907a0180e9",
+      "published_at": "2026-11-14T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "JETRO",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 16215,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "53dc18b52ebf633f",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html",
+          "evidence_urls": [
+            "https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html"
+          ]
+        },
+        {
+          "incident_id": "933d34557d02f202",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html",
+          "evidence_urls": [
+            "https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "お客様情報の登録・確認・変更ページ",
+      "service_aliases": [],
+      "added_at": "2026-12-11T13:17:03+00:00",
+      "updated_at": "2026-12-11T13:17:03+00:00"
     },
     {
       "id": "7716e2b3f9a71e3b",
@@ -68845,7 +68963,16 @@
       "potential_records": 133,
       "confidence": "medium",
       "confidence_score": 50,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "55a385907a0180e9",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html",
+          "evidence_urls": [
+            "https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "satimo list",
@@ -68859,7 +68986,7 @@
       "affected_service": "e-venue",
       "service_aliases": [],
       "added_at": "2026-10-28T08:16:11+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
+      "updated_at": "2026-12-11T13:17:03+00:00"
     },
     {
       "id": "725512c99939d7b8",
@@ -90537,7 +90664,16 @@
       "potential_records": 743,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "55a385907a0180e9",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html",
+          "evidence_urls": [
+            "https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "legalagent list",
@@ -90569,7 +90705,7 @@
         }
       ],
       "added_at": "2026-10-19T23:15:39+00:00",
-      "updated_at": "2026-12-04T09:13:22+00:00"
+      "updated_at": "2026-12-11T13:17:03+00:00"
     },
     {
       "id": "a058d26d0b2a63a5",
