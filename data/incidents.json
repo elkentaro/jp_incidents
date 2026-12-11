@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-11T05:16:55+00:00",
-  "total": 2220,
+  "updated_at": "2026-12-11T06:19:11+00:00",
+  "total": 2222,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-11"
@@ -362,14 +362,52 @@
     },
     {
       "date": "2026-12-10",
-      "count": 11
+      "count": 12
     },
     {
       "date": "2026-12-11",
-      "count": 2
+      "count": 3
     }
   ],
   "incidents": [
+    {
+      "id": "2f39651e26a9ce31",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "楽天証券",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 1632000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/4034a071d4a3194d38abb23c95f1fc9fd46a8381",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/4034a071d4a3194d38abb23c95f1fc9fd46a8381"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/4034a071d4a3194d38abb23c95f1fc9fd46a8381"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "KARTE(カルテ)",
+      "service_aliases": [
+        "KARTE",
+        "カルテ"
+      ],
+      "added_at": "2026-12-11T06:19:11+00:00",
+      "updated_at": "2026-12-11T06:19:11+00:00"
+    },
     {
       "id": "6f06d4f17280966e",
       "published_at": "2026-12-10T15:00:00+00:00",
@@ -404,12 +442,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/b83c28d2f72ead9647d157ffba72dfbb54f6552e"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUB10BSB0Q6A211C2000000/"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-11T05:16:55+00:00",
-      "updated_at": "2026-12-11T05:16:55+00:00"
+      "updated_at": "2026-12-11T06:19:11+00:00"
     },
     {
       "id": "32ee11ea8310c638",
@@ -480,6 +522,60 @@
       "service_aliases": [],
       "added_at": "2026-12-11T00:21:54+00:00",
       "updated_at": "2026-12-11T03:16:20+00:00"
+    },
+    {
+      "id": "688ac257ce163bd7",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": "2026-12-09T15:00:00+00:00",
+      "organization": "ジュピターショップチャンネル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 50770,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.shopch.jp/pc/cmn/a/info/notice261210"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/jupiter-shop-channel-cyberattack-data-breach-51411-2026/"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC107OC0Q6A211C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "ショップチャンネルECサイト / CanauBi / うちのね、",
+      "service_aliases": [],
+      "affected_services": [
+        "ショップチャンネルECサイト",
+        "CanauBi",
+        "うちのね、"
+      ],
+      "service_details": [
+        {
+          "name": "ショップチャンネルECサイト",
+          "aliases": []
+        },
+        {
+          "name": "CanauBi",
+          "aliases": []
+        },
+        {
+          "name": "うちのね、",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-10T21:21:09+00:00",
+      "updated_at": "2026-12-11T06:19:11+00:00"
     },
     {
       "id": "976d514d5cf334b0",
@@ -592,56 +688,6 @@
       "updated_at": "2026-12-10T23:21:43+00:00"
     },
     {
-      "id": "688ac257ce163bd7",
-      "published_at": "2026-12-09T15:00:00+00:00",
-      "disclosed_at": "2026-12-09T15:00:00+00:00",
-      "organization": "ジュピターショップチャンネル",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 50770,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/jupiter-shop-channel-cyberattack-data-breach-51411-2026/"
-        },
-        {
-          "name": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOUC107OC0Q6A211C2000000/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "affected_service": "ショップチャンネルECサイト / CanauBi / うちのね、",
-      "service_aliases": [],
-      "affected_services": [
-        "ショップチャンネルECサイト",
-        "CanauBi",
-        "うちのね、"
-      ],
-      "service_details": [
-        {
-          "name": "ショップチャンネルECサイト",
-          "aliases": []
-        },
-        {
-          "name": "CanauBi",
-          "aliases": []
-        },
-        {
-          "name": "うちのね、",
-          "aliases": []
-        }
-      ],
-      "added_at": "2026-12-10T21:21:09+00:00",
-      "updated_at": "2026-12-11T03:16:20+00:00"
-    },
-    {
       "id": "a35a60de1dedfc0c",
       "published_at": "2026-12-09T15:00:00+00:00",
       "disclosed_at": "2026-12-09T15:00:00+00:00",
@@ -687,6 +733,33 @@
       "service_aliases": [],
       "added_at": "2026-12-10T19:38:48+00:00",
       "updated_at": "2026-12-11T02:20:07+00:00"
+    },
+    {
+      "id": "a7034d030dab25b7",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "GMOグローバルサイン・ホールディングス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 712,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/d1c7d912ddc248658231222863abf78982e358ae"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "あんしんWPサーバー",
+      "service_aliases": [],
+      "added_at": "2026-12-11T06:19:11+00:00",
+      "updated_at": "2026-12-11T06:19:11+00:00"
     },
     {
       "id": "be3ffd3f06b1590c",
@@ -1881,6 +1954,10 @@
           "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261210594835/"
         },
         {
+          "name": "satimo list",
+          "url": "https://ssl4.eir-parts.net/doc/212A/tdnet/2928175/00.pdf"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261210594835.pdf"
         }
@@ -1890,7 +1967,7 @@
       "affected_service": "顧客管理システム",
       "service_aliases": [],
       "added_at": "2026-12-11T02:20:07+00:00",
-      "updated_at": "2026-12-11T02:20:07+00:00"
+      "updated_at": "2026-12-11T06:19:11+00:00"
     },
     {
       "id": "4ddef8c84d8d0437",
@@ -2504,6 +2581,10 @@
       "related": [],
       "sources": [
         {
+          "name": "satimo list",
+          "url": "https://www.for-it.co.jp/pressroom/news/20261210/"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261210594660/"
         }
@@ -2513,7 +2594,7 @@
       "affected_service": "afb",
       "service_aliases": [],
       "added_at": "2026-12-11T00:21:54+00:00",
-      "updated_at": "2026-12-11T00:21:54+00:00"
+      "updated_at": "2026-12-11T06:19:11+00:00"
     },
     {
       "id": "4a7ff997aaf44170",
@@ -3613,6 +3694,96 @@
       "updated_at": "2026-12-11T02:20:07+00:00"
     },
     {
+      "id": "a9c33eb5f3be288b",
+      "published_at": "2026-12-05T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "Cygames",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "e9ceeecacd3ab400",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/cygames-nhn-techorus-game-data-leak-aws-migration-2026/",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/cbc14a46ced21f47fb94311912f0423d9d92ca5f",
+            "https://rocket-boys.co.jp/security-measures-lab/cygames-nhn-techorus-game-data-leak-aws-migration-2026/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.cygames.co.jp/news/id-25214/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/cbc14a46ced21f47fb94311912f0423d9d92ca5f"
+        },
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/5936117f50f29662bd4e8ff40279f6fb3526dd8e"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003850/"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/c7440e4e-fa36-4ff1-903e-3236743291be"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/0d1b452800d44ef38efa2eda22920fdc6f7b874a"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "ウマ娘 プリティーダービー / アイドルマスターシンデレラガールズ スターライトステージ / グランブルーファンタジー / プリンセスコネクト!Re:Dive / 神撃のバハムート",
+      "service_aliases": [],
+      "affected_services": [
+        "ウマ娘 プリティーダービー",
+        "アイドルマスターシンデレラガールズ スターライトステージ",
+        "グランブルーファンタジー",
+        "プリンセスコネクト!Re:Dive",
+        "神撃のバハムート"
+      ],
+      "service_details": [
+        {
+          "name": "ウマ娘 プリティーダービー",
+          "aliases": []
+        },
+        {
+          "name": "アイドルマスターシンデレラガールズ スターライトステージ",
+          "aliases": []
+        },
+        {
+          "name": "グランブルーファンタジー",
+          "aliases": []
+        },
+        {
+          "name": "プリンセスコネクト!Re:Dive",
+          "aliases": []
+        },
+        {
+          "name": "神撃のバハムート",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-08T08:16:39+00:00",
+      "updated_at": "2026-12-11T06:19:11+00:00"
+    },
+    {
       "id": "bd373b6004717ff6",
       "published_at": "2026-12-05T15:00:00+00:00",
       "disclosed_at": null,
@@ -3749,92 +3920,6 @@
       "date_basis": "occurrence",
       "added_at": "2026-12-08T02:21:47+00:00",
       "updated_at": "2026-12-10T12:16:42+00:00"
-    },
-    {
-      "id": "a9c33eb5f3be288b",
-      "published_at": "2026-12-05T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "Cygames",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "e9ceeecacd3ab400",
-          "relationship": "affected_by",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/cygames-nhn-techorus-game-data-leak-aws-migration-2026/",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/cbc14a46ced21f47fb94311912f0423d9d92ca5f",
-            "https://rocket-boys.co.jp/security-measures-lab/cygames-nhn-techorus-game-data-leak-aws-migration-2026/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/cbc14a46ced21f47fb94311912f0423d9d92ca5f"
-        },
-        {
-          "name": "piyolog",
-          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/5936117f50f29662bd4e8ff40279f6fb3526dd8e"
-        },
-        {
-          "name": "ITmedia",
-          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003850/"
-        },
-        {
-          "name": "BigGo ファイナンス",
-          "url": "https://finance.biggo.jp/news/c7440e4e-fa36-4ff1-903e-3236743291be"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/0d1b452800d44ef38efa2eda22920fdc6f7b874a"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "occurrence",
-      "affected_service": "ウマ娘 プリティーダービー / アイドルマスターシンデレラガールズ スターライトステージ / グランブルーファンタジー / プリンセスコネクト!Re:Dive / 神撃のバハムート",
-      "service_aliases": [],
-      "affected_services": [
-        "ウマ娘 プリティーダービー",
-        "アイドルマスターシンデレラガールズ スターライトステージ",
-        "グランブルーファンタジー",
-        "プリンセスコネクト!Re:Dive",
-        "神撃のバハムート"
-      ],
-      "service_details": [
-        {
-          "name": "ウマ娘 プリティーダービー",
-          "aliases": []
-        },
-        {
-          "name": "アイドルマスターシンデレラガールズ スターライトステージ",
-          "aliases": []
-        },
-        {
-          "name": "グランブルーファンタジー",
-          "aliases": []
-        },
-        {
-          "name": "プリンセスコネクト!Re:Dive",
-          "aliases": []
-        },
-        {
-          "name": "神撃のバハムート",
-          "aliases": []
-        }
-      ],
-      "added_at": "2026-12-08T08:16:39+00:00",
-      "updated_at": "2026-12-10T11:22:15+00:00"
     },
     {
       "id": "71ed073a42f080a5",
@@ -8684,6 +8769,10 @@
         {
           "name": "がん研究会有明病院 / Cancer Institute Hospital",
           "url": "https://www.jfcr.or.jp/hospital/information/general/12380.html"
+        },
+        {
+          "name": "がん研究会有明病院 / Cancer Institute Hospital",
+          "url": "https://www.jfcr.or.jp/hospital/information/general/12387.html"
         }
       ],
       "affected_system": null,
@@ -8691,7 +8780,7 @@
       "affected_service": "オンラインセカンドオピニオン",
       "service_aliases": [],
       "added_at": "2026-12-02T03:16:16+00:00",
-      "updated_at": "2026-12-02T11:16:53+00:00"
+      "updated_at": "2026-12-11T06:19:11+00:00"
     },
     {
       "id": "fcd86948da1c6d47",
@@ -32469,6 +32558,14 @@
           ]
         },
         {
+          "incident_id": "2f39651e26a9ce31",
+          "relationship": "affects",
+          "evidence_url": "https://news.yahoo.co.jp/articles/4034a071d4a3194d38abb23c95f1fc9fd46a8381",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/4034a071d4a3194d38abb23c95f1fc9fd46a8381"
+          ]
+        },
+        {
           "incident_id": "36fbb0ad38f87a09",
           "relationship": "affects",
           "evidence_url": "https://www.mistore.jp/shopping/information/i00492_info.html",
@@ -33755,7 +33852,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-12-11T05:16:55+00:00"
+      "updated_at": "2026-12-11T06:19:11+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
