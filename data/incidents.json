@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-11T11:16:35+00:00",
-  "total": 2229,
+  "updated_at": "2026-12-11T12:16:16+00:00",
+  "total": 2232,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-11"
@@ -366,10 +366,76 @@
     },
     {
       "date": "2026-12-11",
-      "count": 4
+      "count": 6
     }
   ],
   "incidents": [
+    {
+      "id": "2cb3fe30e2999c48",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "総務省",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "72e8310551876d8b",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html",
+          "evidence_urls": [
+            "https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "総務省 / Ministry of Internal Affairs and Communications",
+          "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ミクロデータ利用電子申出窓口(e-Micro)",
+      "service_aliases": [
+        "ミクロデータ利用電子申出窓口",
+        "e-Micro"
+      ],
+      "added_at": "2026-12-11T12:16:16+00:00",
+      "updated_at": "2026-12-11T12:16:16+00:00"
+    },
+    {
+      "id": "fe21c71fb9f08633",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "佐渡汽船",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "佐渡汽船 / Sado Kisen",
+          "url": "https://www.sadokisen.co.jp/news/20261211-2/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "会員登録",
+      "service_aliases": [],
+      "added_at": "2026-12-11T12:16:16+00:00",
+      "updated_at": "2026-12-11T12:16:16+00:00"
+    },
     {
       "id": "2f39651e26a9ce31",
       "published_at": "2026-12-10T15:00:00+00:00",
@@ -3112,8 +3178,9 @@
       "published_at": "2026-12-06T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "ゴールドウイン",
-      "incident_type": "unauthorized access",
+      "incident_type": "data leak",
       "incident_categories": [
+        "data leak",
         "unauthorized access"
       ],
       "potential_records": null,
@@ -3133,6 +3200,10 @@
         {
           "name": "Goldwin Inc.",
           "url": "https://about.goldwin.co.jp/news/page-41146"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261210594681.pdf"
         },
         {
           "name": "日本経済新聞",
@@ -3188,7 +3259,7 @@
         }
       ],
       "added_at": "2026-12-07T17:16:28+00:00",
-      "updated_at": "2026-12-09T19:34:29+00:00"
+      "updated_at": "2026-12-11T12:16:16+00:00"
     },
     {
       "id": "e42e9a81358bb0c8",
@@ -12253,6 +12324,50 @@
       "updated_at": "2026-12-03T06:15:03+00:00"
     },
     {
+      "id": "0ba326e075f1ccbe",
+      "published_at": "2026-11-28T15:00:00+00:00",
+      "disclosed_at": "2026-12-08T15:00:00+00:00",
+      "organization": "出光興産",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2997,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "2648c7e397e26753",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/idemitsu-auto-share-cyberattack-data-breach-2997-20261209/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/idemitsu-auto-share-cyberattack-data-breach-2997-20261209/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120667"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/idemitsu-auto-share-cyberattack-data-breach-2997-20261209/"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC1079C0Q6A211C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "idemitsu オートシェア",
+      "service_aliases": [],
+      "added_at": "2026-12-10T09:16:24+00:00",
+      "updated_at": "2026-12-11T12:16:16+00:00"
+    },
+    {
       "id": "55678efbf65ba983",
       "published_at": "2026-11-28T15:00:00+00:00",
       "disclosed_at": null,
@@ -12383,46 +12498,6 @@
       "date_basis": "ingestion",
       "added_at": "2026-11-29T14:16:25+00:00",
       "updated_at": "2026-12-01T23:15:58+00:00"
-    },
-    {
-      "id": "0ba326e075f1ccbe",
-      "published_at": "2026-11-28T15:00:00+00:00",
-      "disclosed_at": "2026-12-08T15:00:00+00:00",
-      "organization": "出光興産",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 2997,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "2648c7e397e26753",
-          "relationship": "same_organization",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/idemitsu-auto-share-cyberattack-data-breach-2997-20261209/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/idemitsu-auto-share-cyberattack-data-breach-2997-20261209/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/idemitsu-auto-share-cyberattack-data-breach-2997-20261209/"
-        },
-        {
-          "name": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOUC1079C0Q6A211C2000000/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "idemitsu オートシェア",
-      "service_aliases": [],
-      "added_at": "2026-12-10T09:16:24+00:00",
-      "updated_at": "2026-12-11T02:20:07+00:00"
     },
     {
       "id": "8156e475a8daa206",
@@ -31552,6 +31627,10 @@
           "url": "https://ame-kaze-taiyo.jp/news/2026111811574585/"
         },
         {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261211595614.pdf"
+        },
+        {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/pocketmarche-karte-personal-data-leak-2026/"
         },
@@ -31565,7 +31644,7 @@
       "affected_service": "ポケットマルシェ",
       "service_aliases": [],
       "added_at": "2026-11-18T14:16:38+00:00",
-      "updated_at": "2026-12-11T09:16:32+00:00"
+      "updated_at": "2026-12-11T12:16:16+00:00"
     },
     {
       "id": "2c95024e766073e0",
@@ -52855,6 +52934,14 @@
       "confidence_score": 50,
       "related": [
         {
+          "incident_id": "2cb3fe30e2999c48",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html",
+          "evidence_urls": [
+            "https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html"
+          ]
+        },
+        {
           "incident_id": "e0bf7f8e71d6ba85",
           "relationship": "affected_by",
           "evidence_url": "https://www.asahi.com/articles/ASVC43JXDVC4ULFA02BM.html",
@@ -52874,7 +52961,7 @@
         }
       ],
       "added_at": "2026-11-04T15:16:11+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
+      "updated_at": "2026-12-11T12:16:16+00:00"
     },
     {
       "id": "72f59448ec5c3395",
@@ -68104,10 +68191,14 @@
         {
           "name": "ビジネス+IT",
           "url": "https://www.sbbit.jp/article/cont1/189181"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120707"
         }
       ],
       "added_at": "2026-10-31T02:16:08+00:00",
-      "updated_at": "2026-12-11T02:20:07+00:00"
+      "updated_at": "2026-12-11T12:16:16+00:00"
     },
     {
       "id": "750fcc8fcaec7c7d",
@@ -89421,6 +89512,10 @@
           "url": "https://corp.raksul.com/news/press/261016raksul_studio/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://corp.raksul.com/wp-content/uploads/2026/10/24a0bd63e12fb3d606ed5f43576f792b.pdf"
+        },
+        {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/117514"
         }
@@ -89428,7 +89523,7 @@
       "affected_system": "Service-information website forms on Studio",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T09:06:44+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-11T12:16:16+00:00"
     },
     {
       "id": "56e180ebe64ee99d",
@@ -100365,6 +100460,35 @@
       "service_aliases": [],
       "added_at": "2026-12-08T08:16:39+00:00",
       "updated_at": "2026-12-08T08:16:39+00:00"
+    },
+    {
+      "id": "78a4c1b68ff1e97f",
+      "published_at": "2026-08-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社アップ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://up-edu.com/sorry-info/pdf/notification0904.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "洛西進学教室",
+      "service_aliases": [
+        "rakushin.net"
+      ],
+      "added_at": "2026-12-11T12:16:16+00:00",
+      "updated_at": "2026-12-11T12:16:16+00:00"
     },
     {
       "id": "ef6e80c55a6d0ec6",
