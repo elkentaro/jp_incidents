@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-11T04:16:41+00:00",
-  "total": 2217,
+  "updated_at": "2026-12-11T05:16:55+00:00",
+  "total": 2220,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-11"
@@ -302,7 +302,7 @@
     },
     {
       "date": "2026-11-25",
-      "count": 38
+      "count": 39
     },
     {
       "date": "2026-11-26",
@@ -310,7 +310,7 @@
     },
     {
       "date": "2026-11-27",
-      "count": 40
+      "count": 41
     },
     {
       "date": "2026-11-28",
@@ -366,10 +366,51 @@
     },
     {
       "date": "2026-12-11",
-      "count": 1
+      "count": 2
     }
   ],
   "incidents": [
+    {
+      "id": "6f06d4f17280966e",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "楽天証券",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 1568000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/b83c28d2f72ead9647d157ffba72dfbb54f6552e",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/b83c28d2f72ead9647d157ffba72dfbb54f6552e"
+          ]
+        },
+        {
+          "incident_id": "b9cbc17ce489df91",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/b83c28d2f72ead9647d157ffba72dfbb54f6552e",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/b83c28d2f72ead9647d157ffba72dfbb54f6552e"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/b83c28d2f72ead9647d157ffba72dfbb54f6552e"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-11T05:16:55+00:00",
+      "updated_at": "2026-12-11T05:16:55+00:00"
+    },
     {
       "id": "32ee11ea8310c638",
       "published_at": "2026-12-10T15:00:00+00:00",
@@ -13663,6 +13704,47 @@
       "updated_at": "2026-12-10T02:22:27+00:00"
     },
     {
+      "id": "c6f45ed9333388b0",
+      "published_at": "2026-11-26T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "イード",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 38765,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "レスポンス（Response.jp）",
+          "url": "https://response.jp/pages/info/notice.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "レスポンス / Media Innovation",
+      "service_aliases": [],
+      "affected_services": [
+        "レスポンス",
+        "Media Innovation"
+      ],
+      "service_details": [
+        {
+          "name": "レスポンス",
+          "aliases": []
+        },
+        {
+          "name": "Media Innovation",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-11T05:16:55+00:00",
+      "updated_at": "2026-12-11T05:16:55+00:00"
+    },
+    {
       "id": "d318ed5eae32038c",
       "published_at": "2026-11-26T15:00:00+00:00",
       "disclosed_at": "2026-12-01T15:00:00+00:00",
@@ -15617,6 +15699,50 @@
       "updated_at": "2026-11-25T10:16:21+00:00"
     },
     {
+      "id": "1fbab9b13181887c",
+      "published_at": "2026-11-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "沖縄県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2300,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "433f5d8d84c2e784",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042371.html",
+          "evidence_urls": [
+            "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042371.html"
+          ]
+        },
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042371.html",
+          "evidence_urls": [
+            "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042371.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "沖縄県 / Okinawa",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042371.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "沖縄県看護人材育成研修事業",
+      "service_aliases": [],
+      "added_at": "2026-12-11T05:16:55+00:00",
+      "updated_at": "2026-12-11T05:16:55+00:00"
+    },
+    {
       "id": "22736e029061f0b3",
       "published_at": "2026-11-24T15:00:00+00:00",
       "disclosed_at": "2026-11-24T15:00:00+00:00",
@@ -15701,6 +15827,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "1fbab9b13181887c",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042371.html",
+          "evidence_urls": [
+            "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042371.html"
+          ]
+        },
+        {
           "incident_id": "971ab24928fe6ab3",
           "relationship": "affected_by",
           "evidence_url": "https://www.pref.okinawa.jp/kyoiku/ippanfukushi/1007891/1042339.html",
@@ -15720,7 +15854,7 @@
       "affected_service": "沖縄県喀痰吸引指導者講習",
       "service_aliases": [],
       "added_at": "2026-12-10T09:16:24+00:00",
-      "updated_at": "2026-12-10T09:16:24+00:00"
+      "updated_at": "2026-12-11T05:16:55+00:00"
     },
     {
       "id": "51aa2b3f628d96b7",
@@ -17049,6 +17183,14 @@
           ]
         },
         {
+          "incident_id": "1fbab9b13181887c",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042371.html",
+          "evidence_urls": [
+            "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042371.html"
+          ]
+        },
+        {
           "incident_id": "3c0cb40b3a0bad44",
           "relationship": "affects",
           "evidence_url": "https://www.pref.okayama.lg.jp/page/1069436.html",
@@ -17196,7 +17338,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-10T09:16:24+00:00"
+      "updated_at": "2026-12-11T05:16:55+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -32613,6 +32755,14 @@
           ]
         },
         {
+          "incident_id": "6f06d4f17280966e",
+          "relationship": "affects",
+          "evidence_url": "https://news.yahoo.co.jp/articles/b83c28d2f72ead9647d157ffba72dfbb54f6552e",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/b83c28d2f72ead9647d157ffba72dfbb54f6552e"
+          ]
+        },
+        {
           "incident_id": "70722c164738fbef",
           "relationship": "affects",
           "evidence_url": "https://www.nikkei.com/article/DGXZQOUC197X90Z11C26A1000000/",
@@ -33605,7 +33755,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-12-10T02:22:27+00:00"
+      "updated_at": "2026-12-11T05:16:55+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
@@ -38624,7 +38774,16 @@
       "potential_records": 15720000,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "6f06d4f17280966e",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/b83c28d2f72ead9647d157ffba72dfbb54f6552e",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/b83c28d2f72ead9647d157ffba72dfbb54f6552e"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "日テレNEWS NNN",
@@ -38696,7 +38855,7 @@
       "affected_service": "テスト環境のシステム",
       "service_aliases": [],
       "added_at": "2026-11-17T21:16:22+00:00",
-      "updated_at": "2026-12-05T12:16:51+00:00"
+      "updated_at": "2026-12-11T05:16:55+00:00"
     },
     {
       "id": "c736182ce56464c1",
