@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-11T20:22:00+00:00",
-  "total": 2238,
+  "updated_at": "2026-12-11T21:20:25+00:00",
+  "total": 2240,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-11"
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 24
+      "count": 25
     },
     {
       "date": "2026-12-08",
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-09",
-      "count": 25
+      "count": 26
     },
     {
       "date": "2026-12-10",
@@ -1825,6 +1825,33 @@
       "date_basis": "publication",
       "added_at": "2026-12-09T19:34:29+00:00",
       "updated_at": "2026-12-09T19:34:29+00:00"
+    },
+    {
+      "id": "33703a82ffafd80e",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": "2026-12-10T15:00:00+00:00",
+      "organization": "国税庁",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 232,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/ab3b09b32675a302ace7541fad8dca258104e893"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "電子入札システム",
+      "service_aliases": [],
+      "added_at": "2026-12-11T21:20:25+00:00",
+      "updated_at": "2026-12-11T21:20:25+00:00"
     },
     {
       "id": "3a1149985c8843c0",
@@ -3938,6 +3965,33 @@
       "service_aliases": [],
       "added_at": "2026-12-11T13:17:03+00:00",
       "updated_at": "2026-12-11T13:17:03+00:00"
+    },
+    {
+      "id": "cfdfbff61bb27980",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": "2026-12-09T15:00:00+00:00",
+      "organization": "ヒマラヤ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 162241,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/himaraya-edisone-beyond-data-breach-162241-20261210/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "EDISONE",
+      "service_aliases": [],
+      "added_at": "2026-12-11T21:20:25+00:00",
+      "updated_at": "2026-12-11T21:20:25+00:00"
     },
     {
       "id": "e1ddf772ce5e1dce",
@@ -6444,6 +6498,46 @@
       "updated_at": "2026-12-04T00:14:24+00:00"
     },
     {
+      "id": "c01f430e9d10a8ca",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "奈良県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1600,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.nara.lg.jp/n082/press/p006026.html",
+          "evidence_urls": [
+            "https://www.pref.nara.lg.jp/n082/press/p006026.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "奈良県 / Nara",
+          "url": "https://www.pref.nara.lg.jp/n082/press/p006026.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/46899080f6febf62b858016d900aa760559e2b6d"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "研修管理システム「manaable(マナブル)」",
+      "service_aliases": [],
+      "added_at": "2026-12-11T11:16:35+00:00",
+      "updated_at": "2026-12-11T21:20:25+00:00"
+    },
+    {
       "id": "d25a27346ffecba4",
       "published_at": "2026-12-03T15:00:00+00:00",
       "disclosed_at": null,
@@ -6632,42 +6726,6 @@
       "service_aliases": [],
       "added_at": "2026-12-04T13:16:58+00:00",
       "updated_at": "2026-12-04T13:16:58+00:00"
-    },
-    {
-      "id": "c01f430e9d10a8ca",
-      "published_at": "2026-12-03T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "奈良県看護協会",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 1600,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "971ab24928fe6ab3",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.pref.nara.lg.jp/n082/press/p006026.html",
-          "evidence_urls": [
-            "https://www.pref.nara.lg.jp/n082/press/p006026.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "奈良県 / Nara",
-          "url": "https://www.pref.nara.lg.jp/n082/press/p006026.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "研修管理システム「manaable(マナブル)」",
-      "service_aliases": [],
-      "added_at": "2026-12-11T11:16:35+00:00",
-      "updated_at": "2026-12-11T11:16:35+00:00"
     },
     {
       "id": "d375f0b12d85cae3",
@@ -14318,6 +14376,10 @@
         {
           "name": "レスポンス（Response.jp）",
           "url": "https://response.jp/pages/info/notice.html"
+        },
+        {
+          "name": "レスポンス（Response.jp）",
+          "url": "https://s.response.jp/pages/info/notice.html"
         }
       ],
       "affected_system": null,
@@ -14339,7 +14401,7 @@
         }
       ],
       "added_at": "2026-12-11T05:16:55+00:00",
-      "updated_at": "2026-12-11T05:16:55+00:00"
+      "updated_at": "2026-12-11T21:20:25+00:00"
     },
     {
       "id": "d318ed5eae32038c",
@@ -102447,8 +102509,6 @@
     "c756534f5b95c2b8": "073f272eda1d2604",
     "a7e224f51afd9779": "0f105773ffbb91ad",
     "aa7aa47af66d811b": "0e8787297a9ff464",
-    "dfd1ccf2af19f243": "b9cbc17ce489df91",
-    "d5848fd75b4a0f0e": "b9cbc17ce489df91",
     "e70ce08ed5c690de": "cbdf6f7224141cb8",
     "e217d9fb39f21e3e": "0a86ecb2b2d87e50",
     "74f0b0ed8eb3946e": "4e61125aed51dbcb",
@@ -102483,6 +102543,8 @@
     "61219f82718a20be": "e42e9a81358bb0c8",
     "ae3a089e043e2b07": "ca35872041127442",
     "910809cd1ec196fa": "ca35872041127442",
-    "eadfbe956abd5c86": "312b1be1ccba0a0b"
+    "eadfbe956abd5c86": "312b1be1ccba0a0b",
+    "dfd1ccf2af19f243": "b9cbc17ce489df91",
+    "d5848fd75b4a0f0e": "b9cbc17ce489df91"
   }
 }
