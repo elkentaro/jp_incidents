@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-11T01:20:59+00:00",
-  "total": 2212,
+  "updated_at": "2026-12-11T02:20:07+00:00",
+  "total": 2214,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-10"
+    "end": "2026-12-11"
   },
   "daily_counts_90d": [
     {
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 15
+      "count": 16
     },
     {
       "date": "2026-12-09",
@@ -366,10 +366,76 @@
     },
     {
       "date": "2026-12-11",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "32ee11ea8310c638",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ハシコープ",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/189173"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "HCP Terraform",
+      "service_aliases": [],
+      "added_at": "2026-12-11T02:20:07+00:00",
+      "updated_at": "2026-12-11T02:20:07+00:00"
+    },
+    {
+      "id": "2605488df069a51d",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "アニメイト",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 6163,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "f18aa75770e360bd",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/d620c51bc774f386a725c984b40549ff4d0ccb2e",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/d620c51bc774f386a725c984b40549ff4d0ccb2e"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.animate.co.jp/news/56435/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/d620c51bc774f386a725c984b40549ff4d0ccb2e"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "アニメイト通販",
+      "service_aliases": [],
+      "added_at": "2026-12-11T00:21:54+00:00",
+      "updated_at": "2026-12-11T02:20:07+00:00"
+    },
     {
       "id": "976d514d5cf334b0",
       "published_at": "2026-12-09T15:00:00+00:00",
@@ -432,42 +498,6 @@
       "service_aliases": [],
       "added_at": "2026-12-10T11:22:15+00:00",
       "updated_at": "2026-12-10T11:22:15+00:00"
-    },
-    {
-      "id": "2605488df069a51d",
-      "published_at": "2026-12-09T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "アニメイト",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 6163,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "f18aa75770e360bd",
-          "relationship": "same_organization",
-          "evidence_url": "https://news.yahoo.co.jp/articles/d620c51bc774f386a725c984b40549ff4d0ccb2e",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/d620c51bc774f386a725c984b40549ff4d0ccb2e"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/d620c51bc774f386a725c984b40549ff4d0ccb2e"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "affected_service": "アニメイト通販",
-      "service_aliases": [],
-      "added_at": "2026-12-11T00:21:54+00:00",
-      "updated_at": "2026-12-11T00:21:54+00:00"
     },
     {
       "id": "31e37075519280d8",
@@ -550,6 +580,10 @@
         {
           "name": "ビジネス+IT",
           "url": "https://www.sbbit.jp/article/fj/189198"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/6c80f2d4ae7254a91665fac1c20a46efc14c4204"
         }
       ],
       "affected_system": null,
@@ -557,7 +591,7 @@
       "affected_service": "全国銀行個人信用情報センターの本人申告・開示システム",
       "service_aliases": [],
       "added_at": "2026-12-10T19:38:48+00:00",
-      "updated_at": "2026-12-10T23:21:43+00:00"
+      "updated_at": "2026-12-11T02:20:07+00:00"
     },
     {
       "id": "be3ffd3f06b1590c",
@@ -1733,6 +1767,37 @@
       "upstream_status": "outside_japan",
       "added_at": "2026-12-09T05:16:31+00:00",
       "updated_at": "2026-12-09T07:16:23+00:00"
+    },
+    {
+      "id": "2e21e22de5cb55c8",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "フィットイージー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 43183,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261210594835/"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261210594835.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "顧客管理システム",
+      "service_aliases": [],
+      "added_at": "2026-12-11T02:20:07+00:00",
+      "updated_at": "2026-12-11T02:20:07+00:00"
     },
     {
       "id": "4ddef8c84d8d0437",
@@ -3407,6 +3472,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/953c2f5dfb453340d393898ed9b2b051cd55b4b6"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/065f4557d94966e011fdb01d433ee3f353b48993"
         }
       ],
       "affected_system": null,
@@ -3414,7 +3483,7 @@
       "affected_service": "くらしサポートサイト",
       "service_aliases": [],
       "added_at": "2026-12-09T09:17:00+00:00",
-      "updated_at": "2026-12-10T07:20:59+00:00"
+      "updated_at": "2026-12-11T02:20:07+00:00"
     },
     {
       "id": "bd373b6004717ff6",
@@ -3947,6 +4016,42 @@
       "updated_at": "2026-12-09T01:16:12+00:00"
     },
     {
+      "id": "915fc609fdf7f77b",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "disclosed_at": "2026-12-07T15:00:00+00:00",
+      "organization": "株式会社ギフトパッド",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 42392,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "0df03472a94c9954",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVjdYbUNiak8yTWY3QVNhU3EwY0dEdV8yZmhfMVJuaGhXMHVKeGRjenlyQ1JWb21xTXNZanAzc0d3UUVTMWhUVE5kdjZ2RTg1RlZBUEoxMlBCZmFLZkxaTFdidHhsbUNKUmUtemZ5RlRCM25QUTBpMi1fNEg0OG5EOE5jUE43UDltMkI5ajVqb2VTZlhvZFE?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVjdYbUNiak8yTWY3QVNhU3EwY0dEdV8yZmhfMVJuaGhXMHVKeGRjenlyQ1JWb21xTXNZanAzc0d3UUVTMWhUVE5kdjZ2RTg1RlZBUEoxMlBCZmFLZkxaTFdidHhsbUNKUmUtemZ5RlRCM25QUTBpMi1fNEg0OG5EOE5jUE43UDltMkI5ajVqb2VTZlhvZFE?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://corp.giftpad.co.jp/article_source/data/news/detail/2026/256.html"
+        },
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVjdYbUNiak8yTWY3QVNhU3EwY0dEdV8yZmhfMVJuaGhXMHVKeGRjenlyQ1JWb21xTXNZanAzc0d3UUVTMWhUVE5kdjZ2RTg1RlZBUEoxMlBCZmFLZkxaTFdidHhsbUNKUmUtemZ5RlRCM25QUTBpMi1fNEg0OG5EOE5jUE43UDltMkI5ajVqb2VTZlhvZFE?oc=5"
+        }
+      ],
+      "added_at": "2026-12-09T19:34:29+00:00",
+      "updated_at": "2026-12-11T02:20:07+00:00"
+    },
+    {
       "id": "94d0e9a5cc3d0be8",
       "published_at": "2026-12-04T15:00:00+00:00",
       "disclosed_at": null,
@@ -4415,38 +4520,6 @@
       ],
       "affected_service": "ひめじウェルカード",
       "service_aliases": [],
-      "added_at": "2026-12-09T19:34:29+00:00",
-      "updated_at": "2026-12-09T19:34:29+00:00"
-    },
-    {
-      "id": "915fc609fdf7f77b",
-      "published_at": "2026-12-04T15:00:00+00:00",
-      "disclosed_at": "2026-12-07T15:00:00+00:00",
-      "organization": "株式会社ギフトパッド",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 42392,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "0df03472a94c9954",
-          "relationship": "affects",
-          "evidence_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVjdYbUNiak8yTWY3QVNhU3EwY0dEdV8yZmhfMVJuaGhXMHVKeGRjenlyQ1JWb21xTXNZanAzc0d3UUVTMWhUVE5kdjZ2RTg1RlZBUEoxMlBCZmFLZkxaTFdidHhsbUNKUmUtemZ5RlRCM25QUTBpMi1fNEg0OG5EOE5jUE43UDltMkI5ajVqb2VTZlhvZFE?oc=5",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVjdYbUNiak8yTWY3QVNhU3EwY0dEdV8yZmhfMVJuaGhXMHVKeGRjenlyQ1JWb21xTXNZanAzc0d3UUVTMWhUVE5kdjZ2RTg1RlZBUEoxMlBCZmFLZkxaTFdidHhsbUNKUmUtemZ5RlRCM25QUTBpMi1fNEg0OG5EOE5jUE43UDltMkI5ajVqb2VTZlhvZFE?oc=5"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "news.google.com",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVjdYbUNiak8yTWY3QVNhU3EwY0dEdV8yZmhfMVJuaGhXMHVKeGRjenlyQ1JWb21xTXNZanAzc0d3UUVTMWhUVE5kdjZ2RTg1RlZBUEoxMlBCZmFLZkxaTFdidHhsbUNKUmUtemZ5RlRCM25QUTBpMi1fNEg0OG5EOE5jUE43UDltMkI5ajVqb2VTZlhvZFE?oc=5"
-        }
-      ],
       "added_at": "2026-12-09T19:34:29+00:00",
       "updated_at": "2026-12-09T19:34:29+00:00"
     },
@@ -8259,6 +8332,49 @@
       "updated_at": "2026-12-08T02:21:47+00:00"
     },
     {
+      "id": "b490ae97c8880f96",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日産証券",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 21,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261209593631/"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261209593631.pdf"
+        }
+      ],
+      "affected_service": "ゴールド・バンキング / プラチナ・バンキング",
+      "service_aliases": [],
+      "affected_services": [
+        "ゴールド・バンキング",
+        "プラチナ・バンキング"
+      ],
+      "service_details": [
+        {
+          "name": "ゴールド・バンキング",
+          "aliases": []
+        },
+        {
+          "name": "プラチナ・バンキング",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-10T10:16:48+00:00",
+      "updated_at": "2026-12-11T02:20:07+00:00"
+    },
+    {
       "id": "b76ac7cc57096426",
       "published_at": "2026-12-01T15:00:00+00:00",
       "disclosed_at": null,
@@ -8546,45 +8662,6 @@
       "service_aliases": [],
       "added_at": "2026-12-02T10:15:28+00:00",
       "updated_at": "2026-12-03T06:15:03+00:00"
-    },
-    {
-      "id": "b490ae97c8880f96",
-      "published_at": "2026-12-01T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "日産証券",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 21,
-      "confidence": "high",
-      "confidence_score": 80,
-      "related": [],
-      "sources": [
-        {
-          "name": "日本取引所グループ TDnet / JPX TDnet",
-          "url": "https://www.release.tdnet.info/inbs/140120261209593631.pdf"
-        }
-      ],
-      "affected_service": "ゴールド・バンキング / プラチナ・バンキング",
-      "service_aliases": [],
-      "affected_services": [
-        "ゴールド・バンキング",
-        "プラチナ・バンキング"
-      ],
-      "service_details": [
-        {
-          "name": "ゴールド・バンキング",
-          "aliases": []
-        },
-        {
-          "name": "プラチナ・バンキング",
-          "aliases": []
-        }
-      ],
-      "added_at": "2026-12-10T10:16:48+00:00",
-      "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
       "id": "35aa20a7afbe6055",
@@ -11858,7 +11935,7 @@
       ],
       "potential_records": 2997,
       "confidence": "medium",
-      "confidence_score": 30,
+      "confidence_score": 50,
       "related": [
         {
           "incident_id": "2648c7e397e26753",
@@ -11873,6 +11950,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/idemitsu-auto-share-cyberattack-data-breach-2997-20261209/"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC1079C0Q6A211C2000000/"
         }
       ],
       "affected_system": null,
@@ -11880,7 +11961,7 @@
       "affected_service": "idemitsu オートシェア",
       "service_aliases": [],
       "added_at": "2026-12-10T09:16:24+00:00",
-      "updated_at": "2026-12-10T09:16:24+00:00"
+      "updated_at": "2026-12-11T02:20:07+00:00"
     },
     {
       "id": "8156e475a8daa206",
@@ -51222,6 +51303,10 @@
         {
           "name": "satimo list",
           "url": "https://eneken.ieej.or.jp/press/press261002.pdf"
+        },
+        {
+          "name": "london3.jp",
+          "url": "https://london3.jp/sec/sokuhou/incidents/ieej-mail-23-2026.html"
         }
       ],
       "affected_system": null,
@@ -51229,7 +51314,7 @@
       "affected_service": "メールシステム",
       "service_aliases": [],
       "added_at": "2026-12-08T01:21:15+00:00",
-      "updated_at": "2026-12-09T01:16:12+00:00"
+      "updated_at": "2026-12-11T02:20:07+00:00"
     },
     {
       "id": "a174dff9d09a07c3",
@@ -67376,10 +67461,14 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOFD108L80Q6A211C2000000/"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/189181"
         }
       ],
       "added_at": "2026-10-31T02:16:08+00:00",
-      "updated_at": "2026-12-10T20:20:46+00:00"
+      "updated_at": "2026-12-11T02:20:07+00:00"
     },
     {
       "id": "750fcc8fcaec7c7d",
