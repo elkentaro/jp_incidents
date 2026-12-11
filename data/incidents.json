@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-11T08:16:40+00:00",
-  "total": 2224,
+  "updated_at": "2026-12-11T09:16:32+00:00",
+  "total": 2227,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-11"
@@ -362,11 +362,11 @@
     },
     {
       "date": "2026-12-10",
-      "count": 13
+      "count": 15
     },
     {
       "date": "2026-12-11",
-      "count": 3
+      "count": 4
     }
   ],
   "incidents": [
@@ -454,6 +454,42 @@
       "updated_at": "2026-12-11T06:19:11+00:00"
     },
     {
+      "id": "132db17fd5934d24",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "山形県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 3633,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.yamagata.jp/090013/kenfuku/iryo/ishikangoshi/kangosyokukensyusystem-fuseiaccess.html",
+          "evidence_urls": [
+            "https://www.pref.yamagata.jp/090013/kenfuku/iryo/ishikangoshi/kangosyokukensyusystem-fuseiaccess.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "山形県 / Yamagata",
+          "url": "https://www.pref.yamagata.jp/090013/kenfuku/iryo/ishikangoshi/kangosyokukensyusystem-fuseiaccess.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "研修管理システム",
+      "service_aliases": [],
+      "added_at": "2026-12-11T09:16:32+00:00",
+      "updated_at": "2026-12-11T09:16:32+00:00"
+    },
+    {
       "id": "32ee11ea8310c638",
       "published_at": "2026-12-10T15:00:00+00:00",
       "disclosed_at": null,
@@ -522,6 +558,33 @@
       "service_aliases": [],
       "added_at": "2026-12-11T00:21:54+00:00",
       "updated_at": "2026-12-11T03:16:20+00:00"
+    },
+    {
+      "id": "2f5f9255e6e9762c",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "NTT西日本",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "NTT西日本 / NTT WEST",
+          "url": "https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "証明書発行サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-11T09:16:32+00:00",
+      "updated_at": "2026-12-11T09:16:32+00:00"
     },
     {
       "id": "688ac257ce163bd7",
@@ -697,6 +760,41 @@
       "service_aliases": [],
       "added_at": "2026-12-11T08:16:40+00:00",
       "updated_at": "2026-12-11T08:16:40+00:00"
+    },
+    {
+      "id": "7f20824070acb37f",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "雨風太陽",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [
+        {
+          "incident_id": "21270d807ae14d60",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261211595230.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261211595230.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261211595230.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "ポケットマルシェ",
+      "service_aliases": [],
+      "added_at": "2026-12-11T09:16:32+00:00",
+      "updated_at": "2026-12-11T09:16:32+00:00"
     },
     {
       "id": "31e37075519280d8",
@@ -17323,6 +17421,14 @@
           ]
         },
         {
+          "incident_id": "132db17fd5934d24",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.yamagata.jp/090013/kenfuku/iryo/ishikangoshi/kangosyokukensyusystem-fuseiaccess.html",
+          "evidence_urls": [
+            "https://www.pref.yamagata.jp/090013/kenfuku/iryo/ishikangoshi/kangosyokukensyusystem-fuseiaccess.html"
+          ]
+        },
+        {
           "incident_id": "1fb0105a5369b349",
           "relationship": "affects",
           "evidence_url": "https://www.hna.or.jp/news/training/entry-4683.html",
@@ -17486,7 +17592,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-11T05:16:55+00:00"
+      "updated_at": "2026-12-11T09:16:32+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -31328,6 +31434,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "7f20824070acb37f",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261211595230.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261211595230.pdf"
+          ]
+        },
+        {
           "incident_id": "8cf67a97b55e1d57",
           "relationship": "affected_by",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/pocketmarche-karte-personal-data-leak-2026/",
@@ -31355,7 +31469,7 @@
       "affected_service": "ポケットマルシェ",
       "service_aliases": [],
       "added_at": "2026-11-18T14:16:38+00:00",
-      "updated_at": "2026-11-19T05:16:46+00:00"
+      "updated_at": "2026-12-11T09:16:32+00:00"
     },
     {
       "id": "2c95024e766073e0",
@@ -75676,6 +75790,14 @@
           "url": "https://www.jr-shikoku.co.jp/emc_info/assets/2026/10/22/0d2c20563ba3a1dafd421b6e36d48dad53dcd273.pdf"
         },
         {
+          "name": "JR四国 / JR Shikoku",
+          "url": "https://www.jr-shikoku.co.jp/03_news/press/assets/2026/12/11/20261211%2007.pdf"
+        },
+        {
+          "name": "JR四国 / JR Shikoku",
+          "url": "https://www.jr-shikoku.co.jp/emc_info/assets/2026/12/11/b0d6af333ff002fa5939055a8d940026004c3863.pdf"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/69cea2bef958d7cd93c31562574963d0d731b52b"
         },
@@ -75685,7 +75807,7 @@
         }
       ],
       "added_at": "2026-10-22T09:48:09+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-11T09:16:32+00:00"
     },
     {
       "id": "c26e266b9bc5a256",
