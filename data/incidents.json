@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-11T21:20:25+00:00",
-  "total": 2240,
+  "updated_at": "2026-12-11T22:21:43+00:00",
+  "total": 2244,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-11"
+    "end": "2026-12-12"
   },
   "daily_counts_90d": [
     {
@@ -326,7 +326,7 @@
     },
     {
       "date": "2026-12-02",
-      "count": 25
+      "count": 26
     },
     {
       "date": "2026-12-03",
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 9
+      "count": 10
     },
     {
       "date": "2026-12-07",
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 17
+      "count": 18
     },
     {
       "date": "2026-12-09",
@@ -366,10 +366,48 @@
     },
     {
       "date": "2026-12-12",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "27aa9e06fd302d46",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "トライアルホールディングス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 10300,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "0fcb6abfbe277100",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC115T00R11C26A2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC115T00R11C26A2000000/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC115T00R11C26A2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "SU-PAY",
+      "service_aliases": [
+        "スーペイ"
+      ],
+      "added_at": "2026-12-11T22:21:43+00:00",
+      "updated_at": "2026-12-11T22:21:43+00:00"
+    },
     {
       "id": "2cb3fe30e2999c48",
       "published_at": "2026-12-10T15:00:00+00:00",
@@ -1844,6 +1882,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/ab3b09b32675a302ace7541fad8dca258104e893"
+        },
+        {
+          "name": "テレ朝NEWS",
+          "url": "https://news.tv-asahi.co.jp/news_society/articles/000554557.html"
         }
       ],
       "affected_system": null,
@@ -1851,7 +1893,7 @@
       "affected_service": "電子入札システム",
       "service_aliases": [],
       "added_at": "2026-12-11T21:20:25+00:00",
-      "updated_at": "2026-12-11T21:20:25+00:00"
+      "updated_at": "2026-12-11T22:21:43+00:00"
     },
     {
       "id": "3a1149985c8843c0",
@@ -2801,6 +2843,33 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-07T22:22:18+00:00",
       "updated_at": "2026-12-07T22:22:18+00:00"
+    },
+    {
+      "id": "b66734d5c2db63be",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "RKK熊本放送",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 13000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3150133?display=1"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "RKKのアプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-11T22:21:43+00:00",
+      "updated_at": "2026-12-11T22:21:43+00:00"
     },
     {
       "id": "c4008442afc5c929",
@@ -4323,6 +4392,57 @@
       "service_aliases": [],
       "added_at": "2026-12-07T10:16:41+00:00",
       "updated_at": "2026-12-09T23:20:52+00:00"
+    },
+    {
+      "id": "bf4500d416cd814a",
+      "published_at": "2026-12-05T15:00:00+00:00",
+      "disclosed_at": "2026-12-10T15:00:00+00:00",
+      "organization": "はてな",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/hatena-blog-cyberattack-session-hijacking-18835-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "はてなブログ / はてなパークス / はてなフォトライフ / はてなブックマーク",
+      "service_aliases": [],
+      "affected_services": [
+        "はてなブログ",
+        "はてなパークス",
+        "はてなフォトライフ",
+        "はてなブックマーク"
+      ],
+      "service_details": [
+        {
+          "name": "はてなブログ",
+          "aliases": []
+        },
+        {
+          "name": "はてなパークス",
+          "aliases": []
+        },
+        {
+          "name": "はてなフォトライフ",
+          "aliases": []
+        },
+        {
+          "name": "はてなブックマーク",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-11T22:21:43+00:00",
+      "updated_at": "2026-12-11T22:21:43+00:00"
     },
     {
       "id": "e9ceeecacd3ab400",
@@ -9444,6 +9564,52 @@
       "service_aliases": [],
       "added_at": "2026-12-02T10:15:28+00:00",
       "updated_at": "2026-12-03T06:15:03+00:00"
+    },
+    {
+      "id": "32ecc4c4d1a61e1d",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ACワークス株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/9dd7829c2187b73630233df330bf932166465c46"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "イラストAC / 写真AC / 動画AC",
+      "service_aliases": [],
+      "affected_services": [
+        "イラストAC",
+        "写真AC",
+        "動画AC"
+      ],
+      "service_details": [
+        {
+          "name": "イラストAC",
+          "aliases": []
+        },
+        {
+          "name": "写真AC",
+          "aliases": []
+        },
+        {
+          "name": "動画AC",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-11T22:21:43+00:00",
+      "updated_at": "2026-12-11T22:21:43+00:00"
     },
     {
       "id": "35aa20a7afbe6055",
@@ -22435,6 +22601,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "27aa9e06fd302d46",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC115T00R11C26A2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC115T00R11C26A2000000/"
+          ]
+        },
+        {
           "incident_id": "8cf67a97b55e1d57",
           "relationship": "affected_by",
           "evidence_url": "https://www.nikkei.com/article/DGXZQOUC190K00Z11C26A1000000/",
@@ -22460,7 +22634,7 @@
         "スーペイ"
       ],
       "added_at": "2026-11-19T02:15:42+00:00",
-      "updated_at": "2026-12-04T01:15:55+00:00"
+      "updated_at": "2026-12-11T22:21:43+00:00"
     },
     {
       "id": "12b92fba1daecda5",
