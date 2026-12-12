@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-12T11:22:57+00:00",
-  "total": 2285,
+  "updated_at": "2026-12-12T12:22:19+00:00",
+  "total": 2287,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-12"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-12",
-      "count": 11
+      "count": 13
     }
   ],
   "incidents": [
@@ -596,6 +596,41 @@
       "updated_at": "2026-12-12T10:16:16+00:00"
     },
     {
+      "id": "85894e01870028c3",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "京都産業大学",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "2f5f9255e6e9762c",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.kyoto-su.ac.jp/news/news-003943.html",
+          "evidence_urls": [
+            "https://www.kyoto-su.ac.jp/news/news-003943.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "京都産業大学",
+          "url": "https://www.kyoto-su.ac.jp/news/news-003943.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "証明書コンビニ発行サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-12T12:22:18+00:00",
+      "updated_at": "2026-12-12T12:22:18+00:00"
+    },
+    {
       "id": "8dcfffc8c695c347",
       "published_at": "2026-12-11T15:00:00+00:00",
       "disclosed_at": null,
@@ -691,6 +726,56 @@
       "service_aliases": [],
       "added_at": "2026-12-11T23:21:31+00:00",
       "updated_at": "2026-12-11T23:21:31+00:00"
+    },
+    {
+      "id": "e97ae1b54aef8267",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "オリエンタルランド",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "31565314acafe389",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/96b4f1e06ebf4bbeac8f3649e74b8fc274938aaa",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/96b4f1e06ebf4bbeac8f3649e74b8fc274938aaa"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/96b4f1e06ebf4bbeac8f3649e74b8fc274938aaa"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "公式ファンクラブ会員向けサービス / ホテルミラコスタの特別プラン",
+      "service_aliases": [],
+      "affected_services": [
+        "公式ファンクラブ会員向けサービス",
+        "ホテルミラコスタの特別プラン"
+      ],
+      "service_details": [
+        {
+          "name": "公式ファンクラブ会員向けサービス",
+          "aliases": []
+        },
+        {
+          "name": "ホテルミラコスタの特別プラン",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-12T12:22:18+00:00",
+      "updated_at": "2026-12-12T12:22:18+00:00"
     },
     {
       "id": "70b8adcc11214359",
@@ -1449,6 +1534,14 @@
           "evidence_urls": [
             "https://www.waseda.jp/top/news/125221"
           ]
+        },
+        {
+          "incident_id": "85894e01870028c3",
+          "relationship": "affects",
+          "evidence_url": "https://www.kyoto-su.ac.jp/news/news-003943.html",
+          "evidence_urls": [
+            "https://www.kyoto-su.ac.jp/news/news-003943.html"
+          ]
         }
       ],
       "sources": [
@@ -1466,7 +1559,7 @@
       "affected_service": "証明書発行サービス",
       "service_aliases": [],
       "added_at": "2026-12-11T09:16:32+00:00",
-      "updated_at": "2026-12-12T10:16:16+00:00"
+      "updated_at": "2026-12-12T12:22:18+00:00"
     },
     {
       "id": "31e37075519280d8",
@@ -4251,7 +4344,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "e97ae1b54aef8267",
+          "relationship": "affects",
+          "evidence_url": "https://news.yahoo.co.jp/articles/96b4f1e06ebf4bbeac8f3649e74b8fc274938aaa",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/96b4f1e06ebf4bbeac8f3649e74b8fc274938aaa"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "legalagent list",
@@ -4263,7 +4365,7 @@
       "affected_service": "eventos",
       "service_aliases": [],
       "added_at": "2026-12-12T04:21:32+00:00",
-      "updated_at": "2026-12-12T04:21:32+00:00"
+      "updated_at": "2026-12-12T12:22:18+00:00"
     },
     {
       "id": "4a7ff997aaf44170",
@@ -4674,6 +4776,10 @@
         {
           "name": "ビジネス+IT",
           "url": "https://www.sbbit.jp/article/cont1/189227"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/19d865aa8baf27c07462c681efd86c1ce9515af3"
         }
       ],
       "affected_system": null,
@@ -4725,7 +4831,7 @@
         }
       ],
       "added_at": "2026-12-07T17:16:28+00:00",
-      "updated_at": "2026-12-12T10:16:16+00:00"
+      "updated_at": "2026-12-12T12:22:18+00:00"
     },
     {
       "id": "e42e9a81358bb0c8",
@@ -8384,6 +8490,18 @@
           "url": "https://109cinemas.net/news/10233.html"
         },
         {
+          "name": "109シネマズ",
+          "url": "https://109cinemas.net/news/10221.html"
+        },
+        {
+          "name": "109シネマズ",
+          "url": "https://109cinemas.net/news/10236.html"
+        },
+        {
+          "name": "109シネマズ",
+          "url": "https://109cinemas.net/premiumshinjuku/news/10221.html"
+        },
+        {
           "name": "株式会社東急レクリエーション",
           "url": "https://www.tokyu-rec.co.jp/news/6051/"
         },
@@ -8441,7 +8559,7 @@
         }
       ],
       "added_at": "2026-12-03T09:16:33+00:00",
-      "updated_at": "2026-12-12T11:22:57+00:00"
+      "updated_at": "2026-12-12T12:22:18+00:00"
     },
     {
       "id": "02cfd837f0684cbe",
@@ -16060,6 +16178,10 @@
         {
           "name": "レスポンス（Response.jp）",
           "url": "https://s.response.jp/pages/info/notice.html"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/iid-response-media-innovation-data-breach-38765-20261211/"
         }
       ],
       "affected_system": null,
@@ -16081,7 +16203,7 @@
         }
       ],
       "added_at": "2026-12-11T05:16:55+00:00",
-      "updated_at": "2026-12-11T21:20:25+00:00"
+      "updated_at": "2026-12-12T12:22:18+00:00"
     },
     {
       "id": "d318ed5eae32038c",
@@ -90593,6 +90715,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC107QU0Q6A211C2000000/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/3cdbabdbc8e54512bc1567b76b7ffda7c164ca15"
         }
       ],
       "affected_system": null,
@@ -90600,7 +90726,7 @@
       "affected_service": "食べログ",
       "service_aliases": [],
       "added_at": "2026-12-11T04:16:41+00:00",
-      "updated_at": "2026-12-12T01:22:52+00:00"
+      "updated_at": "2026-12-12T12:22:18+00:00"
     },
     {
       "id": "37955bf0ddd48074",
