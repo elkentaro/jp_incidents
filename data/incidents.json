@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-12T00:20:51+00:00",
+  "updated_at": "2026-12-12T01:22:53+00:00",
   "total": 2251,
   "date_range": {
     "start": "2021-01-29",
@@ -381,8 +381,8 @@
         "unauthorized access"
       ],
       "potential_records": 10300,
-      "confidence": "medium",
-      "confidence_score": 50,
+      "confidence": "high",
+      "confidence_score": 90,
       "related": [
         {
           "incident_id": "0fcb6abfbe277100",
@@ -395,6 +395,10 @@
       ],
       "sources": [
         {
+          "name": "satimo list",
+          "url": "https://trial-holdings.inc/news/release/3714/"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC115T00R11C26A2000000/"
         }
@@ -406,7 +410,7 @@
         "スーペイ"
       ],
       "added_at": "2026-12-11T22:21:43+00:00",
-      "updated_at": "2026-12-11T22:21:43+00:00"
+      "updated_at": "2026-12-12T01:22:52+00:00"
     },
     {
       "id": "c66c6838776ae6cc",
@@ -1974,6 +1978,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120511"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC0989G0Z01C26A2000000/"
         }
       ],
       "affected_system": null,
@@ -2010,7 +2018,7 @@
         }
       ],
       "added_at": "2026-12-09T14:22:41+00:00",
-      "updated_at": "2026-12-09T14:22:41+00:00"
+      "updated_at": "2026-12-12T01:22:52+00:00"
     },
     {
       "id": "5c44f91a648f2698",
@@ -4354,6 +4362,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/065f4557d94966e011fdb01d433ee3f353b48993"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/6e656f7b12d7195632ee0a9a27d24a669599f24d"
         }
       ],
       "affected_system": null,
@@ -4361,7 +4373,7 @@
       "affected_service": "くらしサポートサイト",
       "service_aliases": [],
       "added_at": "2026-12-09T09:17:00+00:00",
-      "updated_at": "2026-12-11T02:20:07+00:00"
+      "updated_at": "2026-12-12T01:22:52+00:00"
     },
     {
       "id": "a9c33eb5f3be288b",
@@ -11990,8 +12002,9 @@
         {
           "incident_id": "0ebffc483a38ccce",
           "relationship": "affects",
-          "evidence_url": "https://news.yahoo.co.jp/articles/658e0928d5098e7acd12b96b01bb7ed43bded6df",
+          "evidence_url": "https://appleworld.co.jp/news/qm91-s6yl",
           "evidence_urls": [
+            "https://appleworld.co.jp/news/qm91-s6yl",
             "https://news.yahoo.co.jp/articles/658e0928d5098e7acd12b96b01bb7ed43bded6df"
           ]
         },
@@ -12074,7 +12087,7 @@
         }
       ],
       "added_at": "2026-11-30T11:16:20+00:00",
-      "updated_at": "2026-12-07T06:16:00+00:00"
+      "updated_at": "2026-12-12T01:22:52+00:00"
     },
     {
       "id": "89dccdd29900b779",
@@ -12912,6 +12925,10 @@
           "url": "https://cybersecurity-jp.com/news/120667"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.idemitsu.com/jp/information/2026/261209.pdf"
+        },
+        {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/idemitsu-auto-share-cyberattack-data-breach-2997-20261209/"
         },
@@ -12925,7 +12942,7 @@
       "affected_service": "idemitsu オートシェア",
       "service_aliases": [],
       "added_at": "2026-12-10T09:16:24+00:00",
-      "updated_at": "2026-12-11T12:16:16+00:00"
+      "updated_at": "2026-12-12T01:22:52+00:00"
     },
     {
       "id": "55678efbf65ba983",
@@ -22809,6 +22826,54 @@
       "updated_at": "2026-12-02T00:15:59+00:00"
     },
     {
+      "id": "0ebffc483a38ccce",
+      "published_at": "2026-11-18T15:00:00+00:00",
+      "disclosed_at": "2026-12-02T15:00:00+00:00",
+      "organization": "アップルワールド",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "078c49bf61f96ae1",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/658e0928d5098e7acd12b96b01bb7ed43bded6df",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/658e0928d5098e7acd12b96b01bb7ed43bded6df"
+          ]
+        },
+        {
+          "incident_id": "89317549083d282f",
+          "relationship": "affected_by",
+          "evidence_url": "https://appleworld.co.jp/news/qm91-s6yl",
+          "evidence_urls": [
+            "https://appleworld.co.jp/news/qm91-s6yl",
+            "https://news.yahoo.co.jp/articles/658e0928d5098e7acd12b96b01bb7ed43bded6df"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://appleworld.co.jp/news/qm91-s6yl"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/658e0928d5098e7acd12b96b01bb7ed43bded6df"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "トラベリスト",
+      "service_aliases": [],
+      "added_at": "2026-12-07T06:16:00+00:00",
+      "updated_at": "2026-12-12T01:22:52+00:00"
+    },
+    {
       "id": "0fcb6abfbe277100",
       "published_at": "2026-11-18T15:00:00+00:00",
       "disclosed_at": null,
@@ -23712,49 +23777,6 @@
       "date_basis": "ingestion",
       "added_at": "2026-11-19T11:17:52+00:00",
       "updated_at": "2026-11-22T06:16:06+00:00"
-    },
-    {
-      "id": "0ebffc483a38ccce",
-      "published_at": "2026-11-18T15:00:00+00:00",
-      "disclosed_at": "2026-12-02T15:00:00+00:00",
-      "organization": "アップルワールド",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "078c49bf61f96ae1",
-          "relationship": "same_organization",
-          "evidence_url": "https://news.yahoo.co.jp/articles/658e0928d5098e7acd12b96b01bb7ed43bded6df",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/658e0928d5098e7acd12b96b01bb7ed43bded6df"
-          ]
-        },
-        {
-          "incident_id": "89317549083d282f",
-          "relationship": "affected_by",
-          "evidence_url": "https://news.yahoo.co.jp/articles/658e0928d5098e7acd12b96b01bb7ed43bded6df",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/658e0928d5098e7acd12b96b01bb7ed43bded6df"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/658e0928d5098e7acd12b96b01bb7ed43bded6df"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "occurrence",
-      "affected_service": "トラベリスト",
-      "service_aliases": [],
-      "added_at": "2026-12-07T06:16:00+00:00",
-      "updated_at": "2026-12-07T06:16:00+00:00"
     },
     {
       "id": "128eb44ae7a35d8e",
@@ -32356,6 +32378,10 @@
           "url": "https://ame-kaze-taiyo.jp/news/2026111811574585/"
         },
         {
+          "name": "satimo list",
+          "url": "https://ame-kaze-taiyo.jp/news/2026121022124596/"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261211595614.pdf"
         },
@@ -32373,7 +32399,7 @@
       "affected_service": "ポケットマルシェ",
       "service_aliases": [],
       "added_at": "2026-11-18T14:16:38+00:00",
-      "updated_at": "2026-12-11T12:16:16+00:00"
+      "updated_at": "2026-12-12T01:22:52+00:00"
     },
     {
       "id": "2c95024e766073e0",
@@ -32871,6 +32897,14 @@
           "url": "https://www.yamada-holdings.jp/ir/press/2026/261209_1.pdf"
         },
         {
+          "name": "Togetter",
+          "url": "https://togetter.com/li/2781265"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.yamada-denki.jp/information/pdf/261209_1.pdf"
+        },
+        {
           "name": "NHKニュース",
           "url": "https://news.web.nhk/newsweb/na/nd-20261113de75739"
         },
@@ -32900,7 +32934,7 @@
       "affected_service": "リフォームの管理システム",
       "service_aliases": [],
       "added_at": "2026-11-14T02:16:04+00:00",
-      "updated_at": "2026-12-09T12:17:10+00:00"
+      "updated_at": "2026-12-12T01:22:52+00:00"
     },
     {
       "id": "67d60cb194872fa5",
@@ -34690,10 +34724,11 @@
         {
           "incident_id": "e6a9e7da15d27bf6",
           "relationship": "affects",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/mufg_morgan_stanley_securities_karte_280000_breach/",
+          "evidence_url": "https://www.sc.mufg.jp/company/news/000023224.pdf",
           "evidence_urls": [
             "https://news.yahoo.co.jp/articles/444e3fcfdf78f5466598380991e2a2acdad8132a",
-            "https://rocket-boys.co.jp/security-measures-lab/mufg_morgan_stanley_securities_karte_280000_breach/"
+            "https://rocket-boys.co.jp/security-measures-lab/mufg_morgan_stanley_securities_karte_280000_breach/",
+            "https://www.sc.mufg.jp/company/news/000023224.pdf"
           ]
         },
         {
@@ -34929,7 +34964,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-12-11T06:19:11+00:00"
+      "updated_at": "2026-12-12T01:22:52+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
@@ -35749,10 +35784,11 @@
         {
           "incident_id": "8cf67a97b55e1d57",
           "relationship": "affected_by",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/mufg_morgan_stanley_securities_karte_280000_breach/",
+          "evidence_url": "https://www.sc.mufg.jp/company/news/000023224.pdf",
           "evidence_urls": [
             "https://news.yahoo.co.jp/articles/444e3fcfdf78f5466598380991e2a2acdad8132a",
-            "https://rocket-boys.co.jp/security-measures-lab/mufg_morgan_stanley_securities_karte_280000_breach/"
+            "https://rocket-boys.co.jp/security-measures-lab/mufg_morgan_stanley_securities_karte_280000_breach/",
+            "https://www.sc.mufg.jp/company/news/000023224.pdf"
           ]
         }
       ],
@@ -35764,6 +35800,10 @@
         {
           "name": "satimo list",
           "url": "https://www.sc.mufg.jp/company/news/000023203.pdf"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.sc.mufg.jp/company/news/000023224.pdf"
         },
         {
           "name": "Yahoo!ニュース",
@@ -35787,7 +35827,7 @@
       "affected_service": "オンライントレード",
       "service_aliases": [],
       "added_at": "2026-11-18T15:16:38+00:00",
-      "updated_at": "2026-11-19T03:16:30+00:00"
+      "updated_at": "2026-12-12T01:22:52+00:00"
     },
     {
       "id": "ed1eba6fb2a75c1e",
@@ -89022,6 +89062,10 @@
         {
           "name": "satimo list",
           "url": "https://corporate.kakaku.com/news/20261210"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC107QU0Q6A211C2000000/"
         }
       ],
       "affected_system": null,
@@ -89029,7 +89073,7 @@
       "affected_service": "食べログ",
       "service_aliases": [],
       "added_at": "2026-12-11T04:16:41+00:00",
-      "updated_at": "2026-12-11T04:16:41+00:00"
+      "updated_at": "2026-12-12T01:22:52+00:00"
     },
     {
       "id": "37955bf0ddd48074",
