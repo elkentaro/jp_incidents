@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-12T03:20:42+00:00",
-  "total": 2256,
+  "updated_at": "2026-12-12T04:21:32+00:00",
+  "total": 2260,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-12"
@@ -346,11 +346,11 @@
     },
     {
       "date": "2026-12-07",
-      "count": 25
+      "count": 26
     },
     {
       "date": "2026-12-08",
-      "count": 20
+      "count": 21
     },
     {
       "date": "2026-12-09",
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 16
+      "count": 17
     },
     {
       "date": "2026-12-11",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-12",
-      "count": 4
+      "count": 5
     }
   ],
   "incidents": [
@@ -425,7 +425,16 @@
       "potential_records": 3823,
       "confidence": "medium",
       "confidence_score": 50,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "13cd2d641cff804e",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "日本経済新聞",
@@ -437,7 +446,7 @@
       "affected_service": "チケット管理システム",
       "service_aliases": [],
       "added_at": "2026-12-12T02:23:13+00:00",
-      "updated_at": "2026-12-12T02:23:13+00:00"
+      "updated_at": "2026-12-12T04:21:32+00:00"
     },
     {
       "id": "c66c6838776ae6cc",
@@ -493,6 +502,47 @@
       "updated_at": "2026-12-12T02:23:13+00:00"
     },
     {
+      "id": "fa66e2e730bb6d88",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "愛知県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "13cd2d641cff804e",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/"
+          ]
+        },
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-12T04:21:32+00:00",
+      "updated_at": "2026-12-12T04:21:32+00:00"
+    },
+    {
       "id": "2cb3fe30e2999c48",
       "published_at": "2026-12-10T15:00:00+00:00",
       "disclosed_at": null,
@@ -519,6 +569,10 @@
         {
           "name": "総務省 / Ministry of Internal Affairs and Communications",
           "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261211de90463"
         }
       ],
       "affected_system": null,
@@ -529,7 +583,7 @@
         "e-Micro"
       ],
       "added_at": "2026-12-11T12:16:16+00:00",
-      "updated_at": "2026-12-11T12:16:16+00:00"
+      "updated_at": "2026-12-12T04:21:32+00:00"
     },
     {
       "id": "5920fde186ff9ce7",
@@ -1340,6 +1394,47 @@
       "updated_at": "2026-12-11T03:16:20+00:00"
     },
     {
+      "id": "13cd2d641cff804e",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": "2026-12-09T15:00:00+00:00",
+      "organization": "愛知県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 3800,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "8dcfffc8c695c347",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/"
+          ]
+        },
+        {
+          "incident_id": "fa66e2e730bb6d88",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-12T04:21:32+00:00",
+      "updated_at": "2026-12-12T04:21:32+00:00"
+    },
+    {
       "id": "63cc13c528555540",
       "published_at": "2026-12-09T15:00:00+00:00",
       "disclosed_at": null,
@@ -1868,6 +1963,44 @@
       "updated_at": "2026-12-09T02:21:03+00:00"
     },
     {
+      "id": "aebdb4454c13a2e4",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "宮城県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 19930,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://miyagi-kango.or.jp/n-news/32185/",
+          "evidence_urls": [
+            "https://miyagi-kango.or.jp/n-news/32185/",
+            "https://news.yahoo.co.jp/articles/1de8137a7930d902750982152feb150e26736c2c"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://miyagi-kango.or.jp/n-news/32185/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/1de8137a7930d902750982152feb150e26736c2c"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-09T19:34:29+00:00",
+      "updated_at": "2026-12-12T04:21:32+00:00"
+    },
+    {
       "id": "c1a2e8cd730ce101",
       "published_at": "2026-12-08T15:00:00+00:00",
       "disclosed_at": null,
@@ -2025,6 +2158,10 @@
         {
           "name": "NHKニュース",
           "url": "https://news.web.nhk/newsweb/na/nd-20261211de90485"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUD11BGU0R11C26A2000000/"
         }
       ],
       "affected_system": null,
@@ -2032,7 +2169,7 @@
       "affected_service": "電子入札システム",
       "service_aliases": [],
       "added_at": "2026-12-11T21:20:25+00:00",
-      "updated_at": "2026-12-12T03:20:42+00:00"
+      "updated_at": "2026-12-12T04:21:32+00:00"
     },
     {
       "id": "3a1149985c8843c0",
@@ -2262,39 +2399,6 @@
       "updated_at": "2026-12-11T07:17:17+00:00"
     },
     {
-      "id": "aebdb4454c13a2e4",
-      "published_at": "2026-12-08T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "宮城県看護協会",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 19930,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "971ab24928fe6ab3",
-          "relationship": "affected_by",
-          "evidence_url": "https://news.yahoo.co.jp/articles/1de8137a7930d902750982152feb150e26736c2c",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/1de8137a7930d902750982152feb150e26736c2c"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/1de8137a7930d902750982152feb150e26736c2c"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "added_at": "2026-12-09T19:34:29+00:00",
-      "updated_at": "2026-12-09T19:34:29+00:00"
-    },
-    {
       "id": "01fe4ec2ab6e3c71",
       "published_at": "2026-12-08T15:00:00+00:00",
       "disclosed_at": null,
@@ -2501,6 +2605,37 @@
       ],
       "added_at": "2026-12-09T12:17:10+00:00",
       "updated_at": "2026-12-09T12:17:10+00:00"
+    },
+    {
+      "id": "2696fd7bad43f45a",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": "2026-12-09T15:00:00+00:00",
+      "organization": "東京海上日動火災保険",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 15000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.tokiomarine-nichido.co.jp/company/release/pdf/261210_01.pdf"
+        },
+        {
+          "name": "ニッキンONLINE",
+          "url": "https://www.nikkinonline.com/article/447326"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "Tokio Cyber Port",
+      "service_aliases": [],
+      "added_at": "2026-12-12T00:20:51+00:00",
+      "updated_at": "2026-12-12T04:21:32+00:00"
     },
     {
       "id": "26dfe6c2658b2c0b",
@@ -2740,6 +2875,42 @@
       ],
       "added_at": "2026-12-08T08:16:39+00:00",
       "updated_at": "2026-12-08T08:16:39+00:00"
+    },
+    {
+      "id": "b59adf2c9ee62b66",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "滋賀県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://shiga-kango.jp/pages/993/detail=1/b_id=8/block8_limit=10/p8=1",
+          "evidence_urls": [
+            "https://shiga-kango.jp/pages/993/detail=1/b_id=8/block8_limit=10/p8=1"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://shiga-kango.jp/pages/993/detail=1/b_id=8/block8_limit=10/p8=1"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "研修の申込・受講管理",
+      "service_aliases": [],
+      "added_at": "2026-12-12T04:21:32+00:00",
+      "updated_at": "2026-12-12T04:21:32+00:00"
     },
     {
       "id": "b60af7358a007103",
@@ -3151,33 +3322,6 @@
       "updated_at": "2026-12-08T04:20:25+00:00"
     },
     {
-      "id": "2696fd7bad43f45a",
-      "published_at": "2026-12-07T15:00:00+00:00",
-      "disclosed_at": "2026-12-09T15:00:00+00:00",
-      "organization": "東京海上日動火災保険",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 15000,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [],
-      "sources": [
-        {
-          "name": "ニッキンONLINE",
-          "url": "https://www.nikkinonline.com/article/447326"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "Tokio Cyber Port",
-      "service_aliases": [],
-      "added_at": "2026-12-12T00:20:51+00:00",
-      "updated_at": "2026-12-12T00:20:51+00:00"
-    },
-    {
       "id": "3aed70e5fecc153f",
       "published_at": "2026-12-07T15:00:00+00:00",
       "disclosed_at": "2026-12-07T15:00:00+00:00",
@@ -3309,6 +3453,32 @@
       "service_aliases": [],
       "added_at": "2026-12-11T00:21:54+00:00",
       "updated_at": "2026-12-11T06:19:11+00:00"
+    },
+    {
+      "id": "31565314acafe389",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "bravesoft",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://bravesoft.co.jp/news/20261211/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "eventos",
+      "service_aliases": [],
+      "added_at": "2026-12-12T04:21:32+00:00",
+      "updated_at": "2026-12-12T04:21:32+00:00"
     },
     {
       "id": "4a7ff997aaf44170",
@@ -3711,6 +3881,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/88e8c1ae96cdff1a178726bc84a8b393ca79ec60"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/189227"
         }
       ],
       "affected_system": null,
@@ -3762,7 +3936,7 @@
         }
       ],
       "added_at": "2026-12-07T17:16:28+00:00",
-      "updated_at": "2026-12-11T20:22:00+00:00"
+      "updated_at": "2026-12-12T04:21:32+00:00"
     },
     {
       "id": "e42e9a81358bb0c8",
@@ -18528,9 +18702,18 @@
         {
           "incident_id": "aebdb4454c13a2e4",
           "relationship": "affects",
-          "evidence_url": "https://news.yahoo.co.jp/articles/1de8137a7930d902750982152feb150e26736c2c",
+          "evidence_url": "https://miyagi-kango.or.jp/n-news/32185/",
           "evidence_urls": [
+            "https://miyagi-kango.or.jp/n-news/32185/",
             "https://news.yahoo.co.jp/articles/1de8137a7930d902750982152feb150e26736c2c"
+          ]
+        },
+        {
+          "incident_id": "b59adf2c9ee62b66",
+          "relationship": "affects",
+          "evidence_url": "https://shiga-kango.jp/pages/993/detail=1/b_id=8/block8_limit=10/p8=1",
+          "evidence_urls": [
+            "https://shiga-kango.jp/pages/993/detail=1/b_id=8/block8_limit=10/p8=1"
           ]
         },
         {
@@ -18556,6 +18739,14 @@
           "evidence_urls": [
             "https://www.cna.or.jp/news/page_519.html"
           ]
+        },
+        {
+          "incident_id": "fa66e2e730bb6d88",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/"
+          ]
         }
       ],
       "sources": [
@@ -18573,7 +18764,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-11T11:16:35+00:00"
+      "updated_at": "2026-12-12T04:21:32+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -79163,6 +79354,10 @@
         {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/04/56658.html"
+        },
+        {
+          "name": "川口オートレース",
+          "url": "https://www.kawaguchiauto.jp/news/20261211/"
         }
       ],
       "affected_service": "チャリロトアプリ / チャリロト",
@@ -79182,7 +79377,7 @@
         }
       ],
       "added_at": "2026-10-26T01:27:18+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-12T04:21:32+00:00"
     },
     {
       "id": "76c4f6f310f271f2",
