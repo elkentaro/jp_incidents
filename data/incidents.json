@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-12T05:22:15+00:00",
-  "total": 2268,
+  "updated_at": "2026-12-12T06:20:43+00:00",
+  "total": 2270,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-12"
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-11",
-      "count": 13
+      "count": 15
     },
     {
       "date": "2026-12-12",
@@ -815,6 +815,10 @@
         {
           "name": "CNET Japan",
           "url": "https://japan.cnet.com/article/35256225/"
+        },
+        {
+          "name": "時事ドットコム",
+          "url": "https://www.jiji.com/jc/article?k=2026121101068&g=flash"
         }
       ],
       "affected_system": null,
@@ -825,7 +829,7 @@
         "カルテ"
       ],
       "added_at": "2026-12-11T06:19:11+00:00",
-      "updated_at": "2026-12-12T00:20:51+00:00"
+      "updated_at": "2026-12-12T06:20:43+00:00"
     },
     {
       "id": "6f06d4f17280966e",
@@ -905,6 +909,66 @@
       "service_aliases": [],
       "added_at": "2026-12-12T05:22:15+00:00",
       "updated_at": "2026-12-12T05:22:15+00:00"
+    },
+    {
+      "id": "91a908e979cc4527",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "学研ホールディングス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2600000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261210de89786"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-12T06:20:43+00:00",
+      "updated_at": "2026-12-12T06:20:43+00:00"
+    },
+    {
+      "id": "0ca138fdfd400de7",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京都杉並区",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 70,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "b62ba8893b657d44",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.suginami.tokyo.jp/news/30710.html",
+          "evidence_urls": [
+            "https://www.city.suginami.tokyo.jp/news/30710.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "杉並区 / Suginami",
+          "url": "https://www.city.suginami.tokyo.jp/news/30710.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ふるさと納税支援業務",
+      "service_aliases": [],
+      "added_at": "2026-12-12T06:20:43+00:00",
+      "updated_at": "2026-12-12T06:20:43+00:00"
     },
     {
       "id": "132db17fd5934d24",
@@ -2211,6 +2275,10 @@
         {
           "name": "legalagent list",
           "url": "https://www.rikuden.co.jp/nw_press/attach/26120901.pdf"
+        },
+        {
+          "name": "日テレNEWS NNN",
+          "url": "https://news.ntv.co.jp/n/knb/category/economy/kn39aea42dc693422c8c614206fa9faeee"
         }
       ],
       "affected_system": null,
@@ -2218,7 +2286,7 @@
       "affected_service": "B ルートサービス申込システム",
       "service_aliases": [],
       "added_at": "2026-12-09T23:20:52+00:00",
-      "updated_at": "2026-12-09T23:20:52+00:00"
+      "updated_at": "2026-12-12T06:20:43+00:00"
     },
     {
       "id": "13b61d9595bbc2be",
@@ -7882,6 +7950,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/2c3052e36571dac98bb9df8fc0474ba2b80affbf"
+        },
+        {
+          "name": "日テレNEWS NNN",
+          "url": "https://news.ntv.co.jp/n/knb/category/economy/kn39aea42dc693422c8c614206fa9faeee"
         }
       ],
       "affected_system": null,
@@ -7889,7 +7961,7 @@
       "affected_service": "ほくリンク",
       "service_aliases": [],
       "added_at": "2026-12-04T15:39:45+00:00",
-      "updated_at": "2026-12-11T13:17:03+00:00"
+      "updated_at": "2026-12-12T06:20:43+00:00"
     },
     {
       "id": "0f12dfabdeba2035",
@@ -11241,6 +11313,14 @@
           ]
         },
         {
+          "incident_id": "0ca138fdfd400de7",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.suginami.tokyo.jp/news/30710.html",
+          "evidence_urls": [
+            "https://www.city.suginami.tokyo.jp/news/30710.html"
+          ]
+        },
+        {
           "incident_id": "6a416291c83ffd5d",
           "relationship": "affects",
           "evidence_url": "https://news.yahoo.co.jp/articles/b8457a49d2ee4fe93322d4699e7a62f923beb27b",
@@ -11287,7 +11367,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-01T21:15:58+00:00",
-      "updated_at": "2026-12-12T00:20:51+00:00"
+      "updated_at": "2026-12-12T06:20:43+00:00"
     },
     {
       "id": "ba3e02cdebfa84f8",
@@ -17413,6 +17493,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/23ff01f004907ac2d3456acf656893dbc7a84797"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYYUNkQ0dKUWtrcE1ESlM1ckF0R0REOE5iMXM3aWpMeFoybmx3Nk1XUmtIb01QU3dxaE5uWmhmejVFWDJQREowd3JtYV9sbkc1Tk14RW1aWkxCOTBQQUtRd0lHUm9qdTU1TkUxcmpKc0RzbFotRFNpNXVlX2d1M1U?oc=5"
         }
       ],
       "affected_system": null,
@@ -17420,7 +17504,7 @@
       "affected_service": "沖縄県看護人材育成研修事業",
       "service_aliases": [],
       "added_at": "2026-12-11T05:16:55+00:00",
-      "updated_at": "2026-12-12T05:22:15+00:00"
+      "updated_at": "2026-12-12T06:20:43+00:00"
     },
     {
       "id": "22736e029061f0b3",
@@ -36638,6 +36722,10 @@
         {
           "name": "八戸市",
           "url": "https://www.city.hachinohe.aomori.jp/soshikikarasagasu/shiminka/koseki_juuminhyo/4/1/27015.html"
+        },
+        {
+          "name": "八戸市",
+          "url": "https://www.city.hachinohe.aomori.jp/kurashi_tetsuzuki/koseki_juminhyo/mynumber/27156.html"
         }
       ],
       "affected_system": null,
@@ -36645,7 +36733,7 @@
       "affected_service": "マイナンバーカード交付予約・管理システム",
       "service_aliases": [],
       "added_at": "2026-11-13T14:16:28+00:00",
-      "updated_at": "2026-11-14T19:15:15+00:00"
+      "updated_at": "2026-12-12T06:20:43+00:00"
     },
     {
       "id": "f34f5c53f703dbf5",
@@ -40784,6 +40872,10 @@
           "url": "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html"
         },
         {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/563b6c0b4da5b7ca5d0d2854505602b9fda67ad8"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261204592091.pdf"
         },
@@ -40813,7 +40905,7 @@
       "affected_service": "テスト環境のシステム",
       "service_aliases": [],
       "added_at": "2026-11-17T21:16:22+00:00",
-      "updated_at": "2026-12-12T05:22:15+00:00"
+      "updated_at": "2026-12-12T06:20:43+00:00"
     },
     {
       "id": "c736182ce56464c1",
@@ -103477,10 +103569,14 @@
         "unauthorized access"
       ],
       "potential_records": 17127,
-      "confidence": "medium",
-      "confidence_score": 50,
+      "confidence": "high",
+      "confidence_score": 90,
       "related": [],
       "sources": [
+        {
+          "name": "カインズ",
+          "url": "https://www.cainz.co.jp/news/19269/"
+        },
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOCC104GY0Q6A211C2000000/"
@@ -103503,7 +103599,7 @@
       "affected_service": "カインズリフォーム",
       "service_aliases": [],
       "added_at": "2026-12-10T07:20:59+00:00",
-      "updated_at": "2026-12-12T05:22:15+00:00"
+      "updated_at": "2026-12-12T06:20:43+00:00"
     },
     {
       "id": "50e3c3a150987291",
