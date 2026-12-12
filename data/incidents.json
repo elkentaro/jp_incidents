@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-12T07:22:07+00:00",
-  "total": 2273,
+  "updated_at": "2026-12-12T09:16:54+00:00",
+  "total": 2276,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-12"
@@ -362,11 +362,11 @@
     },
     {
       "date": "2026-12-11",
-      "count": 15
+      "count": 16
     },
     {
       "date": "2026-12-12",
-      "count": 7
+      "count": 9
     }
   ],
   "incidents": [
@@ -413,6 +413,42 @@
       "updated_at": "2026-12-12T01:22:52+00:00"
     },
     {
+      "id": "5ecb9cbd5d91c039",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "沖縄県看護協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.oki-kango.or.jp/entry.php?eid=372008",
+          "evidence_urls": [
+            "https://www.oki-kango.or.jp/entry.php?eid=372008"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.oki-kango.or.jp/entry.php?eid=372008"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "研修申込サイト",
+      "service_aliases": [],
+      "added_at": "2026-12-12T09:16:54+00:00",
+      "updated_at": "2026-12-12T09:16:54+00:00"
+    },
+    {
       "id": "74f861d1f04b199f",
       "published_at": "2026-12-11T15:00:00+00:00",
       "disclosed_at": null,
@@ -446,6 +482,56 @@
       "service_aliases": [],
       "added_at": "2026-12-12T07:22:07+00:00",
       "updated_at": "2026-12-12T07:22:07+00:00"
+    },
+    {
+      "id": "7c701b9e015dc88e",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "野木町",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 174,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "e0bf7f8e71d6ba85",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html",
+          "evidence_urls": [
+            "https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "マイナンバーカード交付予約システム / オンライン申請システム",
+      "service_aliases": [],
+      "affected_services": [
+        "マイナンバーカード交付予約システム",
+        "オンライン申請システム"
+      ],
+      "service_details": [
+        {
+          "name": "マイナンバーカード交付予約システム",
+          "aliases": []
+        },
+        {
+          "name": "オンライン申請システム",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-12T09:16:54+00:00",
+      "updated_at": "2026-12-12T09:16:54+00:00"
     },
     {
       "id": "8dcfffc8c695c347",
@@ -1082,6 +1168,32 @@
       "updated_at": "2026-12-11T09:16:32+00:00"
     },
     {
+      "id": "29f3a5fdf64aee0a",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "レゴランド・ジャパン・リゾート",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.legoland.jp/operation/news/news-release/news20261211/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "upstream_status": "outside_japan",
+      "added_at": "2026-12-12T09:16:54+00:00",
+      "updated_at": "2026-12-12T09:16:54+00:00"
+    },
+    {
       "id": "32ee11ea8310c638",
       "published_at": "2026-12-10T15:00:00+00:00",
       "disclosed_at": null,
@@ -1442,6 +1554,10 @@
         {
           "name": "読売新聞",
           "url": "https://www.yomiuri.co.jp/economy/20261210-GYT1T00498/"
+        },
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35256247/"
         }
       ],
       "affected_system": null,
@@ -1449,7 +1565,7 @@
       "affected_service": "あんしんWPサーバー",
       "service_aliases": [],
       "added_at": "2026-12-11T06:19:11+00:00",
-      "updated_at": "2026-12-12T02:23:13+00:00"
+      "updated_at": "2026-12-12T09:16:54+00:00"
     },
     {
       "id": "1a957a75b2831849",
@@ -9863,6 +9979,10 @@
           "url": "https://www.unirita.co.jp/news/2026/media_20261202.html"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.unirita.co.jp/news/2026/media_20261211.html"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261201589463.pdf"
         },
@@ -9880,7 +10000,7 @@
       "affected_service": "社内文書管理システム",
       "service_aliases": [],
       "added_at": "2026-12-02T10:15:28+00:00",
-      "updated_at": "2026-12-11T10:16:27+00:00"
+      "updated_at": "2026-12-12T09:16:54+00:00"
     },
     {
       "id": "27cf7c3a446a547a",
@@ -19124,6 +19244,14 @@
           ]
         },
         {
+          "incident_id": "5ecb9cbd5d91c039",
+          "relationship": "affects",
+          "evidence_url": "https://www.oki-kango.or.jp/entry.php?eid=372008",
+          "evidence_urls": [
+            "https://www.oki-kango.or.jp/entry.php?eid=372008"
+          ]
+        },
+        {
           "incident_id": "640d7df500c27324",
           "relationship": "affects",
           "evidence_url": "https://www.pref.saitama.lg.jp/a0709/news/page/news2026120401.html",
@@ -19276,7 +19404,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-12T07:22:07+00:00"
+      "updated_at": "2026-12-12T09:16:54+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -67248,6 +67376,14 @@
           ]
         },
         {
+          "incident_id": "7c701b9e015dc88e",
+          "relationship": "affects",
+          "evidence_url": "https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html",
+          "evidence_urls": [
+            "https://www.town.nogi.lg.jp/kurashi/kurashi_news/page007601.html"
+          ]
+        },
+        {
           "incident_id": "7d24e9be79404d19",
           "relationship": "affects",
           "evidence_url": "https://news.yahoo.co.jp/articles/9b7c2e4acb8a93bce78131b308f912f68139af39",
@@ -68429,7 +68565,7 @@
         }
       ],
       "added_at": "2026-10-29T01:16:22+00:00",
-      "updated_at": "2026-12-12T07:22:07+00:00"
+      "updated_at": "2026-12-12T09:16:54+00:00"
     },
     {
       "id": "e9aee8b5e4ee9ebb",
