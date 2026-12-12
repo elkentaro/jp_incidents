@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-11T23:21:31+00:00",
-  "total": 2247,
+  "updated_at": "2026-12-12T00:20:51+00:00",
+  "total": 2251,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-12"
@@ -198,7 +198,7 @@
     },
     {
       "date": "2026-10-31",
-      "count": 17
+      "count": 18
     },
     {
       "date": "2026-11-01",
@@ -314,7 +314,7 @@
     },
     {
       "date": "2026-11-29",
-      "count": 5
+      "count": 6
     },
     {
       "date": "2026-11-30",
@@ -350,11 +350,11 @@
     },
     {
       "date": "2026-12-08",
-      "count": 18
+      "count": 19
     },
     {
       "date": "2026-12-09",
-      "count": 26
+      "count": 27
     },
     {
       "date": "2026-12-10",
@@ -621,6 +621,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120706"
+        },
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35256225/"
         }
       ],
       "affected_system": null,
@@ -631,7 +635,7 @@
         "カルテ"
       ],
       "added_at": "2026-12-11T06:19:11+00:00",
-      "updated_at": "2026-12-11T11:16:35+00:00"
+      "updated_at": "2026-12-12T00:20:51+00:00"
     },
     {
       "id": "6f06d4f17280966e",
@@ -1821,6 +1825,10 @@
         {
           "name": "satimo list",
           "url": "https://www.tohoku-epco.co.jp/news/normal/__icsFiles/afieldfile/2026/12/09/1249416.pdf"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/b667eb47e6c47b9dd9b4af51b42e03b0404a5e7d"
         }
       ],
       "affected_system": null,
@@ -1828,7 +1836,7 @@
       "affected_service": "よりそうeねっと",
       "service_aliases": [],
       "added_at": "2026-12-09T11:18:00+00:00",
-      "updated_at": "2026-12-10T01:23:08+00:00"
+      "updated_at": "2026-12-12T00:20:51+00:00"
     },
     {
       "id": "fef0f9676b7cef2a",
@@ -2039,6 +2047,40 @@
       "service_aliases": [],
       "added_at": "2026-12-09T18:22:26+00:00",
       "updated_at": "2026-12-09T18:22:26+00:00"
+    },
+    {
+      "id": "6a416291c83ffd5d",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "愛媛県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "b62ba8893b657d44",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/b8457a49d2ee4fe93322d4699e7a62f923beb27b",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/b8457a49d2ee4fe93322d4699e7a62f923beb27b"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/b8457a49d2ee4fe93322d4699e7a62f923beb27b"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-12T00:20:51+00:00",
+      "updated_at": "2026-12-12T00:20:51+00:00"
     },
     {
       "id": "9119083b85c603c4",
@@ -2987,6 +3029,33 @@
       ],
       "added_at": "2026-12-08T04:20:25+00:00",
       "updated_at": "2026-12-08T04:20:25+00:00"
+    },
+    {
+      "id": "2696fd7bad43f45a",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": "2026-12-09T15:00:00+00:00",
+      "organization": "東京海上日動火災保険",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 15000,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "ニッキンONLINE",
+          "url": "https://www.nikkinonline.com/article/447326"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "Tokio Cyber Port",
+      "service_aliases": [],
+      "added_at": "2026-12-12T00:20:51+00:00",
+      "updated_at": "2026-12-12T00:20:51+00:00"
     },
     {
       "id": "3aed70e5fecc153f",
@@ -5462,7 +5531,16 @@
       "potential_records": 38510,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "ca44c439f1b9c2b2",
+          "relationship": "same_organization",
+          "evidence_url": "https://msrweb.jp/article/13057/",
+          "evidence_urls": [
+            "https://msrweb.jp/article/13057/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "MotoMegane(モトメガネ)",
@@ -5512,7 +5590,7 @@
         "autostyle"
       ],
       "added_at": "2026-12-04T10:14:51+00:00",
-      "updated_at": "2026-12-07T17:16:28+00:00"
+      "updated_at": "2026-12-12T00:20:51+00:00"
     },
     {
       "id": "3091a5053d2c731f",
@@ -10543,6 +10621,14 @@
           ]
         },
         {
+          "incident_id": "6a416291c83ffd5d",
+          "relationship": "affects",
+          "evidence_url": "https://news.yahoo.co.jp/articles/b8457a49d2ee4fe93322d4699e7a62f923beb27b",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/b8457a49d2ee4fe93322d4699e7a62f923beb27b"
+          ]
+        },
+        {
           "incident_id": "814bc213b26a271c",
           "relationship": "affects",
           "evidence_url": "https://www.tku.co.jp/news/?news_id=20261201-00000012",
@@ -10581,7 +10667,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-01T21:15:58+00:00",
-      "updated_at": "2026-12-07T17:16:28+00:00"
+      "updated_at": "2026-12-12T00:20:51+00:00"
     },
     {
       "id": "ba3e02cdebfa84f8",
@@ -12998,6 +13084,50 @@
       "service_aliases": [],
       "added_at": "2026-12-03T10:16:29+00:00",
       "updated_at": "2026-12-03T10:16:29+00:00"
+    },
+    {
+      "id": "ca44c439f1b9c2b2",
+      "published_at": "2026-11-28T15:00:00+00:00",
+      "disclosed_at": "2026-12-09T15:00:00+00:00",
+      "organization": "オートバックスセブン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 271,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "139fc37d798d08f8",
+          "relationship": "same_organization",
+          "evidence_url": "https://msrweb.jp/article/13057/",
+          "evidence_urls": [
+            "https://msrweb.jp/article/13057/"
+          ]
+        },
+        {
+          "incident_id": "2b99d6e30070ec31",
+          "relationship": "same_organization",
+          "evidence_url": "https://msrweb.jp/article/13057/",
+          "evidence_urls": [
+            "https://msrweb.jp/article/13057/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "MSRweb",
+          "url": "https://msrweb.jp/article/13057/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "共通オートバックスIDログインサイト",
+      "service_aliases": [],
+      "added_at": "2026-12-12T00:20:51+00:00",
+      "updated_at": "2026-12-12T00:20:51+00:00"
     },
     {
       "id": "298dca1e7ed12611",
@@ -16642,6 +16772,14 @@
         {
           "name": "沖縄県 / Okinawa",
           "url": "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042371.html"
+        },
+        {
+          "name": "琉球新報デジタル",
+          "url": "https://ryukyushimpo.jp/national/entry-5634704.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/23ff01f004907ac2d3456acf656893dbc7a84797"
         }
       ],
       "affected_system": null,
@@ -16649,7 +16787,7 @@
       "affected_service": "沖縄県看護人材育成研修事業",
       "service_aliases": [],
       "added_at": "2026-12-11T05:16:55+00:00",
-      "updated_at": "2026-12-11T05:16:55+00:00"
+      "updated_at": "2026-12-12T00:20:51+00:00"
     },
     {
       "id": "22736e029061f0b3",
@@ -24478,6 +24616,14 @@
           "evidence_urls": [
             "https://rocket-boys.co.jp/security-measures-lab/autobacs_seven_karte_membership_id_ip_1370000_breach/"
           ]
+        },
+        {
+          "incident_id": "ca44c439f1b9c2b2",
+          "relationship": "same_organization",
+          "evidence_url": "https://msrweb.jp/article/13057/",
+          "evidence_urls": [
+            "https://msrweb.jp/article/13057/"
+          ]
         }
       ],
       "sources": [
@@ -24495,7 +24641,7 @@
       "affected_service": "オートバックス会員",
       "service_aliases": [],
       "added_at": "2026-11-20T08:16:43+00:00",
-      "updated_at": "2026-12-04T10:14:51+00:00"
+      "updated_at": "2026-12-12T00:20:51+00:00"
     },
     {
       "id": "1b2cb42ebe6b4d57",
@@ -56435,6 +56581,10 @@
         },
         {
           "name": "藤井寺市",
+          "url": "https://www.city.fujiidera.lg.jp/soshiki/seisakukikaku/jyouhou/21666.html"
+        },
+        {
+          "name": "藤井寺市",
           "url": "https://www.city.fujiidera.lg.jp/topics/21580.html"
         },
         {
@@ -56459,7 +56609,7 @@
         }
       ],
       "added_at": "2026-11-11T21:15:33+00:00",
-      "updated_at": "2026-11-21T00:16:43+00:00"
+      "updated_at": "2026-12-12T00:20:51+00:00"
     },
     {
       "id": "a2ca51bcc11183d5",
@@ -59498,6 +59648,42 @@
       "service_aliases": [],
       "added_at": "2026-11-03T06:05:56+00:00",
       "updated_at": "2026-11-21T00:16:43+00:00"
+    },
+    {
+      "id": "e0403c1a25f4ecfc",
+      "published_at": "2026-10-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "利府町",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 281,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "e0bf7f8e71d6ba85",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/tyoumin/koseki/myna/8709.html",
+          "evidence_urls": [
+            "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/tyoumin/koseki/myna/8709.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "利府町",
+          "url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/tyoumin/koseki/myna/8709.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "マイナンバーカード予約管理システム",
+      "service_aliases": [],
+      "added_at": "2026-12-12T00:20:51+00:00",
+      "updated_at": "2026-12-12T00:20:51+00:00"
     },
     {
       "id": "747ff37bca4130bd",
@@ -66962,6 +67148,14 @@
           ]
         },
         {
+          "incident_id": "e0403c1a25f4ecfc",
+          "relationship": "affects",
+          "evidence_url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/tyoumin/koseki/myna/8709.html",
+          "evidence_urls": [
+            "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/tyoumin/koseki/myna/8709.html"
+          ]
+        },
+        {
           "incident_id": "e0ab297a0bab550f",
           "relationship": "affects",
           "evidence_url": "https://news.yahoo.co.jp/articles/f8f365daea7cc73fde45bef0aeafb118bf222b51",
@@ -67234,7 +67428,7 @@
         }
       ],
       "added_at": "2026-10-29T01:16:22+00:00",
-      "updated_at": "2026-12-10T10:16:48+00:00"
+      "updated_at": "2026-12-12T00:20:51+00:00"
     },
     {
       "id": "e9aee8b5e4ee9ebb",
@@ -68786,10 +68980,14 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120707"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/f2e1158f5edf1dcc6912f0d640060a401a1e59ee"
         }
       ],
       "added_at": "2026-10-31T02:16:08+00:00",
-      "updated_at": "2026-12-11T12:16:16+00:00"
+      "updated_at": "2026-12-12T00:20:51+00:00"
     },
     {
       "id": "750fcc8fcaec7c7d",
