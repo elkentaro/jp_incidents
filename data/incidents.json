@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-13T01:16:09+00:00",
-  "total": 2302,
+  "updated_at": "2026-12-13T02:16:24+00:00",
+  "total": 2306,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-12"
+    "end": "2026-12-13"
   },
   "daily_counts_90d": [
     {
@@ -318,7 +318,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 37
+      "count": 38
     },
     {
       "date": "2026-12-02",
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 18
+      "count": 20
     },
     {
       "date": "2026-12-11",
@@ -366,10 +366,43 @@
     },
     {
       "date": "2026-12-13",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "4f8402db7f8f20fb",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "中国新聞社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 72851,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "31565314acafe389",
+          "relationship": "affected_by",
+          "evidence_url": "https://cybersecurity-jp.com/news/120763",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/120763"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120763"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-13T02:16:24+00:00",
+      "updated_at": "2026-12-13T02:16:24+00:00"
+    },
     {
       "id": "27aa9e06fd302d46",
       "published_at": "2026-12-11T15:00:00+00:00",
@@ -401,6 +434,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC115T00R11C26A2000000/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120760"
         }
       ],
       "affected_system": null,
@@ -410,7 +447,7 @@
         "スーペイ"
       ],
       "added_at": "2026-12-11T22:21:43+00:00",
-      "updated_at": "2026-12-12T01:22:52+00:00"
+      "updated_at": "2026-12-13T02:16:24+00:00"
     },
     {
       "id": "545605ea9f38d5ea",
@@ -680,6 +717,14 @@
           "evidence_urls": [
             "https://rocket-boys.co.jp/security-measures-lab/aichi-prefecture-manaable-data-breach-3800-20261210/"
           ]
+        },
+        {
+          "incident_id": "31565314acafe389",
+          "relationship": "affected_by",
+          "evidence_url": "https://cybersecurity-jp.com/news/120763",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/120763"
+          ]
         }
       ],
       "sources": [
@@ -690,6 +735,10 @@
         {
           "name": "中日新聞Web",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZQU1ZaTg1dk1tcldaVzdCTTlzV1NNcTVKM3ZpWUJGV3ZMdkR3YWplV2pNejgwQTJqZTJMd0hteVBRX25HVUhUZ0tkZjJmMjV5RDl5Rw?oc=5"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120763"
         }
       ],
       "affected_system": null,
@@ -697,7 +746,7 @@
       "affected_service": "チケット管理システム",
       "service_aliases": [],
       "added_at": "2026-12-12T02:23:13+00:00",
-      "updated_at": "2026-12-12T10:16:16+00:00"
+      "updated_at": "2026-12-13T02:16:24+00:00"
     },
     {
       "id": "acf6f1bc67386a5d",
@@ -993,7 +1042,7 @@
         "data leak",
         "unauthorized access"
       ],
-      "potential_records": null,
+      "potential_records": 2274,
       "confidence": "high",
       "confidence_score": 90,
       "related": [
@@ -1026,6 +1075,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/872de3a1438b9eb4855e25fa9b7a978be42e8b28"
+        },
+        {
+          "name": "Cybersecurity.jp news",
+          "url": "https://cybersecurity-jp.com/news/120757"
         }
       ],
       "affected_system": null,
@@ -1036,7 +1089,7 @@
         "e-Micro"
       ],
       "added_at": "2026-12-11T12:16:16+00:00",
-      "updated_at": "2026-12-12T11:22:57+00:00"
+      "updated_at": "2026-12-13T02:16:24+00:00"
     },
     {
       "id": "2f39651e26a9ce31",
@@ -2106,11 +2159,12 @@
       "published_at": "2026-12-09T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "雨風太陽",
-      "incident_type": "unauthorized access",
+      "incident_type": "data leak",
       "incident_categories": [
+        "data leak",
         "unauthorized access"
       ],
-      "potential_records": null,
+      "potential_records": 1696,
       "confidence": "high",
       "confidence_score": 80,
       "related": [
@@ -2127,6 +2181,10 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261211595230.pdf"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120765"
         }
       ],
       "affected_system": null,
@@ -2134,7 +2192,7 @@
       "affected_service": "ポケットマルシェ",
       "service_aliases": [],
       "added_at": "2026-12-11T09:16:32+00:00",
-      "updated_at": "2026-12-11T09:16:32+00:00"
+      "updated_at": "2026-12-13T02:16:24+00:00"
     },
     {
       "id": "a35a60de1dedfc0c",
@@ -2437,6 +2495,75 @@
       ],
       "added_at": "2026-12-10T10:16:48+00:00",
       "updated_at": "2026-12-10T10:16:48+00:00"
+    },
+    {
+      "id": "d0bbaa56a396138e",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "Sygna株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 3553,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "d3bb1f12c8978570",
+          "relationship": "affects",
+          "evidence_url": "https://blog.coin-trade.cc/attention-20261210/",
+          "evidence_urls": [
+            "https://blog.coin-trade.cc/attention-20261210/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "blog.coin-trade.cc",
+          "url": "https://blog.coin-trade.cc/attention-20261210/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-13T02:16:24+00:00",
+      "updated_at": "2026-12-13T02:16:24+00:00"
+    },
+    {
+      "id": "d3bb1f12c8978570",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "マーキュリー",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "d0bbaa56a396138e",
+          "relationship": "affected_by",
+          "evidence_url": "https://blog.coin-trade.cc/attention-20261210/",
+          "evidence_urls": [
+            "https://blog.coin-trade.cc/attention-20261210/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://blog.coin-trade.cc/attention-20261210/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "CoinTrade(コイントレード)",
+      "service_aliases": [],
+      "added_at": "2026-12-13T02:16:24+00:00",
+      "updated_at": "2026-12-13T02:16:24+00:00"
     },
     {
       "id": "03635c9165cbfb15",
@@ -4759,6 +4886,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261210594660/"
+        },
+        {
+          "name": "Cybersecurity.jp news",
+          "url": "https://cybersecurity-jp.com/news/120742"
         }
       ],
       "affected_system": null,
@@ -4766,7 +4897,7 @@
       "affected_service": "afb",
       "service_aliases": [],
       "added_at": "2026-12-11T00:21:54+00:00",
-      "updated_at": "2026-12-11T06:19:11+00:00"
+      "updated_at": "2026-12-13T02:16:24+00:00"
     },
     {
       "id": "20173e23a082e9bc",
@@ -4802,8 +4933,9 @@
       "published_at": "2026-12-06T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "bravesoft",
-      "incident_type": "unauthorized access",
+      "incident_type": "data leak",
       "incident_categories": [
+        "data leak",
         "unauthorized access"
       ],
       "potential_records": null,
@@ -4827,6 +4959,22 @@
           ]
         },
         {
+          "incident_id": "4f8402db7f8f20fb",
+          "relationship": "affects",
+          "evidence_url": "https://cybersecurity-jp.com/news/120763",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/120763"
+          ]
+        },
+        {
+          "incident_id": "8dcfffc8c695c347",
+          "relationship": "affects",
+          "evidence_url": "https://cybersecurity-jp.com/news/120763",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/120763"
+          ]
+        },
+        {
           "incident_id": "d7231bfc71b27672",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/tokyo-disneyland-disneysea-eventos-data-breach-2026/",
@@ -4847,6 +4995,10 @@
         {
           "name": "legalagent list",
           "url": "https://bravesoft.co.jp/news/20261211/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120763"
         }
       ],
       "affected_system": null,
@@ -4854,7 +5006,7 @@
       "affected_service": "eventos",
       "service_aliases": [],
       "added_at": "2026-12-12T04:21:32+00:00",
-      "updated_at": "2026-12-13T00:16:15+00:00"
+      "updated_at": "2026-12-13T02:16:24+00:00"
     },
     {
       "id": "4a7ff997aaf44170",
@@ -6229,7 +6381,7 @@
         "data leak",
         "unauthorized access"
       ],
-      "potential_records": null,
+      "potential_records": 128,
       "confidence": "high",
       "confidence_score": 90,
       "related": [],
@@ -6241,6 +6393,10 @@
         {
           "name": "satimo list",
           "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120759"
         }
       ],
       "affected_system": null,
@@ -6272,7 +6428,7 @@
         }
       ],
       "added_at": "2026-12-11T22:21:43+00:00",
-      "updated_at": "2026-12-12T10:16:16+00:00"
+      "updated_at": "2026-12-13T02:16:24+00:00"
     },
     {
       "id": "e9ceeecacd3ab400",
@@ -13179,6 +13335,30 @@
       "date_basis": "publication",
       "added_at": "2026-12-01T21:15:58+00:00",
       "updated_at": "2026-12-03T06:15:03+00:00"
+    },
+    {
+      "id": "e27ac043c0e7db89",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": "2026-11-30T15:00:00+00:00",
+      "organization": "セイコーエプソン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Cybersecurity.jp news",
+          "url": "https://cybersecurity-jp.com/news/120741"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-13T02:16:24+00:00",
+      "updated_at": "2026-12-13T02:16:24+00:00"
     },
     {
       "id": "05470d5478037924",
@@ -30471,12 +30651,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/7b039d8e8b8438b2c70fa0a7947a9c84ac02eba9"
+        },
+        {
+          "name": "Cybersecurity.jp news",
+          "url": "https://cybersecurity-jp.com/news/120741"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-17T23:16:16+00:00",
-      "updated_at": "2026-11-20T09:15:11+00:00"
+      "updated_at": "2026-12-13T02:16:24+00:00"
     },
     {
       "id": "afac8781a07ce068",
@@ -42970,6 +43154,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/118524"
+        },
+        {
+          "name": "Cybersecurity.jp news",
+          "url": "https://cybersecurity-jp.com/news/120741"
         }
       ],
       "affected_system": null,
@@ -42978,7 +43166,7 @@
       "service_aliases": [],
       "upstream_status": "outside_japan",
       "added_at": "2026-11-16T13:16:58+00:00",
-      "updated_at": "2026-11-30T01:16:23+00:00"
+      "updated_at": "2026-12-13T02:16:24+00:00"
     },
     {
       "id": "7758375381d0f124",
