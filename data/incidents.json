@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-13T07:20:02+00:00",
-  "total": 2306,
+  "updated_at": "2026-12-13T08:20:41+00:00",
+  "total": 2309,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-13"
@@ -270,7 +270,7 @@
     },
     {
       "date": "2026-11-19",
-      "count": 39
+      "count": 40
     },
     {
       "date": "2026-11-20",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-13",
-      "count": 1
+      "count": 3
     }
   ],
   "incidents": [
@@ -402,6 +402,66 @@
       "date_basis": "publication",
       "added_at": "2026-12-13T02:16:24+00:00",
       "updated_at": "2026-12-13T02:16:24+00:00"
+    },
+    {
+      "id": "972181a4647785da",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ANA",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "朝日新聞",
+          "url": "https://www.asahi.com/articles/ASVDF1P50VDFOXIE007M.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ANAマイレージクラブ会員ページ",
+      "service_aliases": [],
+      "added_at": "2026-12-13T08:20:41+00:00",
+      "updated_at": "2026-12-13T08:20:41+00:00"
+    },
+    {
+      "id": "06c9e740c715cca8",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社DearOne",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "1b9f57ad19b0eb6e",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajFjZkpsR1hRSlhaTHNlUmQ4bXp4bFVOMjF6OVVfZXpEVnpOTnhKMUs1NjF6UEZzNnVzblNEa2tEZjNJUFFBbUZzTHptMnFhZ0M0cVZhTkZiOWdEUUNIR3ZqYVRjbzRJbW1sakFhb2NONDFTTEF2MTh4dWp3elhjZDVjNmV4NThYRVF4VXNiMkU3eXdHb3lueFNpcUVCRExh?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajFjZkpsR1hRSlhaTHNlUmQ4bXp4bFVOMjF6OVVfZXpEVnpOTnhKMUs1NjF6UEZzNnVzblNEa2tEZjNJUFFBbUZzTHptMnFhZ0M0cVZhTkZiOWdEUUNIR3ZqYVRjbzRJbW1sakFhb2NONDFTTEF2MTh4dWp3elhjZDVjNmV4NThYRVF4VXNiMkU3eXdHb3lueFNpcUVCRExh?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajFjZkpsR1hRSlhaTHNlUmQ4bXp4bFVOMjF6OVVfZXpEVnpOTnhKMUs1NjF6UEZzNnVzblNEa2tEZjNJUFFBbUZzTHptMnFhZ0M0cVZhTkZiOWdEUUNIR3ZqYVRjbzRJbW1sakFhb2NONDFTTEF2MTh4dWp3elhjZDVjNmV4NThYRVF4VXNiMkU3eXdHb3lueFNpcUVCRExh?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-13T08:20:41+00:00",
+      "updated_at": "2026-12-13T08:20:41+00:00"
     },
     {
       "id": "27aa9e06fd302d46",
@@ -1373,6 +1433,36 @@
       "updated_at": "2026-12-12T05:22:15+00:00"
     },
     {
+      "id": "32ee11ea8310c638",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ハシコープ",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/189173"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/42d12f6f785bf48d9ed86cd1c1c0ed79241eb8d0"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "HCP Terraform",
+      "service_aliases": [],
+      "added_at": "2026-12-11T02:20:07+00:00",
+      "updated_at": "2026-12-13T08:20:41+00:00"
+    },
+    {
       "id": "6f06d4f17280966e",
       "published_at": "2026-12-10T15:00:00+00:00",
       "disclosed_at": null,
@@ -1670,39 +1760,17 @@
         {
           "name": "legalagent list",
           "url": "https://www.legoland.jp/operation/news/news-release/news20261211/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSG1sckEwTmdpQVUzd0VHZElGX0k4OVplVU5iQTZNRTVpVjVjMUZvTUhaY2pSclNZUjZLZlo5OWJRU2ZLVUNWX2oydlNkYWs0Y09KaVJBQWRDTTJrT2Z3N0gyd1p6c0lKb0pTNEFKMEdLNnVTd1VCVk4zeFhiY1BBd2NTSFJJTUwyMkxGcldyOFJQMkZJazNNRXZwa01jT3JnLVRZaF9aNmU?oc=5"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "upstream_status": "outside_japan",
       "added_at": "2026-12-12T09:16:54+00:00",
-      "updated_at": "2026-12-12T09:16:54+00:00"
-    },
-    {
-      "id": "32ee11ea8310c638",
-      "published_at": "2026-12-10T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "ハシコープ",
-      "incident_type": "unauthorized access",
-      "incident_categories": [
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [],
-      "sources": [
-        {
-          "name": "ビジネス+IT",
-          "url": "https://www.sbbit.jp/article/cont1/189173"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "affected_service": "HCP Terraform",
-      "service_aliases": [],
-      "added_at": "2026-12-11T02:20:07+00:00",
-      "updated_at": "2026-12-11T02:20:07+00:00"
+      "updated_at": "2026-12-13T08:20:41+00:00"
     },
     {
       "id": "359f32a80a0b4265",
@@ -26386,6 +26454,40 @@
       "date_basis": "publication",
       "added_at": "2026-11-19T13:18:58+00:00",
       "updated_at": "2026-12-04T17:15:58+00:00"
+    },
+    {
+      "id": "1b9f57ad19b0eb6e",
+      "published_at": "2026-11-18T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ならファミリー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "06c9e740c715cca8",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajFjZkpsR1hRSlhaTHNlUmQ4bXp4bFVOMjF6OVVfZXpEVnpOTnhKMUs1NjF6UEZzNnVzblNEa2tEZjNJUFFBbUZzTHptMnFhZ0M0cVZhTkZiOWdEUUNIR3ZqYVRjbzRJbW1sakFhb2NONDFTTEF2MTh4dWp3elhjZDVjNmV4NThYRVF4VXNiMkU3eXdHb3lueFNpcUVCRExh?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajFjZkpsR1hRSlhaTHNlUmQ4bXp4bFVOMjF6OVVfZXpEVnpOTnhKMUs1NjF6UEZzNnVzblNEa2tEZjNJUFFBbUZzTHptMnFhZ0M0cVZhTkZiOWdEUUNIR3ZqYVRjbzRJbW1sakFhb2NONDFTTEF2MTh4dWp3elhjZDVjNmV4NThYRVF4VXNiMkU3eXdHb3lueFNpcUVCRExh?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajFjZkpsR1hRSlhaTHNlUmQ4bXp4bFVOMjF6OVVfZXpEVnpOTnhKMUs1NjF6UEZzNnVzblNEa2tEZjNJUFFBbUZzTHptMnFhZ0M0cVZhTkZiOWdEUUNIR3ZqYVRjbzRJbW1sakFhb2NONDFTTEF2MTh4dWp3elhjZDVjNmV4NThYRVF4VXNiMkU3eXdHb3lueFNpcUVCRExh?oc=5"
+        }
+      ],
+      "affected_service": "ならファ アプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-13T08:20:41+00:00",
+      "updated_at": "2026-12-13T08:20:41+00:00"
     },
     {
       "id": "330b30910ec9e1c2",
