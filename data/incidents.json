@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-13T18:22:13+00:00",
-  "total": 2309,
+  "updated_at": "2026-12-13T22:20:27+00:00",
+  "total": 2313,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-13"
+    "end": "2026-12-14"
   },
   "daily_counts_90d": [
     {
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-11",
-      "count": 19
+      "count": 20
     },
     {
       "date": "2026-12-12",
@@ -362,14 +362,84 @@
     },
     {
       "date": "2026-12-13",
-      "count": 3
+      "count": 5
     },
     {
       "date": "2026-12-14",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "c43b7f48d40f4eb2",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ウォンテッドリー",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35256282/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "Wantedly / Engagement Suite / Mendy / Perk / Pulse / Story / Wantedly Hire / Wantedly People",
+      "service_aliases": [],
+      "affected_services": [
+        "Wantedly",
+        "Engagement Suite",
+        "Mendy",
+        "Perk",
+        "Pulse",
+        "Story",
+        "Wantedly Hire",
+        "Wantedly People"
+      ],
+      "service_details": [
+        {
+          "name": "Wantedly",
+          "aliases": []
+        },
+        {
+          "name": "Engagement Suite",
+          "aliases": []
+        },
+        {
+          "name": "Mendy",
+          "aliases": []
+        },
+        {
+          "name": "Perk",
+          "aliases": []
+        },
+        {
+          "name": "Pulse",
+          "aliases": []
+        },
+        {
+          "name": "Story",
+          "aliases": []
+        },
+        {
+          "name": "Wantedly Hire",
+          "aliases": []
+        },
+        {
+          "name": "Wantedly People",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-13T22:20:27+00:00",
+      "updated_at": "2026-12-13T22:20:27+00:00"
+    },
     {
       "id": "4f8402db7f8f20fb",
       "published_at": "2026-12-12T15:00:00+00:00",
@@ -450,6 +520,32 @@
       "updated_at": "2026-12-13T13:22:46+00:00"
     },
     {
+      "id": "f0ed9c6e2da1c0cc",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ANAカーゴ",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC131LD0T11C26A2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "貨物の新規予約や受託",
+      "service_aliases": [],
+      "added_at": "2026-12-13T22:20:27+00:00",
+      "updated_at": "2026-12-13T22:20:27+00:00"
+    },
+    {
       "id": "06c9e740c715cca8",
       "published_at": "2026-12-12T15:00:00+00:00",
       "disclosed_at": null,
@@ -484,6 +580,40 @@
       "updated_at": "2026-12-13T08:20:41+00:00"
     },
     {
+      "id": "c7387c5ae30b516e",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社ビービーエフ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "c72652bbe132d6b5",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdklXcFN1UjV4SVpjb2J5QnQyeEdRdzFteml0VEpCYkJGRFltS1Z0dWZ2bkg5YURFNWJfdWJaZGJNbjRKZm5SSkxQSDhaSTFsYk1MdG1XYW1MUXhaY2VpbDVEYm5LS3dTMTNwWnBncVZDcTFZSFhveExmVzVjeVc5QVBMZFBGQlhaLXgtOXlCNlo?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdklXcFN1UjV4SVpjb2J5QnQyeEdRdzFteml0VEpCYkJGRFltS1Z0dWZ2bkg5YURFNWJfdWJaZGJNbjRKZm5SSkxQSDhaSTFsYk1MdG1XYW1MUXhaY2VpbDVEYm5LS3dTMTNwWnBncVZDcTFZSFhveExmVzVjeVc5QVBMZFBGQlhaLXgtOXlCNlo?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdklXcFN1UjV4SVpjb2J5QnQyeEdRdzFteml0VEpCYkJGRFltS1Z0dWZ2bkg5YURFNWJfdWJaZGJNbjRKZm5SSkxQSDhaSTFsYk1MdG1XYW1MUXhaY2VpbDVEYm5LS3dTMTNwWnBncVZDcTFZSFhveExmVzVjeVc5QVBMZFBGQlhaLXgtOXlCNlo?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-13T22:20:27+00:00",
+      "updated_at": "2026-12-13T22:20:27+00:00"
+    },
+    {
       "id": "27aa9e06fd302d46",
       "published_at": "2026-12-11T15:00:00+00:00",
       "disclosed_at": null,
@@ -512,6 +642,10 @@
           "url": "https://trial-holdings.inc/news/release/3714/"
         },
         {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/trial-su-pay-cyberattack-data-breach-10300-20261211/"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC115T00R11C26A2000000/"
         },
@@ -527,7 +661,7 @@
         "スーペイ"
       ],
       "added_at": "2026-12-11T22:21:43+00:00",
-      "updated_at": "2026-12-13T02:16:24+00:00"
+      "updated_at": "2026-12-13T22:20:27+00:00"
     },
     {
       "id": "545605ea9f38d5ea",
@@ -920,6 +1054,10 @@
         {
           "name": "BigGo ファイナンス",
           "url": "https://finance.biggo.jp/news/787db330-ecb6-4835-a773-c1287ef1b1ff"
+        },
+        {
+          "name": "Howl.Link",
+          "url": "https://news.line.me/detail/oa-chibanippo/eloedgo98dqm?mediadetail=1"
         }
       ],
       "affected_system": null,
@@ -941,7 +1079,7 @@
         }
       ],
       "added_at": "2026-12-12T12:22:18+00:00",
-      "updated_at": "2026-12-13T00:16:15+00:00"
+      "updated_at": "2026-12-13T22:20:27+00:00"
     },
     {
       "id": "1761a02232497faf",
@@ -973,6 +1111,10 @@
         {
           "name": "BigGo ファイナンス",
           "url": "https://finance.biggo.jp/news/787db330-ecb6-4835-a773-c1287ef1b1ff"
+        },
+        {
+          "name": "Howl.Link",
+          "url": "https://news.line.me/detail/oa-chibanippo/eloedgo98dqm?mediadetail=1"
         }
       ],
       "affected_system": null,
@@ -980,7 +1122,7 @@
       "affected_service": "東京ディズニーリゾートを巡るリゾートライナー貸切乗車券の抽選販売",
       "service_aliases": [],
       "added_at": "2026-12-13T00:16:15+00:00",
-      "updated_at": "2026-12-13T00:16:15+00:00"
+      "updated_at": "2026-12-13T22:20:27+00:00"
     },
     {
       "id": "70b8adcc11214359",
@@ -1048,6 +1190,10 @@
         {
           "name": "BigGo ファイナンス",
           "url": "https://finance.biggo.jp/news/787db330-ecb6-4835-a773-c1287ef1b1ff"
+        },
+        {
+          "name": "Howl.Link",
+          "url": "https://news.line.me/detail/oa-chibanippo/eloedgo98dqm?mediadetail=1"
         }
       ],
       "affected_system": null,
@@ -1069,7 +1215,7 @@
         }
       ],
       "added_at": "2026-12-13T00:16:15+00:00",
-      "updated_at": "2026-12-13T00:16:15+00:00"
+      "updated_at": "2026-12-13T22:20:27+00:00"
     },
     {
       "id": "fa66e2e730bb6d88",
@@ -1532,12 +1678,16 @@
         {
           "name": "株探",
           "url": "https://kabutan.jp/news/marketnews/?b=n202612110436"
+        },
+        {
+          "name": "テレ東BIZ",
+          "url": "https://txbiz.tv-tokyo.co.jp/txn/interview/post_354226"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-11T05:16:55+00:00",
-      "updated_at": "2026-12-12T10:16:16+00:00"
+      "updated_at": "2026-12-13T22:20:27+00:00"
     },
     {
       "id": "8d95ad59ee90f605",
@@ -1827,6 +1977,40 @@
       "service_aliases": [],
       "added_at": "2026-12-12T05:22:15+00:00",
       "updated_at": "2026-12-12T05:22:15+00:00"
+    },
+    {
+      "id": "c72652bbe132d6b5",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": "2026-12-10T15:00:00+00:00",
+      "organization": "アンダーカバー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "c7387c5ae30b516e",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdklXcFN1UjV4SVpjb2J5QnQyeEdRdzFteml0VEpCYkJGRFltS1Z0dWZ2bkg5YURFNWJfdWJaZGJNbjRKZm5SSkxQSDhaSTFsYk1MdG1XYW1MUXhaY2VpbDVEYm5LS3dTMTNwWnBncVZDcTFZSFhveExmVzVjeVc5QVBMZFBGQlhaLXgtOXlCNlo?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdklXcFN1UjV4SVpjb2J5QnQyeEdRdzFteml0VEpCYkJGRFltS1Z0dWZ2bkg5YURFNWJfdWJaZGJNbjRKZm5SSkxQSDhaSTFsYk1MdG1XYW1MUXhaY2VpbDVEYm5LS3dTMTNwWnBncVZDcTFZSFhveExmVzVjeVc5QVBMZFBGQlhaLXgtOXlCNlo?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdklXcFN1UjV4SVpjb2J5QnQyeEdRdzFteml0VEpCYkJGRFltS1Z0dWZ2bkg5YURFNWJfdWJaZGJNbjRKZm5SSkxQSDhaSTFsYk1MdG1XYW1MUXhaY2VpbDVEYm5LS3dTMTNwWnBncVZDcTFZSFhveExmVzVjeVc5QVBMZFBGQlhaLXgtOXlCNlo?oc=5"
+        }
+      ],
+      "affected_service": "UNDERCOVER ONLINE STORE",
+      "service_aliases": [],
+      "added_at": "2026-12-13T22:20:27+00:00",
+      "updated_at": "2026-12-13T22:20:27+00:00"
     },
     {
       "id": "ca3871d6dd1d94e2",
@@ -3881,6 +4065,10 @@
         {
           "name": "ニッキンONLINE",
           "url": "https://www.nikkinonline.com/article/447326"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUB10BWD0Q6A211C2000000/"
         }
       ],
       "affected_system": null,
@@ -3888,7 +4076,7 @@
       "affected_service": "Tokio Cyber Port",
       "service_aliases": [],
       "added_at": "2026-12-12T00:20:51+00:00",
-      "updated_at": "2026-12-12T04:21:32+00:00"
+      "updated_at": "2026-12-13T22:20:27+00:00"
     },
     {
       "id": "26dfe6c2658b2c0b",
@@ -4587,6 +4775,10 @@
         {
           "name": "legalagent list",
           "url": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF119QX0R11C26A2000000/"
         }
       ],
       "affected_system": null,
@@ -4608,7 +4800,7 @@
         }
       ],
       "added_at": "2026-12-12T05:22:15+00:00",
-      "updated_at": "2026-12-12T05:22:15+00:00"
+      "updated_at": "2026-12-13T22:20:27+00:00"
     },
     {
       "id": "5535d5837ec23e03",
@@ -7875,6 +8067,10 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261211595595.pdf"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC0849U0Y6A201C2000000/"
         }
       ],
       "affected_system": null,
@@ -7882,7 +8078,7 @@
       "affected_service": "TCGメンバーズ",
       "service_aliases": [],
       "added_at": "2026-12-08T00:21:58+00:00",
-      "updated_at": "2026-12-11T10:16:27+00:00"
+      "updated_at": "2026-12-13T22:20:27+00:00"
     },
     {
       "id": "640d7df500c27324",
@@ -9401,6 +9597,14 @@
         {
           "name": "日テレNEWS NNN",
           "url": "https://news.ntv.co.jp/n/knb/category/economy/kn39aea42dc693422c8c614206fa9faeee"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOCC118840R11C26A2000000/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/d5292035e74e3981264d7cd758728138d6ac707c"
         }
       ],
       "affected_system": null,
@@ -9408,7 +9612,7 @@
       "affected_service": "ほくリンク",
       "service_aliases": [],
       "added_at": "2026-12-04T15:39:45+00:00",
-      "updated_at": "2026-12-12T06:20:43+00:00"
+      "updated_at": "2026-12-13T22:20:27+00:00"
     },
     {
       "id": "0f12dfabdeba2035",
