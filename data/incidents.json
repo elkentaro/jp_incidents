@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-14T22:17:13+00:00",
-  "total": 2340,
+  "updated_at": "2026-12-14T23:16:45+00:00",
+  "total": 2341,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-15"
@@ -366,10 +366,45 @@
     },
     {
       "date": "2026-12-15",
-      "count": 1
+      "count": 2
     }
   ],
   "incidents": [
+    {
+      "id": "dc2e51e4e17aa98b",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "熊本大学",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "2f5f9255e6e9762c",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.kumamoto-u.ac.jp/daigakuseikatsu/kyoumu/shoumeisho/shoumeishosokuhou",
+          "evidence_urls": [
+            "https://www.kumamoto-u.ac.jp/daigakuseikatsu/kyoumu/shoumeisho/shoumeishosokuhou"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "熊本大学 / Kumamoto University",
+          "url": "https://www.kumamoto-u.ac.jp/daigakuseikatsu/kyoumu/shoumeisho/shoumeishosokuhou"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "証明書コンビニ発行サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-14T23:16:44+00:00",
+      "updated_at": "2026-12-14T23:16:44+00:00"
+    },
     {
       "id": "22ac08e418a00e42",
       "published_at": "2026-12-14T15:00:00+00:00",
@@ -2850,6 +2885,14 @@
           "evidence_urls": [
             "https://www.kyoto-su.ac.jp/news/news-003943.html"
           ]
+        },
+        {
+          "incident_id": "dc2e51e4e17aa98b",
+          "relationship": "affects",
+          "evidence_url": "https://www.kumamoto-u.ac.jp/daigakuseikatsu/kyoumu/shoumeisho/shoumeishosokuhou",
+          "evidence_urls": [
+            "https://www.kumamoto-u.ac.jp/daigakuseikatsu/kyoumu/shoumeisho/shoumeishosokuhou"
+          ]
         }
       ],
       "sources": [
@@ -2879,7 +2922,7 @@
       "affected_service": "証明書発行サービス",
       "service_aliases": [],
       "added_at": "2026-12-11T09:16:32+00:00",
-      "updated_at": "2026-12-14T18:18:31+00:00"
+      "updated_at": "2026-12-14T23:16:44+00:00"
     },
     {
       "id": "31e37075519280d8",
