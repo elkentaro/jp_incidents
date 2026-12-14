@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-14T09:22:48+00:00",
-  "total": 2327,
+  "updated_at": "2026-12-14T10:22:48+00:00",
+  "total": 2332,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-14"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-14",
-      "count": 6
+      "count": 11
     }
   ],
   "incidents": [
@@ -470,8 +470,9 @@
       "published_at": "2026-12-13T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "ウォンテッドリー",
-      "incident_type": "unauthorized access",
+      "incident_type": "data leak",
       "incident_categories": [
+        "data leak",
         "unauthorized access"
       ],
       "potential_records": null,
@@ -482,6 +483,10 @@
         {
           "name": "ウォンテッドリー株式会社",
           "url": "https://wantedlyinc.com/"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261214596403.pdf"
         },
         {
           "name": "CNET Japan",
@@ -541,7 +546,33 @@
         }
       ],
       "added_at": "2026-12-13T22:20:27+00:00",
-      "updated_at": "2026-12-14T02:17:16+00:00"
+      "updated_at": "2026-12-14T10:22:48+00:00"
+    },
+    {
+      "id": "ccc6c0d3037d5d24",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ソラシドエア",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "ソラシドエア / Solaseed Air",
+          "url": "https://www.solaseedair.jp/tour/info/post_20261214.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ソラシド +(ぷらす)",
+      "service_aliases": [],
+      "added_at": "2026-12-14T10:22:48+00:00",
+      "updated_at": "2026-12-14T10:22:48+00:00"
     },
     {
       "id": "323c959cec5c110a",
@@ -570,6 +601,32 @@
       "updated_at": "2026-12-14T06:16:58+00:00"
     },
     {
+      "id": "08f96f3c9cef4398",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ConoHa",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/00e7294e2434e89aa8919a1d7557d45be12a7528"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ConoHa WING",
+      "service_aliases": [],
+      "added_at": "2026-12-14T10:22:48+00:00",
+      "updated_at": "2026-12-14T10:22:48+00:00"
+    },
+    {
       "id": "1d702892dfc3c694",
       "published_at": "2026-12-13T15:00:00+00:00",
       "disclosed_at": null,
@@ -592,6 +649,103 @@
       "date_basis": "publication",
       "added_at": "2026-12-14T06:16:58+00:00",
       "updated_at": "2026-12-14T06:16:58+00:00"
+    },
+    {
+      "id": "7cca85962487526f",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日本テレビ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 52,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "f6c36574a6846c3c",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC148180U6A211C2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC148180U6A211C2000000/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC148180U6A211C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-14T10:22:48+00:00",
+      "updated_at": "2026-12-14T10:22:48+00:00"
+    },
+    {
+      "id": "b0f3b79051071981",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "カインズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 388000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "c12d5d4ea0644f0d",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC1413X0U6A211C2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC1413X0U6A211C2000000/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC1413X0U6A211C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "会員サイト",
+      "service_aliases": [],
+      "added_at": "2026-12-14T10:22:48+00:00",
+      "updated_at": "2026-12-14T10:22:48+00:00"
+    },
+    {
+      "id": "3127ff78f94ed08f",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "L.L.Bean",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 126224,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/llbean-bazaarvoice-data-breach-126224-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "日本の公式オンラインストアの商品レビュー関連サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-14T10:22:48+00:00",
+      "updated_at": "2026-12-14T10:22:48+00:00"
     },
     {
       "id": "972181a4647785da",
@@ -1028,6 +1182,10 @@
         {
           "name": "www.onamae.com",
           "url": "https://www.onamae.com/news/article/11706/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/00e7294e2434e89aa8919a1d7557d45be12a7528"
         }
       ],
       "affected_system": null,
@@ -1035,7 +1193,7 @@
       "affected_service": "お名前.com レンタルサーバー",
       "service_aliases": [],
       "added_at": "2026-12-14T04:22:49+00:00",
-      "updated_at": "2026-12-14T04:22:49+00:00"
+      "updated_at": "2026-12-14T10:22:48+00:00"
     },
     {
       "id": "85894e01870028c3",
@@ -30954,6 +31112,10 @@
         },
         {
           "name": "株式会社SmartHR",
+          "url": "https://smarthr.co.jp/news/info/20261214/"
+        },
+        {
+          "name": "株式会社SmartHR",
           "url": "https://smarthr.co.jp/news/info/20261117/"
         },
         {
@@ -30967,7 +31129,7 @@
       "service_aliases": [],
       "upstream_status": "outside_japan",
       "added_at": "2026-11-17T09:16:36+00:00",
-      "updated_at": "2026-11-30T01:16:23+00:00"
+      "updated_at": "2026-12-14T10:22:48+00:00"
     },
     {
       "id": "f3d1d979d30f8842",
@@ -40585,6 +40747,14 @@
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUZsRUVYOHUwcXpQWWktNmxpU3pKR2pDNjVrSDZGclRvNGhlSWQxam5fd3BNSzBydEE1MFZnQ3VhbzN6N0YtNGVNOEVQUE9BbGF5NTRiLW9sZXVvRV8yWjc3UWZhWEpKM0dLUHFJcld3MFp3d0ZuNUlmX0RkZ2JOOGF4MUFaUUNzcm9odXNja1ZUSXlYZTFyYnV3NjFwM19t?oc=5"
           ]
+        },
+        {
+          "incident_id": "7cca85962487526f",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC148180U6A211C2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC148180U6A211C2000000/"
+          ]
         }
       ],
       "sources": [
@@ -40596,7 +40766,7 @@
       "affected_service": "日テレポシュレ",
       "service_aliases": [],
       "added_at": "2026-12-12T05:22:15+00:00",
-      "updated_at": "2026-12-12T05:22:15+00:00"
+      "updated_at": "2026-12-14T10:22:48+00:00"
     },
     {
       "id": "fcdbb399552bb37d",
@@ -106270,7 +106440,16 @@
       "potential_records": 404774,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "b0f3b79051071981",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC1413X0U6A211C2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC1413X0U6A211C2000000/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "カインズ",
@@ -106320,7 +106499,7 @@
         }
       ],
       "added_at": "2026-12-10T07:20:59+00:00",
-      "updated_at": "2026-12-14T09:22:47+00:00"
+      "updated_at": "2026-12-14T10:22:48+00:00"
     },
     {
       "id": "50e3c3a150987291",
