@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-14T06:16:58+00:00",
+  "updated_at": "2026-12-14T07:17:11+00:00",
   "total": 2324,
   "date_range": {
     "start": "2021-01-29",
@@ -3656,6 +3656,63 @@
       "updated_at": "2026-12-12T10:16:16+00:00"
     },
     {
+      "id": "ec27cdc935c8e7f0",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "福島県",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "93521cca6bc1c61f",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.fukushima.lg.jp/sec/21045a/kennminnapuri.html",
+          "evidence_urls": [
+            "https://www.pref.fukushima.lg.jp/sec/21045a/kennminnapuri.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "福島県 / Fukushima",
+          "url": "https://www.pref.fukushima.lg.jp/sec/21045a/kennminnapuri.html"
+        },
+        {
+          "name": "福島民友新聞社",
+          "url": "https://www.minyu-net.com/news/detail/2026120908033858193"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.tamura.lg.jp/soshiki/9/kencom.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "ふくしま健民アプリ / ケンコム",
+      "service_aliases": [],
+      "affected_services": [
+        "ふくしま健民アプリ",
+        "ケンコム"
+      ],
+      "service_details": [
+        {
+          "name": "ふくしま健民アプリ",
+          "aliases": []
+        },
+        {
+          "name": "ケンコム",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-09T12:17:10+00:00",
+      "updated_at": "2026-12-14T07:17:11+00:00"
+    },
+    {
       "id": "fef0f9676b7cef2a",
       "published_at": "2026-12-08T15:00:00+00:00",
       "disclosed_at": null,
@@ -4026,6 +4083,14 @@
           "evidence_urls": [
             "https://www.city.matsuyama.ehime.jp/kurashi/iryo/zukuri/syougaikenkou/kenkousien/mileage_zigyou.html"
           ]
+        },
+        {
+          "incident_id": "ec27cdc935c8e7f0",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.fukushima.lg.jp/sec/21045a/kennminnapuri.html",
+          "evidence_urls": [
+            "https://www.pref.fukushima.lg.jp/sec/21045a/kennminnapuri.html"
+          ]
         }
       ],
       "sources": [
@@ -4047,7 +4112,7 @@
       "affected_service": "kencom",
       "service_aliases": [],
       "added_at": "2026-12-09T05:16:31+00:00",
-      "updated_at": "2026-12-13T00:16:15+00:00"
+      "updated_at": "2026-12-14T07:17:11+00:00"
     },
     {
       "id": "a32fca5084f12802",
@@ -4240,50 +4305,6 @@
       "service_aliases": [],
       "added_at": "2026-12-09T18:22:26+00:00",
       "updated_at": "2026-12-09T18:22:26+00:00"
-    },
-    {
-      "id": "ec27cdc935c8e7f0",
-      "published_at": "2026-12-08T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "福島県",
-      "incident_type": "unauthorized access",
-      "incident_categories": [
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [],
-      "sources": [
-        {
-          "name": "福島民友新聞社",
-          "url": "https://www.minyu-net.com/news/detail/2026120908033858193"
-        },
-        {
-          "name": "legalagent list",
-          "url": "https://www.city.tamura.lg.jp/soshiki/9/kencom.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "affected_service": "ふくしま健民アプリ / ケンコム",
-      "service_aliases": [],
-      "affected_services": [
-        "ふくしま健民アプリ",
-        "ケンコム"
-      ],
-      "service_details": [
-        {
-          "name": "ふくしま健民アプリ",
-          "aliases": []
-        },
-        {
-          "name": "ケンコム",
-          "aliases": []
-        }
-      ],
-      "added_at": "2026-12-09T12:17:10+00:00",
-      "updated_at": "2026-12-12T10:16:16+00:00"
     },
     {
       "id": "053279cdfe7cf0f6",
@@ -6989,6 +7010,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120759"
+        },
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323"
         }
       ],
       "affected_system": null,
@@ -7020,7 +7045,7 @@
         }
       ],
       "added_at": "2026-12-11T22:21:43+00:00",
-      "updated_at": "2026-12-13T02:16:24+00:00"
+      "updated_at": "2026-12-14T07:17:11+00:00"
     },
     {
       "id": "e9ceeecacd3ab400",
