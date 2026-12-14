@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-14T10:22:48+00:00",
-  "total": 2332,
+  "updated_at": "2026-12-14T11:21:14+00:00",
+  "total": 2333,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-14"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-14",
-      "count": 11
+      "count": 12
     }
   ],
   "incidents": [
@@ -573,6 +573,40 @@
       "service_aliases": [],
       "added_at": "2026-12-14T10:22:48+00:00",
       "updated_at": "2026-12-14T10:22:48+00:00"
+    },
+    {
+      "id": "e52ae1a5fbced9be",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京都",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 36672,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "31565314acafe389",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121416",
+          "evidence_urls": [
+            "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121416"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "東京都 / Tokyo Metropolitan Government",
+          "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121416"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-14T11:21:14+00:00",
+      "updated_at": "2026-12-14T11:21:14+00:00"
     },
     {
       "id": "323c959cec5c110a",
@@ -5787,6 +5821,14 @@
           ]
         },
         {
+          "incident_id": "e52ae1a5fbced9be",
+          "relationship": "affects",
+          "evidence_url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121416",
+          "evidence_urls": [
+            "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121416"
+          ]
+        },
+        {
           "incident_id": "e97ae1b54aef8267",
           "relationship": "affects",
           "evidence_url": "https://news.yahoo.co.jp/articles/96b4f1e06ebf4bbeac8f3649e74b8fc274938aaa",
@@ -5814,7 +5856,7 @@
       "affected_service": "eventos",
       "service_aliases": [],
       "added_at": "2026-12-12T04:21:32+00:00",
-      "updated_at": "2026-12-14T00:22:33+00:00"
+      "updated_at": "2026-12-14T11:21:14+00:00"
     },
     {
       "id": "4a7ff997aaf44170",
@@ -29339,12 +29381,16 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120846"
+        },
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35256312/"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-14T09:22:47+00:00",
-      "updated_at": "2026-12-14T09:22:47+00:00"
+      "updated_at": "2026-12-14T11:21:14+00:00"
     },
     {
       "id": "1201ced411a31d6a",
