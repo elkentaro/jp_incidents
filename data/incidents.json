@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-14T00:22:33+00:00",
-  "total": 2315,
+  "updated_at": "2026-12-14T01:23:28+00:00",
+  "total": 2317,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-14"
@@ -114,7 +114,7 @@
     },
     {
       "date": "2026-10-12",
-      "count": 4
+      "count": 6
     },
     {
       "date": "2026-10-13",
@@ -499,6 +499,10 @@
           "url": "https://www.ana.co.jp/ja/jp/special-notice/001661.html?p1=top&p2=ja&p3=global"
         },
         {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/745d170525c6680a84e30ae961ebacf39e024fca"
+        },
+        {
           "name": "朝日新聞",
           "url": "https://www.asahi.com/articles/ASVDF1P50VDFOXIE007M.html"
         },
@@ -528,7 +532,7 @@
       "affected_service": "ANAマイレージクラブ会員ページ",
       "service_aliases": [],
       "added_at": "2026-12-13T08:20:41+00:00",
-      "updated_at": "2026-12-14T00:22:33+00:00"
+      "updated_at": "2026-12-14T01:23:28+00:00"
     },
     {
       "id": "4f8402db7f8f20fb",
@@ -2461,6 +2465,10 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261211595524.pdf"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261212595638.pdf"
         }
       ],
       "affected_system": null,
@@ -2468,7 +2476,7 @@
       "affected_service": "AirCampus",
       "service_aliases": [],
       "added_at": "2026-12-11T08:16:40+00:00",
-      "updated_at": "2026-12-11T08:16:40+00:00"
+      "updated_at": "2026-12-14T01:23:28+00:00"
     },
     {
       "id": "7f20824070acb37f",
@@ -2499,6 +2507,10 @@
           "url": "https://www.release.tdnet.info/inbs/140120261211595230.pdf"
         },
         {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261214595693.pdf"
+        },
+        {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120765"
         }
@@ -2508,7 +2520,7 @@
       "affected_service": "ポケットマルシェ",
       "service_aliases": [],
       "added_at": "2026-12-11T09:16:32+00:00",
-      "updated_at": "2026-12-13T02:16:24+00:00"
+      "updated_at": "2026-12-14T01:23:28+00:00"
     },
     {
       "id": "a35a60de1dedfc0c",
@@ -97952,6 +97964,41 @@
       "updated_at": "2026-11-12T08:18:15+00:00"
     },
     {
+      "id": "d0b86d9e12a3b93d",
+      "published_at": "2026-10-11T15:00:00+00:00",
+      "disclosed_at": "2026-12-08T15:00:00+00:00",
+      "organization": "カメリアライン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 300,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "543038edfac2156e",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/camellia-line-cyberlogitec-n0n-data-breach-20261209/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/camellia-line-cyberlogitec-n0n-data-breach-20261209/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/camellia-line-cyberlogitec-n0n-data-breach-20261209/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "貨物業務システムのサービスデスク",
+      "service_aliases": [],
+      "added_at": "2026-12-14T01:23:28+00:00",
+      "updated_at": "2026-12-14T01:23:28+00:00"
+    },
+    {
       "id": "dbb0a309fc9bd7a2",
       "published_at": "2026-10-11T15:00:00+00:00",
       "disclosed_at": null,
@@ -97984,6 +98031,40 @@
       "date_basis": "existing_record",
       "added_at": "2026-10-19T09:06:44+00:00",
       "updated_at": "2026-11-12T08:18:15+00:00"
+    },
+    {
+      "id": "543038edfac2156e",
+      "published_at": "2026-10-11T15:00:00+00:00",
+      "disclosed_at": "2026-12-08T15:00:00+00:00",
+      "organization": "CyberLogitec",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "d0b86d9e12a3b93d",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/camellia-line-cyberlogitec-n0n-data-breach-20261209/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/camellia-line-cyberlogitec-n0n-data-breach-20261209/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/camellia-line-cyberlogitec-n0n-data-breach-20261209/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "upstream_status": "outside_japan",
+      "added_at": "2026-12-14T01:23:28+00:00",
+      "updated_at": "2026-12-14T01:23:28+00:00"
     },
     {
       "id": "2a5d4462900eedda",
