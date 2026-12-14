@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-14T21:17:08+00:00",
-  "total": 2339,
+  "updated_at": "2026-12-14T22:17:13+00:00",
+  "total": 2340,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-14"
+    "end": "2026-12-15"
   },
   "daily_counts_90d": [
     {
@@ -366,10 +366,43 @@
     },
     {
       "date": "2026-12-15",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "22ac08e418a00e42",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "テレビ東京ダイレクト",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 3447,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "61ae21551c726eee",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC148B30U6A211C2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC148B30U6A211C2000000/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC148B30U6A211C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-14T22:17:12+00:00",
+      "updated_at": "2026-12-14T22:17:12+00:00"
+    },
     {
       "id": "3d5ec07f240e9dc2",
       "published_at": "2026-12-13T15:00:00+00:00",
@@ -392,6 +425,10 @@
         {
           "name": "ビジネス+IT",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vU0s1d0dDMTFKU3paUFZmTDdWeWRidUU1ZnUzUUd1YjVGVXFNalR6RmN6LU4wMUFySzZKUGdrX1hhZUlvazBWUFBYaGRiQUhPVW5B?oc=5"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/"
         }
       ],
       "affected_system": null,
@@ -413,7 +450,7 @@
         }
       ],
       "added_at": "2026-12-14T12:18:04+00:00",
-      "updated_at": "2026-12-14T12:18:04+00:00"
+      "updated_at": "2026-12-14T22:17:12+00:00"
     },
     {
       "id": "6bb9766e0dba79dd",
@@ -798,6 +835,10 @@
         {
           "name": "NHKニュース",
           "url": "https://news.web.nhk/newsweb/na/nd-20261214de91485"
+        },
+        {
+          "name": "毎日新聞",
+          "url": "https://mainichi.jp/articles/20261214/kyd/00m/040/011000c"
         }
       ],
       "affected_system": null,
@@ -805,7 +846,7 @@
       "affected_service": "オンラインストア",
       "service_aliases": [],
       "added_at": "2026-12-14T17:20:42+00:00",
-      "updated_at": "2026-12-14T17:20:42+00:00"
+      "updated_at": "2026-12-14T22:17:12+00:00"
     },
     {
       "id": "7cca85962487526f",
@@ -895,6 +936,10 @@
         {
           "name": "毎日新聞",
           "url": "https://mainichi.jp/articles/20261214/k00/00m/040/265000c"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/a6d631a3cad8cb95ff7d350e93a0f88ad48e77a7"
         }
       ],
       "affected_system": null,
@@ -902,7 +947,7 @@
       "affected_service": "北海道マラソンアプリ",
       "service_aliases": [],
       "added_at": "2026-12-14T17:20:42+00:00",
-      "updated_at": "2026-12-14T17:20:42+00:00"
+      "updated_at": "2026-12-14T22:17:12+00:00"
     },
     {
       "id": "3127ff78f94ed08f",
@@ -2174,6 +2219,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/sadokisen-cyberattack-member-data-breach-2026/"
+        },
+        {
+          "name": "47NEWS",
+          "url": "https://www.47news.jp/15378601.html"
         }
       ],
       "affected_system": null,
@@ -2181,7 +2230,7 @@
       "affected_service": "会員登録",
       "service_aliases": [],
       "added_at": "2026-12-11T12:16:16+00:00",
-      "updated_at": "2026-12-14T04:22:49+00:00"
+      "updated_at": "2026-12-14T22:17:12+00:00"
     },
     {
       "id": "5b290e6664c95bdf",
@@ -36557,6 +36606,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "22ac08e418a00e42",
+          "relationship": "affects",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC148B30U6A211C2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC148B30U6A211C2000000/"
+          ]
+        },
+        {
           "incident_id": "40608c63c98c26ed",
           "relationship": "same_organization",
           "evidence_url": "https://news.yahoo.co.jp/articles/46c1229209f453a4c4a514326370f58e60cbcb80",
@@ -36648,7 +36705,7 @@
       "affected_service": "リフォームの管理システム",
       "service_aliases": [],
       "added_at": "2026-11-14T02:16:04+00:00",
-      "updated_at": "2026-12-12T05:22:15+00:00"
+      "updated_at": "2026-12-14T22:17:12+00:00"
     },
     {
       "id": "67d60cb194872fa5",
