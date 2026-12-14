@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-14T11:21:14+00:00",
-  "total": 2333,
+  "updated_at": "2026-12-14T12:18:04+00:00",
+  "total": 2334,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-14"
@@ -366,10 +366,55 @@
     },
     {
       "date": "2026-12-14",
-      "count": 12
+      "count": 13
     }
   ],
   "incidents": [
+    {
+      "id": "3d5ec07f240e9dc2",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社Preferred Networks",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "株式会社Preferred Networks",
+          "url": "https://www.preferred.jp/ja/news/pr20261211"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vU0s1d0dDMTFKU3paUFZmTDdWeWRidUU1ZnUzUUd1YjVGVXFNalR6RmN6LU4wMUFySzZKUGdrX1hhZUlvazBWUFBYaGRiQUhPVW5B?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "Preferred Computing Platform / プリロカ",
+      "service_aliases": [],
+      "affected_services": [
+        "Preferred Computing Platform",
+        "プリロカ"
+      ],
+      "service_details": [
+        {
+          "name": "Preferred Computing Platform",
+          "aliases": []
+        },
+        {
+          "name": "プリロカ",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-14T12:18:04+00:00",
+      "updated_at": "2026-12-14T12:18:04+00:00"
+    },
     {
       "id": "6bb9766e0dba79dd",
       "published_at": "2026-12-13T15:00:00+00:00",
@@ -651,6 +696,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/00e7294e2434e89aa8919a1d7557d45be12a7528"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC142YM0U6A211C2000000/"
         }
       ],
       "affected_system": null,
@@ -658,7 +707,7 @@
       "affected_service": "ConoHa WING",
       "service_aliases": [],
       "added_at": "2026-12-14T10:22:48+00:00",
-      "updated_at": "2026-12-14T10:22:48+00:00"
+      "updated_at": "2026-12-14T12:18:04+00:00"
     },
     {
       "id": "1d702892dfc3c694",
@@ -1220,6 +1269,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/00e7294e2434e89aa8919a1d7557d45be12a7528"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC142YM0U6A211C2000000/"
         }
       ],
       "affected_system": null,
@@ -1227,7 +1280,7 @@
       "affected_service": "お名前.com レンタルサーバー",
       "service_aliases": [],
       "added_at": "2026-12-14T04:22:49+00:00",
-      "updated_at": "2026-12-14T10:22:48+00:00"
+      "updated_at": "2026-12-14T12:18:04+00:00"
     },
     {
       "id": "85894e01870028c3",
@@ -27858,6 +27911,39 @@
       "updated_at": "2026-12-04T09:13:22+00:00"
     },
     {
+      "id": "08d79ee15bb7236f",
+      "published_at": "2026-11-17T15:00:00+00:00",
+      "disclosed_at": "2026-12-13T15:00:00+00:00",
+      "organization": "ヨドバシカメラ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 10432119,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/1bcc1df48568b170528e085ce3bfc4d8cf803f1d"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120846"
+        },
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35256312/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-14T09:22:47+00:00",
+      "updated_at": "2026-12-14T12:18:04+00:00"
+    },
+    {
       "id": "0fcc9607828441b5",
       "published_at": "2026-11-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -29362,35 +29448,6 @@
       "date_basis": "discovery",
       "added_at": "2026-11-26T06:16:57+00:00",
       "updated_at": "2026-11-26T06:16:57+00:00"
-    },
-    {
-      "id": "08d79ee15bb7236f",
-      "published_at": "2026-11-17T15:00:00+00:00",
-      "disclosed_at": "2026-12-13T15:00:00+00:00",
-      "organization": "ヨドバシカメラ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 10432119,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "Cybersecurity.jp",
-          "url": "https://cybersecurity-jp.com/news/120846"
-        },
-        {
-          "name": "CNET Japan",
-          "url": "https://japan.cnet.com/article/35256312/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "occurrence",
-      "added_at": "2026-12-14T09:22:47+00:00",
-      "updated_at": "2026-12-14T11:21:14+00:00"
     },
     {
       "id": "1201ced411a31d6a",
