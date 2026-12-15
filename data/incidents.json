@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-15T19:24:42+00:00",
-  "total": 2369,
+  "updated_at": "2026-12-15T20:16:05+00:00",
+  "total": 2376,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-15"
+    "end": "2026-12-16"
   },
   "daily_counts_90d": [
     {
@@ -122,7 +122,7 @@
     },
     {
       "date": "2026-10-16",
-      "count": 41
+      "count": 43
     },
     {
       "date": "2026-10-17",
@@ -150,7 +150,7 @@
     },
     {
       "date": "2026-10-23",
-      "count": 74
+      "count": 75
     },
     {
       "date": "2026-10-24",
@@ -254,7 +254,7 @@
     },
     {
       "date": "2026-11-18",
-      "count": 49
+      "count": 50
     },
     {
       "date": "2026-11-19",
@@ -334,7 +334,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 30
+      "count": 31
     },
     {
       "date": "2026-12-09",
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 23
+      "count": 24
     },
     {
       "date": "2026-12-11",
@@ -366,10 +366,54 @@
     },
     {
       "date": "2026-12-16",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "cb6000f11d2e0185",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "紀の川市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "0a08a3f6bcd30b82",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.kinokawa.lg.jp/003/mailhaishin.html",
+          "evidence_urls": [
+            "https://www.city.kinokawa.lg.jp/003/mailhaishin.html"
+          ]
+        },
+        {
+          "incident_id": "a82b2e5d10cdd73d",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.city.kinokawa.lg.jp/003/mailhaishin.html",
+          "evidence_urls": [
+            "https://www.city.kinokawa.lg.jp/003/mailhaishin.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.kinokawa.lg.jp/003/mailhaishin.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "紀の川市メール配信サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-15T20:16:05+00:00",
+      "updated_at": "2026-12-15T20:16:05+00:00"
+    },
     {
       "id": "16eb60b369c5d91d",
       "published_at": "2026-12-14T15:00:00+00:00",
@@ -1164,6 +1208,54 @@
       "updated_at": "2026-12-15T04:16:12+00:00"
     },
     {
+      "id": "c9807c12f2cbd6c7",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "北海道マラソン組織委員会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 40000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "31565314acafe389",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/hokkaido-marathon-app-eventos-data-breach-20261214/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/hokkaido-marathon-app-eventos-data-breach-20261214/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3157727?display=1"
+        },
+        {
+          "name": "毎日新聞",
+          "url": "https://mainichi.jp/articles/20261214/k00/00m/040/265000c"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/a6d631a3cad8cb95ff7d350e93a0f88ad48e77a7"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/hokkaido-marathon-app-eventos-data-breach-20261214/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "北海道マラソンアプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-14T17:20:42+00:00",
+      "updated_at": "2026-12-15T20:16:05+00:00"
+    },
+    {
       "id": "ccc6c0d3037d5d24",
       "published_at": "2026-12-13T15:00:00+00:00",
       "disclosed_at": null,
@@ -1551,50 +1643,6 @@
       "service_aliases": [],
       "added_at": "2026-12-14T10:22:48+00:00",
       "updated_at": "2026-12-15T08:16:40+00:00"
-    },
-    {
-      "id": "c9807c12f2cbd6c7",
-      "published_at": "2026-12-13T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "北海道マラソン組織委員会",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 40000,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "31565314acafe389",
-          "relationship": "affected_by",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/hokkaido-marathon-app-eventos-data-breach-20261214/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/hokkaido-marathon-app-eventos-data-breach-20261214/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "毎日新聞",
-          "url": "https://mainichi.jp/articles/20261214/k00/00m/040/265000c"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/a6d631a3cad8cb95ff7d350e93a0f88ad48e77a7"
-        },
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/hokkaido-marathon-app-eventos-data-breach-20261214/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "affected_service": "北海道マラソンアプリ",
-      "service_aliases": [],
-      "added_at": "2026-12-14T17:20:42+00:00",
-      "updated_at": "2026-12-15T07:17:16+00:00"
     },
     {
       "id": "27695540d48b6ee9",
@@ -4313,6 +4361,47 @@
       "updated_at": "2026-12-12T04:21:32+00:00"
     },
     {
+      "id": "52c24889e4ed0de9",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "リクルート",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 4559,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/recruit-jalan-net-rentalcar-data-breach-4559-202612/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "じゃらんnet / じゃらんレンタカー",
+      "service_aliases": [],
+      "affected_services": [
+        "じゃらんnet",
+        "じゃらんレンタカー"
+      ],
+      "service_details": [
+        {
+          "name": "じゃらんnet",
+          "aliases": []
+        },
+        {
+          "name": "じゃらんレンタカー",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-15T20:16:05+00:00",
+      "updated_at": "2026-12-15T20:16:05+00:00"
+    },
+    {
       "id": "63cc13c528555540",
       "published_at": "2026-12-09T15:00:00+00:00",
       "disclosed_at": null,
@@ -6827,6 +6916,31 @@
       ],
       "added_at": "2026-12-08T04:20:25+00:00",
       "updated_at": "2026-12-08T04:20:25+00:00"
+    },
+    {
+      "id": "0ff495d67b9edc72",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": "2026-12-13T15:00:00+00:00",
+      "organization": "バローホールディングス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 140536,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/valor-holdings-employee-data-breach-140536-20261214/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-15T20:16:05+00:00",
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "766183be4c59efb6",
@@ -10292,6 +10406,14 @@
           "evidence_urls": [
             "https://www.city.kinokawa.lg.jp/045/01/announce.html"
           ]
+        },
+        {
+          "incident_id": "cb6000f11d2e0185",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.city.kinokawa.lg.jp/003/mailhaishin.html",
+          "evidence_urls": [
+            "https://www.city.kinokawa.lg.jp/003/mailhaishin.html"
+          ]
         }
       ],
       "sources": [
@@ -10305,7 +10427,7 @@
       "affected_service": "施設運営管理システム",
       "service_aliases": [],
       "added_at": "2026-12-06T02:16:21+00:00",
-      "updated_at": "2026-12-06T02:16:21+00:00"
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "dae149fd6caf35ca",
@@ -12885,6 +13007,14 @@
           "evidence_urls": [
             "https://go2senkyo.com/seijika/185443/posts/1601307"
           ]
+        },
+        {
+          "incident_id": "a7824a5563d595f8",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.city.shimonoseki.lg.jp/site/kisya/164876.html",
+          "evidence_urls": [
+            "https://www.city.shimonoseki.lg.jp/site/kisya/164876.html"
+          ]
         }
       ],
       "sources": [
@@ -12900,7 +13030,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-04T03:16:03+00:00",
-      "updated_at": "2026-12-07T17:16:28+00:00"
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "dc20898b95624d9e",
@@ -30087,6 +30217,41 @@
       "service_aliases": [],
       "added_at": "2026-11-18T15:16:38+00:00",
       "updated_at": "2026-11-19T04:16:16+00:00"
+    },
+    {
+      "id": "8bb3ff23f4e31349",
+      "published_at": "2026-11-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "下関市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 6,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "7e647fcc0bac0b06",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.shimonoseki.lg.jp/site/kisya/140361.html",
+          "evidence_urls": [
+            "https://www.city.shimonoseki.lg.jp/site/kisya/140361.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.shimonoseki.lg.jp/site/kisya/140361.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "令和7年度インクルーシブ推進事業",
+      "service_aliases": [],
+      "added_at": "2026-12-15T20:16:05+00:00",
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "9441a1cc16b127c2",
@@ -78801,6 +78966,64 @@
       "updated_at": "2026-11-12T08:18:15+00:00"
     },
     {
+      "id": "8ae96c6e4f168f7c",
+      "published_at": "2026-10-22T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "郡山市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "671c427eadb6fc63",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.koriyama.lg.jp/uploaded/attachment/132275.pdf",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14cHhmQ0d1a3NBTlpqRW1qTGtJTHhqLTdCZ1RLekxoM254Z1p4VjRQSDU2SzZIR0tzRG9wb3E4N29Dc2pzbk53YTZSZ09IQThzSktEU19qSUN2OGwyaTR6aWZTQmVJODVQ?oc=5",
+            "https://www.city.koriyama.lg.jp/uploaded/attachment/132275.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/132275.pdf"
+        },
+        {
+          "name": "福島民友新聞社",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14cHhmQ0d1a3NBTlpqRW1qTGtJTHhqLTdCZ1RLekxoM254Z1p4VjRQSDU2SzZIR0tzRG9wb3E4N29Dc2pzbk53YTZSZ09IQThzSktEU19qSUN2OGwyaTR6aWZTQmVJODVQ?oc=5"
+        }
+      ],
+      "affected_service": "鯉に恋する郡山プロジェクト / 若者による地域資源リノベーション促進事業 / 起業家教育事業",
+      "service_aliases": [],
+      "affected_services": [
+        "鯉に恋する郡山プロジェクト",
+        "若者による地域資源リノベーション促進事業",
+        "起業家教育事業"
+      ],
+      "service_details": [
+        {
+          "name": "鯉に恋する郡山プロジェクト",
+          "aliases": []
+        },
+        {
+          "name": "若者による地域資源リノベーション促進事業",
+          "aliases": []
+        },
+        {
+          "name": "起業家教育事業",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-10-25T05:47:43+00:00",
+      "updated_at": "2026-12-15T20:16:05+00:00"
+    },
+    {
       "id": "9c9ce873604b2128",
       "published_at": "2026-10-22T15:00:00+00:00",
       "disclosed_at": null,
@@ -78937,6 +79160,72 @@
       ],
       "added_at": "2026-10-23T03:15:49+00:00",
       "updated_at": "2026-11-16T08:15:31+00:00"
+    },
+    {
+      "id": "a7824a5563d595f8",
+      "published_at": "2026-10-22T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "下関市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "7e647fcc0bac0b06",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.shimonoseki.lg.jp/site/kisya/164876.html",
+          "evidence_urls": [
+            "https://www.city.shimonoseki.lg.jp/site/kisya/164876.html"
+          ]
+        },
+        {
+          "incident_id": "d935b8b5c371a95b",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.city.shimonoseki.lg.jp/site/kisya/164876.html",
+          "evidence_urls": [
+            "https://www.city.shimonoseki.lg.jp/site/kisya/164876.html"
+          ]
+        },
+        {
+          "incident_id": "e653609f1143ef3f",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.city.shimonoseki.lg.jp/site/kisya/164876.html",
+          "evidence_urls": [
+            "https://www.city.shimonoseki.lg.jp/site/kisya/164876.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.shimonoseki.lg.jp/site/kisya/164876.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "若者の市内就職・採用活動支援事業 / しものせき産学交流しごとの魅力発信事業",
+      "service_aliases": [],
+      "affected_services": [
+        "若者の市内就職・採用活動支援事業",
+        "しものせき産学交流しごとの魅力発信事業"
+      ],
+      "service_details": [
+        {
+          "name": "若者の市内就職・採用活動支援事業",
+          "aliases": []
+        },
+        {
+          "name": "しものせき産学交流しごとの魅力発信事業",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-15T20:16:05+00:00",
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "aa9bc3fcfc85d71d",
@@ -80620,40 +80909,6 @@
       "updated_at": "2026-11-18T05:16:01+00:00"
     },
     {
-      "id": "8ae96c6e4f168f7c",
-      "published_at": "2026-10-22T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "郡山市",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "671c427eadb6fc63",
-          "relationship": "affected_by",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14cHhmQ0d1a3NBTlpqRW1qTGtJTHhqLTdCZ1RLekxoM254Z1p4VjRQSDU2SzZIR0tzRG9wb3E4N29Dc2pzbk53YTZSZ09IQThzSktEU19qSUN2OGwyaTR6aWZTQmVJODVQ?oc=5",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14cHhmQ0d1a3NBTlpqRW1qTGtJTHhqLTdCZ1RLekxoM254Z1p4VjRQSDU2SzZIR0tzRG9wb3E4N29Dc2pzbk53YTZSZ09IQThzSktEU19qSUN2OGwyaTR6aWZTQmVJODVQ?oc=5"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "福島民友新聞社",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14cHhmQ0d1a3NBTlpqRW1qTGtJTHhqLTdCZ1RLekxoM254Z1p4VjRQSDU2SzZIR0tzRG9wb3E4N29Dc2pzbk53YTZSZ09IQThzSktEU19qSUN2OGwyaTR6aWZTQmVJODVQ?oc=5"
-        }
-      ],
-      "affected_service": "鯉に恋する郡山プロジェクト",
-      "service_aliases": [],
-      "added_at": "2026-10-25T05:47:43+00:00",
-      "updated_at": "2026-10-25T05:47:43+00:00"
-    },
-    {
       "id": "919c80e33844a57d",
       "published_at": "2026-10-22T15:00:00+00:00",
       "disclosed_at": "2026-10-22T15:00:00+00:00",
@@ -81505,6 +81760,44 @@
       ],
       "added_at": "2026-10-23T08:33:10+00:00",
       "updated_at": "2026-11-20T00:17:39+00:00"
+    },
+    {
+      "id": "643b8f7eefe572d3",
+      "published_at": "2026-10-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "宮城県登米市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 39,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "83b61a3db8b6680d",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBclJqeGEtcXIwdGpZSUd2TW1WUzQyZXhRT3otc1ZlMXNTWGoxMy1HcElpbEFfMFBrb1YzajgwTmE4d1Z1VGxIRWpDUVFJQS15OFE4TTFBWWdKYV8wM2dmekdfR0VZWVpjdmctLWhaZTFrV041M19TaldnZnVSQW8?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBclJqeGEtcXIwdGpZSUd2TW1WUzQyZXhRT3otc1ZlMXNTWGoxMy1HcElpbEFfMFBrb1YzajgwTmE4d1Z1VGxIRWpDUVFJQS15OFE4TTFBWWdKYV8wM2dmekdfR0VZWVpjdmctLWhaZTFrV041M19TaldnZnVSQW8?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.tome.miyagi.jp/koshitu/shisejoho/happyoshiryo/r8/documents/081023_houdou.pdf"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBclJqeGEtcXIwdGpZSUd2TW1WUzQyZXhRT3otc1ZlMXNTWGoxMy1HcElpbEFfMFBrb1YzajgwTmE4d1Z1VGxIRWpDUVFJQS15OFE4TTFBWWdKYV8wM2dmekdfR0VZWVpjdmctLWhaZTFrV041M19TaldnZnVSQW8?oc=5"
+        }
+      ],
+      "affected_service": "令和8年度登米市結婚支援事業",
+      "service_aliases": [],
+      "added_at": "2026-10-26T06:15:53+00:00",
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "65f3107c9b8e0705",
@@ -82689,38 +82982,6 @@
       "service_aliases": [],
       "added_at": "2026-10-24T21:12:22+00:00",
       "updated_at": "2026-10-24T21:12:22+00:00"
-    },
-    {
-      "id": "643b8f7eefe572d3",
-      "published_at": "2026-10-21T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "宮城県登米市",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 39,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "83b61a3db8b6680d",
-          "relationship": "affected_by",
-          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBclJqeGEtcXIwdGpZSUd2TW1WUzQyZXhRT3otc1ZlMXNTWGoxMy1HcElpbEFfMFBrb1YzajgwTmE4d1Z1VGxIRWpDUVFJQS15OFE4TTFBWWdKYV8wM2dmekdfR0VZWVpjdmctLWhaZTFrV041M19TaldnZnVSQW8?oc=5",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBclJqeGEtcXIwdGpZSUd2TW1WUzQyZXhRT3otc1ZlMXNTWGoxMy1HcElpbEFfMFBrb1YzajgwTmE4d1Z1VGxIRWpDUVFJQS15OFE4TTFBWWdKYV8wM2dmekdfR0VZWVpjdmctLWhaZTFrV041M19TaldnZnVSQW8?oc=5"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBclJqeGEtcXIwdGpZSUd2TW1WUzQyZXhRT3otc1ZlMXNTWGoxMy1HcElpbEFfMFBrb1YzajgwTmE4d1Z1VGxIRWpDUVFJQS15OFE4TTFBWWdKYV8wM2dmekdfR0VZWVpjdmctLWhaZTFrV041M19TaldnZnVSQW8?oc=5"
-        }
-      ],
-      "added_at": "2026-10-26T06:15:53+00:00",
-      "updated_at": "2026-10-26T13:16:27+00:00"
     },
     {
       "id": "709e7ab182cfca93",
@@ -84643,6 +84904,14 @@
           ]
         },
         {
+          "incident_id": "8bb3ff23f4e31349",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.shimonoseki.lg.jp/site/kisya/140361.html",
+          "evidence_urls": [
+            "https://www.city.shimonoseki.lg.jp/site/kisya/140361.html"
+          ]
+        },
+        {
           "incident_id": "8c9a7bcb702dad0b",
           "relationship": "affects",
           "evidence_url": "https://www.city.nanjo.okinawa.jp/topics/1792646187/",
@@ -84720,6 +84989,14 @@
           "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaY1Y0bFZxZ1dTbE1MZnVGbmdqNkpUaURoNmx1UU91LTJjOVF1OXBIVkVMUHFheURMeXVaU1hRM2huaGVSQ25qUVRBRjduRXdHYmFoelg4UkpiQ0cwOUUzYWJIbWNuU0lfNGhnX3EwLTcwa3lZX09tazd1ZDRPYTA?oc=5",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaY1Y0bFZxZ1dTbE1MZnVGbmdqNkpUaURoNmx1UU91LTJjOVF1OXBIVkVMUHFheURMeXVaU1hRM2huaGVSQ25qUVRBRjduRXdHYmFoelg4UkpiQ0cwOUUzYWJIbWNuU0lfNGhnX3EwLTcwa3lZX09tazd1ZDRPYTA?oc=5"
+          ]
+        },
+        {
+          "incident_id": "a7824a5563d595f8",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.shimonoseki.lg.jp/site/kisya/164876.html",
+          "evidence_urls": [
+            "https://www.city.shimonoseki.lg.jp/site/kisya/164876.html"
           ]
         },
         {
@@ -85073,7 +85350,7 @@
         }
       ],
       "added_at": "2026-10-21T19:22:12+00:00",
-      "updated_at": "2026-12-15T19:24:42+00:00"
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "83db978a801210d8",
@@ -92587,6 +92864,14 @@
           "evidence_urls": [
             "https://monicle.co.jp/news/mo/20261023"
           ]
+        },
+        {
+          "incident_id": "f5eacb7ad5829c9e",
+          "relationship": "same_organization",
+          "evidence_url": "https://monicle.co.jp/news/mo/20261023",
+          "evidence_urls": [
+            "https://monicle.co.jp/news/mo/20261023"
+          ]
         }
       ],
       "sources": [
@@ -92596,7 +92881,7 @@
         }
       ],
       "added_at": "2026-10-29T00:15:51+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "0e0b5778f725afd8",
@@ -92821,6 +93106,41 @@
       "service_aliases": [],
       "added_at": "2026-10-22T10:44:10+00:00",
       "updated_at": "2026-11-12T08:18:15+00:00"
+    },
+    {
+      "id": "2d5e22f5c9b0d1b8",
+      "published_at": "2026-10-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社モニクルフィナンシャル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 994,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "671c427eadb6fc63",
+          "relationship": "affected_by",
+          "evidence_url": "https://moniclefinancial.co.jp/news/20261023",
+          "evidence_urls": [
+            "https://moniclefinancial.co.jp/news/20261023"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://moniclefinancial.co.jp/news/20261023"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "旧コーポレートサイト",
+      "service_aliases": [],
+      "added_at": "2026-12-15T20:16:05+00:00",
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "3d2fe2bcdce0a7f6",
@@ -93240,10 +93560,14 @@
         {
           "name": "株式会社モニクルリサーチ",
           "url": "https://monicleresearch.co.jp/news/20261023?hs_amp=true"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://monicleresearch.co.jp/news/20261023"
         }
       ],
       "added_at": "2026-10-25T05:15:56+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "a9fc43978c7c6f14",
@@ -93756,6 +94080,49 @@
       ],
       "added_at": "2026-10-19T09:06:44+00:00",
       "updated_at": "2026-11-12T08:18:15+00:00"
+    },
+    {
+      "id": "f5eacb7ad5829c9e",
+      "published_at": "2026-10-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社モニクル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 14,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "05d3dac3e47e2bee",
+          "relationship": "same_organization",
+          "evidence_url": "https://monicle.co.jp/news/mo/20261023",
+          "evidence_urls": [
+            "https://monicle.co.jp/news/mo/20261023"
+          ]
+        },
+        {
+          "incident_id": "671c427eadb6fc63",
+          "relationship": "affected_by",
+          "evidence_url": "https://monicle.co.jp/news/mo/20261023",
+          "evidence_urls": [
+            "https://monicle.co.jp/news/mo/20261023"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://monicle.co.jp/news/mo/20261023"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "お問い合わせフォーム",
+      "service_aliases": [],
+      "added_at": "2026-12-15T20:16:05+00:00",
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "f857753bf25764de",
@@ -94587,6 +94954,14 @@
           ]
         },
         {
+          "incident_id": "2d5e22f5c9b0d1b8",
+          "relationship": "affects",
+          "evidence_url": "https://moniclefinancial.co.jp/news/20261023",
+          "evidence_urls": [
+            "https://moniclefinancial.co.jp/news/20261023"
+          ]
+        },
+        {
           "incident_id": "30cd420408abcfa9",
           "relationship": "affects",
           "evidence_url": "https://www.fnn.jp/articles/-/1147894",
@@ -94784,9 +95159,10 @@
         {
           "incident_id": "8ae96c6e4f168f7c",
           "relationship": "affects",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14cHhmQ0d1a3NBTlpqRW1qTGtJTHhqLTdCZ1RLekxoM254Z1p4VjRQSDU2SzZIR0tzRG9wb3E4N29Dc2pzbk53YTZSZ09IQThzSktEU19qSUN2OGwyaTR6aWZTQmVJODVQ?oc=5",
+          "evidence_url": "https://www.city.koriyama.lg.jp/uploaded/attachment/132275.pdf",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14cHhmQ0d1a3NBTlpqRW1qTGtJTHhqLTdCZ1RLekxoM254Z1p4VjRQSDU2SzZIR0tzRG9wb3E4N29Dc2pzbk53YTZSZ09IQThzSktEU19qSUN2OGwyaTR6aWZTQmVJODVQ?oc=5"
+            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14cHhmQ0d1a3NBTlpqRW1qTGtJTHhqLTdCZ1RLekxoM254Z1p4VjRQSDU2SzZIR0tzRG9wb3E4N29Dc2pzbk53YTZSZ09IQThzSktEU19qSUN2OGwyaTR6aWZTQmVJODVQ?oc=5",
+            "https://www.city.koriyama.lg.jp/uploaded/attachment/132275.pdf"
           ]
         },
         {
@@ -95090,6 +95466,14 @@
             "https://cybersecurity-jp.com/news/117514",
             "https://studio.design/ja/whats-new/unauthorized-access-2026-10"
           ]
+        },
+        {
+          "incident_id": "f5eacb7ad5829c9e",
+          "relationship": "affects",
+          "evidence_url": "https://monicle.co.jp/news/mo/20261023",
+          "evidence_urls": [
+            "https://monicle.co.jp/news/mo/20261023"
+          ]
         }
       ],
       "sources": [
@@ -95133,7 +95517,7 @@
       "affected_system": "Studio cloud environment",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T11:10:22+00:00",
-      "updated_at": "2026-12-10T10:16:48+00:00"
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "7a4c57d5a37c3971",
@@ -98364,6 +98748,14 @@
           ]
         },
         {
+          "incident_id": "cb6000f11d2e0185",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.kinokawa.lg.jp/003/mailhaishin.html",
+          "evidence_urls": [
+            "https://www.city.kinokawa.lg.jp/003/mailhaishin.html"
+          ]
+        },
+        {
           "incident_id": "cc0920e31948205d",
           "relationship": "affects",
           "evidence_url": "https://www.hokkoku.co.jp/articles/-/2258014",
@@ -98574,7 +98966,7 @@
         }
       ],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-12T10:16:16+00:00"
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "196233ffeb2e2379",
@@ -100853,6 +101245,14 @@
             "https://www.arcadia.co.jp/info/4076",
             "https://www.city.shimonoseki.lg.jp/soshiki/9/164253.html"
           ]
+        },
+        {
+          "incident_id": "a7824a5563d595f8",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.city.shimonoseki.lg.jp/site/kisya/164876.html",
+          "evidence_urls": [
+            "https://www.city.shimonoseki.lg.jp/site/kisya/164876.html"
+          ]
         }
       ],
       "sources": [
@@ -100872,7 +101272,7 @@
       "affected_system": "防災メール・NET119緊急通報システム",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T09:06:44+00:00",
-      "updated_at": "2026-12-15T18:16:58+00:00"
+      "updated_at": "2026-12-15T20:16:05+00:00"
     },
     {
       "id": "e9c3b4e7c2ddd186",
