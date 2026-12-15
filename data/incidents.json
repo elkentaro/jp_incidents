@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-15T04:16:12+00:00",
-  "total": 2351,
+  "updated_at": "2026-12-15T07:17:16+00:00",
+  "total": 2352,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-15"
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 22
+      "count": 23
     },
     {
       "date": "2026-12-11",
@@ -1231,7 +1231,16 @@
       "potential_records": 40000,
       "confidence": "medium",
       "confidence_score": 50,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "31565314acafe389",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/hokkaido-marathon-app-eventos-data-breach-20261214/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/hokkaido-marathon-app-eventos-data-breach-20261214/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "毎日新聞",
@@ -1240,6 +1249,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/a6d631a3cad8cb95ff7d350e93a0f88ad48e77a7"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/hokkaido-marathon-app-eventos-data-breach-20261214/"
         }
       ],
       "affected_system": null,
@@ -1247,7 +1260,7 @@
       "affected_service": "北海道マラソンアプリ",
       "service_aliases": [],
       "added_at": "2026-12-14T17:20:42+00:00",
-      "updated_at": "2026-12-14T22:17:12+00:00"
+      "updated_at": "2026-12-15T07:17:16+00:00"
     },
     {
       "id": "3127ff78f94ed08f",
@@ -3250,6 +3263,14 @@
           ]
         },
         {
+          "incident_id": "47ba438bf0051f03",
+          "relationship": "affects",
+          "evidence_url": "https://www.hiroshima-u.ac.jp/news/102020",
+          "evidence_urls": [
+            "https://www.hiroshima-u.ac.jp/news/102020"
+          ]
+        },
+        {
           "incident_id": "5920fde186ff9ce7",
           "relationship": "affects",
           "evidence_url": "https://www.kindai.ac.jp/news-pr/important/2026/12/052616.html",
@@ -3337,7 +3358,7 @@
       "affected_service": "証明書発行サービス",
       "service_aliases": [],
       "added_at": "2026-12-11T09:16:32+00:00",
-      "updated_at": "2026-12-15T02:17:23+00:00"
+      "updated_at": "2026-12-15T07:17:16+00:00"
     },
     {
       "id": "31e37075519280d8",
@@ -3389,6 +3410,39 @@
       "service_aliases": [],
       "added_at": "2026-12-10T20:20:46+00:00",
       "updated_at": "2026-12-12T10:16:16+00:00"
+    },
+    {
+      "id": "47ba438bf0051f03",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "広島大学",
+      "incident_type": "other",
+      "incident_categories": [
+        "other"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "2f5f9255e6e9762c",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.hiroshima-u.ac.jp/news/102020",
+          "evidence_urls": [
+            "https://www.hiroshima-u.ac.jp/news/102020"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "広島大学 / Hiroshima University",
+          "url": "https://www.hiroshima-u.ac.jp/news/102020"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-15T07:17:16+00:00",
+      "updated_at": "2026-12-15T07:17:16+00:00"
     },
     {
       "id": "688ac257ce163bd7",
@@ -6554,6 +6608,14 @@
           ]
         },
         {
+          "incident_id": "c9807c12f2cbd6c7",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/hokkaido-marathon-app-eventos-data-breach-20261214/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/hokkaido-marathon-app-eventos-data-breach-20261214/"
+          ]
+        },
+        {
           "incident_id": "d7231bfc71b27672",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/tokyo-disneyland-disneysea-eventos-data-breach-2026/",
@@ -6597,7 +6659,7 @@
       "affected_service": "eventos",
       "service_aliases": [],
       "added_at": "2026-12-12T04:21:32+00:00",
-      "updated_at": "2026-12-14T11:21:14+00:00"
+      "updated_at": "2026-12-15T07:17:16+00:00"
     },
     {
       "id": "4a7ff997aaf44170",
