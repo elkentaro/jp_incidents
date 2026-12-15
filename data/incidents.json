@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-15T10:16:22+00:00",
-  "total": 2359,
+  "updated_at": "2026-12-15T11:16:56+00:00",
+  "total": 2362,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-15"
@@ -366,10 +366,45 @@
     },
     {
       "date": "2026-12-15",
-      "count": 11
+      "count": 14
     }
   ],
   "incidents": [
+    {
+      "id": "16eb60b369c5d91d",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "渋谷区",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 54,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "74dd39608c5991c4",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.shibuya.tokyo.jp/kusei/hodo/hodo-2026/hodo_20261215.html",
+          "evidence_urls": [
+            "https://www.city.shibuya.tokyo.jp/kusei/hodo/hodo-2026/hodo_20261215.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "渋谷区 / Shibuya",
+          "url": "https://www.city.shibuya.tokyo.jp/kusei/hodo/hodo-2026/hodo_20261215.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "産前産後家事サポーター派遣事業",
+      "service_aliases": [],
+      "added_at": "2026-12-15T11:16:56+00:00",
+      "updated_at": "2026-12-15T11:16:56+00:00"
+    },
     {
       "id": "22ac08e418a00e42",
       "published_at": "2026-12-14T15:00:00+00:00",
@@ -442,6 +477,33 @@
       "service_aliases": [],
       "added_at": "2026-12-15T10:16:22+00:00",
       "updated_at": "2026-12-15T10:16:22+00:00"
+    },
+    {
+      "id": "989fceeb2119b69d",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "トレンドマイクロ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.trendmicro.com",
+          "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "パートナーポータル",
+      "service_aliases": [],
+      "added_at": "2026-12-15T11:16:56+00:00",
+      "updated_at": "2026-12-15T11:16:56+00:00"
     },
     {
       "id": "dc2e51e4e17aa98b",
@@ -726,6 +788,41 @@
       "upstream_status": "unknown",
       "added_at": "2026-12-15T01:17:07+00:00",
       "updated_at": "2026-12-15T01:17:07+00:00"
+    },
+    {
+      "id": "ed778e2ea191d25b",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "三井ダイレクト損害保険株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 11000,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "36d105653c0ed4da",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.mitsui-direct.co.jp/information/20261215.html",
+          "evidence_urls": [
+            "https://www.mitsui-direct.co.jp/information/20261215.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.mitsui-direct.co.jp",
+          "url": "https://www.mitsui-direct.co.jp/information/20261215.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ロードサービス",
+      "service_aliases": [],
+      "added_at": "2026-12-15T11:16:56+00:00",
+      "updated_at": "2026-12-15T11:16:56+00:00"
     },
     {
       "id": "2539cb40b5bbf262",
@@ -9836,6 +9933,14 @@
           ]
         },
         {
+          "incident_id": "16eb60b369c5d91d",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.shibuya.tokyo.jp/kusei/hodo/hodo-2026/hodo_20261215.html",
+          "evidence_urls": [
+            "https://www.city.shibuya.tokyo.jp/kusei/hodo/hodo-2026/hodo_20261215.html"
+          ]
+        },
+        {
           "incident_id": "31d9d1b525a30c95",
           "relationship": "affects",
           "evidence_url": "https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/nenrei/ninshinki/soudan_shien/attakahando.html",
@@ -9902,7 +10007,7 @@
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-04T17:15:58+00:00",
-      "updated_at": "2026-12-10T10:16:48+00:00"
+      "updated_at": "2026-12-15T11:16:56+00:00"
     },
     {
       "id": "7e82692a10eb92d8",
@@ -67732,6 +67837,14 @@
           ]
         },
         {
+          "incident_id": "ed778e2ea191d25b",
+          "relationship": "affects",
+          "evidence_url": "https://www.mitsui-direct.co.jp/information/20261215.html",
+          "evidence_urls": [
+            "https://www.mitsui-direct.co.jp/information/20261215.html"
+          ]
+        },
+        {
           "incident_id": "f01a25598fc4a764",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/rexev-eemo-carsharing-pcs-data-breach-530-records-20261110/",
@@ -67786,7 +67899,7 @@
       "affected_service": "ロードサービス等の受付・手配業務に使用する業務システム",
       "service_aliases": [],
       "added_at": "2026-11-02T10:00:14+00:00",
-      "updated_at": "2026-12-10T02:22:27+00:00"
+      "updated_at": "2026-12-15T11:16:56+00:00"
     },
     {
       "id": "2639da70d5b68f2c",
