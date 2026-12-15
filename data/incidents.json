@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-15T08:16:40+00:00",
-  "total": 2356,
+  "updated_at": "2026-12-15T10:16:22+00:00",
+  "total": 2359,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-15"
@@ -362,11 +362,11 @@
     },
     {
       "date": "2026-12-14",
-      "count": 20
+      "count": 22
     },
     {
       "date": "2026-12-15",
-      "count": 10
+      "count": 11
     }
   ],
   "incidents": [
@@ -406,6 +406,42 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-14T22:17:12+00:00",
       "updated_at": "2026-12-15T02:17:23+00:00"
+    },
+    {
+      "id": "8212a8692f8e3743",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "近畿大学",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "298dca1e7ed12611",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.kindai.ac.jp/news-pr/important/2026/12/052641.html",
+          "evidence_urls": [
+            "https://www.kindai.ac.jp/news-pr/important/2026/12/052641.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "近畿大学 / Kindai University",
+          "url": "https://www.kindai.ac.jp/news-pr/important/2026/12/052641.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ニュース時事能力検定試験",
+      "service_aliases": [],
+      "added_at": "2026-12-15T10:16:22+00:00",
+      "updated_at": "2026-12-15T10:16:22+00:00"
     },
     {
       "id": "dc2e51e4e17aa98b",
@@ -709,6 +745,10 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004024/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120872"
         }
       ],
       "affected_system": null,
@@ -716,7 +756,7 @@
       "affected_service": "Just MyShop",
       "service_aliases": [],
       "added_at": "2026-12-15T08:16:40+00:00",
-      "updated_at": "2026-12-15T08:16:40+00:00"
+      "updated_at": "2026-12-15T10:16:22+00:00"
     },
     {
       "id": "3d5ec07f240e9dc2",
@@ -1061,6 +1101,33 @@
       "updated_at": "2026-12-14T11:21:14+00:00"
     },
     {
+      "id": "e7ff29e930669abb",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": "2026-12-13T15:00:00+00:00",
+      "organization": "日本損害保険協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 20868,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120877"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "募集人・資格情報システム",
+      "service_aliases": [],
+      "added_at": "2026-12-15T10:16:22+00:00",
+      "updated_at": "2026-12-15T10:16:22+00:00"
+    },
+    {
       "id": "323c959cec5c110a",
       "published_at": "2026-12-13T15:00:00+00:00",
       "disclosed_at": null,
@@ -1085,6 +1152,33 @@
       "service_aliases": [],
       "added_at": "2026-12-14T06:16:58+00:00",
       "updated_at": "2026-12-14T06:16:58+00:00"
+    },
+    {
+      "id": "61fc12bd6d716e70",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ゴルフ・ドゥ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 29750,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261215597326.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "ゴルフドゥ!オンラインショップ",
+      "service_aliases": [],
+      "added_at": "2026-12-15T10:16:22+00:00",
+      "updated_at": "2026-12-15T10:16:22+00:00"
     },
     {
       "id": "08f96f3c9cef4398",
@@ -1205,6 +1299,10 @@
         {
           "name": "毎日新聞",
           "url": "https://mainichi.jp/articles/20261214/kyd/00m/040/011000c"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120880"
         }
       ],
       "affected_system": null,
@@ -1212,7 +1310,7 @@
       "affected_service": "オンラインストア",
       "service_aliases": [],
       "added_at": "2026-12-14T17:20:42+00:00",
-      "updated_at": "2026-12-14T22:17:12+00:00"
+      "updated_at": "2026-12-15T10:16:22+00:00"
     },
     {
       "id": "7cca85962487526f",
@@ -2736,6 +2834,10 @@
           "url": "https://www.sadokisen.co.jp/news/20261211-2/"
         },
         {
+          "name": "佐渡汽船 / Sado Kisen",
+          "url": "https://www.sadokisen.co.jp/news/20261215-2/"
+        },
+        {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/sadokisen-cyberattack-member-data-breach-2026/"
         },
@@ -2749,7 +2851,7 @@
       "affected_service": "会員登録",
       "service_aliases": [],
       "added_at": "2026-12-11T12:16:16+00:00",
-      "updated_at": "2026-12-14T22:17:12+00:00"
+      "updated_at": "2026-12-15T10:16:22+00:00"
     },
     {
       "id": "5b290e6664c95bdf",
@@ -3819,6 +3921,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120765"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120873"
         }
       ],
       "affected_system": null,
@@ -3826,7 +3932,7 @@
       "affected_service": "ポケットマルシェ",
       "service_aliases": [],
       "added_at": "2026-12-11T09:16:32+00:00",
-      "updated_at": "2026-12-14T01:23:28+00:00"
+      "updated_at": "2026-12-15T10:16:22+00:00"
     },
     {
       "id": "4e7a1a13941b629a",
@@ -17287,6 +17393,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "8212a8692f8e3743",
+          "relationship": "affects",
+          "evidence_url": "https://www.kindai.ac.jp/news-pr/important/2026/12/052641.html",
+          "evidence_urls": [
+            "https://www.kindai.ac.jp/news-pr/important/2026/12/052641.html"
+          ]
+        },
+        {
           "incident_id": "ea037a05d85d0256",
           "relationship": "affects",
           "evidence_url": "https://www.asahi.com/articles/ASVD21SGZVD2OXIE00FM.html",
@@ -17371,7 +17485,7 @@
         }
       ],
       "added_at": "2026-12-02T07:15:58+00:00",
-      "updated_at": "2026-12-03T17:14:11+00:00"
+      "updated_at": "2026-12-15T10:16:22+00:00"
     },
     {
       "id": "3a0bde6774f9b1eb",
