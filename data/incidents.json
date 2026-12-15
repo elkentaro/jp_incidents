@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-15T21:16:17+00:00",
+  "updated_at": "2026-12-15T22:16:11+00:00",
   "total": 2377,
   "date_range": {
     "start": "2021-01-29",
@@ -150,7 +150,7 @@
     },
     {
       "date": "2026-10-23",
-      "count": 76
+      "count": 75
     },
     {
       "date": "2026-10-24",
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 24
+      "count": 25
     },
     {
       "date": "2026-12-11",
@@ -829,6 +829,10 @@
         {
           "name": "NHKニュース",
           "url": "https://news.web.nhk/newsweb/na/nd-20261215de92078"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/kose-decorte-pbc-data-breach-5752-skin-images-202612/"
         }
       ],
       "affected_system": null,
@@ -836,7 +840,7 @@
       "affected_service": "オンラインカウンセリング",
       "service_aliases": [],
       "added_at": "2026-12-15T17:16:29+00:00",
-      "updated_at": "2026-12-15T17:16:29+00:00"
+      "updated_at": "2026-12-15T22:16:11+00:00"
     },
     {
       "id": "de19c379e1c00564",
@@ -1565,6 +1569,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/00b92b11b1e4b15d7448c0e4231af1968c56756a"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/a7ae5627-bf72-4e3e-91f4-9cb0b63a874a"
         }
       ],
       "affected_system": null,
@@ -1572,7 +1580,7 @@
       "affected_service": "オンラインストア",
       "service_aliases": [],
       "added_at": "2026-12-14T17:20:42+00:00",
-      "updated_at": "2026-12-15T21:16:17+00:00"
+      "updated_at": "2026-12-15T22:16:11+00:00"
     },
     {
       "id": "7cca85962487526f",
@@ -4085,6 +4093,40 @@
       "service_aliases": [],
       "added_at": "2026-12-11T06:19:11+00:00",
       "updated_at": "2026-12-12T09:16:54+00:00"
+    },
+    {
+      "id": "b60d1f8de8d4303b",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "名鉄観光サービス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 4000000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "7d7f0620312f96fd",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.mwt.co.jp/press/2026/press_20261215.pdf",
+          "evidence_urls": [
+            "https://www.mwt.co.jp/press/2026/press_20261215.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.mwt.co.jp",
+          "url": "https://www.mwt.co.jp/press/2026/press_20261215.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-15T22:16:11+00:00",
+      "updated_at": "2026-12-15T22:16:11+00:00"
     },
     {
       "id": "1a957a75b2831849",
@@ -78819,39 +78861,6 @@
       "updated_at": "2026-11-17T11:16:33+00:00"
     },
     {
-      "id": "8026be34f3df8bdf",
-      "published_at": "2026-10-22T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "山日YBSグループ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 607,
-      "confidence": "high",
-      "confidence_score": 90,
-      "related": [
-        {
-          "incident_id": "7e647fcc0bac0b06",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.sannichi.co.jp/article/2026/10/23/80729588",
-          "evidence_urls": [
-            "https://www.sannichi.co.jp/article/2026/10/23/80729588"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "satimo list",
-          "url": "https://www.sannichi.co.jp/article/2026/10/23/80729588"
-        }
-      ],
-      "affected_service": "山日わーく",
-      "service_aliases": [],
-      "added_at": "2026-10-25T00:15:40+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
-    },
-    {
       "id": "84ccea53e8b0de73",
       "published_at": "2026-10-22T15:00:00+00:00",
       "disclosed_at": null,
@@ -79809,6 +79818,62 @@
       ],
       "added_at": "2026-10-23T04:16:00+00:00",
       "updated_at": "2026-11-12T08:18:15+00:00"
+    },
+    {
+      "id": "d523760e5689cb14",
+      "published_at": "2026-10-22T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "山日YBSグループ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 15040,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "7e647fcc0bac0b06",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.sannichi.co.jp/article/2026/10/23/80729588",
+          "evidence_urls": [
+            "https://www.sannichi.co.jp/article/2026/10/23/80729588"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.sannichi.co.jp/article/2026/10/23/80729588"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.ddtown.jp/maintenance/notification.pdf"
+        }
+      ],
+      "affected_service": "山日YBS企業ガイダンス / DD タウン / 山日わーく",
+      "service_aliases": [],
+      "affected_services": [
+        "山日YBS企業ガイダンス",
+        "DD タウン",
+        "山日わーく"
+      ],
+      "service_details": [
+        {
+          "name": "山日YBS企業ガイダンス",
+          "aliases": []
+        },
+        {
+          "name": "DD タウン",
+          "aliases": []
+        },
+        {
+          "name": "山日わーく",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-10-25T00:15:40+00:00",
+      "updated_at": "2026-12-15T22:16:11+00:00"
     },
     {
       "id": "d6084d7d19ab35c8",
@@ -81012,39 +81077,6 @@
       "service_aliases": [],
       "added_at": "2026-10-25T05:47:43+00:00",
       "updated_at": "2026-11-12T07:15:39+00:00"
-    },
-    {
-      "id": "d523760e5689cb14",
-      "published_at": "2026-10-22T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "山日YBSグループ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 4433,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "7e647fcc0bac0b06",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.sannichi.co.jp/article/2026/10/23/80729588",
-          "evidence_urls": [
-            "https://www.sannichi.co.jp/article/2026/10/23/80729588"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "satimo list",
-          "url": "https://www.sannichi.co.jp/article/2026/10/23/80729588"
-        }
-      ],
-      "affected_service": "山日YBS企業ガイダンス",
-      "service_aliases": [],
-      "added_at": "2026-10-25T00:15:40+00:00",
-      "updated_at": "2026-10-25T00:15:40+00:00"
     },
     {
       "id": "d6ce5bec5816f41c",
@@ -83087,6 +83119,14 @@
           "evidence_urls": [
             "https://news.yahoo.co.jp/articles/920da4572aee81b666040e9017b659c964e4672d"
           ]
+        },
+        {
+          "incident_id": "b60d1f8de8d4303b",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.mwt.co.jp/press/2026/press_20261215.pdf",
+          "evidence_urls": [
+            "https://www.mwt.co.jp/press/2026/press_20261215.pdf"
+          ]
         }
       ],
       "sources": [
@@ -83112,7 +83152,7 @@
         }
       ],
       "added_at": "2026-10-22T14:23:58+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
+      "updated_at": "2026-12-15T22:16:11+00:00"
     },
     {
       "id": "9c19fba1984ad5e0",
@@ -84916,14 +84956,6 @@
           ]
         },
         {
-          "incident_id": "8026be34f3df8bdf",
-          "relationship": "affects",
-          "evidence_url": "https://www.sannichi.co.jp/article/2026/10/23/80729588",
-          "evidence_urls": [
-            "https://www.sannichi.co.jp/article/2026/10/23/80729588"
-          ]
-        },
-        {
           "incident_id": "850e92f8d9bdb749",
           "relationship": "affects",
           "evidence_url": "https://www.jrc.or.jp/chapter/tokyo/news/2026/1023_056631.html",
@@ -85394,7 +85426,7 @@
         }
       ],
       "added_at": "2026-10-21T19:22:12+00:00",
-      "updated_at": "2026-12-15T20:16:05+00:00"
+      "updated_at": "2026-12-15T22:16:11+00:00"
     },
     {
       "id": "83db978a801210d8",
@@ -109018,6 +109050,7 @@
     "16414fccdfdf5e18": "0eaef1bd861f21f3",
     "d2c6ca3bd26bd5ac": "0eaef1bd861f21f3",
     "216c3641192b9548": "0eaef1bd861f21f3",
+    "8026be34f3df8bdf": "d523760e5689cb14",
     "1ab3d4097c2748bd": "9fa62f7bc43145a4",
     "eabeef8122751e9d": "8132159128c70bb6",
     "532866f8c50536f2": "7cdda1ed966fa405",
