@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-15T11:16:56+00:00",
-  "total": 2362,
+  "updated_at": "2026-12-15T12:17:15+00:00",
+  "total": 2363,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-15"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-15",
-      "count": 14
+      "count": 15
     }
   ],
   "incidents": [
@@ -441,6 +441,40 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-14T22:17:12+00:00",
       "updated_at": "2026-12-15T02:17:23+00:00"
+    },
+    {
+      "id": "554796049f87dbed",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "埼玉県",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "other",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "81667fbb3e4d20fb",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.saitama.lg.jp/a0902/news/page/news20261215.html",
+          "evidence_urls": [
+            "https://www.pref.saitama.lg.jp/a0902/news/page/news20261215.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "埼玉県 / Saitama",
+          "url": "https://www.pref.saitama.lg.jp/a0902/news/page/news20261215.html"
+        }
+      ],
+      "affected_service": "「埼玉県農商工連携フェア」ホームページ",
+      "service_aliases": [],
+      "added_at": "2026-12-15T12:17:15+00:00",
+      "updated_at": "2026-12-15T12:17:15+00:00"
     },
     {
       "id": "8212a8692f8e3743",
@@ -2062,7 +2096,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "554796049f87dbed",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.saitama.lg.jp/a0902/news/page/news20261215.html",
+          "evidence_urls": [
+            "https://www.pref.saitama.lg.jp/a0902/news/page/news20261215.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "www.onamae.com",
@@ -2098,7 +2141,7 @@
       "affected_service": "お名前.com レンタルサーバー",
       "service_aliases": [],
       "added_at": "2026-12-14T04:22:49+00:00",
-      "updated_at": "2026-12-14T21:17:08+00:00"
+      "updated_at": "2026-12-15T12:17:15+00:00"
     },
     {
       "id": "85894e01870028c3",
