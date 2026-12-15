@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-15T01:17:07+00:00",
-  "total": 2349,
+  "updated_at": "2026-12-15T02:17:23+00:00",
+  "total": 2351,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-15"
@@ -334,7 +334,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 27
+      "count": 28
     },
     {
       "date": "2026-12-08",
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026-12-11",
-      "count": 21
+      "count": 22
     },
     {
       "date": "2026-12-12",
@@ -370,6 +370,43 @@
     }
   ],
   "incidents": [
+    {
+      "id": "22ac08e418a00e42",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "テレビ東京ダイレクト",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 3447,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "61ae21551c726eee",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC148B30U6A211C2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC148B30U6A211C2000000/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.tx-direct.co.jp/pdf/20261214.pdf"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC148B30U6A211C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-14T22:17:12+00:00",
+      "updated_at": "2026-12-15T02:17:23+00:00"
+    },
     {
       "id": "dc2e51e4e17aa98b",
       "published_at": "2026-12-14T15:00:00+00:00",
@@ -503,39 +540,6 @@
       "date_basis": "publication",
       "added_at": "2026-12-15T00:34:36+00:00",
       "updated_at": "2026-12-15T00:34:36+00:00"
-    },
-    {
-      "id": "22ac08e418a00e42",
-      "published_at": "2026-12-14T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "テレビ東京ダイレクト",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 3447,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "61ae21551c726eee",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC148B30U6A211C2000000/",
-          "evidence_urls": [
-            "https://www.nikkei.com/article/DGXZQOUC148B30U6A211C2000000/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOUC148B30U6A211C2000000/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "added_at": "2026-12-14T22:17:12+00:00",
-      "updated_at": "2026-12-14T22:17:12+00:00"
     },
     {
       "id": "26109eab79c9c8b1",
@@ -2357,6 +2361,39 @@
       "updated_at": "2026-12-12T05:22:15+00:00"
     },
     {
+      "id": "42594ed366aa37e8",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": "2026-12-10T15:00:00+00:00",
+      "organization": "大阪公立大学",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "2f5f9255e6e9762c",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.omu.ac.jp/news/12316",
+          "evidence_urls": [
+            "https://www.omu.ac.jp/news/12316"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.omu.ac.jp/news/12316"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-15T02:17:23+00:00",
+      "updated_at": "2026-12-15T02:17:23+00:00"
+    },
+    {
       "id": "5920fde186ff9ce7",
       "published_at": "2026-12-10T15:00:00+00:00",
       "disclosed_at": null,
@@ -3094,6 +3131,55 @@
       "updated_at": "2026-12-13T00:16:15+00:00"
     },
     {
+      "id": "2713ed611b237b79",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "勤次郎",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.kinjiro-e.com/2026/12/news_20261214/"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261214596159.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "勤次郎Enterpriseクラウドサービス / KSB for SaaSサービス / 勤次郎Lite/Smart クラウドサービス",
+      "service_aliases": [],
+      "affected_services": [
+        "勤次郎Enterpriseクラウドサービス",
+        "KSB for SaaSサービス",
+        "勤次郎Lite/Smart クラウドサービス"
+      ],
+      "service_details": [
+        {
+          "name": "勤次郎Enterpriseクラウドサービス",
+          "aliases": []
+        },
+        {
+          "name": "KSB for SaaSサービス",
+          "aliases": []
+        },
+        {
+          "name": "勤次郎Lite/Smart クラウドサービス",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-14T09:22:47+00:00",
+      "updated_at": "2026-12-15T02:17:23+00:00"
+    },
+    {
       "id": "2f5f9255e6e9762c",
       "published_at": "2026-12-09T15:00:00+00:00",
       "disclosed_at": null,
@@ -3137,6 +3223,14 @@
           "evidence_url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/074222",
           "evidence_urls": [
             "https://piyolog.hatenadiary.jp/entry/2026/12/15/074222"
+          ]
+        },
+        {
+          "incident_id": "42594ed366aa37e8",
+          "relationship": "affects",
+          "evidence_url": "https://www.omu.ac.jp/news/12316",
+          "evidence_urls": [
+            "https://www.omu.ac.jp/news/12316"
           ]
         },
         {
@@ -3227,7 +3321,7 @@
       "affected_service": "証明書発行サービス",
       "service_aliases": [],
       "added_at": "2026-12-11T09:16:32+00:00",
-      "updated_at": "2026-12-15T00:34:36+00:00"
+      "updated_at": "2026-12-15T02:17:23+00:00"
     },
     {
       "id": "31e37075519280d8",
@@ -3511,51 +3605,6 @@
       "service_aliases": [],
       "added_at": "2026-12-11T08:16:40+00:00",
       "updated_at": "2026-12-14T01:23:28+00:00"
-    },
-    {
-      "id": "2713ed611b237b79",
-      "published_at": "2026-12-09T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "勤次郎",
-      "incident_type": "unauthorized access",
-      "incident_categories": [
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "high",
-      "confidence_score": 80,
-      "related": [],
-      "sources": [
-        {
-          "name": "日本取引所グループ TDnet / JPX TDnet",
-          "url": "https://www.release.tdnet.info/inbs/140120261214596159.pdf"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "勤次郎Enterpriseクラウドサービス / KSB for SaaSサービス / 勤次郎Lite/Smart クラウドサービス",
-      "service_aliases": [],
-      "affected_services": [
-        "勤次郎Enterpriseクラウドサービス",
-        "KSB for SaaSサービス",
-        "勤次郎Lite/Smart クラウドサービス"
-      ],
-      "service_details": [
-        {
-          "name": "勤次郎Enterpriseクラウドサービス",
-          "aliases": []
-        },
-        {
-          "name": "KSB for SaaSサービス",
-          "aliases": []
-        },
-        {
-          "name": "勤次郎Lite/Smart クラウドサービス",
-          "aliases": []
-        }
-      ],
-      "added_at": "2026-12-14T09:22:47+00:00",
-      "updated_at": "2026-12-14T09:22:47+00:00"
     },
     {
       "id": "7f20824070acb37f",
@@ -5446,6 +5495,45 @@
       "updated_at": "2026-12-12T10:16:16+00:00"
     },
     {
+      "id": "3aed70e5fecc153f",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": "2026-12-07T15:00:00+00:00",
+      "organization": "オーケーエム",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 560,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "1f7eee629ae2c0fe",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.okm-net.jp/news/%E5%BD%93%E7%A4%BE%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%83%88%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E5%8F%8A%E3%81%B3%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3.pdf",
+          "evidence_urls": [
+            "https://act1.co.jp/2026-12-09-08/",
+            "https://www.okm-net.jp/news/%E5%BD%93%E7%A4%BE%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%83%88%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E5%8F%8A%E3%81%B3%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.okm-net.jp/news/%E5%BD%93%E7%A4%BE%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%83%88%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E5%8F%8A%E3%81%B3%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3.pdf"
+        },
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-09-08/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-11T03:16:20+00:00",
+      "updated_at": "2026-12-15T02:17:23+00:00"
+    },
+    {
       "id": "4ddef8c84d8d0437",
       "published_at": "2026-12-07T15:00:00+00:00",
       "disclosed_at": null,
@@ -6229,40 +6317,6 @@
       "updated_at": "2026-12-08T04:20:25+00:00"
     },
     {
-      "id": "3aed70e5fecc153f",
-      "published_at": "2026-12-07T15:00:00+00:00",
-      "disclosed_at": "2026-12-07T15:00:00+00:00",
-      "organization": "オーケーエム",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 560,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "1f7eee629ae2c0fe",
-          "relationship": "affected_by",
-          "evidence_url": "https://act1.co.jp/2026-12-09-08/",
-          "evidence_urls": [
-            "https://act1.co.jp/2026-12-09-08/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "株式会社アクト",
-          "url": "https://act1.co.jp/2026-12-09-08/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "added_at": "2026-12-11T03:16:20+00:00",
-      "updated_at": "2026-12-11T03:16:20+00:00"
-    },
-    {
       "id": "766183be4c59efb6",
       "published_at": "2026-12-07T15:00:00+00:00",
       "disclosed_at": null,
@@ -6680,6 +6734,33 @@
       "date_basis": "publication",
       "added_at": "2026-12-07T18:16:45+00:00",
       "updated_at": "2026-12-09T13:17:33+00:00"
+    },
+    {
+      "id": "8393d137dd613904",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "アドベンチャー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 35760,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://jp.adventurekk.com/news/skyticket-bus-unauthorized-access-notice/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "skyticket",
+      "service_aliases": [],
+      "added_at": "2026-12-15T02:17:23+00:00",
+      "updated_at": "2026-12-15T02:17:23+00:00"
     },
     {
       "id": "9797864d76be3533",
@@ -7133,6 +7214,10 @@
           "url": "https://www.pref.niigata.lg.jp/sec/ict/20261214security.html"
         },
         {
+          "name": "新潟県 / Niigata",
+          "url": "https://www.pref.niigata.lg.jp/sec/kodomokatei/0812151.html"
+        },
+        {
           "name": "TBS NEWS DIG",
           "url": "https://newsdig.tbs.co.jp/articles/-/3143156?display=1"
         },
@@ -7160,7 +7245,7 @@
       "affected_service": "ハートマッチにいがた",
       "service_aliases": [],
       "added_at": "2026-12-08T12:20:18+00:00",
-      "updated_at": "2026-12-14T06:16:58+00:00"
+      "updated_at": "2026-12-15T02:17:23+00:00"
     },
     {
       "id": "ee4cbc624164ebfa",
@@ -7338,6 +7423,10 @@
         {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57033.html"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.pasmo.co.jp/src/info/news/2026/1208000260.html"
         }
       ],
       "affected_system": null,
@@ -7345,7 +7434,7 @@
       "affected_service": "PASMOカードからAndroid版モバイルPASMOへの移行機能",
       "service_aliases": [],
       "added_at": "2026-12-09T09:17:00+00:00",
-      "updated_at": "2026-12-14T00:22:33+00:00"
+      "updated_at": "2026-12-15T02:17:23+00:00"
     },
     {
       "id": "697b7665e6b119d6",
@@ -13860,6 +13949,37 @@
       "updated_at": "2026-12-10T10:16:48+00:00"
     },
     {
+      "id": "1a2c60f9eecde0fd",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": "2026-11-30T15:00:00+00:00",
+      "organization": "森ビルホスピタリティコーポレーション",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1200,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.mori-hospitality.com/ja/InfoAppendItems/file_preview/41/20261201"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57030.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "アークヒルズクラブウェブサイト会員専用ページ",
+      "service_aliases": [],
+      "added_at": "2026-12-14T00:22:33+00:00",
+      "updated_at": "2026-12-15T02:17:23+00:00"
+    },
+    {
       "id": "30a6941bfb534a80",
       "published_at": "2026-11-30T15:00:00+00:00",
       "disclosed_at": null,
@@ -14705,33 +14825,6 @@
       "service_aliases": [],
       "added_at": "2026-12-08T09:16:06+00:00",
       "updated_at": "2026-12-08T09:16:06+00:00"
-    },
-    {
-      "id": "1a2c60f9eecde0fd",
-      "published_at": "2026-11-30T15:00:00+00:00",
-      "disclosed_at": "2026-11-30T15:00:00+00:00",
-      "organization": "森ビルホスピタリティコーポレーション",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 1200,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "ScanNetSecurity",
-          "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57030.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "affected_service": "アークヒルズクラブウェブサイト会員専用ページ",
-      "service_aliases": [],
-      "added_at": "2026-12-14T00:22:33+00:00",
-      "updated_at": "2026-12-14T00:22:33+00:00"
     },
     {
       "id": "2591b04ed8b671f9",
@@ -17667,6 +17760,56 @@
       "updated_at": "2026-11-28T02:19:19+00:00"
     },
     {
+      "id": "1069037e1d00384f",
+      "published_at": "2026-11-26T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ビックカメラ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 921,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "49c50de559239646",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC27B3K0X21C26A1000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC27B3K0X21C26A1000000/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.kojima.net/corporation/ir/pdf/release20261127.pdf"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC27B3K0X21C26A1000000/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/biccamera-kojima-sofmap-154034-data-breach-202611/"
+        },
+        {
+          "name": "ケータイ Watch",
+          "url": "https://k-tai.watch.impress.co.jp/docs/news/2160372.html"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57029.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-11-27T16:17:36+00:00",
+      "updated_at": "2026-12-15T02:17:23+00:00"
+    },
+    {
       "id": "159ee4476f56ff51",
       "published_at": "2026-11-26T15:00:00+00:00",
       "disclosed_at": null,
@@ -18861,52 +19004,6 @@
       "updated_at": "2026-12-05T08:15:57+00:00"
     },
     {
-      "id": "1069037e1d00384f",
-      "published_at": "2026-11-26T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "ビックカメラ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 921,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "49c50de559239646",
-          "relationship": "same_organization",
-          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC27B3K0X21C26A1000000/",
-          "evidence_urls": [
-            "https://www.nikkei.com/article/DGXZQOUC27B3K0X21C26A1000000/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOUC27B3K0X21C26A1000000/"
-        },
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/biccamera-kojima-sofmap-154034-data-breach-202611/"
-        },
-        {
-          "name": "ケータイ Watch",
-          "url": "https://k-tai.watch.impress.co.jp/docs/news/2160372.html"
-        },
-        {
-          "name": "ScanNetSecurity",
-          "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57029.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "added_at": "2026-11-27T16:17:36+00:00",
-      "updated_at": "2026-12-14T00:22:33+00:00"
-    },
-    {
       "id": "251ebdb16ca422e6",
       "published_at": "2026-11-26T15:00:00+00:00",
       "disclosed_at": null,
@@ -18936,12 +19033,16 @@
         {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57029.html"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.kojima.net/corporation/ir/pdf/release20261127.pdf"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-11-27T16:17:36+00:00",
-      "updated_at": "2026-12-14T00:22:33+00:00"
+      "updated_at": "2026-12-15T02:17:23+00:00"
     },
     {
       "id": "43e7f94b8f52b995",
@@ -19039,12 +19140,16 @@
         {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57029.html"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.kojima.net/corporation/ir/pdf/release20261127.pdf"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-11-27T16:17:36+00:00",
-      "updated_at": "2026-12-14T00:22:33+00:00"
+      "updated_at": "2026-12-15T02:17:23+00:00"
     },
     {
       "id": "dbb4c6605d40c667",
@@ -23192,6 +23297,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/smaregi-ec-api-authentication-breach-2026/"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://ec.smaregi.jp/repeat/news/20261214-3/"
         }
       ],
       "affected_system": null,
@@ -23213,7 +23322,7 @@
         }
       ],
       "added_at": "2026-11-29T22:15:52+00:00",
-      "updated_at": "2026-11-30T18:16:42+00:00"
+      "updated_at": "2026-12-15T02:17:23+00:00"
     },
     {
       "id": "d812405ef72972a1",
@@ -24009,9 +24118,10 @@
         {
           "incident_id": "3aed70e5fecc153f",
           "relationship": "affects",
-          "evidence_url": "https://act1.co.jp/2026-12-09-08/",
+          "evidence_url": "https://www.okm-net.jp/news/%E5%BD%93%E7%A4%BE%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%83%88%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E5%8F%8A%E3%81%B3%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3.pdf",
           "evidence_urls": [
-            "https://act1.co.jp/2026-12-09-08/"
+            "https://act1.co.jp/2026-12-09-08/",
+            "https://www.okm-net.jp/news/%E5%BD%93%E7%A4%BE%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%83%88%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E5%8F%8A%E3%81%B3%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3.pdf"
           ]
         },
         {
@@ -24066,7 +24176,7 @@
       "affected_service": "infoCMS",
       "service_aliases": [],
       "added_at": "2026-11-24T03:16:32+00:00",
-      "updated_at": "2026-12-11T03:16:20+00:00"
+      "updated_at": "2026-12-15T02:17:23+00:00"
     },
     {
       "id": "5f0ecbb9513a9ca8",
@@ -95259,6 +95369,10 @@
           "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261127587337/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://fs2.magicalir.net/tdnet/2026/2152/20261127587337.pdf"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261020553396.pdf"
         },
@@ -95268,7 +95382,7 @@
         }
       ],
       "added_at": "2026-10-21T00:00:16+00:00",
-      "updated_at": "2026-11-27T08:16:20+00:00"
+      "updated_at": "2026-12-15T02:17:23+00:00"
     },
     {
       "id": "69636466e27bd9cc",
