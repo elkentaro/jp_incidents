@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-16T01:16:51+00:00",
-  "total": 2379,
+  "updated_at": "2026-12-16T06:16:15+00:00",
+  "total": 2382,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-16"
@@ -222,7 +222,7 @@
     },
     {
       "date": "2026-11-10",
-      "count": 59
+      "count": 60
     },
     {
       "date": "2026-11-11",
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 25
+      "count": 26
     },
     {
       "date": "2026-12-11",
@@ -366,10 +366,37 @@
     },
     {
       "date": "2026-12-16",
-      "count": 1
+      "count": 2
     }
   ],
   "incidents": [
+    {
+      "id": "1b1f5c7441531716",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "MKグループ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "MKグループ / MK Group",
+          "url": "https://www.mk-group.co.jp/about/news/261216system-outage"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "空港定額",
+      "service_aliases": [],
+      "added_at": "2026-12-16T06:16:15+00:00",
+      "updated_at": "2026-12-16T06:16:15+00:00"
+    },
     {
       "id": "cb6000f11d2e0185",
       "published_at": "2026-12-15T15:00:00+00:00",
@@ -849,6 +876,10 @@
         {
           "name": "日テレNEWS NNN",
           "url": "https://news.ntv.co.jp/category/economy/22f7a2ae3f044d9e92c19dbc47728910"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/6a4202e946a87eca4dc194a1ec12307a7cf917ae"
         }
       ],
       "affected_system": null,
@@ -856,7 +887,7 @@
       "affected_service": "オンラインカウンセリング",
       "service_aliases": [],
       "added_at": "2026-12-15T17:16:29+00:00",
-      "updated_at": "2026-12-16T01:16:51+00:00"
+      "updated_at": "2026-12-16T06:16:15+00:00"
     },
     {
       "id": "de19c379e1c00564",
@@ -4389,6 +4420,33 @@
       "service_aliases": [],
       "added_at": "2026-12-11T03:16:20+00:00",
       "updated_at": "2026-12-11T03:16:20+00:00"
+    },
+    {
+      "id": "0fa4320bfb97849d",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": "2026-12-13T15:00:00+00:00",
+      "organization": "休暇村協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 23385,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/qkamura-reservation-test-environment-data-breach-23385-202612/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "公式サイト予約システムのテスト環境",
+      "service_aliases": [],
+      "added_at": "2026-12-16T06:16:15+00:00",
+      "updated_at": "2026-12-16T06:16:15+00:00"
     },
     {
       "id": "13cd2d641cff804e",
@@ -47079,6 +47137,41 @@
       "updated_at": "2026-12-08T13:16:48+00:00"
     },
     {
+      "id": "6236fa871e5a312e",
+      "published_at": "2026-11-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "JALエービーシー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 450000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "e0bf7f8e71d6ba85",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.jalabc.com/release/2026/11/10/346",
+          "evidence_urls": [
+            "https://www.jalabc.com/release/2026/11/10/346"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.jalabc.com",
+          "url": "https://www.jalabc.com/release/2026/11/10/346"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "マイページ",
+      "service_aliases": [],
+      "added_at": "2026-12-16T06:16:15+00:00",
+      "updated_at": "2026-12-16T06:16:15+00:00"
+    },
+    {
       "id": "64589e58e48fed43",
       "published_at": "2026-11-09T15:00:00+00:00",
       "disclosed_at": "2026-11-12T15:00:00+00:00",
@@ -71373,6 +71466,14 @@
           ]
         },
         {
+          "incident_id": "6236fa871e5a312e",
+          "relationship": "affects",
+          "evidence_url": "https://www.jalabc.com/release/2026/11/10/346",
+          "evidence_urls": [
+            "https://www.jalabc.com/release/2026/11/10/346"
+          ]
+        },
+        {
           "incident_id": "62c21edce1ba88de",
           "relationship": "affects",
           "evidence_url": "https://news.ntv.co.jp/n/ytv/category/economy/yt39f330fe1d6546b6b96c7e3928a4b7d7",
@@ -72826,7 +72927,7 @@
         }
       ],
       "added_at": "2026-10-29T01:16:22+00:00",
-      "updated_at": "2026-12-15T08:16:40+00:00"
+      "updated_at": "2026-12-16T06:16:15+00:00"
     },
     {
       "id": "e9aee8b5e4ee9ebb",
@@ -83253,10 +83354,14 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/90d45eef4ff37a877c1bca7394c14dd07f30c513"
+        },
+        {
+          "name": "新潟県 / Niigata",
+          "url": "https://www.pref.niigata.lg.jp/sec/kotogakko/koukyou-husei.html"
         }
       ],
       "added_at": "2026-10-22T14:23:58+00:00",
-      "updated_at": "2026-12-15T22:16:11+00:00"
+      "updated_at": "2026-12-16T06:16:15+00:00"
     },
     {
       "id": "9c19fba1984ad5e0",
@@ -84139,10 +84244,14 @@
         {
           "name": "legalagent list",
           "url": "https://www.future-shop.jp/news/2026/10/25.html"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.future-shop.jp/news/2026/10/21.html"
         }
       ],
       "added_at": "2026-10-26T02:16:01+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-16T06:16:15+00:00"
     },
     {
       "id": "28c3b4fce36b7ea5",
