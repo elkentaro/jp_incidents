@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-16T00:16:58+00:00",
-  "total": 2377,
+  "updated_at": "2026-12-16T01:16:51+00:00",
+  "total": 2379,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-16"
@@ -318,7 +318,7 @@
     },
     {
       "date": "2026-12-04",
-      "count": 39
+      "count": 41
     },
     {
       "date": "2026-12-05",
@@ -576,6 +576,10 @@
           "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
         },
         {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120933"
+        },
+        {
           "name": "Security NEXT",
           "url": "https://www.security-next.com/194244"
         }
@@ -585,7 +589,7 @@
       "affected_service": "パートナーポータル",
       "service_aliases": [],
       "added_at": "2026-12-15T11:16:56+00:00",
-      "updated_at": "2026-12-15T16:16:32+00:00"
+      "updated_at": "2026-12-16T01:16:51+00:00"
     },
     {
       "id": "dc2e51e4e17aa98b",
@@ -821,7 +825,7 @@
         "data leak",
         "unauthorized access"
       ],
-      "potential_records": null,
+      "potential_records": 3644,
       "confidence": "medium",
       "confidence_score": 50,
       "related": [],
@@ -837,6 +841,14 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC157N10V11C26A2000000/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120936"
+        },
+        {
+          "name": "日テレNEWS NNN",
+          "url": "https://news.ntv.co.jp/category/economy/22f7a2ae3f044d9e92c19dbc47728910"
         }
       ],
       "affected_system": null,
@@ -844,7 +856,7 @@
       "affected_service": "オンラインカウンセリング",
       "service_aliases": [],
       "added_at": "2026-12-15T17:16:29+00:00",
-      "updated_at": "2026-12-16T00:16:58+00:00"
+      "updated_at": "2026-12-16T01:16:51+00:00"
     },
     {
       "id": "de19c379e1c00564",
@@ -9718,6 +9730,33 @@
       "updated_at": "2026-12-05T13:17:11+00:00"
     },
     {
+      "id": "061cf4db25c144b8",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": "2026-12-13T15:00:00+00:00",
+      "organization": "ヒマラヤ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1542,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/himaraya-app-iridge-data-breach-1542-third-incident-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "ヒマラヤアプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-16T01:16:51+00:00",
+      "updated_at": "2026-12-16T01:16:51+00:00"
+    },
+    {
       "id": "2b99d6e30070ec31",
       "published_at": "2026-12-03T15:00:00+00:00",
       "disclosed_at": null,
@@ -9804,7 +9843,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "760e442e04d9be6c",
+          "relationship": "affects",
+          "evidence_url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
+          "evidence_urls": [
+            "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "legalagent list",
@@ -9848,7 +9896,7 @@
       "affected_service": "Josys",
       "service_aliases": [],
       "added_at": "2026-12-07T00:16:12+00:00",
-      "updated_at": "2026-12-09T20:21:12+00:00"
+      "updated_at": "2026-12-16T01:16:51+00:00"
     },
     {
       "id": "31d9d1b525a30c95",
@@ -10938,6 +10986,40 @@
       ],
       "added_at": "2026-12-04T12:16:43+00:00",
       "updated_at": "2026-12-04T20:13:29+00:00"
+    },
+    {
+      "id": "760e442e04d9be6c",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": "2026-12-14T15:00:00+00:00",
+      "organization": "コロプラ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 146,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "3091a5053d2c731f",
+          "relationship": "affected_by",
+          "evidence_url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
+          "evidence_urls": [
+            "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-16T01:16:51+00:00",
+      "updated_at": "2026-12-16T01:16:51+00:00"
     },
     {
       "id": "775f21fb00e15c07",
@@ -16840,6 +16922,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/freestyleonline_data_breach_2530_20261201/"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/16/57071.html"
         }
       ],
       "affected_system": null,
@@ -16849,7 +16935,7 @@
         "フリースタイルオンライン"
       ],
       "added_at": "2026-12-03T09:16:33+00:00",
-      "updated_at": "2026-12-06T01:16:22+00:00"
+      "updated_at": "2026-12-16T01:16:51+00:00"
     },
     {
       "id": "bc3a717b77ae2fa7",
