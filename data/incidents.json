@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-16T06:16:15+00:00",
-  "total": 2382,
+  "updated_at": "2026-12-16T07:16:47+00:00",
+  "total": 2384,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-16"
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-11",
-      "count": 22
+      "count": 23
     },
     {
       "date": "2026-12-12",
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-12-14",
-      "count": 22
+      "count": 23
     },
     {
       "date": "2026-12-15",
@@ -1067,6 +1067,32 @@
       ],
       "added_at": "2026-12-14T12:18:04+00:00",
       "updated_at": "2026-12-15T04:16:12+00:00"
+    },
+    {
+      "id": "5895e7d8bd959abb",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "宮崎県",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "宮崎県 / Miyazaki",
+          "url": "https://www.pref.miyazaki.lg.jp/dorohozen/press/2026/12/20261215085604.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "宮崎県道路情報提供システム",
+      "service_aliases": [],
+      "added_at": "2026-12-16T07:16:46+00:00",
+      "updated_at": "2026-12-16T07:16:46+00:00"
     },
     {
       "id": "6bb9766e0dba79dd",
@@ -3060,6 +3086,41 @@
       "service_aliases": [],
       "added_at": "2026-12-13T00:16:15+00:00",
       "updated_at": "2026-12-13T00:16:15+00:00"
+    },
+    {
+      "id": "9da9a4c3746a1cdd",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": "2026-12-10T15:00:00+00:00",
+      "organization": "プラウドライフ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "eaebd74420fedfea",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/sony-lifecare-proudlife-care-wing-data-breach-2026/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/sony-lifecare-proudlife-care-wing-data-breach-2026/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/sony-lifecare-proudlife-care-wing-data-breach-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "訪問介護・訪問看護業務で利用するクラウドサービス「Care-wing」",
+      "service_aliases": [],
+      "added_at": "2026-12-16T07:16:46+00:00",
+      "updated_at": "2026-12-16T07:16:46+00:00"
     },
     {
       "id": "aac09b75e856aace",
@@ -17648,6 +17709,14 @@
           ]
         },
         {
+          "incident_id": "9da9a4c3746a1cdd",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/sony-lifecare-proudlife-care-wing-data-breach-2026/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/sony-lifecare-proudlife-care-wing-data-breach-2026/"
+          ]
+        },
+        {
           "incident_id": "f2982bba70526137",
           "relationship": "affects",
           "evidence_url": "https://nagano.coopnet.or.jp/info/2026/12/084804.html",
@@ -17670,7 +17739,7 @@
         "介護の翼"
       ],
       "added_at": "2026-12-03T06:15:03+00:00",
-      "updated_at": "2026-12-13T00:16:15+00:00"
+      "updated_at": "2026-12-16T07:16:46+00:00"
     },
     {
       "id": "0ba326e075f1ccbe",
@@ -47162,6 +47231,11 @@
         {
           "name": "www.jalabc.com",
           "url": "https://www.jalabc.com/release/2026/11/10/346"
+        },
+        {
+          "name": "Email notification",
+          "url": "",
+          "type": "email"
         }
       ],
       "affected_system": null,
@@ -47169,7 +47243,7 @@
       "affected_service": "マイページ",
       "service_aliases": [],
       "added_at": "2026-12-16T06:16:15+00:00",
-      "updated_at": "2026-12-16T06:16:15+00:00"
+      "updated_at": "2026-12-16T07:16:46+00:00"
     },
     {
       "id": "64589e58e48fed43",
