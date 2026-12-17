@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-17T09:14:34+00:00",
-  "total": 2408,
+  "updated_at": "2026-12-17T10:14:42+00:00",
+  "total": 2409,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-17"
@@ -306,7 +306,7 @@
     },
     {
       "date": "2026-12-02",
-      "count": 26
+      "count": 27
     },
     {
       "date": "2026-12-03",
@@ -8632,6 +8632,10 @@
           "url": "https://www.release.tdnet.info/inbs/140120261210594681.pdf"
         },
         {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261217598515.pdf"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC088U40Y6A201C2000000/"
         },
@@ -8646,10 +8650,6 @@
         {
           "name": "ビジネス+IT",
           "url": "https://www.sbbit.jp/article/cont1/189227"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/19d865aa8baf27c07462c681efd86c1ce9515af3"
         }
       ],
       "affected_system": null,
@@ -8701,7 +8701,7 @@
         }
       ],
       "added_at": "2026-12-07T17:16:28+00:00",
-      "updated_at": "2026-12-12T12:22:18+00:00"
+      "updated_at": "2026-12-17T10:14:42+00:00"
     },
     {
       "id": "e42e9a81358bb0c8",
@@ -14760,6 +14760,33 @@
       "service_aliases": [],
       "added_at": "2026-12-06T02:16:21+00:00",
       "updated_at": "2026-12-09T01:16:12+00:00"
+    },
+    {
+      "id": "8ef4c6a9323c9146",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京電力パワーグリッド",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 240,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "東京電力ホールディングス / TEPCO",
+          "url": "https://www.tepco.co.jp/pg/company/press-information/press/2026/pdf/26x6101.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "M-Talk",
+      "service_aliases": [],
+      "added_at": "2026-12-17T10:14:42+00:00",
+      "updated_at": "2026-12-17T10:14:42+00:00"
     },
     {
       "id": "9f6204ee08845a19",
@@ -28793,6 +28820,10 @@
           "url": "https://trial-holdings.inc/news/release/3636/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://trial-holdings.inc/news/release/3590/"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC190K00Z11C26A1000000/"
         }
@@ -28804,7 +28835,67 @@
         "スーペイ"
       ],
       "added_at": "2026-11-19T02:15:42+00:00",
-      "updated_at": "2026-12-11T22:21:43+00:00"
+      "updated_at": "2026-12-17T10:14:42+00:00"
+    },
+    {
+      "id": "128eb44ae7a35d8e",
+      "published_at": "2026-11-18T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "毎日新聞社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 140000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC198K80Z11C26A1000000/",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/8135465687bd661bffdb14e91f3367079ec95691",
+            "https://www.nikkei.com/article/DGXZQOUC198K80Z11C26A1000000/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.mainichi.co.jp/info/news/20261119.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/8135465687bd661bffdb14e91f3367079ec95691"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC198K80Z11C26A1000000/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/mainichi_digital_karte_member_data_breach_2026/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/704e8fbca7badc18f1c367361a4d7076a7a7342f"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/118766"
+        },
+        {
+          "name": "Media Innovation",
+          "url": "https://media-innovation.jp/article/2026/11/21/144040.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "毎日新聞デジタルのニュースアプリ",
+      "service_aliases": [],
+      "added_at": "2026-11-19T10:17:50+00:00",
+      "updated_at": "2026-12-17T10:14:42+00:00"
     },
     {
       "id": "12b92fba1daecda5",
@@ -29607,8 +29698,9 @@
         {
           "incident_id": "8cf67a97b55e1d57",
           "relationship": "affected_by",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/meetsmore-karte-60000-3398469-customer-data-leak/",
+          "evidence_url": "https://company.meetsmore.com/page/notice-20261118-karte",
           "evidence_urls": [
+            "https://company.meetsmore.com/page/notice-20261118-karte",
             "https://rocket-boys.co.jp/security-measures-lab/meetsmore-karte-60000-3398469-customer-data-leak/"
           ]
         }
@@ -29630,7 +29722,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-18T23:14:19+00:00",
-      "updated_at": "2026-11-19T05:16:46+00:00"
+      "updated_at": "2026-12-17T10:14:42+00:00"
     },
     {
       "id": "074272c74e09cbbb",
@@ -29664,62 +29756,6 @@
       "date_basis": "ingestion",
       "added_at": "2026-11-19T11:17:52+00:00",
       "updated_at": "2026-11-22T06:16:06+00:00"
-    },
-    {
-      "id": "128eb44ae7a35d8e",
-      "published_at": "2026-11-18T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "毎日新聞社",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 140000,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "8cf67a97b55e1d57",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC198K80Z11C26A1000000/",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/8135465687bd661bffdb14e91f3367079ec95691",
-            "https://www.nikkei.com/article/DGXZQOUC198K80Z11C26A1000000/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/8135465687bd661bffdb14e91f3367079ec95691"
-        },
-        {
-          "name": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOUC198K80Z11C26A1000000/"
-        },
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/mainichi_digital_karte_member_data_breach_2026/"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/704e8fbca7badc18f1c367361a4d7076a7a7342f"
-        },
-        {
-          "name": "Cybersecurity.jp",
-          "url": "https://cybersecurity-jp.com/news/118766"
-        },
-        {
-          "name": "Media Innovation",
-          "url": "https://media-innovation.jp/article/2026/11/21/144040.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "affected_service": "毎日新聞デジタルのニュースアプリ",
-      "service_aliases": [],
-      "added_at": "2026-11-19T10:17:50+00:00",
-      "updated_at": "2026-11-22T21:16:08+00:00"
     },
     {
       "id": "648b846d4b79a1fa",
@@ -31118,6 +31154,52 @@
       "updated_at": "2026-11-26T00:16:31+00:00"
     },
     {
+      "id": "5bf28033535fe7f2",
+      "published_at": "2026-11-17T15:00:00+00:00",
+      "disclosed_at": "2026-11-17T15:00:00+00:00",
+      "organization": "ウェルスナビ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 910000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://cybersecurity-jp.com/news/118632",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/118632",
+            "https://rocket-boys.co.jp/security-measures-lab/wealthnavi_karte_910000_customers_data_breach/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://corp.wealthnavi.com/news/info/861"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/wealthnavi_karte_910000_customers_data_breach/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/118634"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/118632"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-11-18T15:16:38+00:00",
+      "updated_at": "2026-12-17T10:14:42+00:00"
+    },
+    {
       "id": "618216ef0a935c83",
       "published_at": "2026-11-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -32205,48 +32287,6 @@
       "service_aliases": [],
       "added_at": "2026-11-30T00:16:09+00:00",
       "updated_at": "2026-11-30T00:16:09+00:00"
-    },
-    {
-      "id": "5bf28033535fe7f2",
-      "published_at": "2026-11-17T15:00:00+00:00",
-      "disclosed_at": "2026-11-17T15:00:00+00:00",
-      "organization": "ウェルスナビ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 910000,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "8cf67a97b55e1d57",
-          "relationship": "affected_by",
-          "evidence_url": "https://cybersecurity-jp.com/news/118632",
-          "evidence_urls": [
-            "https://cybersecurity-jp.com/news/118632",
-            "https://rocket-boys.co.jp/security-measures-lab/wealthnavi_karte_910000_customers_data_breach/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/wealthnavi_karte_910000_customers_data_breach/"
-        },
-        {
-          "name": "Cybersecurity.jp",
-          "url": "https://cybersecurity-jp.com/news/118634"
-        },
-        {
-          "name": "Cybersecurity.jp",
-          "url": "https://cybersecurity-jp.com/news/118632"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "added_at": "2026-11-18T15:16:38+00:00",
-      "updated_at": "2026-11-19T05:16:46+00:00"
     },
     {
       "id": "65fdb63c95561d31",
@@ -41083,8 +41123,9 @@
         {
           "incident_id": "f5ace41d872ad6e0",
           "relationship": "affects",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/meetsmore-karte-60000-3398469-customer-data-leak/",
+          "evidence_url": "https://company.meetsmore.com/page/notice-20261118-karte",
           "evidence_urls": [
+            "https://company.meetsmore.com/page/notice-20261118-karte",
             "https://rocket-boys.co.jp/security-measures-lab/meetsmore-karte-60000-3398469-customer-data-leak/"
           ]
         },
@@ -41206,7 +41247,7 @@
         "カルテ"
       ],
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-12-15T08:16:40+00:00"
+      "updated_at": "2026-12-17T10:14:42+00:00"
     },
     {
       "id": "8ea683a4f9752ffb",
@@ -41720,6 +41761,84 @@
       "service_aliases": [],
       "added_at": "2026-11-17T23:16:16+00:00",
       "updated_at": "2026-11-19T07:17:28+00:00"
+    },
+    {
+      "id": "b426c3fbbc0eae98",
+      "published_at": "2026-11-12T15:00:00+00:00",
+      "disclosed_at": "2026-11-17T15:00:00+00:00",
+      "organization": "ユニフォームネクスト",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1701006,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/uniform_next_karte_1701006_corporate_abuse_countermeasures_2026/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/uniform_next_karte_1701006_corporate_abuse_countermeasures_2026/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.uniformnext.com/info/20261118/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/uniform_next_karte_1701006_corporate_abuse_countermeasures_2026/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/1d1be491c3791c7183b5f572e4dc1f1d8fad107b"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "ユニフォームネクスト / オフィスユニフォーム / クリニックユニフォーム / フードユニフォーム / ユニネク® / ワークユニフォーム",
+      "service_aliases": [],
+      "affected_services": [
+        "ユニフォームネクスト",
+        "オフィスユニフォーム",
+        "クリニックユニフォーム",
+        "フードユニフォーム",
+        "ユニネク®",
+        "ワークユニフォーム"
+      ],
+      "service_details": [
+        {
+          "name": "ユニフォームネクスト",
+          "aliases": []
+        },
+        {
+          "name": "オフィスユニフォーム",
+          "aliases": []
+        },
+        {
+          "name": "クリニックユニフォーム",
+          "aliases": []
+        },
+        {
+          "name": "フードユニフォーム",
+          "aliases": []
+        },
+        {
+          "name": "ユニネク®",
+          "aliases": []
+        },
+        {
+          "name": "ワークユニフォーム",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-11-18T06:16:13+00:00",
+      "updated_at": "2026-12-17T10:14:42+00:00"
     },
     {
       "id": "b46965fe896ac0d6",
@@ -42786,80 +42905,6 @@
       "service_aliases": [],
       "added_at": "2026-11-13T21:16:06+00:00",
       "updated_at": "2026-11-15T22:15:59+00:00"
-    },
-    {
-      "id": "b426c3fbbc0eae98",
-      "published_at": "2026-11-12T15:00:00+00:00",
-      "disclosed_at": "2026-11-17T15:00:00+00:00",
-      "organization": "ユニフォームネクスト",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 1701006,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "8cf67a97b55e1d57",
-          "relationship": "affected_by",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/uniform_next_karte_1701006_corporate_abuse_countermeasures_2026/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/uniform_next_karte_1701006_corporate_abuse_countermeasures_2026/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/uniform_next_karte_1701006_corporate_abuse_countermeasures_2026/"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/1d1be491c3791c7183b5f572e4dc1f1d8fad107b"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "occurrence",
-      "affected_service": "ユニフォームネクスト / オフィスユニフォーム / クリニックユニフォーム / フードユニフォーム / ユニネク® / ワークユニフォーム",
-      "service_aliases": [],
-      "affected_services": [
-        "ユニフォームネクスト",
-        "オフィスユニフォーム",
-        "クリニックユニフォーム",
-        "フードユニフォーム",
-        "ユニネク®",
-        "ワークユニフォーム"
-      ],
-      "service_details": [
-        {
-          "name": "ユニフォームネクスト",
-          "aliases": []
-        },
-        {
-          "name": "オフィスユニフォーム",
-          "aliases": []
-        },
-        {
-          "name": "クリニックユニフォーム",
-          "aliases": []
-        },
-        {
-          "name": "フードユニフォーム",
-          "aliases": []
-        },
-        {
-          "name": "ユニネク®",
-          "aliases": []
-        },
-        {
-          "name": "ワークユニフォーム",
-          "aliases": []
-        }
-      ],
-      "added_at": "2026-11-18T06:16:13+00:00",
-      "updated_at": "2026-11-19T10:17:50+00:00"
     },
     {
       "id": "b43207447bccc1b7",
@@ -58802,6 +58847,33 @@
       "updated_at": "2026-11-17T22:16:17+00:00"
     },
     {
+      "id": "3dc47788c92a0a1b",
+      "published_at": "2026-11-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "栃木銀行",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.tochigibank.co.jp/showimage/pdf?fileNo=3672"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/b9a97050c69c91daa5afeb27afa8026b81ff6f30"
+        }
+      ],
+      "added_at": "2026-11-04T15:16:11+00:00",
+      "updated_at": "2026-12-17T10:14:42+00:00"
+    },
+    {
       "id": "56a3d2457cb3a538",
       "published_at": "2026-11-03T15:00:00+00:00",
       "disclosed_at": null,
@@ -59989,29 +60061,6 @@
       "service_aliases": [],
       "added_at": "2026-11-05T03:16:04+00:00",
       "updated_at": "2026-11-27T12:16:24+00:00"
-    },
-    {
-      "id": "3dc47788c92a0a1b",
-      "published_at": "2026-11-03T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "栃木銀行",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 1000,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/b9a97050c69c91daa5afeb27afa8026b81ff6f30"
-        }
-      ],
-      "added_at": "2026-11-04T15:16:11+00:00",
-      "updated_at": "2026-11-04T15:16:11+00:00"
     },
     {
       "id": "409670b65540c00c",
