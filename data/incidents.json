@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-17T06:15:00+00:00",
-  "total": 2405,
+  "updated_at": "2026-12-17T07:15:31+00:00",
+  "total": 2406,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-16"
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-14",
-      "count": 27
+      "count": 28
     },
     {
       "date": "2026-12-15",
@@ -821,6 +821,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/trendmicro-nemesiis-partner-portal-data-breach-20261215/"
+        },
+        {
+          "name": "ASCII.jp",
+          "url": "https://ascii.jp/elem/000/004/461/4461299/"
         }
       ],
       "affected_system": null,
@@ -828,7 +832,7 @@
       "affected_service": "パートナーポータル",
       "service_aliases": [],
       "added_at": "2026-12-15T11:16:56+00:00",
-      "updated_at": "2026-12-17T01:15:00+00:00"
+      "updated_at": "2026-12-17T07:15:31+00:00"
     },
     {
       "id": "dc2e51e4e17aa98b",
@@ -1321,6 +1325,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120872"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/84620dad85a0876cbc5dd5424aa52ab6d73dbe8d"
         }
       ],
       "affected_system": null,
@@ -1328,7 +1336,7 @@
       "affected_service": "Just MyShop",
       "service_aliases": [],
       "added_at": "2026-12-15T08:16:40+00:00",
-      "updated_at": "2026-12-15T10:16:22+00:00"
+      "updated_at": "2026-12-17T07:15:31+00:00"
     },
     {
       "id": "3d5ec07f240e9dc2",
@@ -1921,6 +1929,50 @@
       "service_aliases": [],
       "added_at": "2026-12-15T10:16:22+00:00",
       "updated_at": "2026-12-17T06:15:00+00:00"
+    },
+    {
+      "id": "ebfc4d778749733a",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "JR西日本ホテルズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "ca89e789aea24aaa",
+          "relationship": "same_organization",
+          "evidence_url": "https://jrwest-hotels.jp/news/2200/",
+          "evidence_urls": [
+            "https://jrwest-hotels.jp/news/2200/"
+          ]
+        },
+        {
+          "incident_id": "dd9f049d5460c6ea",
+          "relationship": "affected_by",
+          "evidence_url": "https://jrwest-hotels.jp/news/2200/",
+          "evidence_urls": [
+            "https://jrwest-hotels.jp/news/2200/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://jrwest-hotels.jp/news/2200/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "申し込み・お問い合わせフォーム",
+      "service_aliases": [],
+      "added_at": "2026-12-17T07:15:31+00:00",
+      "updated_at": "2026-12-17T07:15:31+00:00"
     },
     {
       "id": "f61f729ac3efed81",
@@ -3789,6 +3841,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/b3dbcd7b869ae65e6ef9cfa5823071f8762f27bb"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/60035670-ab90-4bff-a20f-f0d70e774448"
         }
       ],
       "affected_system": null,
@@ -3796,7 +3852,7 @@
       "affected_service": "カクヤスネットショッピング by ひとまいる",
       "service_aliases": [],
       "added_at": "2026-12-14T13:21:18+00:00",
-      "updated_at": "2026-12-15T21:16:17+00:00"
+      "updated_at": "2026-12-17T07:15:31+00:00"
     },
     {
       "id": "32ee11ea8310c638",
@@ -4795,12 +4851,16 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120943"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/189305"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-15T22:16:11+00:00",
-      "updated_at": "2026-12-17T04:14:40+00:00"
+      "updated_at": "2026-12-17T07:15:31+00:00"
     },
     {
       "id": "1a957a75b2831849",
@@ -10416,6 +10476,14 @@
           "evidence_urls": [
             "https://rocket-boys.co.jp/security-measures-lab/seagaia-talkappi-data-breach-19034/"
           ]
+        },
+        {
+          "incident_id": "ebfc4d778749733a",
+          "relationship": "affects",
+          "evidence_url": "https://jrwest-hotels.jp/news/2200/",
+          "evidence_urls": [
+            "https://jrwest-hotels.jp/news/2200/"
+          ]
         }
       ],
       "sources": [
@@ -10429,7 +10497,7 @@
       "affected_service": "talkappi INQUIRY/ORDER",
       "service_aliases": [],
       "added_at": "2026-12-07T10:16:41+00:00",
-      "updated_at": "2026-12-14T13:21:18+00:00"
+      "updated_at": "2026-12-17T07:15:31+00:00"
     },
     {
       "id": "fb5130ed054d3a69",
@@ -38909,6 +38977,67 @@
       "updated_at": "2026-11-21T01:16:22+00:00"
     },
     {
+      "id": "690093b769061da8",
+      "published_at": "2026-11-12T15:00:00+00:00",
+      "disclosed_at": "2026-11-17T15:00:00+00:00",
+      "organization": "三菱UFJ信託銀行",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 230000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://cybersecurity-jp.com/news/118632",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/118632",
+            "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mWWRvS1VpSF9hRkxMUUdjdXlfSGVma05lUWVGQXNKUzUtanVNUllZblc5c2Z3bjdlclBhRWVQb1VLMnJwekZ6V29SSFFxZGRIQVNJTVNYbw?oc=5",
+            "https://rocket-boys.co.jp/security-measures-lab/mufg_trust_bank_karte_230000_data_breach/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.tr.mufg.jp/ippan/release/pdf_mutb/261118_2.pdf"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/mufg_trust_bank_karte_230000_data_breach/"
+        },
+        {
+          "name": "読売新聞",
+          "url": "https://www.yomiuri.co.jp/economy/20261118-GYT1T00260/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/3d64a1c20a5dbe55b9d37b7f7d89438778891863"
+        },
+        {
+          "name": "読売新聞",
+          "url": "https://www.yomiuri.co.jp/economy/20261118-GYT1T00289/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/mufg-bank-karte-6_5million-official-20261118/"
+        },
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mWWRvS1VpSF9hRkxMUUdjdXlfSGVma05lUWVGQXNKUzUtanVNUllZblc5c2Z3bjdlclBhRWVQb1VLMnJwekZ6V29SSFFxZGRIQVNJTVNYbw?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "三菱UFJ信託ダイレクト",
+      "service_aliases": [],
+      "added_at": "2026-11-18T15:16:38+00:00",
+      "updated_at": "2026-12-17T07:15:31+00:00"
+    },
+    {
       "id": "7231ef4006522bd1",
       "published_at": "2026-11-12T15:00:00+00:00",
       "disclosed_at": "2026-11-17T15:00:00+00:00",
@@ -41697,6 +41826,10 @@
           "url": "https://www.francfranc.co.jp/news/2026/v3q3ud2vb"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.francfranc.co.jp/news/2026/qa3pcqeqbdc7"
+        },
+        {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/francfranc_karte_member_598m_purchase_400m_data_leak/"
         },
@@ -41724,7 +41857,7 @@
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-11-17T10:16:39+00:00",
-      "updated_at": "2026-12-01T02:16:36+00:00"
+      "updated_at": "2026-12-17T07:15:31+00:00"
     },
     {
       "id": "e6a9e7da15d27bf6",
@@ -42272,63 +42405,6 @@
       ],
       "added_at": "2026-11-19T10:17:50+00:00",
       "updated_at": "2026-11-20T06:17:27+00:00"
-    },
-    {
-      "id": "690093b769061da8",
-      "published_at": "2026-11-12T15:00:00+00:00",
-      "disclosed_at": "2026-11-17T15:00:00+00:00",
-      "organization": "三菱UFJ信託銀行",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 230000,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "8cf67a97b55e1d57",
-          "relationship": "affected_by",
-          "evidence_url": "https://cybersecurity-jp.com/news/118632",
-          "evidence_urls": [
-            "https://cybersecurity-jp.com/news/118632",
-            "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mWWRvS1VpSF9hRkxMUUdjdXlfSGVma05lUWVGQXNKUzUtanVNUllZblc5c2Z3bjdlclBhRWVQb1VLMnJwekZ6V29SSFFxZGRIQVNJTVNYbw?oc=5",
-            "https://rocket-boys.co.jp/security-measures-lab/mufg_trust_bank_karte_230000_data_breach/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/mufg_trust_bank_karte_230000_data_breach/"
-        },
-        {
-          "name": "読売新聞",
-          "url": "https://www.yomiuri.co.jp/economy/20261118-GYT1T00260/"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/3d64a1c20a5dbe55b9d37b7f7d89438778891863"
-        },
-        {
-          "name": "読売新聞",
-          "url": "https://www.yomiuri.co.jp/economy/20261118-GYT1T00289/"
-        },
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/mufg-bank-karte-6_5million-official-20261118/"
-        },
-        {
-          "name": "TBS NEWS DIG",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mWWRvS1VpSF9hRkxMUUdjdXlfSGVma05lUWVGQXNKUzUtanVNUllZblc5c2Z3bjdlclBhRWVQb1VLMnJwekZ6V29SSFFxZGRIQVNJTVNYbw?oc=5"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "occurrence",
-      "affected_service": "三菱UFJ信託ダイレクト",
-      "service_aliases": [],
-      "added_at": "2026-11-18T15:16:38+00:00",
-      "updated_at": "2026-11-19T05:16:46+00:00"
     },
     {
       "id": "6cbf2765793d1810",
@@ -55306,6 +55382,14 @@
           "evidence_urls": [
             "https://rocket-boys.co.jp/security-measures-lab/idealog_kaijo_best_search_jrwest_hotels_7/"
           ]
+        },
+        {
+          "incident_id": "ebfc4d778749733a",
+          "relationship": "same_organization",
+          "evidence_url": "https://jrwest-hotels.jp/news/2200/",
+          "evidence_urls": [
+            "https://jrwest-hotels.jp/news/2200/"
+          ]
         }
       ],
       "sources": [
@@ -55315,7 +55399,7 @@
         }
       ],
       "added_at": "2026-11-09T06:16:50+00:00",
-      "updated_at": "2026-11-27T13:17:14+00:00"
+      "updated_at": "2026-12-17T07:15:31+00:00"
     },
     {
       "id": "e17cb4d370ffdb62",
@@ -110060,7 +110144,6 @@
     "0a5e91817dd2bb5b": "20f151f23e74c369",
     "c756534f5b95c2b8": "073f272eda1d2604",
     "a7e224f51afd9779": "0f105773ffbb91ad",
-    "aa7aa47af66d811b": "0e8787297a9ff464",
     "e70ce08ed5c690de": "cbdf6f7224141cb8",
     "e217d9fb39f21e3e": "0a86ecb2b2d87e50",
     "74f0b0ed8eb3946e": "4e61125aed51dbcb",
@@ -110082,6 +110165,7 @@
     "eabeef8122751e9d": "8132159128c70bb6",
     "532866f8c50536f2": "7cdda1ed966fa405",
     "63843e6e286f4c91": "6e3ef96c70be6891",
+    "aa7aa47af66d811b": "0e8787297a9ff464",
     "efa3c0f1559eed87": "02afd03c16b806d9",
     "7daf0e2792d37f25": "6f75c587190a7da1",
     "5538b4783dad5314": "88d72968d68b8b3b",
