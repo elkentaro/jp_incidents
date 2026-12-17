@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-17T08:15:04+00:00",
-  "total": 2406,
+  "updated_at": "2026-12-17T09:14:34+00:00",
+  "total": 2408,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-16"
+    "end": "2026-12-17"
   },
   "daily_counts_90d": [
     {
@@ -366,10 +366,80 @@
     },
     {
       "date": "2026-12-17",
-      "count": 0
+      "count": 2
     }
   ],
   "incidents": [
+    {
+      "id": "8675aba8dd95d87a",
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "幼児活動研究会",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "other",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [
+        {
+          "incident_id": "59a8d027c7572826",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261217598578.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261217598578.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261217598578.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "当社ホームページ",
+      "service_aliases": [],
+      "added_at": "2026-12-17T09:14:34+00:00",
+      "updated_at": "2026-12-17T09:14:34+00:00"
+    },
+    {
+      "id": "02ea2673cddd363c",
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "愛媛銀行",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "9f7e10d4ea180a0c",
+          "relationship": "same_organization",
+          "evidence_url": "https://ascii.jp/elem/000/004/461/4461838/",
+          "evidence_urls": [
+            "https://ascii.jp/elem/000/004/461/4461838/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ASCII.jp",
+          "url": "https://ascii.jp/elem/000/004/461/4461838/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-17T09:14:34+00:00",
+      "updated_at": "2026-12-17T09:14:34+00:00"
+    },
     {
       "id": "1b1f5c7441531716",
       "published_at": "2026-12-15T15:00:00+00:00",
@@ -4863,12 +4933,16 @@
         {
           "name": "ビジネス+IT",
           "url": "https://www.sbbit.jp/article/cont1/189305"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/767ac331f370b07e8fe1165d1807d5b1c325d0db"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-15T22:16:11+00:00",
-      "updated_at": "2026-12-17T07:15:31+00:00"
+      "updated_at": "2026-12-17T09:14:34+00:00"
     },
     {
       "id": "1a957a75b2831849",
@@ -39303,6 +39377,70 @@
       "updated_at": "2026-11-25T10:16:21+00:00"
     },
     {
+      "id": "84d6396c568949f9",
+      "published_at": "2026-11-12T15:00:00+00:00",
+      "disclosed_at": "2026-11-17T15:00:00+00:00",
+      "organization": "プラス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 32479,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8cf67a97b55e1d57",
+          "relationship": "affected_by",
+          "evidence_url": "https://cybersecurity-jp.com/news/118636",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/118636"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.plus.co.jp/news/202611/infoqmg2h0mviu/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/118636"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "JOINTEX / smartoffice / smartschool / スマート介護",
+      "service_aliases": [],
+      "affected_services": [
+        "JOINTEX",
+        "smartoffice",
+        "smartschool",
+        "スマート介護"
+      ],
+      "service_details": [
+        {
+          "name": "JOINTEX",
+          "aliases": []
+        },
+        {
+          "name": "smartoffice",
+          "aliases": []
+        },
+        {
+          "name": "smartschool",
+          "aliases": []
+        },
+        {
+          "name": "スマート介護",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-11-19T07:17:28+00:00",
+      "updated_at": "2026-12-17T09:14:34+00:00"
+    },
+    {
       "id": "872c6ee1daba8835",
       "published_at": "2026-11-12T15:00:00+00:00",
       "disclosed_at": null,
@@ -42277,12 +42415,16 @@
         {
           "name": "PR TIMES",
           "url": "https://prtimes.jp/main/html/rd/p/000000637.000015650.html"
+        },
+        {
+          "name": "PR TIMES",
+          "url": "https://prtimes.jp/main/html/rd/p/000000644.000015650.html"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-11-13T13:17:15+00:00"
+      "updated_at": "2026-12-17T09:14:34+00:00"
     },
     {
       "id": "196f7fd7f4b5e981",
@@ -42488,66 +42630,6 @@
       "service_aliases": [],
       "added_at": "2026-11-13T07:15:40+00:00",
       "updated_at": "2026-11-13T21:16:06+00:00"
-    },
-    {
-      "id": "84d6396c568949f9",
-      "published_at": "2026-11-12T15:00:00+00:00",
-      "disclosed_at": "2026-11-17T15:00:00+00:00",
-      "organization": "プラス",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 32479,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "8cf67a97b55e1d57",
-          "relationship": "affected_by",
-          "evidence_url": "https://cybersecurity-jp.com/news/118636",
-          "evidence_urls": [
-            "https://cybersecurity-jp.com/news/118636"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Cybersecurity.jp",
-          "url": "https://cybersecurity-jp.com/news/118636"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "occurrence",
-      "affected_service": "JOINTEX / smartoffice / smartschool / スマート介護",
-      "service_aliases": [],
-      "affected_services": [
-        "JOINTEX",
-        "smartoffice",
-        "smartschool",
-        "スマート介護"
-      ],
-      "service_details": [
-        {
-          "name": "JOINTEX",
-          "aliases": []
-        },
-        {
-          "name": "smartoffice",
-          "aliases": []
-        },
-        {
-          "name": "smartschool",
-          "aliases": []
-        },
-        {
-          "name": "スマート介護",
-          "aliases": []
-        }
-      ],
-      "added_at": "2026-11-19T07:17:28+00:00",
-      "updated_at": "2026-11-19T07:17:28+00:00"
     },
     {
       "id": "a66a3fc2b9f18b4e",
@@ -58007,6 +58089,14 @@
       "confidence_score": 50,
       "related": [
         {
+          "incident_id": "02ea2673cddd363c",
+          "relationship": "same_organization",
+          "evidence_url": "https://ascii.jp/elem/000/004/461/4461838/",
+          "evidence_urls": [
+            "https://ascii.jp/elem/000/004/461/4461838/"
+          ]
+        },
+        {
           "incident_id": "27c6fe562fd0baae",
           "relationship": "affected_by",
           "evidence_url": "https://news.yahoo.co.jp/articles/e251bcda65c485599d3018742904ce619c62ad5d",
@@ -58032,7 +58122,7 @@
       "affected_service": "ひめぎんクイックカードローン",
       "service_aliases": [],
       "added_at": "2026-11-06T00:16:04+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
+      "updated_at": "2026-12-17T09:14:34+00:00"
     },
     {
       "id": "b8347963d4368d00",
@@ -97835,7 +97925,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "8675aba8dd95d87a",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261217598578.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261217598578.pdf"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "日本経済新聞",
@@ -97855,7 +97954,7 @@
         }
       ],
       "added_at": "2026-10-21T00:00:16+00:00",
-      "updated_at": "2026-12-15T02:17:23+00:00"
+      "updated_at": "2026-12-17T09:14:34+00:00"
     },
     {
       "id": "69636466e27bd9cc",
