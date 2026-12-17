@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-17T02:15:04+00:00",
+  "updated_at": "2026-12-17T03:14:48+00:00",
   "total": 2401,
   "date_range": {
     "start": "2021-01-29",
@@ -490,6 +490,10 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261217598083.pdf"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/visasq-group-services-cyberattack-data-breach-202612/"
         }
       ],
       "affected_system": null,
@@ -497,7 +501,7 @@
       "affected_service": "当社グループサービス",
       "service_aliases": [],
       "added_at": "2026-12-17T01:15:00+00:00",
-      "updated_at": "2026-12-17T01:15:00+00:00"
+      "updated_at": "2026-12-17T03:14:48+00:00"
     },
     {
       "id": "1927f7f2b0d00392",
@@ -586,6 +590,43 @@
       "service_aliases": [],
       "added_at": "2026-12-15T11:16:56+00:00",
       "updated_at": "2026-12-15T11:16:56+00:00"
+    },
+    {
+      "id": "21edafbfaae19fd7",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": "2026-12-14T15:00:00+00:00",
+      "organization": "三菱自動車ファイナンス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 27082,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "15e3f49b51019cdf",
+          "relationship": "affected_by",
+          "evidence_url": "https://cybersecurity-jp.com/news/120944",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/120944"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.mmc-dia-finance.com/news/pdf/news_261215.pdf"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120944"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-17T02:15:04+00:00",
+      "updated_at": "2026-12-17T03:14:48+00:00"
     },
     {
       "id": "22ac08e418a00e42",
@@ -870,39 +911,6 @@
       "date_basis": "publication",
       "added_at": "2026-12-15T00:34:36+00:00",
       "updated_at": "2026-12-15T00:34:36+00:00"
-    },
-    {
-      "id": "21edafbfaae19fd7",
-      "published_at": "2026-12-14T15:00:00+00:00",
-      "disclosed_at": "2026-12-14T15:00:00+00:00",
-      "organization": "三菱自動車ファイナンス",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 27082,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "15e3f49b51019cdf",
-          "relationship": "affected_by",
-          "evidence_url": "https://cybersecurity-jp.com/news/120944",
-          "evidence_urls": [
-            "https://cybersecurity-jp.com/news/120944"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Cybersecurity.jp",
-          "url": "https://cybersecurity-jp.com/news/120944"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "added_at": "2026-12-17T02:15:04+00:00",
-      "updated_at": "2026-12-17T02:15:04+00:00"
     },
     {
       "id": "26109eab79c9c8b1",
@@ -1348,6 +1356,41 @@
       "service_aliases": [],
       "added_at": "2026-12-16T07:16:46+00:00",
       "updated_at": "2026-12-16T07:16:46+00:00"
+    },
+    {
+      "id": "61fc12bd6d716e70",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ゴルフ・ドゥ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 29750,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://ssl4.eir-parts.net/doc/3032/tdnet/2930154/00.pdf"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261215597326.pdf"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194275"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "ゴルフドゥ!オンラインショップ",
+      "service_aliases": [],
+      "added_at": "2026-12-15T10:16:22+00:00",
+      "updated_at": "2026-12-17T03:14:48+00:00"
     },
     {
       "id": "6bb9766e0dba79dd",
@@ -1816,37 +1859,6 @@
       "service_aliases": [],
       "added_at": "2026-12-14T06:16:58+00:00",
       "updated_at": "2026-12-14T06:16:58+00:00"
-    },
-    {
-      "id": "61fc12bd6d716e70",
-      "published_at": "2026-12-13T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "ゴルフ・ドゥ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 29750,
-      "confidence": "high",
-      "confidence_score": 80,
-      "related": [],
-      "sources": [
-        {
-          "name": "日本取引所グループ TDnet / JPX TDnet",
-          "url": "https://www.release.tdnet.info/inbs/140120261215597326.pdf"
-        },
-        {
-          "name": "Security NEXT",
-          "url": "https://www.security-next.com/194275"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "ゴルフドゥ!オンラインショップ",
-      "service_aliases": [],
-      "added_at": "2026-12-15T10:16:22+00:00",
-      "updated_at": "2026-12-16T21:15:59+00:00"
     },
     {
       "id": "1d702892dfc3c694",
