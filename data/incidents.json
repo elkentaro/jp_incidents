@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-18T19:47:57+00:00",
-  "total": 2506,
+  "updated_at": "2026-12-18T20:18:14+00:00",
+  "total": 2510,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-18"
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-14",
-      "count": 34
+      "count": 35
     },
     {
       "date": "2026-12-15",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 24
+      "count": 27
     },
     {
       "date": "2026-12-19",
@@ -579,6 +579,33 @@
       "updated_at": "2026-12-18T05:14:38+00:00"
     },
     {
+      "id": "8a18db267382c23e",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "宮崎県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "宮崎県 / Miyazaki",
+          "url": "https://www.pref.miyazaki.lg.jp/choju/press/2026/12/20261218151428.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "介護に関する入門的研修",
+      "service_aliases": [],
+      "added_at": "2026-12-18T20:18:14+00:00",
+      "updated_at": "2026-12-18T20:18:14+00:00"
+    },
+    {
       "id": "8ac2c19f42cb122c",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -758,6 +785,10 @@
         {
           "name": "愛媛県 / Ehime",
           "url": "https://www.pref.ehime.jp/page/167087.html"
+        },
+        {
+          "name": "愛媛県 / Ehime",
+          "url": "https://www.pref.ehime.jp/page/167123.html"
         }
       ],
       "affected_system": null,
@@ -765,7 +796,41 @@
       "affected_service": "セミナーや研修等の申込システム",
       "service_aliases": [],
       "added_at": "2026-12-18T14:14:56+00:00",
-      "updated_at": "2026-12-18T14:14:56+00:00"
+      "updated_at": "2026-12-18T20:18:14+00:00"
+    },
+    {
+      "id": "cc956103beb365f5",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "山形県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 128,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "561287ccf8c95099",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.yamagata.jp/090002/kourei.html",
+          "evidence_urls": [
+            "https://www.pref.yamagata.jp/090002/kourei.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "山形県 / Yamagata",
+          "url": "https://www.pref.yamagata.jp/090002/kourei.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-18T20:18:14+00:00",
+      "updated_at": "2026-12-18T20:18:14+00:00"
     },
     {
       "id": "f790f3f6d960ac42",
@@ -1073,6 +1138,37 @@
       "updated_at": "2026-12-18T15:14:57+00:00"
     },
     {
+      "id": "f33428b24a8e7ef3",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ベネフィット・ワン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2161,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "ASCII.jp",
+          "url": "https://ascii.jp/elem/000/004/462/4462262/"
+        },
+        {
+          "name": "テレ朝NEWS",
+          "url": "https://news.tv-asahi.co.jp/news_economy/articles/000556254.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "ベネフィット・ステーション",
+      "service_aliases": [],
+      "added_at": "2026-12-18T15:14:57+00:00",
+      "updated_at": "2026-12-18T20:18:14+00:00"
+    },
+    {
       "id": "7ecd1763c6562c6e",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -1209,31 +1305,29 @@
       "updated_at": "2026-12-18T15:14:57+00:00"
     },
     {
-      "id": "f33428b24a8e7ef3",
+      "id": "9fda7327958b7d1b",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
-      "organization": "ベネフィット・ワン",
+      "organization": "キャッシュレス推進協議会",
       "incident_type": "data leak",
       "incident_categories": [
         "data leak",
         "unauthorized access"
       ],
-      "potential_records": 2161,
+      "potential_records": null,
       "confidence": "medium",
       "confidence_score": 30,
       "related": [],
       "sources": [
         {
-          "name": "ASCII.jp",
-          "url": "https://ascii.jp/elem/000/004/462/4462262/"
+          "name": "総務省 / Ministry of Internal Affairs and Communications",
+          "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
-      "affected_service": "ベネフィット・ステーション",
-      "service_aliases": [],
-      "added_at": "2026-12-18T15:14:57+00:00",
-      "updated_at": "2026-12-18T15:14:57+00:00"
+      "added_at": "2026-12-18T20:18:14+00:00",
+      "updated_at": "2026-12-18T20:18:14+00:00"
     },
     {
       "id": "02ea2673cddd363c",
@@ -2924,6 +3018,10 @@
         {
           "name": "CNET Japan",
           "url": "https://japan.cnet.com/article/35256545/"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/"
         }
       ],
       "affected_system": null,
@@ -2931,7 +3029,7 @@
       "affected_service": "ウェブサイトの一部アプリケーション(顧客情報照会の一部機能)",
       "service_aliases": [],
       "added_at": "2026-12-17T15:15:19+00:00",
-      "updated_at": "2026-12-18T16:14:33+00:00"
+      "updated_at": "2026-12-18T20:18:14+00:00"
     },
     {
       "id": "16eb60b369c5d91d",
@@ -4605,6 +4703,33 @@
       "updated_at": "2026-12-18T08:14:40+00:00"
     },
     {
+      "id": "88fd72acef03cf22",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "コレックホールディングス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261218599673.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "Webサービス",
+      "service_aliases": [],
+      "added_at": "2026-12-18T20:18:14+00:00",
+      "updated_at": "2026-12-18T20:18:14+00:00"
+    },
+    {
       "id": "1d702892dfc3c694",
       "published_at": "2026-12-13T15:00:00+00:00",
       "disclosed_at": null,
@@ -4957,6 +5082,14 @@
           "evidence_urls": [
             "https://www.pref.mie.lg.jp/TOPICS/m0015900144.htm"
           ]
+        },
+        {
+          "incident_id": "cc956103beb365f5",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.yamagata.jp/090002/kourei.html",
+          "evidence_urls": [
+            "https://www.pref.yamagata.jp/090002/kourei.html"
+          ]
         }
       ],
       "sources": [
@@ -4966,7 +5099,7 @@
         }
       ],
       "added_at": "2026-12-18T15:14:57+00:00",
-      "updated_at": "2026-12-18T15:14:57+00:00"
+      "updated_at": "2026-12-18T20:18:14+00:00"
     },
     {
       "id": "8c46cec09be19747",
@@ -7618,6 +7751,10 @@
         {
           "name": "piyolog",
           "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/074222"
+        },
+        {
+          "name": "成城大学",
+          "url": "https://www.seijo.ac.jp/news/cvt4qu000001kdem.html"
         }
       ],
       "affected_system": null,
@@ -7625,7 +7762,7 @@
       "affected_service": "証明書発行サービス",
       "service_aliases": [],
       "added_at": "2026-12-11T09:16:32+00:00",
-      "updated_at": "2026-12-18T07:14:47+00:00"
+      "updated_at": "2026-12-18T20:18:14+00:00"
     },
     {
       "id": "31e37075519280d8",
@@ -8016,6 +8153,10 @@
         {
           "name": "CNET Japan",
           "url": "https://japan.cnet.com/article/35256247/"
+        },
+        {
+          "name": "INTERNET Watch",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2163869.html"
         }
       ],
       "affected_system": null,
@@ -8023,7 +8164,7 @@
       "affected_service": "あんしんWPサーバー",
       "service_aliases": [],
       "added_at": "2026-12-11T06:19:11+00:00",
-      "updated_at": "2026-12-12T09:16:54+00:00"
+      "updated_at": "2026-12-18T20:18:14+00:00"
     },
     {
       "id": "1a957a75b2831849",
