@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-18T08:14:40+00:00",
-  "total": 2470,
+  "updated_at": "2026-12-18T09:19:50+00:00",
+  "total": 2473,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-18"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 6
+      "count": 9
     }
   ],
   "incidents": [
@@ -534,6 +534,99 @@
       "service_aliases": [],
       "added_at": "2026-12-18T02:14:32+00:00",
       "updated_at": "2026-12-18T04:14:29+00:00"
+    },
+    {
+      "id": "d567766aa01a00b9",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "FCE",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 8202,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261218599517.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "FCE プロンプトゲート",
+      "service_aliases": [],
+      "added_at": "2026-12-18T09:19:49+00:00",
+      "updated_at": "2026-12-18T09:19:49+00:00"
+    },
+    {
+      "id": "045de892c46b9c59",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "宮崎銀行",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "d3be07b865786b8a",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.47news.jp/15394790.html",
+          "evidence_urls": [
+            "https://www.47news.jp/15394790.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "47NEWS",
+          "url": "https://www.47news.jp/15394790.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-18T09:19:49+00:00",
+      "updated_at": "2026-12-18T09:19:49+00:00"
+    },
+    {
+      "id": "b258cdf3a230d78e",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "山口フィナンシャルグループ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "d3be07b865786b8a",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.47news.jp/15394790.html",
+          "evidence_urls": [
+            "https://www.47news.jp/15394790.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "47NEWS",
+          "url": "https://www.47news.jp/15394790.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-18T09:19:49+00:00",
+      "updated_at": "2026-12-18T09:19:49+00:00"
     },
     {
       "id": "82fe6fa9dc8b40b8",
@@ -965,6 +1058,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/05b6dd2614a18aa22a868deac6df9efececb0990"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/premium-bandai-event-pickup-data-breach-41807-20261217/"
         }
       ],
       "affected_system": null,
@@ -973,7 +1070,7 @@
       "service_aliases": [],
       "upstream_status": "unknown",
       "added_at": "2026-12-17T22:16:19+00:00",
-      "updated_at": "2026-12-18T05:14:38+00:00"
+      "updated_at": "2026-12-18T09:19:49+00:00"
     },
     {
       "id": "43818b3abdf6c670",
@@ -1591,6 +1688,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOFD1662E0W6A211C2000000/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/5b16aa4de1fab0e59eda835e7dc16ff2723fdbbe"
         }
       ],
       "affected_system": null,
@@ -1598,7 +1699,7 @@
       "affected_service": "名鉄ミューズポイントサービス",
       "service_aliases": [],
       "added_at": "2026-12-17T15:15:19+00:00",
-      "updated_at": "2026-12-17T15:15:19+00:00"
+      "updated_at": "2026-12-18T09:19:49+00:00"
     },
     {
       "id": "884feba763a354b9",
@@ -1661,6 +1762,59 @@
       "updated_at": "2026-12-17T15:15:19+00:00"
     },
     {
+      "id": "d3be07b865786b8a",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "SBIネオバンキングシステム株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "ransomware",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "02ea2673cddd363c",
+          "relationship": "affects",
+          "evidence_url": "https://cybersecurity-jp.com/news/121005",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/121005"
+          ]
+        },
+        {
+          "incident_id": "045de892c46b9c59",
+          "relationship": "affects",
+          "evidence_url": "https://www.47news.jp/15394790.html",
+          "evidence_urls": [
+            "https://www.47news.jp/15394790.html"
+          ]
+        },
+        {
+          "incident_id": "b258cdf3a230d78e",
+          "relationship": "affects",
+          "evidence_url": "https://www.47news.jp/15394790.html",
+          "evidence_urls": [
+            "https://www.47news.jp/15394790.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.sbineobanking.co.jp",
+          "url": "https://www.sbineobanking.co.jp/news/20261217"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/2d414a09229b41121cdc4257f4cbf83f464307f9"
+        }
+      ],
+      "added_at": "2026-12-17T11:15:24+00:00",
+      "updated_at": "2026-12-18T09:19:49+00:00"
+    },
+    {
       "id": "5790a8b393920e8e",
       "published_at": "2026-12-15T15:00:00+00:00",
       "disclosed_at": null,
@@ -1685,39 +1839,6 @@
       "service_aliases": [],
       "added_at": "2026-12-17T01:15:00+00:00",
       "updated_at": "2026-12-17T01:15:00+00:00"
-    },
-    {
-      "id": "d3be07b865786b8a",
-      "published_at": "2026-12-15T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "SBIネオバンキングシステム株式会社",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "ransomware",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "02ea2673cddd363c",
-          "relationship": "affects",
-          "evidence_url": "https://cybersecurity-jp.com/news/121005",
-          "evidence_urls": [
-            "https://cybersecurity-jp.com/news/121005"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "www.sbineobanking.co.jp",
-          "url": "https://www.sbineobanking.co.jp/news/20261217"
-        }
-      ],
-      "added_at": "2026-12-17T11:15:24+00:00",
-      "updated_at": "2026-12-17T11:15:24+00:00"
     },
     {
       "id": "08e47b3b909ab446",
@@ -60686,12 +60807,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/0660de02358e8d0e9f87fa033767f92b0dd823ca"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/ntt-townpage-repica-email-data-breach-second-report-2026121/"
         }
       ],
       "affected_service": "メールマガジン",
       "service_aliases": [],
       "added_at": "2026-11-05T08:16:07+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
+      "updated_at": "2026-12-18T09:19:49+00:00"
     },
     {
       "id": "d25c9c78031ecccc",
