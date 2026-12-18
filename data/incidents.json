@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-18T22:14:37+00:00",
-  "total": 2517,
+  "updated_at": "2026-12-18T23:14:39+00:00",
+  "total": 2521,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-19"
@@ -326,7 +326,7 @@
     },
     {
       "date": "2026-12-09",
-      "count": 31
+      "count": 32
     },
     {
       "date": "2026-12-10",
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 23
+      "count": 24
     },
     {
       "date": "2026-12-17",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 28
+      "count": 30
     },
     {
       "date": "2026-12-19",
@@ -483,12 +483,16 @@
         {
           "name": "INTERNET Watch",
           "url": "https://internet.watch.impress.co.jp/docs/news/2166126.html"
+        },
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35256613/"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-18T16:14:33+00:00",
-      "updated_at": "2026-12-18T16:14:33+00:00"
+      "updated_at": "2026-12-18T23:14:39+00:00"
     },
     {
       "id": "201eb8d0358a984a",
@@ -791,6 +795,46 @@
       "updated_at": "2026-12-18T22:14:37+00:00"
     },
     {
+      "id": "b27344ebe52f5e5e",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "中部電力パワーグリッド",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 86565,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "9441a1cc16b127c2",
+          "relationship": "affected_by",
+          "evidence_url": "https://powergrid.chuden.co.jp/news/press/1218871_3281.html",
+          "evidence_urls": [
+            "https://powergrid.chuden.co.jp/news/press/1218871_3281.html",
+            "https://www.nikkei.com/article/DGXZQOFD189TE0Y6A211C2000000/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "中部電力 / Chubu Electric Power",
+          "url": "https://powergrid.chuden.co.jp/news/press/1218871_3281.html"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFD189TE0Y6A211C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "スマートメーター",
+      "service_aliases": [],
+      "added_at": "2026-12-18T15:14:57+00:00",
+      "updated_at": "2026-12-18T23:14:39+00:00"
+    },
+    {
       "id": "bd5585a036072782",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -898,6 +942,53 @@
       "date_basis": "publication",
       "added_at": "2026-12-18T20:18:14+00:00",
       "updated_at": "2026-12-18T20:18:14+00:00"
+    },
+    {
+      "id": "dce5570ed171a599",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": "2026-12-17T15:00:00+00:00",
+      "organization": "岐阜県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 114,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "01e58553502850f8",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.gifu.lg.jp/site/pressrelease/532896.html",
+          "evidence_urls": [
+            "https://www.pref.gifu.lg.jp/site/pressrelease/532896.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "岐阜県 / Gifu",
+          "url": "https://www.pref.gifu.lg.jp/site/pressrelease/532896.html"
+        }
+      ],
+      "affected_service": "農業高校生海外実習派遣事業 / 海外交流支援事業",
+      "service_aliases": [],
+      "affected_services": [
+        "農業高校生海外実習派遣事業",
+        "海外交流支援事業"
+      ],
+      "service_details": [
+        {
+          "name": "農業高校生海外実習派遣事業",
+          "aliases": []
+        },
+        {
+          "name": "海外交流支援事業",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-18T23:14:39+00:00",
+      "updated_at": "2026-12-18T23:14:39+00:00"
     },
     {
       "id": "f790f3f6d960ac42",
@@ -1178,41 +1269,6 @@
       "updated_at": "2026-12-18T15:14:57+00:00"
     },
     {
-      "id": "b27344ebe52f5e5e",
-      "published_at": "2026-12-17T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "中部電力パワーグリッド",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 86565,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "9441a1cc16b127c2",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.nikkei.com/article/DGXZQOFD189TE0Y6A211C2000000/",
-          "evidence_urls": [
-            "https://www.nikkei.com/article/DGXZQOFD189TE0Y6A211C2000000/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOFD189TE0Y6A211C2000000/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "affected_service": "スマートメーター",
-      "service_aliases": [],
-      "added_at": "2026-12-18T15:14:57+00:00",
-      "updated_at": "2026-12-18T15:14:57+00:00"
-    },
-    {
       "id": "f33428b24a8e7ef3",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -1407,6 +1463,42 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-18T20:18:14+00:00",
       "updated_at": "2026-12-18T21:14:37+00:00"
+    },
+    {
+      "id": "b619dc78536c5c5b",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "サントリーウエルネス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1822,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "70722c164738fbef",
+          "relationship": "same_organization",
+          "evidence_url": "https://netkeizai.com/articles/detail/20939",
+          "evidence_urls": [
+            "https://netkeizai.com/articles/detail/20939"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本ネット経済新聞",
+          "url": "https://netkeizai.com/articles/detail/20939"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "ECサイト",
+      "service_aliases": [],
+      "added_at": "2026-12-18T23:14:39+00:00",
+      "updated_at": "2026-12-18T23:14:39+00:00"
     },
     {
       "id": "02ea2673cddd363c",
@@ -2485,6 +2577,10 @@
         {
           "name": "リスク対策.com",
           "url": "https://www.risktaisaku.com/articles/369233508031"
+        },
+        {
+          "name": "日テレNEWS NNN",
+          "url": "https://news.ntv.co.jp/category/economy/cte070d967ffcc48aab812f5da0e345abf"
         }
       ],
       "affected_system": null,
@@ -2492,7 +2588,7 @@
       "affected_service": "名鉄ミューズポイントサービス",
       "service_aliases": [],
       "added_at": "2026-12-17T15:15:19+00:00",
-      "updated_at": "2026-12-18T22:14:37+00:00"
+      "updated_at": "2026-12-18T23:14:39+00:00"
     },
     {
       "id": "67bb7a80aab13f38",
@@ -2796,6 +2892,40 @@
       "service_aliases": [],
       "added_at": "2026-12-17T01:15:00+00:00",
       "updated_at": "2026-12-18T05:14:38+00:00"
+    },
+    {
+      "id": "e4d10a2e7b1d686c",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "茨城県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 3,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "561287ccf8c95099",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.ibaraki.jp/hokenfukushi/chofuku/choju/kansa261216.html",
+          "evidence_urls": [
+            "https://www.pref.ibaraki.jp/hokenfukushi/chofuku/choju/kansa261216.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "茨城県 / Ibaraki",
+          "url": "https://www.pref.ibaraki.jp/hokenfukushi/chofuku/choju/kansa261216.html"
+        }
+      ],
+      "affected_service": "介護職員等処遇改善加算取得促進支援事業(個別訪問相談及びセミナー)",
+      "service_aliases": [],
+      "added_at": "2026-12-18T23:14:39+00:00",
+      "updated_at": "2026-12-18T23:14:39+00:00"
     },
     {
       "id": "f152df4ae8decb63",
@@ -5341,6 +5471,14 @@
           "evidence_urls": [
             "https://www.pref.yamagata.jp/090002/kourei.html"
           ]
+        },
+        {
+          "incident_id": "e4d10a2e7b1d686c",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.ibaraki.jp/hokenfukushi/chofuku/choju/kansa261216.html",
+          "evidence_urls": [
+            "https://www.pref.ibaraki.jp/hokenfukushi/chofuku/choju/kansa261216.html"
+          ]
         }
       ],
       "sources": [
@@ -5350,7 +5488,7 @@
         }
       ],
       "added_at": "2026-12-18T15:14:57+00:00",
-      "updated_at": "2026-12-18T20:18:14+00:00"
+      "updated_at": "2026-12-18T23:14:39+00:00"
     },
     {
       "id": "8c46cec09be19747",
@@ -7707,6 +7845,14 @@
           "evidence_urls": [
             "https://www.pref.gifu.lg.jp/site/pressrelease/532667.html"
           ]
+        },
+        {
+          "incident_id": "dce5570ed171a599",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.gifu.lg.jp/site/pressrelease/532896.html",
+          "evidence_urls": [
+            "https://www.pref.gifu.lg.jp/site/pressrelease/532896.html"
+          ]
         }
       ],
       "sources": [
@@ -7748,7 +7894,7 @@
       "affected_service": "旅行商品の予約などのWEBシステム",
       "service_aliases": [],
       "added_at": "2026-12-17T11:15:24+00:00",
-      "updated_at": "2026-12-18T22:14:37+00:00"
+      "updated_at": "2026-12-18T23:14:39+00:00"
     },
     {
       "id": "0fa4320bfb97849d",
@@ -9793,6 +9939,31 @@
       "service_aliases": [],
       "added_at": "2026-12-09T23:20:52+00:00",
       "updated_at": "2026-12-12T06:20:43+00:00"
+    },
+    {
+      "id": "5e3fea6e38233836",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "明光キャリアパートナーズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 30085,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261218599331.pdf"
+        }
+      ],
+      "affected_service": "Japany",
+      "service_aliases": [],
+      "added_at": "2026-12-18T23:14:39+00:00",
+      "updated_at": "2026-12-18T23:14:39+00:00"
     },
     {
       "id": "cfec690e477966e8",
@@ -33997,6 +34168,14 @@
           "evidence_urls": [
             "https://www.nikkei.com/article/DGXZQOUC197X90Z11C26A1000000/"
           ]
+        },
+        {
+          "incident_id": "b619dc78536c5c5b",
+          "relationship": "same_organization",
+          "evidence_url": "https://netkeizai.com/articles/detail/20939",
+          "evidence_urls": [
+            "https://netkeizai.com/articles/detail/20939"
+          ]
         }
       ],
       "sources": [
@@ -34032,7 +34211,7 @@
         "コマド"
       ],
       "added_at": "2026-11-19T10:17:50+00:00",
-      "updated_at": "2026-11-22T21:16:08+00:00"
+      "updated_at": "2026-12-18T23:14:39+00:00"
     },
     {
       "id": "757876f3fce6084e",
@@ -35636,8 +35815,9 @@
         {
           "incident_id": "b27344ebe52f5e5e",
           "relationship": "affects",
-          "evidence_url": "https://www.nikkei.com/article/DGXZQOFD189TE0Y6A211C2000000/",
+          "evidence_url": "https://powergrid.chuden.co.jp/news/press/1218871_3281.html",
           "evidence_urls": [
+            "https://powergrid.chuden.co.jp/news/press/1218871_3281.html",
             "https://www.nikkei.com/article/DGXZQOFD189TE0Y6A211C2000000/"
           ]
         }
@@ -35703,7 +35883,7 @@
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-11-18T15:16:38+00:00",
-      "updated_at": "2026-12-18T21:14:37+00:00"
+      "updated_at": "2026-12-18T23:14:39+00:00"
     },
     {
       "id": "9cea6db91e42ce70",
@@ -42800,6 +42980,10 @@
           "url": "https://ame-kaze-taiyo.jp/news/2026121022124596/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://poke-m.com/announcements/905"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261211595614.pdf"
         },
@@ -42817,7 +43001,7 @@
       "affected_service": "ポケットマルシェ",
       "service_aliases": [],
       "added_at": "2026-11-18T14:16:38+00:00",
-      "updated_at": "2026-12-12T01:22:52+00:00"
+      "updated_at": "2026-12-18T23:14:39+00:00"
     },
     {
       "id": "2c95024e766073e0",
@@ -46556,6 +46740,10 @@
           "url": "https://news.nicovideo.jp/watch/nw20142849?news_ref=top_newComments"
         },
         {
+          "name": "Infoseek",
+          "url": "https://news.infoseek.co.jp/article/prtimes_000000644_000015650/"
+        },
+        {
           "name": "PR TIMES",
           "url": "https://prtimes.jp/main/html/rd/p/000000637.000015650.html"
         },
@@ -46567,7 +46755,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-13T13:17:15+00:00",
-      "updated_at": "2026-12-18T05:14:38+00:00"
+      "updated_at": "2026-12-18T23:14:39+00:00"
     },
     {
       "id": "decc065454a34cbc",
