@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-18T18:14:38+00:00",
-  "total": 2504,
+  "updated_at": "2026-12-18T19:47:57+00:00",
+  "total": 2506,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-18"
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026-12-15",
-      "count": 22
+      "count": 23
     },
     {
       "date": "2026-12-16",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 23
+      "count": 24
     },
     {
       "date": "2026-12-19",
@@ -649,6 +649,54 @@
       "updated_at": "2026-12-18T02:14:32+00:00"
     },
     {
+      "id": "a81f518116c6c80f",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": "2026-12-17T15:00:00+00:00",
+      "organization": "JR東日本",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 13336,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "6319549c8488a3fa",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/15fcc04c1608e0d8e5b469f34903c377cbb342c6",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/15fcc04c1608e0d8e5b469f34903c377cbb342c6"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "JR東日本 / JR East",
+          "url": "https://www.jreast.co.jp/press/2026/20261218_ho01.pdf"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/15fcc04c1608e0d8e5b469f34903c377cbb342c6"
+        },
+        {
+          "name": "INTERNET Watch",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html"
+        },
+        {
+          "name": "ASCII.jp",
+          "url": "https://ascii.jp/elem/000/004/462/4462389/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "えきねっと",
+      "service_aliases": [],
+      "added_at": "2026-12-18T15:14:57+00:00",
+      "updated_at": "2026-12-18T19:47:57+00:00"
+    },
+    {
       "id": "bd5585a036072782",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -718,6 +766,31 @@
       "service_aliases": [],
       "added_at": "2026-12-18T14:14:56+00:00",
       "updated_at": "2026-12-18T14:14:56+00:00"
+    },
+    {
+      "id": "f790f3f6d960ac42",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京科学大学",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "東京科学大学 / Institute of Science Tokyo",
+          "url": "https://www.isct.ac.jp/ja/news/u8lv8kdbskbk"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-18T19:47:57+00:00",
+      "updated_at": "2026-12-18T19:47:57+00:00"
     },
     {
       "id": "d567766aa01a00b9",
@@ -868,50 +941,6 @@
       "service_aliases": [],
       "added_at": "2026-12-18T15:14:57+00:00",
       "updated_at": "2026-12-18T15:14:57+00:00"
-    },
-    {
-      "id": "a81f518116c6c80f",
-      "published_at": "2026-12-17T15:00:00+00:00",
-      "disclosed_at": "2026-12-17T15:00:00+00:00",
-      "organization": "JR東日本",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 13336,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "6319549c8488a3fa",
-          "relationship": "same_organization",
-          "evidence_url": "https://news.yahoo.co.jp/articles/15fcc04c1608e0d8e5b469f34903c377cbb342c6",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/15fcc04c1608e0d8e5b469f34903c377cbb342c6"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/15fcc04c1608e0d8e5b469f34903c377cbb342c6"
-        },
-        {
-          "name": "INTERNET Watch",
-          "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html"
-        },
-        {
-          "name": "ASCII.jp",
-          "url": "https://ascii.jp/elem/000/004/462/4462389/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "affected_service": "えきねっと",
-      "service_aliases": [],
-      "added_at": "2026-12-18T15:14:57+00:00",
-      "updated_at": "2026-12-18T17:14:22+00:00"
     },
     {
       "id": "abbe987639970434",
@@ -2308,6 +2337,10 @@
         {
           "name": "NHKニュース",
           "url": "https://news.web.nhk/newsweb/na/nd-20261218de93976"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/"
         }
       ],
       "affected_system": null,
@@ -2315,7 +2348,7 @@
       "affected_service": "コナミスタイル",
       "service_aliases": [],
       "added_at": "2026-12-18T02:14:32+00:00",
-      "updated_at": "2026-12-18T18:14:38+00:00"
+      "updated_at": "2026-12-18T19:47:57+00:00"
     },
     {
       "id": "b7643b80a95168be",
@@ -3208,6 +3241,32 @@
       "service_aliases": [],
       "added_at": "2026-12-15T11:16:56+00:00",
       "updated_at": "2026-12-18T01:14:56+00:00"
+    },
+    {
+      "id": "a32bde6a45169f69",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "生活協同組合コープこうべ",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.kobe.coop.or.jp/news/detail.php?id=149902"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "コミュニティ機能",
+      "service_aliases": [],
+      "added_at": "2026-12-18T19:47:57+00:00",
+      "updated_at": "2026-12-18T19:47:57+00:00"
     },
     {
       "id": "dc2e51e4e17aa98b",
@@ -4936,12 +4995,16 @@
         {
           "name": "satimo list",
           "url": "https://ncsa.jp/application/files/3317/9731/9957/oshirase_20261215.pdf"
+        },
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-16-08/"
         }
       ],
       "affected_system": null,
       "date_basis": "discovery",
       "added_at": "2026-12-18T04:14:29+00:00",
-      "updated_at": "2026-12-18T04:14:29+00:00"
+      "updated_at": "2026-12-18T19:47:57+00:00"
     },
     {
       "id": "1fe18dffc549079f",
