@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-17T23:15:36+00:00",
-  "total": 2435,
+  "updated_at": "2026-12-18T00:16:05+00:00",
+  "total": 2436,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-18"
@@ -282,7 +282,7 @@
     },
     {
       "date": "2026-11-27",
-      "count": 43
+      "count": 44
     },
     {
       "date": "2026-11-28",
@@ -2643,6 +2643,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/9081988affe7d863843ba62deaed50a80dc571f0"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/1445c930bc60588798e0dd3ed18e4567ff51a836"
         }
       ],
       "affected_system": null,
@@ -2650,7 +2654,7 @@
       "affected_service": "データ伝送業務",
       "service_aliases": [],
       "added_at": "2026-12-14T21:17:08+00:00",
-      "updated_at": "2026-12-14T21:17:08+00:00"
+      "updated_at": "2026-12-18T00:16:05+00:00"
     },
     {
       "id": "34c61ec1d7513f7b",
@@ -15198,6 +15202,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/menicon-clickmiru-data-breach-813-202612/"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57093.html"
         }
       ],
       "affected_system": null,
@@ -15208,7 +15216,7 @@
         "クリックミル"
       ],
       "added_at": "2026-12-07T00:16:12+00:00",
-      "updated_at": "2026-12-07T10:16:41+00:00"
+      "updated_at": "2026-12-18T00:16:05+00:00"
     },
     {
       "id": "1dcea421fc22ca3a",
@@ -16783,14 +16791,24 @@
       "published_at": "2026-11-30T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "日本漢字能力検定協会",
-      "incident_type": "unauthorized access",
+      "incident_type": "data leak",
       "incident_categories": [
+        "data leak",
         "unauthorized access"
       ],
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "2e3287aa1c1c337b",
+          "relationship": "affected_by",
+          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html",
+          "evidence_urls": [
+            "https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "合同会社ロケットボーイズ",
@@ -16819,12 +16837,18 @@
         {
           "name": "Security NEXT",
           "url": "https://www.security-next.com/193641"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
+      "affected_service": "団体向けWeb書籍注文サイト",
+      "service_aliases": [],
       "added_at": "2026-12-01T05:16:22+00:00",
-      "updated_at": "2026-12-09T12:17:10+00:00"
+      "updated_at": "2026-12-18T00:16:05+00:00"
     },
     {
       "id": "8a0854c59148e30a",
@@ -21635,6 +21659,39 @@
       "date_basis": "ingestion",
       "added_at": "2026-11-27T16:17:36+00:00",
       "updated_at": "2026-12-15T02:17:23+00:00"
+    },
+    {
+      "id": "2e3287aa1c1c337b",
+      "published_at": "2026-11-26T15:00:00+00:00",
+      "disclosed_at": "2026-12-06T15:00:00+00:00",
+      "organization": "フライトソリューションズ",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "7eab5262f2d98dec",
+          "relationship": "affects",
+          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html",
+          "evidence_urls": [
+            "https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-18T00:16:05+00:00",
+      "updated_at": "2026-12-18T00:16:05+00:00"
     },
     {
       "id": "43e7f94b8f52b995",
@@ -57743,6 +57800,10 @@
           "url": "https://www.city.edogawa.tokyo.jp/e004/kuseijoho/kohokocho/press/2026/11/1105.html"
         },
         {
+          "name": "江戸川区 / Edogawa",
+          "url": "https://www.city.edogawa.tokyo.jp/e038/kurashi/mynumber/johoroei.html"
+        },
+        {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/118148"
         }
@@ -57750,7 +57811,7 @@
       "affected_service": "マイナンバーカード交付予約およびカード管理システム利用委託",
       "service_aliases": [],
       "added_at": "2026-11-05T21:15:39+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-18T00:16:05+00:00"
     },
     {
       "id": "a0d8c4de6432447d",
