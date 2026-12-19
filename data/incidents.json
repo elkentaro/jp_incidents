@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-19T05:14:39+00:00",
-  "total": 2530,
+  "updated_at": "2026-12-19T07:14:36+00:00",
+  "total": 2532,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-19"
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-14",
-      "count": 36
+      "count": 37
     },
     {
       "date": "2026-12-15",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 36
+      "count": 37
     },
     {
       "date": "2026-12-19",
@@ -1211,6 +1211,14 @@
       "confidence_score": 50,
       "related": [
         {
+          "incident_id": "561287ccf8c95099",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.okayama.lg.jp/page/1071717.html",
+          "evidence_urls": [
+            "https://www.pref.okayama.lg.jp/page/1071717.html"
+          ]
+        },
+        {
           "incident_id": "f28129ec94668f11",
           "relationship": "affected_by",
           "evidence_url": "https://news.yahoo.co.jp/articles/0a6acb5ce1015797b18cecf3b4b2bd966ca68b26",
@@ -1223,6 +1231,14 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/0a6acb5ce1015797b18cecf3b4b2bd966ca68b26"
+        },
+        {
+          "name": "岡山県 / Okayama",
+          "url": "https://www.pref.okayama.lg.jp/page/1071717.html"
+        },
+        {
+          "name": "岡山県 / Okayama",
+          "url": "https://www.pref.okayama.lg.jp/page/1071505.html"
         }
       ],
       "affected_system": null,
@@ -1230,7 +1246,7 @@
       "affected_service": "介護の入門的研修",
       "service_aliases": [],
       "added_at": "2026-12-19T05:14:39+00:00",
-      "updated_at": "2026-12-19T05:14:39+00:00"
+      "updated_at": "2026-12-19T07:14:36+00:00"
     },
     {
       "id": "645bc34938898a2d",
@@ -1402,6 +1418,41 @@
       "date_basis": "publication",
       "added_at": "2026-12-18T09:19:49+00:00",
       "updated_at": "2026-12-18T15:14:57+00:00"
+    },
+    {
+      "id": "efa5573be0c95f20",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "総務省",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 57795,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "9fda7327958b7d1b",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNGZIWkxCdHNQZGc5SllsM2picU1yNVQzVEVqN3U4WHBIbnhic3BsU0FSUUtZc1czZnJyYVBkU3hYUzVqelV2VlV1RWtQZ3FWQ2FRV0VKYjdCak9EMm9uR0h2dG9TUldjU1BLeFVBRDZaU3hPX09ZVVlDWVdTMW8?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNGZIWkxCdHNQZGc5SllsM2picU1yNVQzVEVqN3U4WHBIbnhic3BsU0FSUUtZc1czZnJyYVBkU3hYUzVqelV2VlV1RWtQZ3FWQ2FRV0VKYjdCak9EMm9uR0h2dG9TUldjU1BLeFVBRDZaU3hPX09ZVVlDWVdTMW8?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNGZIWkxCdHNQZGc5SllsM2picU1yNVQzVEVqN3U4WHBIbnhic3BsU0FSUUtZc1czZnJyYVBkU3hYUzVqelV2VlV1RWtQZ3FWQ2FRV0VKYjdCak9EMm9uR0h2dG9TUldjU1BLeFVBRDZaU3hPX09ZVVlDWVdTMW8?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "マイナンバーカード普及事業",
+      "service_aliases": [],
+      "added_at": "2026-12-19T07:14:36+00:00",
+      "updated_at": "2026-12-19T07:14:36+00:00"
     },
     {
       "id": "f33428b24a8e7ef3",
@@ -1616,7 +1667,16 @@
       "potential_records": null,
       "confidence": "medium",
       "confidence_score": 30,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "efa5573be0c95f20",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNGZIWkxCdHNQZGc5SllsM2picU1yNVQzVEVqN3U4WHBIbnhic3BsU0FSUUtZc1czZnJyYVBkU3hYUzVqelV2VlV1RWtQZ3FWQ2FRV0VKYjdCak9EMm9uR0h2dG9TUldjU1BLeFVBRDZaU3hPX09ZVVlDWVdTMW8?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNGZIWkxCdHNQZGc5SllsM2picU1yNVQzVEVqN3U4WHBIbnhic3BsU0FSUUtZc1czZnJyYVBkU3hYUzVqelV2VlV1RWtQZ3FWQ2FRV0VKYjdCak9EMm9uR0h2dG9TUldjU1BLeFVBRDZaU3hPX09ZVVlDWVdTMW8?oc=5"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "総務省 / Ministry of Internal Affairs and Communications",
@@ -1630,7 +1690,7 @@
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-18T20:18:14+00:00",
-      "updated_at": "2026-12-18T21:14:37+00:00"
+      "updated_at": "2026-12-19T07:14:36+00:00"
     },
     {
       "id": "b619dc78536c5c5b",
@@ -5748,11 +5808,27 @@
           ]
         },
         {
+          "incident_id": "0a6343fe3e18b0d9",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.okayama.lg.jp/page/1071717.html",
+          "evidence_urls": [
+            "https://www.pref.okayama.lg.jp/page/1071717.html"
+          ]
+        },
+        {
           "incident_id": "7f0f896b150936a3",
           "relationship": "affects",
           "evidence_url": "https://www.pref.gifu.lg.jp/site/pressrelease/532916.html",
           "evidence_urls": [
             "https://www.pref.gifu.lg.jp/site/pressrelease/532916.html"
+          ]
+        },
+        {
+          "incident_id": "ae65e41020638415",
+          "relationship": "affects",
+          "evidence_url": "https://www.mhlw.go.jp/stf/newpage_78151.html",
+          "evidence_urls": [
+            "https://www.mhlw.go.jp/stf/newpage_78151.html"
           ]
         },
         {
@@ -5787,7 +5863,7 @@
         }
       ],
       "added_at": "2026-12-18T15:14:57+00:00",
-      "updated_at": "2026-12-19T03:14:46+00:00"
+      "updated_at": "2026-12-19T07:14:36+00:00"
     },
     {
       "id": "8c46cec09be19747",
@@ -5830,6 +5906,40 @@
       "date_basis": "discovery",
       "added_at": "2026-12-18T04:14:29+00:00",
       "updated_at": "2026-12-18T21:14:37+00:00"
+    },
+    {
+      "id": "ae65e41020638415",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "厚生労働省",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 992,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "561287ccf8c95099",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.mhlw.go.jp/stf/newpage_78151.html",
+          "evidence_urls": [
+            "https://www.mhlw.go.jp/stf/newpage_78151.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "厚生労働省",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1naWZmdG05Q0NtUUpmNWsxZmxMaVZEY25nZkFFazR2OTFjaVRtb3B4ZEctZXdUSlZ2NTc1SnhZRkM3RjVpZDAteU5hWGdwY2RnZGRBb0lpMHo?oc=5"
+        }
+      ],
+      "affected_service": "介護労働者雇用管理責任者講習事業",
+      "service_aliases": [],
+      "added_at": "2026-12-19T07:14:36+00:00",
+      "updated_at": "2026-12-19T07:14:36+00:00"
     },
     {
       "id": "1fe18dffc549079f",
@@ -76190,7 +76300,7 @@
         "data leak",
         "unauthorized access"
       ],
-      "potential_records": null,
+      "potential_records": 548,
       "confidence": "high",
       "confidence_score": 90,
       "related": [
@@ -76211,12 +76321,16 @@
         {
           "name": "恵庭市",
           "url": "https://www.city.eniwa.hokkaido.jp/soshikikarasagasu/kikakushinkoubu/kohoka/koho_kocho/homepage/23814.html"
+        },
+        {
+          "name": "恵庭市",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWlWOVlrVzVXaHdrSzQ1NVE3U1ppLVVEWFB6dVR3bGo4WDUtRXdDUjQ4WlloM2VmTXB0Y04yT3FuVFRLQWJRYUZ3MjRuRDZvdzlwM0dNZ0FaRm5HMUVFdWR5ajdCaEZweExwc1A4ZFZkeUt5dkdjNjFfWmVZTEZ4dk5LQ3BYdU0?oc=5"
         }
       ],
       "affected_service": "メール配信サービス",
       "service_aliases": [],
       "added_at": "2026-11-02T13:16:55+00:00",
-      "updated_at": "2026-12-19T04:42:30+00:00"
+      "updated_at": "2026-12-19T07:14:36+00:00"
     },
     {
       "id": "7f27b603ddf5083a",
