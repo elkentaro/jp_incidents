@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-19T15:14:42+00:00",
-  "total": 2556,
+  "updated_at": "2026-12-19T19:26:32+00:00",
+  "total": 2557,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-19"
@@ -306,7 +306,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 20
+      "count": 21
     },
     {
       "date": "2026-12-06",
@@ -15312,6 +15312,40 @@
       "updated_at": "2026-12-08T03:21:24+00:00"
     },
     {
+      "id": "a7c0ca311dd8f1dc",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京ドームホテル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1303,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "dd9f049d5460c6ea",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.tokyodome-hotels.co.jp/news/information20261208/",
+          "evidence_urls": [
+            "https://www.tokyodome-hotels.co.jp/news/information20261208/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.tokyodome-hotels.co.jp/news/information20261208/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-19T19:26:32+00:00",
+      "updated_at": "2026-12-19T19:26:32+00:00"
+    },
+    {
       "id": "a7cdc1638fb07138",
       "published_at": "2026-12-04T15:00:00+00:00",
       "disclosed_at": null,
@@ -15443,6 +15477,14 @@
           ]
         },
         {
+          "incident_id": "a7c0ca311dd8f1dc",
+          "relationship": "affects",
+          "evidence_url": "https://www.tokyodome-hotels.co.jp/news/information20261208/",
+          "evidence_urls": [
+            "https://www.tokyodome-hotels.co.jp/news/information20261208/"
+          ]
+        },
+        {
           "incident_id": "ada436c65b9180e1",
           "relationship": "affects",
           "evidence_url": "https://cybersecurity-jp.com/news/120105",
@@ -15482,7 +15524,7 @@
       "affected_service": "talkappi INQUIRY/ORDER",
       "service_aliases": [],
       "added_at": "2026-12-07T10:16:41+00:00",
-      "updated_at": "2026-12-18T10:14:48+00:00"
+      "updated_at": "2026-12-19T19:26:32+00:00"
     },
     {
       "id": "e6bb7fa27b33f3d5",
