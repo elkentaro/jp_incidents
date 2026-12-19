@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-19T04:42:30+00:00",
-  "total": 2528,
+  "updated_at": "2026-12-19T05:14:39+00:00",
+  "total": 2530,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-19"
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 34
+      "count": 36
     },
     {
       "date": "2026-12-19",
@@ -905,6 +905,32 @@
       "updated_at": "2026-12-18T23:14:39+00:00"
     },
     {
+      "id": "b482c81f06c7c7be",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "アクア株式会社",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "aqua-has.com",
+          "url": "https://aqua-has.com/wp-content/uploads/2026/12/AQUA_laundry_system_service_suspension_notice1218.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ランドリーシステム",
+      "service_aliases": [],
+      "added_at": "2026-12-19T05:14:39+00:00",
+      "updated_at": "2026-12-19T05:14:39+00:00"
+    },
+    {
       "id": "bd5585a036072782",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -1170,6 +1196,41 @@
       "service_aliases": [],
       "added_at": "2026-12-18T09:19:49+00:00",
       "updated_at": "2026-12-18T21:14:37+00:00"
+    },
+    {
+      "id": "0a6343fe3e18b0d9",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "岡山県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "f28129ec94668f11",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/0a6acb5ce1015797b18cecf3b4b2bd966ca68b26",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/0a6acb5ce1015797b18cecf3b4b2bd966ca68b26"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/0a6acb5ce1015797b18cecf3b4b2bd966ca68b26"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "介護の入門的研修",
+      "service_aliases": [],
+      "added_at": "2026-12-19T05:14:39+00:00",
+      "updated_at": "2026-12-19T05:14:39+00:00"
     },
     {
       "id": "645bc34938898a2d",
@@ -1622,6 +1683,14 @@
       "confidence_score": 30,
       "related": [
         {
+          "incident_id": "0a6343fe3e18b0d9",
+          "relationship": "affects",
+          "evidence_url": "https://news.yahoo.co.jp/articles/0a6acb5ce1015797b18cecf3b4b2bd966ca68b26",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/0a6acb5ce1015797b18cecf3b4b2bd966ca68b26"
+          ]
+        },
+        {
           "incident_id": "561287ccf8c95099",
           "relationship": "affected_by",
           "evidence_url": "https://www.pref.shimane.lg.jp/press_release/2026/emul8jcbkgfw.html",
@@ -1647,7 +1716,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-19T03:14:46+00:00",
-      "updated_at": "2026-12-19T03:14:46+00:00"
+      "updated_at": "2026-12-19T05:14:39+00:00"
     },
     {
       "id": "02ea2673cddd363c",
