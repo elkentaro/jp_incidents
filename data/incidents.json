@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-19T09:14:54+00:00",
-  "total": 2534,
+  "updated_at": "2026-12-19T10:14:40+00:00",
+  "total": 2536,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-19"
@@ -358,18 +358,52 @@
     },
     {
       "date": "2026-12-17",
-      "count": 25
+      "count": 24
     },
     {
       "date": "2026-12-18",
-      "count": 37
+      "count": 39
     },
     {
       "date": "2026-12-19",
-      "count": 2
+      "count": 3
     }
   ],
   "incidents": [
+    {
+      "id": "75bce31f5576ca6a",
+      "published_at": "2026-12-18T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "立教大学",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "2f5f9255e6e9762c",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.rikkyo.ac.jp/news/2026/12/egso9600000017i6.html",
+          "evidence_urls": [
+            "https://www.rikkyo.ac.jp/news/2026/12/egso9600000017i6.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "立教大学",
+          "url": "https://www.rikkyo.ac.jp/news/2026/12/egso9600000017i6.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-19T10:14:40+00:00",
+      "updated_at": "2026-12-19T10:14:40+00:00"
+    },
     {
       "id": "163fe2e752e4604b",
       "published_at": "2026-12-18T15:00:00+00:00",
@@ -444,6 +478,10 @@
         {
           "name": "JR東日本 / JR East",
           "url": "https://www.jreast.co.jp/press/2026/20261218_ho02.pdf"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/"
         }
       ],
       "affected_system": null,
@@ -451,7 +489,7 @@
       "affected_service": "マルチエキューブWEB サイト",
       "service_aliases": [],
       "added_at": "2026-12-18T22:14:37+00:00",
-      "updated_at": "2026-12-18T22:14:37+00:00"
+      "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
       "id": "07af93b3ba87d672",
@@ -511,12 +549,16 @@
         {
           "name": "CNET Japan",
           "url": "https://japan.cnet.com/article/35256613/"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/189436"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-18T16:14:33+00:00",
-      "updated_at": "2026-12-18T23:14:39+00:00"
+      "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
       "id": "201eb8d0358a984a",
@@ -567,6 +609,33 @@
       ],
       "added_at": "2026-12-18T14:14:56+00:00",
       "updated_at": "2026-12-18T14:14:56+00:00"
+    },
+    {
+      "id": "28c677d732c86233",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "岐阜県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 480,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "岐阜県 / Gifu",
+          "url": "https://www.pref.gifu.lg.jp/site/pressrelease/532986.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "ぎふの消防団ポータルサイト",
+      "service_aliases": [],
+      "added_at": "2026-12-19T10:14:40+00:00",
+      "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
       "id": "5b1f8ce8c69b8576",
@@ -879,6 +948,10 @@
         {
           "name": "Impress Watch",
           "url": "https://www.watch.impress.co.jp/docs/news/2166154.html"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/"
         }
       ],
       "affected_system": null,
@@ -886,7 +959,7 @@
       "affected_service": "えきねっと",
       "service_aliases": [],
       "added_at": "2026-12-18T15:14:57+00:00",
-      "updated_at": "2026-12-19T00:21:51+00:00"
+      "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
       "id": "b27344ebe52f5e5e",
@@ -1345,6 +1418,52 @@
       "updated_at": "2026-12-18T15:14:57+00:00"
     },
     {
+      "id": "9fda7327958b7d1b",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "キャッシュレス推進協議会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "efa5573be0c95f20",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNGZIWkxCdHNQZGc5SllsM2picU1yNVQzVEVqN3U4WHBIbnhic3BsU0FSUUtZc1czZnJyYVBkU3hYUzVqelV2VlV1RWtQZ3FWQ2FRV0VKYjdCak9EMm9uR0h2dG9TUldjU1BLeFVBRDZaU3hPX09ZVVlDWVdTMW8?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNGZIWkxCdHNQZGc5SllsM2picU1yNVQzVEVqN3U4WHBIbnhic3BsU0FSUUtZc1czZnJyYVBkU3hYUzVqelV2VlV1RWtQZ3FWQ2FRV0VKYjdCak9EMm9uR0h2dG9TUldjU1BLeFVBRDZaU3hPX09ZVVlDWVdTMW8?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "総務省 / Ministry of Internal Affairs and Communications",
+          "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html"
+        },
+        {
+          "name": "www.soumu.go.jp",
+          "url": "https://www.soumu.go.jp/main_content/001107676.pdf"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/f3a394e727e3deb599de76e52898dcba23aa8465"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/5e6632ec1673dfb870dfa6c7a5677804450f87b1"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-18T20:18:14+00:00",
+      "updated_at": "2026-12-19T10:14:40+00:00"
+    },
+    {
       "id": "abbe987639970434",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -1393,6 +1512,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/e1dbbd0ad873fcf2366ca92a274bd37ebdcbf144"
+        },
+        {
+          "name": "朝日新聞",
+          "url": "https://www.asahi.com/articles/ASVDM1GDYVDMULFA003M.html"
         }
       ],
       "affected_system": null,
@@ -1400,7 +1523,7 @@
       "affected_service": "ファミマネットワークプリント",
       "service_aliases": [],
       "added_at": "2026-12-18T16:14:33+00:00",
-      "updated_at": "2026-12-18T22:14:37+00:00"
+      "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
       "id": "b258cdf3a230d78e",
@@ -1436,12 +1559,16 @@
         {
           "name": "ASCII.jp",
           "url": "https://ascii.jp/elem/000/004/462/4462327/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/98519812f5c34fe3c87002541210dd8c29ca73b1"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-18T09:19:49+00:00",
-      "updated_at": "2026-12-18T15:14:57+00:00"
+      "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
       "id": "efa5573be0c95f20",
@@ -1469,6 +1596,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNGZIWkxCdHNQZGc5SllsM2picU1yNVQzVEVqN3U4WHBIbnhic3BsU0FSUUtZc1czZnJyYVBkU3hYUzVqelV2VlV1RWtQZ3FWQ2FRV0VKYjdCak9EMm9uR0h2dG9TUldjU1BLeFVBRDZaU3hPX09ZVVlDWVdTMW8?oc=5"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xS3ZLUFl2VmI5aDZyMVF2YjlXWjdjVzUzendDeDBDZm1iMXVZU3A1WWZkNTNXQzR5aEdLVVBOak84UXhiWGI0b2xlYnhTQjJIV0RwZ0dFV2FvVGxXUWtR?oc=5"
         }
       ],
       "affected_system": null,
@@ -1476,7 +1607,7 @@
       "affected_service": "マイナンバーカード普及事業",
       "service_aliases": [],
       "added_at": "2026-12-19T07:14:36+00:00",
-      "updated_at": "2026-12-19T07:14:36+00:00"
+      "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
       "id": "f33428b24a8e7ef3",
@@ -1679,44 +1810,6 @@
       "updated_at": "2026-12-18T15:14:57+00:00"
     },
     {
-      "id": "9fda7327958b7d1b",
-      "published_at": "2026-12-17T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "キャッシュレス推進協議会",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "efa5573be0c95f20",
-          "relationship": "affects",
-          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNGZIWkxCdHNQZGc5SllsM2picU1yNVQzVEVqN3U4WHBIbnhic3BsU0FSUUtZc1czZnJyYVBkU3hYUzVqelV2VlV1RWtQZ3FWQ2FRV0VKYjdCak9EMm9uR0h2dG9TUldjU1BLeFVBRDZaU3hPX09ZVVlDWVdTMW8?oc=5",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNGZIWkxCdHNQZGc5SllsM2picU1yNVQzVEVqN3U4WHBIbnhic3BsU0FSUUtZc1czZnJyYVBkU3hYUzVqelV2VlV1RWtQZ3FWQ2FRV0VKYjdCak9EMm9uR0h2dG9TUldjU1BLeFVBRDZaU3hPX09ZVVlDWVdTMW8?oc=5"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "総務省 / Ministry of Internal Affairs and Communications",
-          "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html"
-        },
-        {
-          "name": "www.soumu.go.jp",
-          "url": "https://www.soumu.go.jp/main_content/001107676.pdf"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "added_at": "2026-12-18T20:18:14+00:00",
-      "updated_at": "2026-12-19T07:14:36+00:00"
-    },
-    {
       "id": "b619dc78536c5c5b",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -1801,6 +1894,42 @@
       "date_basis": "publication",
       "added_at": "2026-12-19T03:14:46+00:00",
       "updated_at": "2026-12-19T05:14:39+00:00"
+    },
+    {
+      "id": "fccabc112c93b2c6",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "上越市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 4842,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "3da19b9576f55b3e",
+          "relationship": "affected_by",
+          "evidence_url": "https://joetsu.yukiguni.town/l-news/345151/",
+          "evidence_urls": [
+            "https://joetsu.yukiguni.town/l-news/345151/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "上越妙高タウン情報",
+          "url": "https://joetsu.yukiguni.town/l-news/345151/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "放課後児童クラブの連絡用アプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-19T10:14:40+00:00",
+      "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
       "id": "02ea2673cddd363c",
@@ -2369,44 +2498,6 @@
       "service_aliases": [],
       "added_at": "2026-12-18T10:14:48+00:00",
       "updated_at": "2026-12-18T22:14:37+00:00"
-    },
-    {
-      "id": "38b7e01b107e7fa7",
-      "published_at": "2026-12-16T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "ほてる小栁津",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "6463065f48234584",
-          "relationship": "affected_by",
-          "evidence_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlMll3VU1IdjdWS1hEMnNDaUNWZnA2QkNjR2JGblBmMjhINFdTUkZlbEp4YUxVV0J4aWFnWThqdWRLdDdGSHlBMzFfMnVjX3ptWHVLQWNhX0Z2d0s5cTFyZU5tbzRUbjZRQWM4bmt3?oc=5",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlMll3VU1IdjdWS1hEMnNDaUNWZnA2QkNjR2JGblBmMjhINFdTUkZlbEp4YUxVV0J4aWFnWThqdWRLdDdGSHlBMzFfMnVjX3ptWHVLQWNhX0Z2d0s5cTFyZU5tbzRUbjZRQWM4bmt3?oc=5"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Infoseek",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlMll3VU1IdjdWS1hEMnNDaUNWZnA2QkNjR2JGblBmMjhINFdTUkZlbEp4YUxVV0J4aWFnWThqdWRLdDdGSHlBMzFfMnVjX3ptWHVLQWNhX0Z2d0s5cTFyZU5tbzRUbjZRQWM4bmt3?oc=5"
-        },
-        {
-          "name": "hoteloyaizu.com",
-          "url": "https://hoteloyaizu.com/news/386/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "added_at": "2026-12-18T15:14:57+00:00",
-      "updated_at": "2026-12-18T16:14:33+00:00"
     },
     {
       "id": "4ab490a8fcde756f",
@@ -3553,6 +3644,7 @@
           "relationship": "affected_by",
           "evidence_url": "https://news.infoseek.co.jp/article/abematimes_10298053/",
           "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlMll3VU1IdjdWS1hEMnNDaUNWZnA2QkNjR2JGblBmMjhINFdTUkZlbEp4YUxVV0J4aWFnWThqdWRLdDdGSHlBMzFfMnVjX3ptWHVLQWNhX0Z2d0s5cTFyZU5tbzRUbjZRQWM4bmt3?oc=5",
             "https://news.infoseek.co.jp/article/abematimes_10298053/",
             "https://news.tv-asahi.co.jp/news_geinou/articles/900206794.html"
           ]
@@ -3566,12 +3658,24 @@
         {
           "name": "Infoseek",
           "url": "https://news.infoseek.co.jp/article/abematimes_10298053/"
+        },
+        {
+          "name": "Infoseek",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlMll3VU1IdjdWS1hEMnNDaUNWZnA2QkNjR2JGblBmMjhINFdTUkZlbEp4YUxVV0J4aWFnWThqdWRLdDdGSHlBMzFfMnVjX3ptWHVLQWNhX0Z2d0s5cTFyZU5tbzRUbjZRQWM4bmt3?oc=5"
+        },
+        {
+          "name": "hoteloyaizu.com",
+          "url": "https://hoteloyaizu.com/news/386/"
+        },
+        {
+          "name": "Infoseek",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xaDR4b01QaVJKUGxOekZ0dDFfa29LZUhxb3BoTERqZTFVQjhERVFjM2pQQXVKbmxpRWxzSHdQbERVM19DUGVOVlBCZlMzU1NBalFOYjVxaGFJMjhXeXZTWDBIbmVZTUNzcTZlddIBckFVX3lxTE40aTgwcXF0Rk1mUU9hTlNaR2ZucURnbmRjVzZqcU52OVlBcHUxVTlRdWVXRXAtMmVMdm1SbWQ5VHVfcmd6LXQtOHM3cHB2d2ZoOG5IVkRTMHpUcEQ1cTh5LWJNUS1uN3FMak5Yay1pdnJQZw?oc=5"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-17T15:15:19+00:00",
-      "updated_at": "2026-12-18T16:14:33+00:00"
+      "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
       "id": "d3be07b865786b8a",
@@ -8597,6 +8701,14 @@
           ]
         },
         {
+          "incident_id": "75bce31f5576ca6a",
+          "relationship": "affects",
+          "evidence_url": "https://www.rikkyo.ac.jp/news/2026/12/egso9600000017i6.html",
+          "evidence_urls": [
+            "https://www.rikkyo.ac.jp/news/2026/12/egso9600000017i6.html"
+          ]
+        },
+        {
           "incident_id": "7faa49ec0791d093",
           "relationship": "affects",
           "evidence_url": "https://www.sapporo-u.ac.jp/news/su-news/2026/12145400.html",
@@ -8680,7 +8792,7 @@
       "affected_service": "証明書発行サービス",
       "service_aliases": [],
       "added_at": "2026-12-11T09:16:32+00:00",
-      "updated_at": "2026-12-18T20:18:14+00:00"
+      "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
       "id": "31e37075519280d8",
@@ -9874,7 +9986,16 @@
       "potential_records": 2625279,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "fccabc112c93b2c6",
+          "relationship": "affects",
+          "evidence_url": "https://joetsu.yukiguni.town/l-news/345151/",
+          "evidence_urls": [
+            "https://joetsu.yukiguni.town/l-news/345151/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "株式会社学研ホールディングス",
@@ -9902,7 +10023,7 @@
       "affected_service": "Gakken ID",
       "service_aliases": [],
       "added_at": "2026-12-10T07:20:59+00:00",
-      "updated_at": "2026-12-18T02:14:32+00:00"
+      "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
       "id": "581b3d0251e04e46",
@@ -14453,18 +14574,11 @@
       "confidence_score": 90,
       "related": [
         {
-          "incident_id": "38b7e01b107e7fa7",
-          "relationship": "affects",
-          "evidence_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlMll3VU1IdjdWS1hEMnNDaUNWZnA2QkNjR2JGblBmMjhINFdTUkZlbEp4YUxVV0J4aWFnWThqdWRLdDdGSHlBMzFfMnVjX3ptWHVLQWNhX0Z2d0s5cTFyZU5tbzRUbjZRQWM4bmt3?oc=5",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlMll3VU1IdjdWS1hEMnNDaUNWZnA2QkNjR2JGblBmMjhINFdTUkZlbEp4YUxVV0J4aWFnWThqdWRLdDdGSHlBMzFfMnVjX3ptWHVLQWNhX0Z2d0s5cTFyZU5tbzRUbjZRQWM4bmt3?oc=5"
-          ]
-        },
-        {
           "incident_id": "bc02553943f48343",
           "relationship": "affects",
           "evidence_url": "https://news.infoseek.co.jp/article/abematimes_10298053/",
           "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlMll3VU1IdjdWS1hEMnNDaUNWZnA2QkNjR2JGblBmMjhINFdTUkZlbEp4YUxVV0J4aWFnWThqdWRLdDdGSHlBMzFfMnVjX3ptWHVLQWNhX0Z2d0s5cTFyZU5tbzRUbjZRQWM4bmt3?oc=5",
             "https://news.infoseek.co.jp/article/abematimes_10298053/",
             "https://news.tv-asahi.co.jp/news_geinou/articles/900206794.html"
           ]
@@ -14479,7 +14593,7 @@
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-09T01:16:12+00:00",
-      "updated_at": "2026-12-18T16:14:33+00:00"
+      "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
       "id": "915fc609fdf7f77b",
@@ -97974,6 +98088,10 @@
           "url": "https://www.release.tdnet.info/inbs/140120261023555340.pdf"
         },
         {
+          "name": "ペイクラウドホールディングス株式会社",
+          "url": "https://www.release.tdnet.info/inbs/140120261218599649.pdf"
+        },
+        {
           "name": "satimo list",
           "url": "https://contents.xj-storage.jp/xcontents/AS71226/a90ef759/c4e7/403b/8096/5a78ba81a912/140120261023555340.pdf"
         },
@@ -97988,14 +98106,12 @@
         {
           "name": "satimo list",
           "url": "https://contents.xj-storage.jp/xcontents/AS71226/11457cb9/b53f/44df/8ad2/d28683c4156b/140120261118582408.pdf"
-        },
-        {
-          "name": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOUC1898S0Y6A111C2000000/"
         }
       ],
+      "affected_service": "開発・運用する専用サイト",
+      "service_aliases": [],
       "added_at": "2026-10-23T08:16:11+00:00",
-      "updated_at": "2026-11-18T15:16:38+00:00"
+      "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
       "id": "087570b014bbe67a",
@@ -115927,6 +116043,7 @@
     "aa7aa47af66d811b": "0e8787297a9ff464",
     "b60d1f8de8d4303b": "01e58553502850f8",
     "efa3c0f1559eed87": "02afd03c16b806d9",
+    "38b7e01b107e7fa7": "bc02553943f48343",
     "7daf0e2792d37f25": "6f75c587190a7da1",
     "63843e6e286f4c91": "6e3ef96c70be6891",
     "5538b4783dad5314": "88d72968d68b8b3b",
