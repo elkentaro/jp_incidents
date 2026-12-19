@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-19T00:21:51+00:00",
+  "updated_at": "2026-12-19T01:11:26+00:00",
   "total": 2523,
   "date_range": {
     "start": "2021-01-29",
@@ -3027,6 +3027,10 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261218599466.pdf"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/m3-overseas-subsidiaries-cyberattack-data-breach-gift-cards-100m-20261218/"
         }
       ],
       "affected_system": null,
@@ -3034,7 +3038,7 @@
       "affected_service": "医師パネルを活用した市場調査サービス",
       "service_aliases": [],
       "added_at": "2026-12-18T10:14:48+00:00",
-      "updated_at": "2026-12-18T21:14:37+00:00"
+      "updated_at": "2026-12-19T01:11:26+00:00"
     },
     {
       "id": "fbeccaaef0d69717",
@@ -18728,6 +18732,63 @@
       "updated_at": "2026-12-18T02:14:32+00:00"
     },
     {
+      "id": "6e3ef96c70be6891",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": "2026-12-03T15:00:00+00:00",
+      "organization": "エムスリー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 61650,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "ad2d558b4e511115",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
+            "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
+          ]
+        },
+        {
+          "incident_id": "f3f63fd0b354c9be",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
+            "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57078.html"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/120017"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "Point Club",
+      "service_aliases": [],
+      "added_at": "2026-12-07T02:16:25+00:00",
+      "updated_at": "2026-12-19T01:11:26+00:00"
+    },
+    {
       "id": "8311850b080ac186",
       "published_at": "2026-12-01T15:00:00+00:00",
       "disclosed_at": null,
@@ -19434,63 +19495,6 @@
       "service_aliases": [],
       "added_at": "2026-12-02T10:15:28+00:00",
       "updated_at": "2026-12-02T16:16:38+00:00"
-    },
-    {
-      "id": "6e3ef96c70be6891",
-      "published_at": "2026-12-01T15:00:00+00:00",
-      "disclosed_at": "2026-12-03T15:00:00+00:00",
-      "organization": "エムスリー",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": 61650,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "ad2d558b4e511115",
-          "relationship": "same_organization",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
-            "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
-          ]
-        },
-        {
-          "incident_id": "f3f63fd0b354c9be",
-          "relationship": "affected_by",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/",
-            "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/creansmaerd-point-services-data-breach-summary-20261206/"
-        },
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/m3-point-club-data-breach-61650-202612/"
-        },
-        {
-          "name": "Cybersecurity.jp",
-          "url": "https://cybersecurity-jp.com/news/120017"
-        },
-        {
-          "name": "ScanNetSecurity",
-          "url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57078.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "Point Club",
-      "service_aliases": [],
-      "added_at": "2026-12-07T02:16:25+00:00",
-      "updated_at": "2026-12-17T01:15:00+00:00"
     },
     {
       "id": "8c9c25922f46f5b1",
@@ -115486,11 +115490,11 @@
     "1ab3d4097c2748bd": "9fa62f7bc43145a4",
     "eabeef8122751e9d": "8132159128c70bb6",
     "532866f8c50536f2": "7cdda1ed966fa405",
-    "63843e6e286f4c91": "6e3ef96c70be6891",
     "aa7aa47af66d811b": "0e8787297a9ff464",
     "b60d1f8de8d4303b": "01e58553502850f8",
     "efa3c0f1559eed87": "02afd03c16b806d9",
     "7daf0e2792d37f25": "6f75c587190a7da1",
+    "63843e6e286f4c91": "6e3ef96c70be6891",
     "5538b4783dad5314": "88d72968d68b8b3b",
     "cfc1701c27ff92d9": "0a08a3f6bcd30b82",
     "e80bff11b2197b98": "d596ddaea3a9b78e",
