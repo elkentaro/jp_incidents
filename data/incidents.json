@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-20T09:14:24+00:00",
-  "total": 2569,
+  "updated_at": "2026-12-20T10:14:45+00:00",
+  "total": 2568,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-20"
@@ -290,7 +290,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 43
+      "count": 42
     },
     {
       "date": "2026-12-02",
@@ -371,31 +371,31 @@
   ],
   "incidents": [
     {
-      "id": "c40f448b6640ed4b",
+      "id": "e543184463ed1896",
       "published_at": "2026-12-19T15:00:00+00:00",
       "disclosed_at": null,
-      "organization": "Konami",
+      "organization": "やまだ屋",
       "incident_type": "data leak",
       "incident_categories": [
         "data leak",
         "unauthorized access"
       ],
-      "potential_records": 2240000,
+      "potential_records": 1300,
       "confidence": "medium",
-      "confidence_score": 50,
+      "confidence_score": 30,
       "related": [],
       "sources": [
         {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+          "name": "中国新聞デジタル",
+          "url": "https://www.chugoku-np.co.jp/articles/-/939493"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
-      "affected_service": "Konami Style",
+      "affected_service": "オンラインショップ",
       "service_aliases": [],
-      "added_at": "2026-12-20T07:14:25+00:00",
-      "updated_at": "2026-12-20T07:14:25+00:00"
+      "added_at": "2026-12-20T10:14:45+00:00",
+      "updated_at": "2026-12-20T10:14:45+00:00"
     },
     {
       "id": "080421a352639cde",
@@ -3912,10 +3912,24 @@
       ],
       "affected_system": null,
       "date_basis": "occurrence",
-      "affected_service": "コナミスタイル",
+      "affected_service": "コナミスタイル / Konami Style",
       "service_aliases": [],
+      "affected_services": [
+        "コナミスタイル",
+        "Konami Style"
+      ],
+      "service_details": [
+        {
+          "name": "コナミスタイル",
+          "aliases": []
+        },
+        {
+          "name": "Konami Style",
+          "aliases": []
+        }
+      ],
       "added_at": "2026-12-18T02:14:32+00:00",
-      "updated_at": "2026-12-19T12:14:48+00:00"
+      "updated_at": "2026-12-20T10:14:45+00:00"
     },
     {
       "id": "b4d62ee5c37deaf1",
@@ -10781,7 +10795,8 @@
       "organization": "ディスクユニオン",
       "incident_type": "data leak",
       "incident_categories": [
-        "data leak"
+        "data leak",
+        "unauthorized access"
       ],
       "potential_records": null,
       "confidence": "high",
@@ -10807,7 +10822,7 @@
       "affected_service": "ディスクユニオン・メンバーズニュース配信",
       "service_aliases": [],
       "added_at": "2026-12-19T13:15:26+00:00",
-      "updated_at": "2026-12-19T13:15:26+00:00"
+      "updated_at": "2026-12-20T10:14:45+00:00"
     },
     {
       "id": "26d00574325f561c",
@@ -21676,6 +21691,10 @@
         {
           "name": "東洋大学",
           "url": "https://www.toyo.ac.jp/news/20261216-20828.html"
+        },
+        {
+          "name": "www.toyo.ac.jp",
+          "url": "https://www.toyo.ac.jp/nyushi/news/2026/20261216_02/"
         }
       ],
       "affected_system": null,
@@ -21683,7 +21702,7 @@
       "affected_service": "高校教員マイページ",
       "service_aliases": [],
       "added_at": "2026-12-20T07:14:25+00:00",
-      "updated_at": "2026-12-20T07:14:25+00:00"
+      "updated_at": "2026-12-20T10:14:45+00:00"
     },
     {
       "id": "4146cd634ab80c4f",
@@ -21942,33 +21961,6 @@
       "service_aliases": [],
       "added_at": "2026-12-01T04:16:18+00:00",
       "updated_at": "2026-12-02T16:16:38+00:00"
-    },
-    {
-      "id": "7ae2e351378b39fb",
-      "published_at": "2026-11-30T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "東洋大学",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 4500,
-      "confidence": "high",
-      "confidence_score": 90,
-      "related": [],
-      "sources": [
-        {
-          "name": "www.toyo.ac.jp",
-          "url": "https://www.toyo.ac.jp/nyushi/news/2026/20261216_02/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "高校教員マイページ",
-      "service_aliases": [],
-      "added_at": "2026-12-17T15:15:19+00:00",
-      "updated_at": "2026-12-17T15:15:19+00:00"
     },
     {
       "id": "7eab5262f2d98dec",
@@ -117532,10 +117524,12 @@
     "497516621efc79c2": "bc565046df2e88d6",
     "c5b12d5da9f4290f": "bc565046df2e88d6",
     "b4ddb9afcf984268": "bc565046df2e88d6",
+    "c40f448b6640ed4b": "a773aa58bd9d3c16",
     "3f04063ef515076c": "7c56cb6081e06439",
     "61219f82718a20be": "e42e9a81358bb0c8",
     "ae3a089e043e2b07": "ca35872041127442",
     "910809cd1ec196fa": "ca35872041127442",
-    "eadfbe956abd5c86": "312b1be1ccba0a0b"
+    "eadfbe956abd5c86": "312b1be1ccba0a0b",
+    "7ae2e351378b39fb": "39bf20e163ed51b4"
   }
 }
