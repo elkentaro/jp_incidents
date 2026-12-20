@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-20T06:15:11+00:00",
-  "total": 2561,
+  "updated_at": "2026-12-20T07:14:25+00:00",
+  "total": 2564,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-19"
+    "end": "2026-12-20"
   },
   "daily_counts_90d": [
     {
@@ -290,7 +290,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 42
+      "count": 43
     },
     {
       "date": "2026-12-02",
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-15",
-      "count": 24
+      "count": 25
     },
     {
       "date": "2026-12-16",
@@ -366,10 +366,37 @@
     },
     {
       "date": "2026-12-20",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "c40f448b6640ed4b",
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "Konami",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2240000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "Konami Style",
+      "service_aliases": [],
+      "added_at": "2026-12-20T07:14:25+00:00",
+      "updated_at": "2026-12-20T07:14:25+00:00"
+    },
     {
       "id": "080421a352639cde",
       "published_at": "2026-12-18T15:00:00+00:00",
@@ -731,12 +758,16 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/09aaf1462445e4479e1de54c935fcd1f36109c46"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-18T16:14:33+00:00",
-      "updated_at": "2026-12-20T06:15:11+00:00"
+      "updated_at": "2026-12-20T07:14:25+00:00"
     },
     {
       "id": "201eb8d0358a984a",
@@ -1511,6 +1542,50 @@
       "updated_at": "2026-12-19T13:15:26+00:00"
     },
     {
+      "id": "d3b029604a3e5033",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "四国ガス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "ae27074a53a1dd05",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/973d4a98b2c7998e1bedcf7200a0fc4bd8994a50",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/973d4a98b2c7998e1bedcf7200a0fc4bd8994a50"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.shikoku-gas.co.jp/company/press/252.pdf"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/973d4a98b2c7998e1bedcf7200a0fc4bd8994a50"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261218de93990"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ガポタ",
+      "service_aliases": [],
+      "added_at": "2026-12-19T13:15:26+00:00",
+      "updated_at": "2026-12-20T07:14:25+00:00"
+    },
+    {
       "id": "dce5570ed171a599",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": "2026-12-17T15:00:00+00:00",
@@ -1966,42 +2041,6 @@
       "updated_at": "2026-12-19T10:14:40+00:00"
     },
     {
-      "id": "d3b029604a3e5033",
-      "published_at": "2026-12-17T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "四国ガス",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "ae27074a53a1dd05",
-          "relationship": "affected_by",
-          "evidence_url": "https://news.yahoo.co.jp/articles/973d4a98b2c7998e1bedcf7200a0fc4bd8994a50",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/973d4a98b2c7998e1bedcf7200a0fc4bd8994a50"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/973d4a98b2c7998e1bedcf7200a0fc4bd8994a50"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "affected_service": "ガポタ",
-      "service_aliases": [],
-      "added_at": "2026-12-19T13:15:26+00:00",
-      "updated_at": "2026-12-19T13:15:26+00:00"
-    },
-    {
       "id": "efa5573be0c95f20",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -2031,6 +2070,10 @@
         {
           "name": "NHKニュース",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xS3ZLUFl2VmI5aDZyMVF2YjlXWjdjVzUzendDeDBDZm1iMXVZU3A1WWZkNTNXQzR5aEdLVVBOak84UXhiWGI0b2xlYnhTQjJIV0RwZ0dFV2FvVGxXUWtR?oc=5"
+        },
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3169397?display=1"
         }
       ],
       "affected_system": null,
@@ -2038,7 +2081,7 @@
       "affected_service": "マイナンバーカード普及事業",
       "service_aliases": [],
       "added_at": "2026-12-19T07:14:36+00:00",
-      "updated_at": "2026-12-19T10:14:40+00:00"
+      "updated_at": "2026-12-20T07:14:25+00:00"
     },
     {
       "id": "f33428b24a8e7ef3",
@@ -2303,6 +2346,10 @@
         {
           "name": "上越妙高タウン情報",
           "url": "https://joetsu.yukiguni.town/l-news/345151/"
+        },
+        {
+          "name": "新潟日報",
+          "url": "https://www.niigata-nippo.co.jp/articles/-/964916"
         }
       ],
       "affected_system": null,
@@ -2310,7 +2357,7 @@
       "affected_service": "放課後児童クラブの連絡用アプリ",
       "service_aliases": [],
       "added_at": "2026-12-19T10:14:40+00:00",
-      "updated_at": "2026-12-19T10:14:40+00:00"
+      "updated_at": "2026-12-20T07:14:25+00:00"
     },
     {
       "id": "02ea2673cddd363c",
@@ -2751,6 +2798,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/67ebbddd04f577fccca0cb323a6c4bd58592d6c0"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/bc8163dd2e10e8825bde7dfa192c5c043538c921"
         }
       ],
       "affected_system": null,
@@ -2759,7 +2810,7 @@
       "service_aliases": [],
       "upstream_status": "unknown",
       "added_at": "2026-12-17T22:16:19+00:00",
-      "updated_at": "2026-12-19T12:14:48+00:00"
+      "updated_at": "2026-12-20T07:14:25+00:00"
     },
     {
       "id": "fe5f3d9a5fa8ed7b",
@@ -4018,6 +4069,14 @@
         {
           "name": "legalagent list",
           "url": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/nojima-mobile-member-data-breach-18480000-20261218/"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/"
         }
       ],
       "affected_system": null,
@@ -4025,7 +4084,7 @@
       "affected_service": "社内データ分析用システム",
       "service_aliases": [],
       "added_at": "2026-12-19T13:15:26+00:00",
-      "updated_at": "2026-12-19T13:15:26+00:00"
+      "updated_at": "2026-12-20T07:14:25+00:00"
     },
     {
       "id": "f152df4ae8decb63",
@@ -4588,6 +4647,42 @@
       "service_aliases": [],
       "added_at": "2026-12-17T01:15:00+00:00",
       "updated_at": "2026-12-18T02:14:32+00:00"
+    },
+    {
+      "id": "6f260edf65479e1b",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": "2026-12-14T15:00:00+00:00",
+      "organization": "コンドーテック",
+      "incident_type": "ransomware",
+      "incident_categories": [
+        "ransomware",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "17f68e95742d840e",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/kondotec-tsurikata-idcf-ransomware-data-loss-202612/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/kondotec-tsurikata-idcf-ransomware-data-loss-202612/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/kondotec-tsurikata-idcf-ransomware-data-loss-202612/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "吊り具点検サイト「ツリカタ」",
+      "service_aliases": [],
+      "added_at": "2026-12-20T07:14:25+00:00",
+      "updated_at": "2026-12-20T07:14:25+00:00"
     },
     {
       "id": "779310806f91b3db",
@@ -6766,6 +6861,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/121016"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.dospara.co.jp/event/info-261216.html"
         }
       ],
       "affected_system": null,
@@ -6773,7 +6872,7 @@
       "affected_service": "ドスパラ",
       "service_aliases": [],
       "added_at": "2026-12-18T10:14:48+00:00",
-      "updated_at": "2026-12-18T10:14:48+00:00"
+      "updated_at": "2026-12-20T07:14:25+00:00"
     },
     {
       "id": "972181a4647785da",
@@ -11131,6 +11230,37 @@
       "updated_at": "2026-12-12T10:16:16+00:00"
     },
     {
+      "id": "cfec690e477966e8",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "クロスプラス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 89040,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.crossplus.co.jp/wp/wp-content/uploads/2026/12/%E5%BD%93%E7%A4%BEEC%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261215597049.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "クロスプラスオンラインストア",
+      "service_aliases": [],
+      "added_at": "2026-12-15T08:16:40+00:00",
+      "updated_at": "2026-12-20T07:14:25+00:00"
+    },
+    {
       "id": "ec27cdc935c8e7f0",
       "published_at": "2026-12-08T15:00:00+00:00",
       "disclosed_at": null,
@@ -11246,33 +11376,6 @@
       "service_aliases": [],
       "added_at": "2026-12-18T23:14:39+00:00",
       "updated_at": "2026-12-18T23:14:39+00:00"
-    },
-    {
-      "id": "cfec690e477966e8",
-      "published_at": "2026-12-08T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "クロスプラス",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 89040,
-      "confidence": "high",
-      "confidence_score": 80,
-      "related": [],
-      "sources": [
-        {
-          "name": "日本取引所グループ TDnet / JPX TDnet",
-          "url": "https://www.release.tdnet.info/inbs/140120261215597049.pdf"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "クロスプラスオンラインストア",
-      "service_aliases": [],
-      "added_at": "2026-12-15T08:16:40+00:00",
-      "updated_at": "2026-12-15T08:16:40+00:00"
     },
     {
       "id": "13b61d9595bbc2be",
@@ -12248,6 +12351,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/121119"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/jmty-data-breach-9351-saved-search-20261218/"
         }
       ],
       "affected_system": null,
@@ -12255,7 +12362,7 @@
       "affected_service": "新着通知の検索条件保存機能",
       "service_aliases": [],
       "added_at": "2026-12-19T12:14:48+00:00",
-      "updated_at": "2026-12-20T06:15:11+00:00"
+      "updated_at": "2026-12-20T07:14:25+00:00"
     },
     {
       "id": "b59adf2c9ee62b66",
@@ -21326,6 +21433,33 @@
       "service_aliases": [],
       "added_at": "2026-12-04T10:14:51+00:00",
       "updated_at": "2026-12-05T02:14:47+00:00"
+    },
+    {
+      "id": "39bf20e163ed51b4",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東洋大学",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 4500,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "東洋大学",
+          "url": "https://www.toyo.ac.jp/news/20261216-20828.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "高校教員マイページ",
+      "service_aliases": [],
+      "added_at": "2026-12-20T07:14:25+00:00",
+      "updated_at": "2026-12-20T07:14:25+00:00"
     },
     {
       "id": "4146cd634ab80c4f",
@@ -33208,6 +33342,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/121119"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/jmty-data-breach-9351-saved-search-20261218/"
         }
       ],
       "affected_system": null,
@@ -33215,7 +33353,7 @@
       "affected_service": "本人確認機能",
       "service_aliases": [],
       "added_at": "2026-12-19T12:14:48+00:00",
-      "updated_at": "2026-12-20T06:15:11+00:00"
+      "updated_at": "2026-12-20T07:14:25+00:00"
     },
     {
       "id": "c1063fe52dd6a95a",
@@ -110999,6 +111137,14 @@
           ]
         },
         {
+          "incident_id": "6f260edf65479e1b",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/kondotec-tsurikata-idcf-ransomware-data-loss-202612/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/kondotec-tsurikata-idcf-ransomware-data-loss-202612/"
+          ]
+        },
+        {
           "incident_id": "8782ffffcb4a4ef9",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/tsuji-culinary-school-idcf-ransomware-photo-data-loss-2026/",
@@ -111155,7 +111301,7 @@
       "affected_system": "IDCF cloud · East Japan region 1",
       "date_basis": "existing_record",
       "added_at": "2026-10-19T15:15:09+00:00",
-      "updated_at": "2026-12-10T10:16:48+00:00"
+      "updated_at": "2026-12-20T07:14:25+00:00"
     },
     {
       "id": "22f2beedd630c831",
