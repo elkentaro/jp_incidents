@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-21T08:14:47+00:00",
-  "total": 2595,
+  "updated_at": "2026-12-21T09:14:30+00:00",
+  "total": 2598,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-21"
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 58
+      "count": 59
     },
     {
       "date": "2026-12-19",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-21",
-      "count": 1
+      "count": 3
     }
   ],
   "incidents": [
@@ -445,6 +445,71 @@
       "service_aliases": [],
       "added_at": "2026-12-21T08:14:47+00:00",
       "updated_at": "2026-12-21T08:14:47+00:00"
+    },
+    {
+      "id": "54691707d5715fb1",
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "G.FLEX",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/gflex-flexcrm-unauthorized-access-data-breach-20261218/"
+        },
+        {
+          "name": "www.gflex.co.jp",
+          "url": "https://www.gflex.co.jp/news/news-261218/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "FlexCRM",
+      "service_aliases": [],
+      "added_at": "2026-12-21T09:14:30+00:00",
+      "updated_at": "2026-12-21T09:14:30+00:00"
+    },
+    {
+      "id": "e9d842d871004d4f",
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "八十二長野銀行",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 45000,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "f764fcd74c2c165e",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkinonline.com/article/449671",
+          "evidence_urls": [
+            "https://www.nikkinonline.com/article/449671"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ニッキンONLINE",
+          "url": "https://www.nikkinonline.com/article/449671"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-21T09:14:30+00:00",
+      "updated_at": "2026-12-21T09:14:30+00:00"
     },
     {
       "id": "e543184463ed1896",
@@ -1634,6 +1699,42 @@
       "updated_at": "2026-12-19T05:14:39+00:00"
     },
     {
+      "id": "bbfed7032bc9b07d",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "奈良県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 3,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "f28129ec94668f11",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.nara.lg.jp/n067/p015063.html",
+          "evidence_urls": [
+            "https://www.pref.nara.lg.jp/n067/p015063.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "奈良県 / Nara",
+          "url": "https://www.pref.nara.lg.jp/n067/p015063.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "介護生産性向上総合相談センター運営事業",
+      "service_aliases": [],
+      "added_at": "2026-12-21T09:14:30+00:00",
+      "updated_at": "2026-12-21T09:14:30+00:00"
+    },
+    {
       "id": "bd5585a036072782",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -1998,6 +2099,14 @@
           "evidence_urls": [
             "https://www.pref.shimane.lg.jp/press_release/2026/emul8jcbkgfw.html"
           ]
+        },
+        {
+          "incident_id": "bbfed7032bc9b07d",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.nara.lg.jp/n067/p015063.html",
+          "evidence_urls": [
+            "https://www.pref.nara.lg.jp/n067/p015063.html"
+          ]
         }
       ],
       "sources": [
@@ -2013,7 +2122,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-19T03:14:46+00:00",
-      "updated_at": "2026-12-19T14:14:32+00:00"
+      "updated_at": "2026-12-21T09:14:30+00:00"
     },
     {
       "id": "f51dbd847e37ca97",
@@ -5542,7 +5651,7 @@
         "data leak",
         "unauthorized access"
       ],
-      "potential_records": null,
+      "potential_records": 3000000,
       "confidence": "high",
       "confidence_score": 90,
       "related": [],
@@ -5566,6 +5675,10 @@
         {
           "name": "BigGo ファイナンス",
           "url": "https://finance.biggo.jp/news/21649467-802a-4728-90af-a1bf58cb4317"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121191"
         }
       ],
       "affected_system": null,
@@ -5575,7 +5688,7 @@
         "イーホン"
       ],
       "added_at": "2026-12-17T01:15:00+00:00",
-      "updated_at": "2026-12-21T01:15:51+00:00"
+      "updated_at": "2026-12-21T09:14:30+00:00"
     },
     {
       "id": "8212a8692f8e3743",
@@ -14641,6 +14754,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/121089"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news018.html"
         }
       ],
       "affected_system": null,
@@ -14667,7 +14784,7 @@
         }
       ],
       "added_at": "2026-12-17T14:15:20+00:00",
-      "updated_at": "2026-12-19T09:14:54+00:00"
+      "updated_at": "2026-12-21T09:14:30+00:00"
     },
     {
       "id": "4a7ff997aaf44170",
@@ -23346,6 +23463,38 @@
       "updated_at": "2026-12-01T22:16:11+00:00"
     },
     {
+      "id": "c305aa5966671003",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": "2026-12-08T15:00:00+00:00",
+      "organization": "株式会社ADWAYS DEEE",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 143000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "de805aa8c4cf09a4",
+          "relationship": "affects",
+          "evidence_url": "https://www.istyle.co.jp/news/info/2026/12/1218.html",
+          "evidence_urls": [
+            "https://www.istyle.co.jp/news/info/2026/12/1218.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "adways-deee.net",
+          "url": "https://adways-deee.net/important/article261209"
+        }
+      ],
+      "added_at": "2026-12-21T08:14:47+00:00",
+      "updated_at": "2026-12-21T09:14:30+00:00"
+    },
+    {
       "id": "c508581e78eb0cd0",
       "published_at": "2026-11-30T15:00:00+00:00",
       "disclosed_at": "2026-12-02T15:00:00+00:00",
@@ -24031,38 +24180,6 @@
       "service_aliases": [],
       "added_at": "2026-12-04T07:16:23+00:00",
       "updated_at": "2026-12-04T07:16:23+00:00"
-    },
-    {
-      "id": "c305aa5966671003",
-      "published_at": "2026-11-30T15:00:00+00:00",
-      "disclosed_at": "2026-12-08T15:00:00+00:00",
-      "organization": "株式会社ADWAYS DEEE",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 143000,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "de805aa8c4cf09a4",
-          "relationship": "affects",
-          "evidence_url": "https://www.istyle.co.jp/news/info/2026/12/1218.html",
-          "evidence_urls": [
-            "https://www.istyle.co.jp/news/info/2026/12/1218.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "adways-deee.net",
-          "url": "https://adways-deee.net/important/article261209"
-        }
-      ],
-      "added_at": "2026-12-21T08:14:47+00:00",
-      "updated_at": "2026-12-21T08:14:47+00:00"
     },
     {
       "id": "cd600d1e613dc7d6",
@@ -113202,7 +113319,16 @@
       "potential_records": 34,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "e9d842d871004d4f",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkinonline.com/article/449671",
+          "evidence_urls": [
+            "https://www.nikkinonline.com/article/449671"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "satimo list",
@@ -113234,7 +113360,7 @@
         }
       ],
       "added_at": "2026-10-20T00:15:35+00:00",
-      "updated_at": "2026-12-06T13:17:31+00:00"
+      "updated_at": "2026-12-21T09:14:30+00:00"
     },
     {
       "id": "10b632dbac87cb2a",
