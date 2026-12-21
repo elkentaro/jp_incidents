@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-21T09:14:30+00:00",
-  "total": 2598,
+  "updated_at": "2026-12-21T10:14:33+00:00",
+  "total": 2599,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-21"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-21",
-      "count": 3
+      "count": 4
     }
   ],
   "incidents": [
@@ -476,6 +476,42 @@
       "service_aliases": [],
       "added_at": "2026-12-21T09:14:30+00:00",
       "updated_at": "2026-12-21T09:14:30+00:00"
+    },
+    {
+      "id": "5a5ccab439b32a79",
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "大和証券",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "b9ad267832dfcb4c",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUB212DH0R21C26A2000000/?n_cid=SNSTW001&n_tw=1797827833",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUB212DH0R21C26A2000000/?n_cid=SNSTW001&n_tw=1797827833"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.nikkei.com",
+          "url": "https://www.nikkei.com/article/DGXZQOUB212DH0R21C26A2000000/?n_cid=SNSTW001&n_tw=1797827833"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "ファンドラップ",
+      "service_aliases": [],
+      "added_at": "2026-12-21T10:14:33+00:00",
+      "updated_at": "2026-12-21T10:14:33+00:00"
     },
     {
       "id": "e9d842d871004d4f",
@@ -4718,7 +4754,6 @@
       "incident_type": "data leak",
       "incident_categories": [
         "data leak",
-        "ransomware",
         "unauthorized access"
       ],
       "potential_records": null,
@@ -4808,7 +4843,7 @@
         }
       ],
       "added_at": "2026-12-17T11:15:24+00:00",
-      "updated_at": "2026-12-19T12:14:48+00:00"
+      "updated_at": "2026-12-21T10:14:33+00:00"
     },
     {
       "id": "e4d10a2e7b1d686c",
@@ -4882,6 +4917,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC210TG0R21C26A2000000/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/11648d912392f1b7ef02b56a90584dfb2b0a45ea"
         }
       ],
       "affected_system": null,
@@ -4889,7 +4928,7 @@
       "affected_service": "社内データ分析用システム",
       "service_aliases": [],
       "added_at": "2026-12-19T13:15:26+00:00",
-      "updated_at": "2026-12-21T08:14:47+00:00"
+      "updated_at": "2026-12-21T10:14:33+00:00"
     },
     {
       "id": "f152df4ae8decb63",
@@ -15599,6 +15638,10 @@
       ],
       "sources": [
         {
+          "name": "satimo list",
+          "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf?la=ja-JP"
+        },
+        {
           "name": "株式会社アクト",
           "url": "https://act1.co.jp/2026-12-08-09/"
         },
@@ -15609,10 +15652,6 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/sompo-japan-scala-i-entry-data-breach-20261207/"
-        },
-        {
-          "name": "satimo list",
-          "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf?la=ja-JP"
         }
       ],
       "affected_system": null,
@@ -114204,6 +114243,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "5a5ccab439b32a79",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUB212DH0R21C26A2000000/?n_cid=SNSTW001&n_tw=1797827833",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUB212DH0R21C26A2000000/?n_cid=SNSTW001&n_tw=1797827833"
+          ]
+        },
+        {
           "incident_id": "de4fa38ca8fe407b",
           "relationship": "affected_by",
           "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/10/27/56573.html",
@@ -114239,7 +114286,7 @@
         }
       ],
       "added_at": "2026-10-27T00:15:41+00:00",
-      "updated_at": "2026-12-09T19:34:29+00:00"
+      "updated_at": "2026-12-21T10:14:33+00:00"
     },
     {
       "id": "c5f2c880068ece17",
