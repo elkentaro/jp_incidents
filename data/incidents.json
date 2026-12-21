@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-21T11:14:24+00:00",
-  "total": 2600,
+  "updated_at": "2026-12-21T12:14:58+00:00",
+  "total": 2607,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-21"
@@ -322,7 +322,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 31
+      "count": 32
     },
     {
       "date": "2026-12-11",
@@ -350,11 +350,11 @@
     },
     {
       "date": "2026-12-17",
-      "count": 28
+      "count": 29
     },
     {
       "date": "2026-12-18",
-      "count": 59
+      "count": 62
     },
     {
       "date": "2026-12-19",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-21",
-      "count": 4
+      "count": 6
     }
   ],
   "incidents": [
@@ -478,6 +478,33 @@
       "updated_at": "2026-12-21T09:14:30+00:00"
     },
     {
+      "id": "5b8a3540f2cc8c21",
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社ベーシック",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261221500200.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ferret One",
+      "service_aliases": [],
+      "added_at": "2026-12-21T12:14:58+00:00",
+      "updated_at": "2026-12-21T12:14:58+00:00"
+    },
+    {
       "id": "5a5ccab439b32a79",
       "published_at": "2026-12-20T15:00:00+00:00",
       "disclosed_at": null,
@@ -504,6 +531,10 @@
         {
           "name": "www.nikkei.com",
           "url": "https://www.nikkei.com/article/DGXZQOUB212DH0R21C26A2000000/?n_cid=SNSTW001&n_tw=1797827833"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUB212DH0R21C26A2000000/"
         }
       ],
       "affected_system": null,
@@ -511,7 +542,39 @@
       "affected_service": "ファンドラップ",
       "service_aliases": [],
       "added_at": "2026-12-21T10:14:33+00:00",
-      "updated_at": "2026-12-21T10:14:33+00:00"
+      "updated_at": "2026-12-21T12:14:58+00:00"
+    },
+    {
+      "id": "84b970fbd5fbf7e7",
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ＣＡＤＡ株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 8166,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "98cfe7bddb6192a1",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.yamanashi.jp/release/shogai-fks/0812/moderu0812.html",
+          "evidence_urls": [
+            "https://www.pref.yamanashi.jp/release/shogai-fks/0812/moderu0812.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.mdv.co.jp",
+          "url": "https://www.mdv.co.jp/press/2026/detail_2772.html"
+        }
+      ],
+      "added_at": "2026-12-21T12:14:58+00:00",
+      "updated_at": "2026-12-21T12:14:58+00:00"
     },
     {
       "id": "e9d842d871004d4f",
@@ -2049,6 +2112,59 @@
       "updated_at": "2026-12-20T07:14:25+00:00"
     },
     {
+      "id": "d8333cdda9221667",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "JR東日本",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 150268,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "JR東日本 / JR East",
+          "url": "https://www.jreast.co.jp/press/2026/20261221_ho02.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "JRE MALL",
+      "service_aliases": [],
+      "added_at": "2026-12-21T12:14:58+00:00",
+      "updated_at": "2026-12-21T12:14:58+00:00"
+    },
+    {
+      "id": "da1c71165f7c2347",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": "2026-12-17T15:00:00+00:00",
+      "organization": "TIS西日本",
+      "incident_type": "ransomware",
+      "incident_categories": [
+        "ransomware"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/tis-west-japan-rabbitmail-ransomware-service-suspension-20261218/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "らびっとめーる",
+      "service_aliases": [],
+      "added_at": "2026-12-21T12:14:58+00:00",
+      "updated_at": "2026-12-21T12:14:58+00:00"
+    },
+    {
       "id": "dce5570ed171a599",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": "2026-12-17T15:00:00+00:00",
@@ -2250,6 +2366,42 @@
       "service_aliases": [],
       "added_at": "2026-12-21T01:15:51+00:00",
       "updated_at": "2026-12-21T01:15:51+00:00"
+    },
+    {
+      "id": "f5c120c5e0dfd5dd",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "大和証券",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "b9ad267832dfcb4c",
+          "relationship": "same_organization",
+          "evidence_url": "https://ssl4.eir-parts.net/doc/8601/tdnet/2931807/00.pdf",
+          "evidence_urls": [
+            "https://ssl4.eir-parts.net/doc/8601/tdnet/2931807/00.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ssl4.eir-parts.net",
+          "url": "https://ssl4.eir-parts.net/doc/8601/tdnet/2931807/00.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "ダイワファンドラップオンライン",
+      "service_aliases": [],
+      "added_at": "2026-12-21T12:14:58+00:00",
+      "updated_at": "2026-12-21T12:14:58+00:00"
     },
     {
       "id": "f790f3f6d960ac42",
@@ -3469,6 +3621,40 @@
       "service_aliases": [],
       "added_at": "2026-12-18T21:14:37+00:00",
       "updated_at": "2026-12-18T21:14:37+00:00"
+    },
+    {
+      "id": "98cfe7bddb6192a1",
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "山梨県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "84b970fbd5fbf7e7",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.yamanashi.jp/release/shogai-fks/0812/moderu0812.html",
+          "evidence_urls": [
+            "https://www.pref.yamanashi.jp/release/shogai-fks/0812/moderu0812.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "山梨県 / Yamanashi",
+          "url": "https://www.pref.yamanashi.jp/release/shogai-fks/0812/moderu0812.html"
+        }
+      ],
+      "affected_service": "重度心身障害者医療費後払いモデル事業",
+      "service_aliases": [],
+      "added_at": "2026-12-21T12:14:58+00:00",
+      "updated_at": "2026-12-21T12:14:58+00:00"
     },
     {
       "id": "a6e77b1011c56af2",
@@ -7570,7 +7756,7 @@
         "data leak",
         "unauthorized access"
       ],
-      "potential_records": 388000,
+      "potential_records": 1760000,
       "confidence": "medium",
       "confidence_score": 50,
       "related": [
@@ -7591,6 +7777,10 @@
         {
           "name": "legalagent list",
           "url": "https://www.cainz.co.jp/news/19318/"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uLUZwbVRNYkNxaVd2cXpmTEk0eENWWk9fdjMzd3pyTHN3OUoyN2F3ei1lX1Z6Q0NxTk85SGJycmtPQ1NGTGhwYTFNU0N6a2RsdVowNnI0bGFNRzBWeHVuSGJ6cFNOWVJZNVVGRQ?oc=5"
         }
       ],
       "affected_system": null,
@@ -7598,7 +7788,7 @@
       "affected_service": "会員サイト",
       "service_aliases": [],
       "added_at": "2026-12-14T10:22:48+00:00",
-      "updated_at": "2026-12-15T08:16:40+00:00"
+      "updated_at": "2026-12-21T12:14:58+00:00"
     },
     {
       "id": "b7056fc57d8f489c",
@@ -10883,6 +11073,42 @@
       "updated_at": "2026-12-18T03:14:22+00:00"
     },
     {
+      "id": "477d69a11b0582a2",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "リブインコンフォート",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "e9ceeecacd3ab400",
+          "relationship": "affected_by",
+          "evidence_url": "https://shop.liveincomfort.co.jp/blog/2026/12/16/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E3%83%A1%E3%83%BC%E3%83%AB%E9%85%8D%E4%BF%A1%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB/",
+          "evidence_urls": [
+            "https://shop.liveincomfort.co.jp/blog/2026/12/16/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E3%83%A1%E3%83%BC%E3%83%AB%E9%85%8D%E4%BF%A1%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "shop.liveincomfort.co.jp",
+          "url": "https://shop.liveincomfort.co.jp/blog/2026/12/16/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E3%83%A1%E3%83%BC%E3%83%AB%E9%85%8D%E4%BF%A1%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "メール配信",
+      "service_aliases": [],
+      "added_at": "2026-12-21T12:14:58+00:00",
+      "updated_at": "2026-12-21T12:14:58+00:00"
+    },
+    {
       "id": "47ba438bf0051f03",
       "published_at": "2026-12-09T15:00:00+00:00",
       "disclosed_at": null,
@@ -12018,6 +12244,10 @@
         {
           "name": "legalagent list",
           "url": "https://diskunion.net/news/detail/4770"
+        },
+        {
+          "name": "diskunion.net",
+          "url": "https://diskunion.net/news/detail/5153"
         }
       ],
       "affected_system": null,
@@ -12025,7 +12255,7 @@
       "affected_service": "ディスクユニオン・メンバーズニュース配信",
       "service_aliases": [],
       "added_at": "2026-12-19T13:15:26+00:00",
-      "updated_at": "2026-12-20T10:14:45+00:00"
+      "updated_at": "2026-12-21T12:14:58+00:00"
     },
     {
       "id": "26d00574325f561c",
@@ -16515,6 +16745,14 @@
           ]
         },
         {
+          "incident_id": "477d69a11b0582a2",
+          "relationship": "affects",
+          "evidence_url": "https://shop.liveincomfort.co.jp/blog/2026/12/16/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E3%83%A1%E3%83%BC%E3%83%AB%E9%85%8D%E4%BF%A1%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB/",
+          "evidence_urls": [
+            "https://shop.liveincomfort.co.jp/blog/2026/12/16/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E3%83%A1%E3%83%BC%E3%83%AB%E9%85%8D%E4%BF%A1%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB/"
+          ]
+        },
+        {
           "incident_id": "4d66b2d3003d0717",
           "relationship": "affects",
           "evidence_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQkRXbXlKQ0tNY0pTMmljM0pzcEFEcGdIdGNSWkIxRE11ZEFDY2phc1dFVEQtbGlDZEhfMGp2Y0NjUW9rQWlwb0pPT3kwVkd1Qm01VHozWU00TjIyQTc3Y3AtZUNLU0oyS3dvU2ZyY1g2T2JKX1R6bUZBak1DLUtsMWhVWEd6cktucjk5RTV6X1pzX21qWmNUN3JleVpLSnRkeW5KMVM5Vzc?oc=5",
@@ -16614,7 +16852,7 @@
         }
       ],
       "added_at": "2026-12-08T02:21:47+00:00",
-      "updated_at": "2026-12-21T08:14:47+00:00"
+      "updated_at": "2026-12-21T12:14:58+00:00"
     },
     {
       "id": "71ed073a42f080a5",
@@ -114321,6 +114559,14 @@
           "evidence_urls": [
             "https://scan.netsecurity.ne.jp/article/2026/10/27/56573.html"
           ]
+        },
+        {
+          "incident_id": "f5c120c5e0dfd5dd",
+          "relationship": "same_organization",
+          "evidence_url": "https://ssl4.eir-parts.net/doc/8601/tdnet/2931807/00.pdf",
+          "evidence_urls": [
+            "https://ssl4.eir-parts.net/doc/8601/tdnet/2931807/00.pdf"
+          ]
         }
       ],
       "sources": [
@@ -114350,7 +114596,7 @@
         }
       ],
       "added_at": "2026-10-27T00:15:41+00:00",
-      "updated_at": "2026-12-21T10:14:33+00:00"
+      "updated_at": "2026-12-21T12:14:58+00:00"
     },
     {
       "id": "c5f2c880068ece17",
