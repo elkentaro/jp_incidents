@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-21T02:15:15+00:00",
-  "total": 2585,
+  "updated_at": "2026-12-21T03:14:36+00:00",
+  "total": 2589,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-20"
@@ -182,7 +182,7 @@
     },
     {
       "date": "2026-11-05",
-      "count": 62
+      "count": 63
     },
     {
       "date": "2026-11-06",
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 26
+      "count": 27
     },
     {
       "date": "2026-12-17",
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 57
+      "count": 59
     },
     {
       "date": "2026-12-19",
@@ -1102,6 +1102,42 @@
       "service_aliases": [],
       "added_at": "2026-12-17T23:15:36+00:00",
       "updated_at": "2026-12-17T23:15:36+00:00"
+    },
+    {
+      "id": "75b6f5c3bf219877",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "津エアポートライン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "2ede78984f4155a5",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/airportline-meitetsucom-data-breach-risk-317512/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/airportline-meitetsucom-data-breach-risk-317512/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/airportline-meitetsucom-data-breach-risk-317512/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "公式サイトの乗船券予約受付・発券システム",
+      "service_aliases": [],
+      "added_at": "2026-12-21T03:14:36+00:00",
+      "updated_at": "2026-12-21T03:14:36+00:00"
     },
     {
       "id": "7f0f896b150936a3",
@@ -2461,6 +2497,39 @@
       ],
       "added_at": "2026-12-21T02:15:15+00:00",
       "updated_at": "2026-12-21T02:15:15+00:00"
+    },
+    {
+      "id": "2ede78984f4155a5",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社メイテツコム",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "75b6f5c3bf219877",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/airportline-meitetsucom-data-breach-risk-317512/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/airportline-meitetsucom-data-breach-risk-317512/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/airportline-meitetsucom-data-breach-risk-317512/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-21T03:14:36+00:00",
+      "updated_at": "2026-12-21T03:14:36+00:00"
     },
     {
       "id": "621e3d26fae0d737",
@@ -4578,6 +4647,10 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC210TG0R21C26A2000000/"
         }
       ],
       "affected_system": null,
@@ -4585,7 +4658,7 @@
       "affected_service": "社内データ分析用システム",
       "service_aliases": [],
       "added_at": "2026-12-19T13:15:26+00:00",
-      "updated_at": "2026-12-20T07:14:25+00:00"
+      "updated_at": "2026-12-21T03:14:36+00:00"
     },
     {
       "id": "f152df4ae8decb63",
@@ -4924,6 +4997,33 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-17T15:15:19+00:00",
       "updated_at": "2026-12-20T08:14:51+00:00"
+    },
+    {
+      "id": "204d57aaaba1af64",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": "2026-12-17T15:00:00+00:00",
+      "organization": "シャディ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/shaddy-gift-mall-cyberattack-data-breach-risk-20261218/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "シャディギフトモール",
+      "service_aliases": [],
+      "added_at": "2026-12-21T03:14:36+00:00",
+      "updated_at": "2026-12-21T03:14:36+00:00"
     },
     {
       "id": "5790a8b393920e8e",
@@ -27341,16 +27441,53 @@
           "url": "https://longrun.biz/important/1268/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://longrun.biz/important/1242/"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://longrun.biz/important/1230/"
+        },
+        {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57107.html"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
-      "affected_service": "カンフェティ",
+      "affected_service": "カンフェティ / カンフェティ ウェブサイト / カンフェティ ストリーミングシアターでの視聴 / 制作者様向けサイト / 電子チケット",
       "service_aliases": [],
+      "affected_services": [
+        "カンフェティ",
+        "カンフェティ ウェブサイト",
+        "カンフェティ ストリーミングシアターでの視聴",
+        "制作者様向けサイト",
+        "電子チケット"
+      ],
+      "service_details": [
+        {
+          "name": "カンフェティ",
+          "aliases": []
+        },
+        {
+          "name": "カンフェティ ウェブサイト",
+          "aliases": []
+        },
+        {
+          "name": "カンフェティ ストリーミングシアターでの視聴",
+          "aliases": []
+        },
+        {
+          "name": "制作者様向けサイト",
+          "aliases": []
+        },
+        {
+          "name": "電子チケット",
+          "aliases": []
+        }
+      ],
       "added_at": "2026-11-27T16:17:36+00:00",
-      "updated_at": "2026-12-21T02:15:15+00:00"
+      "updated_at": "2026-12-21T03:14:36+00:00"
     },
     {
       "id": "dab9d9ef41a32752",
@@ -45185,6 +45322,14 @@
           ]
         },
         {
+          "incident_id": "45ed1240510a25c8",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/hankyu-hanshin-business-travel-rikisha-easy-rez-data-breach-risk-20261218/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/hankyu-hanshin-business-travel-rikisha-easy-rez-data-breach-risk-20261218/"
+          ]
+        },
+        {
           "incident_id": "d39a783bf661ed67",
           "relationship": "affects",
           "evidence_url": "https://www.noe-j.co.jp/news/%E5%BD%93%E7%A4%BE%E5%88%A9%E7%94%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E3%81%94%E4%BA%88%E7%B4%84/",
@@ -45224,7 +45369,7 @@
       "affected_service": "旅行会社向け予約手配システム「Rikisha Easy REZ!」",
       "service_aliases": [],
       "added_at": "2026-11-15T01:15:27+00:00",
-      "updated_at": "2026-12-07T06:16:00+00:00"
+      "updated_at": "2026-12-21T03:14:36+00:00"
     },
     {
       "id": "104978daf47e55c0",
@@ -65890,6 +66035,41 @@
       "service_aliases": [],
       "added_at": "2026-11-05T04:16:40+00:00",
       "updated_at": "2026-11-12T07:15:39+00:00"
+    },
+    {
+      "id": "45ed1240510a25c8",
+      "published_at": "2026-11-04T15:00:00+00:00",
+      "disclosed_at": "2026-12-17T15:00:00+00:00",
+      "organization": "阪急阪神ビジネストラベル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "078c49bf61f96ae1",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/hankyu-hanshin-business-travel-rikisha-easy-rez-data-breach-risk-20261218/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/hankyu-hanshin-business-travel-rikisha-easy-rez-data-breach-risk-20261218/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/hankyu-hanshin-business-travel-rikisha-easy-rez-data-breach-risk-20261218/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "Rikisha Easy REZ!",
+      "service_aliases": [],
+      "added_at": "2026-12-21T03:14:36+00:00",
+      "updated_at": "2026-12-21T03:14:36+00:00"
     },
     {
       "id": "51fc582f23003b4c",
