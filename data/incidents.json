@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-21T10:14:33+00:00",
-  "total": 2599,
+  "updated_at": "2026-12-21T11:14:24+00:00",
+  "total": 2600,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-21"
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-12-19",
-      "count": 7
+      "count": 8
     },
     {
       "date": "2026-12-20",
@@ -573,6 +573,61 @@
       "service_aliases": [],
       "added_at": "2026-12-20T10:14:45+00:00",
       "updated_at": "2026-12-20T10:14:45+00:00"
+    },
+    {
+      "id": "57154120e56081a8",
+      "published_at": "2026-12-18T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "セカンドリテイリング",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 253,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "cd35876112660d05",
+          "relationship": "same_organization",
+          "evidence_url": "https://2nd-rtl.com/news/82670/",
+          "evidence_urls": [
+            "https://2nd-rtl.com/news/82670/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "2nd-rtl.com",
+          "url": "https://2nd-rtl.com/news/82670/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "セカンドストリート公式サイト / GEO ID / セカンドストリートアプリ",
+      "service_aliases": [],
+      "affected_services": [
+        "セカンドストリート公式サイト",
+        "GEO ID",
+        "セカンドストリートアプリ"
+      ],
+      "service_details": [
+        {
+          "name": "セカンドストリート公式サイト",
+          "aliases": []
+        },
+        {
+          "name": "GEO ID",
+          "aliases": []
+        },
+        {
+          "name": "セカンドストリートアプリ",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-21T11:14:24+00:00",
+      "updated_at": "2026-12-21T11:14:24+00:00"
     },
     {
       "id": "75bce31f5576ca6a",
@@ -100651,7 +100706,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "57154120e56081a8",
+          "relationship": "same_organization",
+          "evidence_url": "https://2nd-rtl.com/news/82670/",
+          "evidence_urls": [
+            "https://2nd-rtl.com/news/82670/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "セカンドリテイリング（公式発表）",
@@ -100691,7 +100755,7 @@
         }
       ],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-10T02:22:27+00:00"
+      "updated_at": "2026-12-21T11:14:24+00:00"
     },
     {
       "id": "d7e4c7e1d0e29165",
