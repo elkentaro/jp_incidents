@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-22T15:14:25+00:00",
-  "total": 2671,
+  "updated_at": "2026-12-22T19:15:17+00:00",
+  "total": 2674,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-22"
@@ -246,7 +246,7 @@
     },
     {
       "date": "2026-11-23",
-      "count": 4
+      "count": 5
     },
     {
       "date": "2026-11-24",
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 32
+      "count": 33
     },
     {
       "date": "2026-12-18",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 6
+      "count": 7
     },
     {
       "date": "2026-12-23",
@@ -404,6 +404,42 @@
       "service_aliases": [],
       "added_at": "2026-12-22T08:14:39+00:00",
       "updated_at": "2026-12-22T08:14:39+00:00"
+    },
+    {
+      "id": "96606221537f9110",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "沖縄県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 65,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "561287ccf8c95099",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042488.html",
+          "evidence_urls": [
+            "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042488.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "沖縄県 / Okinawa",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042488.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "介護関係事業",
+      "service_aliases": [],
+      "added_at": "2026-12-22T19:15:17+00:00",
+      "updated_at": "2026-12-22T19:15:17+00:00"
     },
     {
       "id": "9d774d92757ea3c2",
@@ -2187,6 +2223,14 @@
         {
           "name": "INTERNET Watch",
           "url": "https://internet.watch.impress.co.jp/docs/news/2166841.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBONVdPVmNScU01ei1zUml2bG9kbV9yZUJJeXFMVTJxc3lkZTd5dlB4aU9MNW85RmtMRmtDa3pNRFgwUnlkVXdVQ19iV0ZGQnB4bl8zRjk4NTZKbElMMmZGdTVUMDJOZm9TLXFFeU5iRnJ0c051MUZfMG5JaFFQUE0?oc=5"
+        },
+        {
+          "name": "朝日新聞",
+          "url": "https://www.asahi.com/articles/ASVDQ15VWVDQULFA007M.html"
         }
       ],
       "affected_system": null,
@@ -2194,7 +2238,7 @@
       "affected_service": "マイナポータル",
       "service_aliases": [],
       "added_at": "2026-12-22T13:15:07+00:00",
-      "updated_at": "2026-12-22T14:14:40+00:00"
+      "updated_at": "2026-12-22T19:15:17+00:00"
     },
     {
       "id": "851b262f559b5427",
@@ -5598,6 +5642,31 @@
       "service_aliases": [],
       "added_at": "2026-12-17T09:14:34+00:00",
       "updated_at": "2026-12-17T09:14:34+00:00"
+    },
+    {
+      "id": "b3c620e8d7e001d9",
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ココスジャパン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261218599592.pdf"
+        }
+      ],
+      "affected_service": "ココスのテイクアウト",
+      "service_aliases": [],
+      "added_at": "2026-12-22T19:15:17+00:00",
+      "updated_at": "2026-12-22T19:15:17+00:00"
     },
     {
       "id": "15d5f68b6d9f5658",
@@ -10010,6 +10079,14 @@
           ]
         },
         {
+          "incident_id": "96606221537f9110",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042488.html",
+          "evidence_urls": [
+            "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1033668/1042488.html"
+          ]
+        },
+        {
           "incident_id": "ae65e41020638415",
           "relationship": "affects",
           "evidence_url": "https://www.mhlw.go.jp/stf/newpage_78151.html",
@@ -10049,7 +10126,7 @@
         }
       ],
       "added_at": "2026-12-18T15:14:57+00:00",
-      "updated_at": "2026-12-21T20:14:19+00:00"
+      "updated_at": "2026-12-22T19:15:17+00:00"
     },
     {
       "id": "8c46cec09be19747",
@@ -35965,6 +36042,30 @@
       "service_aliases": [],
       "added_at": "2026-11-25T02:16:29+00:00",
       "updated_at": "2026-11-25T02:16:29+00:00"
+    },
+    {
+      "id": "3249a339532cab57",
+      "published_at": "2026-11-22T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "相鉄グランドフレッサ 台北西門",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "sotetsu-hotels.com",
+          "url": "https://sotetsu-hotels.com/news/575/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-22T19:15:17+00:00",
+      "updated_at": "2026-12-22T19:15:17+00:00"
     },
     {
       "id": "87e2d946cf69a7fe",
