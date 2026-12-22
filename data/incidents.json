@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-22T05:14:43+00:00",
-  "total": 2666,
+  "updated_at": "2026-12-22T06:14:51+00:00",
+  "total": 2668,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-22"
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-19",
-      "count": 9
+      "count": 10
     },
     {
       "date": "2026-12-20",
@@ -366,10 +366,45 @@
     },
     {
       "date": "2026-12-22",
-      "count": 3
+      "count": 4
     }
   ],
   "incidents": [
+    {
+      "id": "ca49b60bbea17294",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "長井市",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "a08d87f0a184b713",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.nagai.yamagata.jp/soshiki/sougoseisaku/106/210/16943.html",
+          "evidence_urls": [
+            "https://www.city.nagai.yamagata.jp/soshiki/sougoseisaku/106/210/16943.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "長井市ホームページ",
+          "url": "https://www.city.nagai.yamagata.jp/soshiki/sougoseisaku/106/210/16943.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "モンベルふるさと納税",
+      "service_aliases": [],
+      "added_at": "2026-12-22T06:14:51+00:00",
+      "updated_at": "2026-12-22T06:14:51+00:00"
+    },
     {
       "id": "d538bc77350188da",
       "published_at": "2026-12-21T15:00:00+00:00",
@@ -501,12 +536,16 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/"
+        },
+        {
+          "name": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uMzVqUE54M3JvdkowM0Z4dll5VTdTZVA2OU1yeUlIbDJhOHdTUmc2clNuSnBSYWFmSEJXaGZFUEpzU3lhY0JWVE1BdHRUUTN1dUdOWVNPTm1XQVpHMW40UFZZcUk?oc=5"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-21T21:14:37+00:00",
-      "updated_at": "2026-12-22T02:14:44+00:00"
+      "updated_at": "2026-12-22T06:14:51+00:00"
     },
     {
       "id": "4b186d006dcddc70",
@@ -808,6 +847,10 @@
           "url": "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf"
         },
         {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/110631"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUB2167L0R21C26A2000000/"
         },
@@ -837,7 +880,7 @@
       "affected_service": "三井住友信託ライフガイド",
       "service_aliases": [],
       "added_at": "2026-12-21T19:19:59+00:00",
-      "updated_at": "2026-12-22T00:14:37+00:00"
+      "updated_at": "2026-12-22T06:14:51+00:00"
     },
     {
       "id": "e578ef5f8ef3d385",
@@ -1195,6 +1238,48 @@
       "service_aliases": [],
       "added_at": "2026-12-22T00:14:37+00:00",
       "updated_at": "2026-12-22T00:14:37+00:00"
+    },
+    {
+      "id": "e9d842d871004d4f",
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "八十二長野銀行",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 45000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "f764fcd74c2c165e",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkinonline.com/article/449671",
+          "evidence_urls": [
+            "https://www.nikkinonline.com/article/449671"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ニッキンONLINE",
+          "url": "https://www.nikkinonline.com/article/449671"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/475e10cca310304952956798041cfa407579e47f"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/a66b04ba2117dd139a3dd145a76703dec1456469"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-21T09:14:30+00:00",
+      "updated_at": "2026-12-22T06:14:51+00:00"
     },
     {
       "id": "09f915bb16b71466",
@@ -1657,40 +1742,6 @@
       "updated_at": "2026-12-21T19:19:59+00:00"
     },
     {
-      "id": "e9d842d871004d4f",
-      "published_at": "2026-12-20T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "八十二長野銀行",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 45000,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "f764fcd74c2c165e",
-          "relationship": "same_organization",
-          "evidence_url": "https://www.nikkinonline.com/article/449671",
-          "evidence_urls": [
-            "https://www.nikkinonline.com/article/449671"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "ニッキンONLINE",
-          "url": "https://www.nikkinonline.com/article/449671"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "added_at": "2026-12-21T09:14:30+00:00",
-      "updated_at": "2026-12-21T09:14:30+00:00"
-    },
-    {
       "id": "f723edd5a1c73a9b",
       "published_at": "2026-12-20T15:00:00+00:00",
       "disclosed_at": null,
@@ -2026,6 +2077,32 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-18T22:14:37+00:00",
       "updated_at": "2026-12-18T22:14:37+00:00"
+    },
+    {
+      "id": "851b262f559b5427",
+      "published_at": "2026-12-18T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "デジタル庁",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/18454026040877a3faf898d698999fb7266a291e"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "マイナポータルの電子申請システム",
+      "service_aliases": [],
+      "added_at": "2026-12-22T06:14:51+00:00",
+      "updated_at": "2026-12-22T06:14:51+00:00"
     },
     {
       "id": "864a1becb62500a1",
@@ -3395,6 +3472,10 @@
           "url": "https://www.yomiuri.co.jp/economy/20261221-GYT1T00274/"
         },
         {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/1cab8b3d1bf53b3e7eca68a60423d8beeab8656d"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC217600R21C26A2000000/"
         },
@@ -3408,7 +3489,7 @@
       "affected_service": "JRE MALL",
       "service_aliases": [],
       "added_at": "2026-12-21T12:14:58+00:00",
-      "updated_at": "2026-12-22T00:14:37+00:00"
+      "updated_at": "2026-12-22T06:14:51+00:00"
     },
     {
       "id": "da1c71165f7c2347",
@@ -3609,12 +3690,16 @@
         {
           "name": "島根県 / Shimane",
           "url": "https://www.pref.shimane.lg.jp/press_release/2026/emul8jcbkgfw.html"
+        },
+        {
+          "name": "沖縄県 / Okinawa",
+          "url": "https://www.pref.okinawa.jp/kyoiku/kaigofukushi/1007256/1042488.html"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-19T03:14:46+00:00",
-      "updated_at": "2026-12-21T09:14:30+00:00"
+      "updated_at": "2026-12-22T06:14:51+00:00"
     },
     {
       "id": "f51dbd847e37ca97",
@@ -23037,6 +23122,14 @@
           "evidence_urls": [
             "https://www.town.kami.miyagi.jp/kurashi_tetsuzuki_ijuu/zeikin_nenkin/zeikin/1/6153.html"
           ]
+        },
+        {
+          "incident_id": "ca49b60bbea17294",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.nagai.yamagata.jp/soshiki/sougoseisaku/106/210/16943.html",
+          "evidence_urls": [
+            "https://www.city.nagai.yamagata.jp/soshiki/sougoseisaku/106/210/16943.html"
+          ]
         }
       ],
       "sources": [
@@ -23074,7 +23167,7 @@
         "montbell.jp"
       ],
       "added_at": "2026-12-08T19:24:06+00:00",
-      "updated_at": "2026-12-14T13:21:18+00:00"
+      "updated_at": "2026-12-22T06:14:51+00:00"
     },
     {
       "id": "ad3f94368f20d24f",
@@ -43887,6 +43980,72 @@
       "updated_at": "2026-11-20T02:19:03+00:00"
     },
     {
+      "id": "76902a32579961b4",
+      "published_at": "2026-11-16T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "MTG",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 15033,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "0d5c0dd67d95f70a",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/mtg-refa-sixpad-sagawa-data-breach-20261130/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/mtg-refa-sixpad-sagawa-data-breach-20261130/"
+          ]
+        },
+        {
+          "incident_id": "39dc60a57ae2e4d9",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/mtg-goqsystem-social-gift-delivery-data-leak-15033-202611/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/mtg-goqsystem-social-gift-delivery-data-leak-15033-202611/"
+          ]
+        },
+        {
+          "incident_id": "557c85f6d895d50b",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/mtg-goqsystem-social-gift-delivery-data-leak-15033-202611/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/mtg-goqsystem-social-gift-delivery-data-leak-15033-202611/"
+          ]
+        },
+        {
+          "incident_id": "e892ab8581f5e2e0",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.mtg.gr.jp/news/detail/2026/11/article_2690.html",
+          "evidence_urls": [
+            "https://www.mtg.gr.jp/news/detail/2026/11/article_2690.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.mtg.gr.jp/news/detail/2026/11/article_2683.html"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/mtg-goqsystem-social-gift-delivery-data-leak-15033-202611/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/118589"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-11-17T11:16:33+00:00",
+      "updated_at": "2026-12-22T06:14:51+00:00"
+    },
+    {
       "id": "7a51d768b86d8549",
       "published_at": "2026-11-16T15:00:00+00:00",
       "disclosed_at": null,
@@ -44741,68 +44900,6 @@
       "service_aliases": [],
       "added_at": "2026-12-02T07:15:58+00:00",
       "updated_at": "2026-12-03T12:16:57+00:00"
-    },
-    {
-      "id": "76902a32579961b4",
-      "published_at": "2026-11-16T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "MTG",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 15033,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "0d5c0dd67d95f70a",
-          "relationship": "same_organization",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/mtg-refa-sixpad-sagawa-data-breach-20261130/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/mtg-refa-sixpad-sagawa-data-breach-20261130/"
-          ]
-        },
-        {
-          "incident_id": "39dc60a57ae2e4d9",
-          "relationship": "same_organization",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/mtg-goqsystem-social-gift-delivery-data-leak-15033-202611/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/mtg-goqsystem-social-gift-delivery-data-leak-15033-202611/"
-          ]
-        },
-        {
-          "incident_id": "557c85f6d895d50b",
-          "relationship": "affected_by",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/mtg-goqsystem-social-gift-delivery-data-leak-15033-202611/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/mtg-goqsystem-social-gift-delivery-data-leak-15033-202611/"
-          ]
-        },
-        {
-          "incident_id": "e892ab8581f5e2e0",
-          "relationship": "same_organization",
-          "evidence_url": "https://www.mtg.gr.jp/news/detail/2026/11/article_2690.html",
-          "evidence_urls": [
-            "https://www.mtg.gr.jp/news/detail/2026/11/article_2690.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/mtg-goqsystem-social-gift-delivery-data-leak-15033-202611/"
-        },
-        {
-          "name": "Cybersecurity.jp",
-          "url": "https://cybersecurity-jp.com/news/118589"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "added_at": "2026-11-17T11:16:33+00:00",
-      "updated_at": "2026-12-01T09:16:07+00:00"
     },
     {
       "id": "a4bfb1673216fb00",
