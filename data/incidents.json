@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-22T06:14:51+00:00",
-  "total": 2668,
+  "updated_at": "2026-12-22T08:14:39+00:00",
+  "total": 2669,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-22"
@@ -366,10 +366,45 @@
     },
     {
       "date": "2026-12-22",
-      "count": 4
+      "count": 5
     }
   ],
   "incidents": [
+    {
+      "id": "8ac8c5907152f35b",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "香川県",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "bbc81464b3c50621",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.kagawa.lg.jp/kensei/koho-kocho/1017699/1018144/1030075.html",
+          "evidence_urls": [
+            "https://www.pref.kagawa.lg.jp/kensei/koho-kocho/1017699/1018144/1030075.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "香川県 / Kagawa",
+          "url": "https://www.pref.kagawa.lg.jp/kensei/koho-kocho/1017699/1018144/1030075.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "「やさしい日本語」への変換機能及び「ふりがな(ルビ)」表示機能",
+      "service_aliases": [],
+      "added_at": "2026-12-22T08:14:39+00:00",
+      "updated_at": "2026-12-22T08:14:39+00:00"
+    },
     {
       "id": "ca49b60bbea17294",
       "published_at": "2026-12-21T15:00:00+00:00",
@@ -756,7 +791,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "8ac8c5907152f35b",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.kagawa.lg.jp/kensei/koho-kocho/1017699/1018144/1030075.html",
+          "evidence_urls": [
+            "https://www.pref.kagawa.lg.jp/kensei/koho-kocho/1017699/1018144/1030075.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "www.popalpha.co.jp",
@@ -768,7 +812,7 @@
       "affected_service": "キャンペーンシステム",
       "service_aliases": [],
       "added_at": "2026-12-21T21:14:37+00:00",
-      "updated_at": "2026-12-21T21:14:37+00:00"
+      "updated_at": "2026-12-22T08:14:39+00:00"
     },
     {
       "id": "d51d6b76a9be7e13",
