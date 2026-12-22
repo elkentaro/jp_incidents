@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-22T22:14:24+00:00",
-  "total": 2688,
+  "updated_at": "2026-12-22T23:14:41+00:00",
+  "total": 2694,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-23"
@@ -326,11 +326,11 @@
     },
     {
       "date": "2026-12-13",
-      "count": 15
+      "count": 16
     },
     {
       "date": "2026-12-14",
-      "count": 41
+      "count": 42
     },
     {
       "date": "2026-12-15",
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 64
+      "count": 65
     },
     {
       "date": "2026-12-19",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 12
+      "count": 15
     },
     {
       "date": "2026-12-23",
@@ -669,6 +669,59 @@
       "updated_at": "2026-12-22T22:14:24+00:00"
     },
     {
+      "id": "366e3e6cf9f7cd15",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京都",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/67dfe03657aa0d30c5262e3fe43ed87aabf49503"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "潜在看護師等登録制度",
+      "service_aliases": [],
+      "added_at": "2026-12-22T23:14:41+00:00",
+      "updated_at": "2026-12-22T23:14:41+00:00"
+    },
+    {
+      "id": "9cc432cd02be3874",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京都",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "other",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "url": "https://mainichi.jp/articles/20261222/k00/00m/310/373000c"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "潜在看護師等登録制度",
+      "service_aliases": [],
+      "added_at": "2026-12-22T23:14:41+00:00",
+      "updated_at": "2026-12-22T23:14:41+00:00"
+    },
+    {
       "id": "d538bc77350188da",
       "published_at": "2026-12-21T15:00:00+00:00",
       "disclosed_at": null,
@@ -791,6 +844,42 @@
       "service_aliases": [],
       "added_at": "2026-12-22T05:14:43+00:00",
       "updated_at": "2026-12-22T05:14:43+00:00"
+    },
+    {
+      "id": "62771c2809082565",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "福徳長酒類",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "bbc81464b3c50621",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94c29SemNpekVXdnJKN0RIcTZXRUFLNEJObnhkakdQVDU5X2x2Z0NCTVJzOE9VQjZHLU9rNGFRaUN6MHVhbUZFWlZ1b052cU1vRUxyTg?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94c29SemNpekVXdnJKN0RIcTZXRUFLNEJObnhkakdQVDU5X2x2Z0NCTVJzOE9VQjZHLU9rNGFRaUN6MHVhbUZFWlZ1b052cU1vRUxyTg?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "オエノングループ",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94c29SemNpekVXdnJKN0RIcTZXRUFLNEJObnhkakdQVDU5X2x2Z0NCTVJzOE9VQjZHLU9rNGFRaUN6MHVhbUZFWlZ1b052cU1vRUxyTg?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "博多の華 1億本突破キャンペーン",
+      "service_aliases": [],
+      "added_at": "2026-12-22T23:14:41+00:00",
+      "updated_at": "2026-12-22T23:14:41+00:00"
     },
     {
       "id": "3c4ae69ee4aab69c",
@@ -1052,6 +1141,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "62771c2809082565",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94c29SemNpekVXdnJKN0RIcTZXRUFLNEJObnhkakdQVDU5X2x2Z0NCTVJzOE9VQjZHLU9rNGFRaUN6MHVhbUZFWlZ1b052cU1vRUxyTg?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94c29SemNpekVXdnJKN0RIcTZXRUFLNEJObnhkakdQVDU5X2x2Z0NCTVJzOE9VQjZHLU9rNGFRaUN6MHVhbUZFWlZ1b052cU1vRUxyTg?oc=5"
+          ]
+        },
+        {
           "incident_id": "8ac8c5907152f35b",
           "relationship": "affects",
           "evidence_url": "https://www.pref.kagawa.lg.jp/kensei/koho-kocho/1017699/1018144/1030075.html",
@@ -1071,7 +1168,7 @@
       "affected_service": "キャンペーンシステム",
       "service_aliases": [],
       "added_at": "2026-12-21T21:14:37+00:00",
-      "updated_at": "2026-12-22T08:14:39+00:00"
+      "updated_at": "2026-12-22T23:14:41+00:00"
     },
     {
       "id": "d51d6b76a9be7e13",
@@ -1450,6 +1547,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/4f249086797babf7d330707aaad937826c3f6973"
+        },
+        {
+          "name": "リスク対策.com",
+          "url": "https://www.risktaisaku.com/articles/370162531012"
         }
       ],
       "affected_system": null,
@@ -1457,7 +1558,7 @@
       "affected_service": "ファンドラップ",
       "service_aliases": [],
       "added_at": "2026-12-21T10:14:33+00:00",
-      "updated_at": "2026-12-22T03:15:10+00:00"
+      "updated_at": "2026-12-22T23:14:41+00:00"
     },
     {
       "id": "5d1b4f173cfc3eda",
@@ -2944,12 +3045,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/304d0492ed74ebad3525c13ef308e60f62b557ab"
+        },
+        {
+          "name": "ケータイ Watch",
+          "url": "https://k-tai.watch.impress.co.jp/docs/news/2166138.html"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-18T16:14:33+00:00",
-      "updated_at": "2026-12-21T13:14:52+00:00"
+      "updated_at": "2026-12-22T23:14:41+00:00"
     },
     {
       "id": "201eb8d0358a984a",
@@ -3712,6 +3817,33 @@
       "service_aliases": [],
       "added_at": "2026-12-19T05:14:39+00:00",
       "updated_at": "2026-12-19T05:14:39+00:00"
+    },
+    {
+      "id": "b4ce9d002fc529c6",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "アイブリッジ株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.fruitmail.net/information/detail/?article=info_20261203_Incident"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "フルーツメール",
+      "service_aliases": [],
+      "added_at": "2026-12-22T23:14:41+00:00",
+      "updated_at": "2026-12-22T23:14:41+00:00"
     },
     {
       "id": "bbfed7032bc9b07d",
@@ -5708,12 +5840,16 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261218599592.pdf"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121338"
         }
       ],
       "affected_service": "ココスのテイクアウト",
       "service_aliases": [],
       "added_at": "2026-12-22T19:15:17+00:00",
-      "updated_at": "2026-12-22T20:14:55+00:00"
+      "updated_at": "2026-12-22T23:14:41+00:00"
     },
     {
       "id": "cffd3cde031411c1",
@@ -8300,6 +8436,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/121191"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194548"
         }
       ],
       "affected_system": null,
@@ -8309,7 +8449,7 @@
         "イーホン"
       ],
       "added_at": "2026-12-17T01:15:00+00:00",
-      "updated_at": "2026-12-21T09:14:30+00:00"
+      "updated_at": "2026-12-22T23:14:41+00:00"
     },
     {
       "id": "8212a8692f8e3743",
@@ -9618,6 +9758,33 @@
       "service_aliases": [],
       "added_at": "2026-12-14T13:21:18+00:00",
       "updated_at": "2026-12-17T02:15:04+00:00"
+    },
+    {
+      "id": "b0f04bd840033428",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "アルファサード",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1504,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "alfasado.net",
+          "url": "https://alfasado.net/news/202612211600.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "伝えるウェブ",
+      "service_aliases": [],
+      "added_at": "2026-12-22T23:14:41+00:00",
+      "updated_at": "2026-12-22T23:14:41+00:00"
     },
     {
       "id": "b0f3b79051071981",
@@ -10950,6 +11117,33 @@
       "date_basis": "publication",
       "added_at": "2026-12-13T02:16:24+00:00",
       "updated_at": "2026-12-18T01:14:56+00:00"
+    },
+    {
+      "id": "a6e4e32e6b6cc5a0",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "長崎県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 177,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/ecf74225d64f2b4b6b1a258fe5a4f405ab4669b6"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "長崎県河川砂防情報システム",
+      "service_aliases": [],
+      "added_at": "2026-12-22T23:14:41+00:00",
+      "updated_at": "2026-12-22T23:14:41+00:00"
     },
     {
       "id": "f0ed9c6e2da1c0cc",
@@ -20264,6 +20458,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC229XL0S6A221C2000000/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/b2b3f4f3c243f152cd2361c4fe61dcaf636e92cd"
         }
       ],
       "affected_system": null,
@@ -20271,7 +20469,7 @@
       "affected_service": "オンラインストアの業務システム",
       "service_aliases": [],
       "added_at": "2026-12-08T04:20:25+00:00",
-      "updated_at": "2026-12-22T21:14:44+00:00"
+      "updated_at": "2026-12-22T23:14:41+00:00"
     },
     {
       "id": "5cea1ef142b3783a",
@@ -33627,6 +33825,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/6f9cc5e964f1b8a1ddb63358e7ed3dceb2fe933d"
+        },
+        {
+          "name": "琉球新報デジタル",
+          "url": "https://ryukyushimpo.jp/national/entry-5647304.html"
         }
       ],
       "affected_system": null,
@@ -33634,7 +33836,7 @@
       "affected_service": "沖縄県喀痰吸引指導者講習",
       "service_aliases": [],
       "added_at": "2026-12-10T09:16:24+00:00",
-      "updated_at": "2026-12-22T13:15:07+00:00"
+      "updated_at": "2026-12-22T23:14:41+00:00"
     },
     {
       "id": "51aa2b3f628d96b7",
@@ -109278,6 +109480,10 @@
           "url": "https://www.nttsolmare.com/press/2026/1120.html"
         },
         {
+          "name": "www.nttsolmare.com",
+          "url": "https://www.nttsolmare.com/press/2026/1222.html"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xOEdqVW5sUkhNZ1pZemFLb3FKa0xETDN6SVFjcjFSbFc0YkE1ejRjdkxUcG1kRlBMYWwzSHBYcEFrYzVvM0F1NjlLbUIzWER0eDE4Yy13S1dRVVZObGc0RXhwM2ZIclBBR2VzTg?oc=5"
         },
@@ -109302,8 +109508,10 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xX050a3ZyRGE4Y3gyZlo5Q1ExU0R4eXE4NFBYdWtjekhNWmFSSHFPTlF2emZCcHZOWDBTei1CVk5jWEc0WDlSaW5WUU4wNFMxd1pkZkpkQ2ZaY0c4SWhv?oc=5"
         }
       ],
+      "affected_service": "コミックシーモア",
+      "service_aliases": [],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-04T09:13:22+00:00"
+      "updated_at": "2026-12-22T23:14:41+00:00"
     },
     {
       "id": "dfa3a93d1dda2a35",
@@ -122658,7 +122866,6 @@
     "a7e224f51afd9779": "0f105773ffbb91ad",
     "52c24889e4ed0de9": "4e7a1a13941b629a",
     "080421a352639cde": "fbeccaaef0d69717",
-    "e70ce08ed5c690de": "cbdf6f7224141cb8",
     "e217d9fb39f21e3e": "0a86ecb2b2d87e50",
     "74f0b0ed8eb3946e": "4e61125aed51dbcb",
     "144179200a5abc10": "3452fc96c339d2ca",
@@ -122704,6 +122911,7 @@
     "cfc1701c27ff92d9": "0a08a3f6bcd30b82",
     "96b7c86f4a9c740f": "5c4a4403b5ca42b0",
     "7bb893711944852c": "3a17c0cb4c63f54a",
-    "3e6a54554f754df6": "851b262f559b5427"
+    "3e6a54554f754df6": "851b262f559b5427",
+    "e70ce08ed5c690de": "cbdf6f7224141cb8"
   }
 }
