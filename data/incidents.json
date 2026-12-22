@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-22T03:15:10+00:00",
-  "total": 2661,
+  "updated_at": "2026-12-22T05:14:43+00:00",
+  "total": 2666,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-22"
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 30
+      "count": 31
     },
     {
       "date": "2026-12-17",
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-19",
-      "count": 8
+      "count": 9
     },
     {
       "date": "2026-12-20",
@@ -362,14 +362,57 @@
     },
     {
       "date": "2026-12-21",
-      "count": 32
+      "count": 33
     },
     {
       "date": "2026-12-22",
-      "count": 1
+      "count": 3
     }
   ],
   "incidents": [
+    {
+      "id": "d538bc77350188da",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "筑波銀行",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "ad5ef3b1b1a0b732",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOCC217B60R21C26A2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOCC217B60R21C26A2000000/"
+          ]
+        },
+        {
+          "incident_id": "d3be07b865786b8a",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOCC217B60R21C26A2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOCC217B60R21C26A2000000/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOCC217B60R21C26A2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "つくばアプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-22T05:14:43+00:00",
+      "updated_at": "2026-12-22T05:14:43+00:00"
+    },
     {
       "id": "3c2f379d9e50ca6b",
       "published_at": "2026-12-21T15:00:00+00:00",
@@ -393,6 +436,32 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-22T01:14:31+00:00",
       "updated_at": "2026-12-22T01:14:31+00:00"
+    },
+    {
+      "id": "3f4af7b3e1769b27",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "大阪府薬剤師会",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "PHARMACY NEWSBREAK",
+          "url": "https://pnb.jiho.jp/article/252800"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "外部公開サーバー",
+      "service_aliases": [],
+      "added_at": "2026-12-22T05:14:43+00:00",
+      "updated_at": "2026-12-22T05:14:43+00:00"
     },
     {
       "id": "3c4ae69ee4aab69c",
@@ -826,6 +895,42 @@
       "service_aliases": [],
       "added_at": "2026-12-21T20:14:19+00:00",
       "updated_at": "2026-12-22T00:14:37+00:00"
+    },
+    {
+      "id": "fcc833beffe8def8",
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "下関市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 3,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8c232a9143b5a40e",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.shimonoseki.lg.jp/site/kisya/167645.html",
+          "evidence_urls": [
+            "https://www.city.shimonoseki.lg.jp/site/kisya/167645.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.shimonoseki.lg.jp/site/kisya/167645.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "電子バーコード決済サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-22T05:14:43+00:00",
+      "updated_at": "2026-12-22T05:14:43+00:00"
     },
     {
       "id": "5b8a3540f2cc8c21",
@@ -1921,6 +2026,41 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-18T22:14:37+00:00",
       "updated_at": "2026-12-18T22:14:37+00:00"
+    },
+    {
+      "id": "864a1becb62500a1",
+      "published_at": "2026-12-18T15:00:00+00:00",
+      "disclosed_at": "2026-12-18T15:00:00+00:00",
+      "organization": "三井住友銀行",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "9999284484caf35c",
+          "relationship": "same_organization",
+          "evidence_url": "https://piyolog.hatenadiary.jp/entry/2026/12/21/160920",
+          "evidence_urls": [
+            "https://piyolog.hatenadiary.jp/entry/2026/12/21/160920"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/21/160920"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "三井住友銀行アプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-22T05:14:43+00:00",
+      "updated_at": "2026-12-22T05:14:43+00:00"
     },
     {
       "id": "296c9a6cf8ffa807",
@@ -3551,6 +3691,10 @@
         {
           "name": "TBS NEWS DIG",
           "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3171549?display=1"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/fj/189530"
         }
       ],
       "affected_system": null,
@@ -3558,7 +3702,7 @@
       "affected_service": "ダイワファンドラップオンライン",
       "service_aliases": [],
       "added_at": "2026-12-21T12:14:58+00:00",
-      "updated_at": "2026-12-21T22:14:23+00:00"
+      "updated_at": "2026-12-22T05:14:43+00:00"
     },
     {
       "id": "f790f3f6d960ac42",
@@ -6469,6 +6613,14 @@
           "evidence_urls": [
             "https://www.47news.jp/15394790.html"
           ]
+        },
+        {
+          "incident_id": "d538bc77350188da",
+          "relationship": "affects",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOCC217B60R21C26A2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOCC217B60R21C26A2000000/"
+          ]
         }
       ],
       "sources": [
@@ -6502,7 +6654,7 @@
         }
       ],
       "added_at": "2026-12-17T11:15:24+00:00",
-      "updated_at": "2026-12-21T10:14:33+00:00"
+      "updated_at": "2026-12-22T05:14:43+00:00"
     },
     {
       "id": "d9ee34069e4a6c58",
@@ -7019,6 +7171,32 @@
       "date_basis": "discovery",
       "added_at": "2026-12-22T02:14:44+00:00",
       "updated_at": "2026-12-22T02:14:44+00:00"
+    },
+    {
+      "id": "d4ed3dcbdcf1d533",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "大田区環境公社",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "大田区 / Ota",
+          "url": "https://www.city.ota.tokyo.jp/kuseijoho/press/releaseR08/2026122102.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "メールアカウント",
+      "service_aliases": [],
+      "added_at": "2026-12-22T05:14:43+00:00",
+      "updated_at": "2026-12-22T05:14:43+00:00"
     },
     {
       "id": "08e47b3b909ab446",
@@ -11700,6 +11878,10 @@
         {
           "name": "satimo list",
           "url": "https://www.worksap.co.jp/about/news/20261221-04/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/works-applications-hue-internal-system-data-breach-10054-20261221/"
         }
       ],
       "affected_system": null,
@@ -11721,7 +11903,7 @@
         }
       ],
       "added_at": "2026-12-22T03:15:10+00:00",
-      "updated_at": "2026-12-22T03:15:10+00:00"
+      "updated_at": "2026-12-22T05:14:43+00:00"
     },
     {
       "id": "c72652bbe132d6b5",
@@ -13204,6 +13386,14 @@
           "evidence_urls": [
             "https://www.akishimagas.co.jp/wp-content/uploads/2026/12/2026.12.19.pdf"
           ]
+        },
+        {
+          "incident_id": "fcc833beffe8def8",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.shimonoseki.lg.jp/site/kisya/167645.html",
+          "evidence_urls": [
+            "https://www.city.shimonoseki.lg.jp/site/kisya/167645.html"
+          ]
         }
       ],
       "sources": [
@@ -13251,7 +13441,7 @@
         }
       ],
       "added_at": "2026-12-21T02:15:15+00:00",
-      "updated_at": "2026-12-21T08:14:47+00:00"
+      "updated_at": "2026-12-22T05:14:43+00:00"
     },
     {
       "id": "976d514d5cf334b0",
@@ -36993,6 +37183,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "864a1becb62500a1",
+          "relationship": "same_organization",
+          "evidence_url": "https://piyolog.hatenadiary.jp/entry/2026/12/21/160920",
+          "evidence_urls": [
+            "https://piyolog.hatenadiary.jp/entry/2026/12/21/160920"
+          ]
+        },
+        {
           "incident_id": "8cf67a97b55e1d57",
           "relationship": "affected_by",
           "evidence_url": "https://www.smbc.co.jp/news/pdf/j20261120_01.pdf",
@@ -37046,7 +37244,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-20T09:15:11+00:00",
-      "updated_at": "2026-11-22T06:16:06+00:00"
+      "updated_at": "2026-12-22T05:14:43+00:00"
     },
     {
       "id": "9a6bbf68d4aa4449",
@@ -67487,6 +67685,14 @@
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mZW5VbTJUWHNndjk1MWNIZktLU1V5dFN3TDgzVU5Ga2hCMHpnVVNoN1RvaGVMRmEyWDUtODVmakR1cGNTSUFtamRtRzJUQVctNWVOVE1JUlRRVFdYYjdILUtnWjU4WDJGMzNwaQ?oc=5"
           ]
+        },
+        {
+          "incident_id": "d538bc77350188da",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOCC217B60R21C26A2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOCC217B60R21C26A2000000/"
+          ]
         }
       ],
       "sources": [
@@ -67506,7 +67712,7 @@
       "affected_service": "個人向けカードローン",
       "service_aliases": [],
       "added_at": "2026-11-06T13:16:53+00:00",
-      "updated_at": "2026-11-17T19:16:58+00:00"
+      "updated_at": "2026-12-22T05:14:43+00:00"
     },
     {
       "id": "bee2e8e6af09f201",
@@ -104979,10 +105185,14 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261022554661.pdf"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www2.jpx.co.jp/disc/82810/140120261022554661.pdf"
         }
       ],
       "added_at": "2026-10-23T08:33:10+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-22T05:14:43+00:00"
     },
     {
       "id": "40514554fef6a47a",
