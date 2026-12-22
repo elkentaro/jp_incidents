@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-22T00:14:37+00:00",
-  "total": 2656,
+  "updated_at": "2026-12-22T01:14:31+00:00",
+  "total": 2658,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-21"
+    "end": "2026-12-22"
   },
   "daily_counts_90d": [
     {
@@ -318,7 +318,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 36
+      "count": 37
     },
     {
       "date": "2026-12-11",
@@ -366,10 +366,34 @@
     },
     {
       "date": "2026-12-22",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "3c2f379d9e50ca6b",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "広島市",
+      "incident_type": "other",
+      "incident_categories": [
+        "other"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "中国新聞デジタル",
+          "url": "https://www.chugoku-np.co.jp/articles/-/940679"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-22T01:14:31+00:00",
+      "updated_at": "2026-12-22T01:14:31+00:00"
+    },
     {
       "id": "4b186d006dcddc70",
       "published_at": "2026-12-20T15:00:00+00:00",
@@ -3897,12 +3921,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/98519812f5c34fe3c87002541210dd8c29ca73b1"
+        },
+        {
+          "name": "中国新聞デジタル",
+          "url": "https://www.chugoku-np.co.jp/articles/-/941604"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-18T09:19:49+00:00",
-      "updated_at": "2026-12-19T10:14:40+00:00"
+      "updated_at": "2026-12-22T01:14:31+00:00"
     },
     {
       "id": "efa5573be0c95f20",
@@ -12868,6 +12896,33 @@
       ],
       "added_at": "2026-12-14T02:17:16+00:00",
       "updated_at": "2026-12-18T15:14:57+00:00"
+    },
+    {
+      "id": "5b9ba14e34fa0bf8",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": "2026-12-16T15:00:00+00:00",
+      "organization": "オルドット株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 87000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/olu-fashion-review-service-data-breach-87000-20261217/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "商品レビュー機能",
+      "service_aliases": [],
+      "added_at": "2026-12-22T01:14:31+00:00",
+      "updated_at": "2026-12-22T01:14:31+00:00"
     },
     {
       "id": "688ac257ce163bd7",
