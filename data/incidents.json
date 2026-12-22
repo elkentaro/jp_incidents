@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-22T01:14:31+00:00",
-  "total": 2658,
+  "updated_at": "2026-12-22T02:14:44+00:00",
+  "total": 2660,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-22"
@@ -330,7 +330,7 @@
     },
     {
       "date": "2026-12-13",
-      "count": 13
+      "count": 14
     },
     {
       "date": "2026-12-14",
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 29
+      "count": 30
     },
     {
       "date": "2026-12-17",
@@ -393,6 +393,51 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-22T01:14:31+00:00",
       "updated_at": "2026-12-22T01:14:31+00:00"
+    },
+    {
+      "id": "3c4ae69ee4aab69c",
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "損害保険ジャパン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 27570000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/c07d35bd5dd546629614dc5172912848e47bfb20"
+        },
+        {
+          "name": "47NEWS",
+          "url": "https://www.47news.jp/15413367.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/8cc64011a200da8efdf3028cd9f4b0a6743dd4ce"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/3a1c379fc86527b216d88c5ebed918a2ee6b95d1"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-21T21:14:37+00:00",
+      "updated_at": "2026-12-22T02:14:44+00:00"
     },
     {
       "id": "4b186d006dcddc70",
@@ -869,53 +914,16 @@
         {
           "name": "piyolog",
           "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
+        },
+        {
+          "name": "www.tokai-tv.com",
+          "url": "https://www.tokai-tv.com/press/upload/1479ba9dd31dd66ca1f56872714d1635b83a1ba3.pdf"
         }
       ],
       "affected_service": "あいち県民の日記念イベント2026",
       "service_aliases": [],
       "added_at": "2026-12-22T00:14:37+00:00",
-      "updated_at": "2026-12-22T00:14:37+00:00"
-    },
-    {
-      "id": "3c4ae69ee4aab69c",
-      "published_at": "2026-12-20T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "損害保険ジャパン",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 27570000,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/c07d35bd5dd546629614dc5172912848e47bfb20"
-        },
-        {
-          "name": "47NEWS",
-          "url": "https://www.47news.jp/15413367.html"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/8cc64011a200da8efdf3028cd9f4b0a6743dd4ce"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/3a1c379fc86527b216d88c5ebed918a2ee6b95d1"
-        },
-        {
-          "name": "ITmedia",
-          "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "added_at": "2026-12-21T21:14:37+00:00",
-      "updated_at": "2026-12-22T00:14:37+00:00"
+      "updated_at": "2026-12-22T02:14:44+00:00"
     },
     {
       "id": "5a5ccab439b32a79",
@@ -6493,6 +6501,50 @@
       "updated_at": "2026-12-21T10:14:33+00:00"
     },
     {
+      "id": "d9ee34069e4a6c58",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東海テレビ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "29fd24609fe938e2",
+          "relationship": "affects",
+          "evidence_url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
+          "evidence_urls": [
+            "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
+          ]
+        },
+        {
+          "incident_id": "68318bfd149cf5c0",
+          "relationship": "affected_by",
+          "evidence_url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
+          "evidence_urls": [
+            "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.tokai-tv.com",
+          "url": "https://www.tokai-tv.com/press/upload/1479ba9dd31dd66ca1f56872714d1635b83a1ba3.pdf"
+        },
+        {
+          "name": "piyolog.hatenadiary.jp",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
+        }
+      ],
+      "added_at": "2026-12-22T00:14:37+00:00",
+      "updated_at": "2026-12-22T02:14:44+00:00"
+    },
+    {
       "id": "e4d10a2e7b1d686c",
       "published_at": "2026-12-15T15:00:00+00:00",
       "disclosed_at": null,
@@ -6888,46 +6940,6 @@
       "updated_at": "2026-12-20T08:14:51+00:00"
     },
     {
-      "id": "d9ee34069e4a6c58",
-      "published_at": "2026-12-15T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "東海テレビ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "29fd24609fe938e2",
-          "relationship": "affects",
-          "evidence_url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
-          "evidence_urls": [
-            "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
-          ]
-        },
-        {
-          "incident_id": "68318bfd149cf5c0",
-          "relationship": "affected_by",
-          "evidence_url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
-          "evidence_urls": [
-            "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "piyolog.hatenadiary.jp",
-          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
-        }
-      ],
-      "added_at": "2026-12-22T00:14:37+00:00",
-      "updated_at": "2026-12-22T00:14:37+00:00"
-    },
-    {
       "id": "204d57aaaba1af64",
       "published_at": "2026-12-15T15:00:00+00:00",
       "disclosed_at": "2026-12-17T15:00:00+00:00",
@@ -6979,6 +6991,30 @@
       "service_aliases": [],
       "added_at": "2026-12-17T01:15:00+00:00",
       "updated_at": "2026-12-17T01:15:00+00:00"
+    },
+    {
+      "id": "597afb8355c35621",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "一般財団法人大田区環境公社",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "大田区 / Ota",
+          "url": "http://www.city.ota.tokyo.jp/kuseijoho/press/releaseR08/2026122102.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-22T02:14:44+00:00",
+      "updated_at": "2026-12-22T02:14:44+00:00"
     },
     {
       "id": "08e47b3b909ab446",
@@ -9909,6 +9945,33 @@
       "service_aliases": [],
       "added_at": "2026-12-17T01:15:00+00:00",
       "updated_at": "2026-12-18T02:14:32+00:00"
+    },
+    {
+      "id": "f64bb490a6abe741",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京商工リサーチ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.tsr-net.co.jp/release/detail/1203671_1522.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "企業情報検索サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-22T02:14:44+00:00",
+      "updated_at": "2026-12-22T02:14:44+00:00"
     },
     {
       "id": "4f8402db7f8f20fb",
@@ -86246,6 +86309,18 @@
           "url": "https://www.token.co.jp/20261028.html"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.token.co.jp/update/20261112.html"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.token.co.jp/update/20261028.html"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.token.co.jp/ir/pdf/quarterly27tanshin_2r.pdf"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261210594348.pdf"
         },
@@ -86271,7 +86346,7 @@
         }
       ],
       "added_at": "2026-10-31T02:16:08+00:00",
-      "updated_at": "2026-12-13T09:19:11+00:00"
+      "updated_at": "2026-12-22T02:14:44+00:00"
     },
     {
       "id": "750fcc8fcaec7c7d",
