@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-23T05:14:50+00:00",
-  "total": 2718,
+  "updated_at": "2026-12-23T06:15:24+00:00",
+  "total": 2723,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-23"
@@ -290,7 +290,7 @@
     },
     {
       "date": "2026-12-04",
-      "count": 42
+      "count": 43
     },
     {
       "date": "2026-12-05",
@@ -310,7 +310,7 @@
     },
     {
       "date": "2026-12-09",
-      "count": 34
+      "count": 35
     },
     {
       "date": "2026-12-10",
@@ -326,7 +326,7 @@
     },
     {
       "date": "2026-12-13",
-      "count": 16
+      "count": 17
     },
     {
       "date": "2026-12-14",
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 68
+      "count": 69
     },
     {
       "date": "2026-12-19",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 23
+      "count": 24
     },
     {
       "date": "2026-12-23",
@@ -531,6 +531,49 @@
       "date_basis": "publication",
       "added_at": "2026-12-22T20:14:55+00:00",
       "updated_at": "2026-12-22T20:14:55+00:00"
+    },
+    {
+      "id": "356889660852d614",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": "2026-12-21T15:00:00+00:00",
+      "organization": "佐賀県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.saga.lg.jp/kiji003121607/index.html",
+          "evidence_urls": [
+            "https://www.pref.saga.lg.jp/kiji003121607/index.html"
+          ]
+        },
+        {
+          "incident_id": "8d27708b585ad449",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.pref.saga.lg.jp/kiji003121607/index.html",
+          "evidence_urls": [
+            "https://www.pref.saga.lg.jp/kiji003121607/index.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.pref.saga.lg.jp/kiji003121607/index.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "九州陶磁文化館の図録の通信販売",
+      "service_aliases": [],
+      "added_at": "2026-12-23T06:15:24+00:00",
+      "updated_at": "2026-12-23T06:15:24+00:00"
     },
     {
       "id": "4339cfec537ebe62",
@@ -3771,6 +3814,33 @@
       "date_basis": "publication",
       "added_at": "2026-12-19T12:14:48+00:00",
       "updated_at": "2026-12-19T12:14:48+00:00"
+    },
+    {
+      "id": "3312f9838e1294be",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "JR東日本",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 513,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "JR東日本 / JR East",
+          "url": "https://www.jreast.co.jp/press/2026/20261223_ho02.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "JR東日本荷物輸送総合予約サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-23T06:15:24+00:00",
+      "updated_at": "2026-12-23T06:15:24+00:00"
     },
     {
       "id": "34adafc1bffa5401",
@@ -11863,6 +11933,41 @@
       "updated_at": "2026-12-18T01:14:56+00:00"
     },
     {
+      "id": "5699f80bddc0c1b8",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "リバスタ",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "b311b7098dd402a5",
+          "relationship": "same_organization",
+          "evidence_url": "https://piyolog.hatenadiary.jp/entry/2026/12/23/103620",
+          "evidence_urls": [
+            "https://piyolog.hatenadiary.jp/entry/2026/12/23/103620"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/23/103620"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "e-reverse.com",
+      "service_aliases": [],
+      "added_at": "2026-12-23T06:15:24+00:00",
+      "updated_at": "2026-12-23T06:15:24+00:00"
+    },
+    {
       "id": "a6e4e32e6b6cc5a0",
       "published_at": "2026-12-12T15:00:00+00:00",
       "disclosed_at": null,
@@ -16417,6 +16522,49 @@
       "updated_at": "2026-12-12T10:16:16+00:00"
     },
     {
+      "id": "726f9c526351d073",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": "2026-12-08T15:00:00+00:00",
+      "organization": "佐賀県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8d27708b585ad449",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.pref.saga.lg.jp/kiji003121607/index.html",
+          "evidence_urls": [
+            "https://www.pref.saga.lg.jp/kiji003121607/index.html"
+          ]
+        },
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.saga.lg.jp/kiji003121607/index.html",
+          "evidence_urls": [
+            "https://www.pref.saga.lg.jp/kiji003121607/index.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.pref.saga.lg.jp/kiji003121607/index.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "訪問看護師養成講習会",
+      "service_aliases": [],
+      "added_at": "2026-12-23T06:15:24+00:00",
+      "updated_at": "2026-12-23T06:15:24+00:00"
+    },
+    {
       "id": "75c0f6c964a4f7b5",
       "published_at": "2026-12-08T15:00:00+00:00",
       "disclosed_at": null,
@@ -19200,6 +19348,14 @@
           "evidence_urls": [
             "https://www.nikkinonline.com/article/445846"
           ]
+        },
+        {
+          "incident_id": "fc44bc4056c7f3e7",
+          "relationship": "affects",
+          "evidence_url": "https://splie.www.jaccs.co.jp/information/emerge/page_01228.html",
+          "evidence_urls": [
+            "https://splie.www.jaccs.co.jp/information/emerge/page_01228.html"
+          ]
         }
       ],
       "sources": [
@@ -19219,7 +19375,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-07T18:16:45+00:00",
-      "updated_at": "2026-12-21T00:14:40+00:00"
+      "updated_at": "2026-12-23T06:15:24+00:00"
     },
     {
       "id": "5fe39a042e094123",
@@ -23023,6 +23179,42 @@
       "service_aliases": [],
       "added_at": "2026-12-04T15:14:11+00:00",
       "updated_at": "2026-12-07T17:16:28+00:00"
+    },
+    {
+      "id": "fc44bc4056c7f3e7",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社ジャックス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 48521,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "51a4bd199c9d493f",
+          "relationship": "affected_by",
+          "evidence_url": "https://splie.www.jaccs.co.jp/information/emerge/page_01228.html",
+          "evidence_urls": [
+            "https://splie.www.jaccs.co.jp/information/emerge/page_01228.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://splie.www.jaccs.co.jp/information/emerge/page_01228.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "教育ローンおよびブライダルローンの審査に必要な書類の提出",
+      "service_aliases": [],
+      "added_at": "2026-12-23T06:15:24+00:00",
+      "updated_at": "2026-12-23T06:15:24+00:00"
     },
     {
       "id": "20e3dec0040ca009",
@@ -36181,6 +36373,14 @@
           ]
         },
         {
+          "incident_id": "726f9c526351d073",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.saga.lg.jp/kiji003121607/index.html",
+          "evidence_urls": [
+            "https://www.pref.saga.lg.jp/kiji003121607/index.html"
+          ]
+        },
+        {
           "incident_id": "823ab52c261e795f",
           "relationship": "affects",
           "evidence_url": "https://www.pref.ibaraki.jp/hokenfukushi/kodomo/hoiku/20261209press.html",
@@ -36317,7 +36517,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-17T22:16:19+00:00"
+      "updated_at": "2026-12-23T06:15:24+00:00"
     },
     {
       "id": "e08e68693adeeae4",
@@ -67116,6 +67316,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "5699f80bddc0c1b8",
+          "relationship": "same_organization",
+          "evidence_url": "https://piyolog.hatenadiary.jp/entry/2026/12/23/103620",
+          "evidence_urls": [
+            "https://piyolog.hatenadiary.jp/entry/2026/12/23/103620"
+          ]
+        },
+        {
           "incident_id": "7e647fcc0bac0b06",
           "relationship": "affected_by",
           "evidence_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbG9MQ1I5Umt3MWNzaWZhU0J5TTZ0Zm81bUdaVWF5UkZOVnYxbnhTcjd3bkJkdUpWY0Z5cUh5WU1TaHdNVUYxX2tKUEVlOURydUJwQm1DbUgyQWIxb3dTMzJORkw0UGo4Y3cxeWFFX0VTM0NkR3NHbXBXaG9nWUxyRHE2MktFOHdmdzh6RXdEVWtlZUVjTUFpRjg1OG5xZHczd0txMlFB?oc=5",
@@ -67149,7 +67357,7 @@
       "affected_service": "e-reverse.com",
       "service_aliases": [],
       "added_at": "2026-11-06T08:36:04+00:00",
-      "updated_at": "2026-11-18T04:18:02+00:00"
+      "updated_at": "2026-12-23T06:15:24+00:00"
     },
     {
       "id": "d308686b92e683f1",
@@ -95801,6 +96009,14 @@
           ]
         },
         {
+          "incident_id": "356889660852d614",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.saga.lg.jp/kiji003121607/index.html",
+          "evidence_urls": [
+            "https://www.pref.saga.lg.jp/kiji003121607/index.html"
+          ]
+        },
+        {
           "incident_id": "41ee5e46723f8a2c",
           "relationship": "affects",
           "evidence_url": "https://www.risktaisaku.com/articles/-/116811",
@@ -95964,7 +96180,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-21T01:15:51+00:00"
+      "updated_at": "2026-12-23T06:15:24+00:00"
     },
     {
       "id": "4220c745782e4b6d",
@@ -100379,10 +100595,14 @@
         {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/10/29/56615.html"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.japex.co.jp/news/detail/20261021_01/"
         }
       ],
       "added_at": "2026-10-29T01:16:22+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-23T06:15:24+00:00"
     },
     {
       "id": "f409430e72f11f3d",
@@ -102036,6 +102256,10 @@
           "url": "https://www.trustbank.co.jp/newsroom/newsrelease/news20261126/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.trustbank.co.jp/newsroom/newsrelease/new20261026/"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261020553586.pdf"
         },
@@ -102065,7 +102289,7 @@
         "ふるさとちょいす"
       ],
       "added_at": "2026-10-20T23:46:03+00:00",
-      "updated_at": "2026-12-23T00:14:36+00:00"
+      "updated_at": "2026-12-23T06:15:24+00:00"
     },
     {
       "id": "1ad4af4d81083790",
@@ -102652,6 +102876,22 @@
           "evidence_urls": [
             "https://www.pref.saga.lg.jp/kiji003121567/index.html"
           ]
+        },
+        {
+          "incident_id": "356889660852d614",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.pref.saga.lg.jp/kiji003121607/index.html",
+          "evidence_urls": [
+            "https://www.pref.saga.lg.jp/kiji003121607/index.html"
+          ]
+        },
+        {
+          "incident_id": "726f9c526351d073",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.pref.saga.lg.jp/kiji003121607/index.html",
+          "evidence_urls": [
+            "https://www.pref.saga.lg.jp/kiji003121607/index.html"
+          ]
         }
       ],
       "sources": [
@@ -102661,7 +102901,7 @@
         }
       ],
       "added_at": "2026-10-21T08:35:10+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-23T06:15:24+00:00"
     },
     {
       "id": "992b1d20bd64e8c6",
@@ -102884,10 +103124,14 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/117804"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://kosei.or.jp/news/vIyrwDf3"
         }
       ],
       "added_at": "2026-10-28T02:15:45+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-23T06:15:24+00:00"
     },
     {
       "id": "c13f0ab12b616bf6",
@@ -123925,10 +124169,10 @@
     "f1452b19c51d91ef": "20f9a1cae6506b65",
     "e59d0f50b9a186af": "0ac6e0e5edb845f4",
     "28f7961f3696897c": "7731dc646222fc1d",
-    "62d786cd329ed23b": "5e4ac6edc5ef049d",
     "16414fccdfdf5e18": "0eaef1bd861f21f3",
     "d2c6ca3bd26bd5ac": "0eaef1bd861f21f3",
     "216c3641192b9548": "0eaef1bd861f21f3",
+    "62d786cd329ed23b": "5e4ac6edc5ef049d",
     "8026be34f3df8bdf": "d523760e5689cb14",
     "1ab3d4097c2748bd": "9fa62f7bc43145a4",
     "eabeef8122751e9d": "8132159128c70bb6",
