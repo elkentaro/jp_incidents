@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-23T12:14:53+00:00",
-  "total": 2749,
+  "updated_at": "2026-12-23T13:14:43+00:00",
+  "total": 2750,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-23"
@@ -294,7 +294,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 23
+      "count": 24
     },
     {
       "date": "2026-12-06",
@@ -2114,6 +2114,10 @@
         {
           "name": "ASCII.jp",
           "url": "https://ascii.jp/elem/000/004/463/4463675/"
+        },
+        {
+          "name": "ASCII.jp",
+          "url": "https://ascii.jp/elem/000/004/463/4463675/?rss"
         }
       ],
       "affected_system": null,
@@ -2121,7 +2125,7 @@
       "affected_service": "えきねっと",
       "service_aliases": [],
       "added_at": "2026-12-23T05:14:50+00:00",
-      "updated_at": "2026-12-23T10:14:33+00:00"
+      "updated_at": "2026-12-23T13:14:43+00:00"
     },
     {
       "id": "bbc81464b3c50621",
@@ -4587,12 +4591,16 @@
         {
           "name": "同志社大学 / Doshisha University",
           "url": "https://www.doshisha.ac.jp/news/detail/001-qcYHpy.html"
+        },
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/074222"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-18T05:14:38+00:00",
-      "updated_at": "2026-12-18T05:14:38+00:00"
+      "updated_at": "2026-12-23T13:14:43+00:00"
     },
     {
       "id": "5b8f8bc90d98a198",
@@ -14908,9 +14916,11 @@
       "published_at": "2026-12-10T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "サントリーホールディングス",
-      "incident_type": "other",
+      "incident_type": "data leak",
       "incident_categories": [
-        "other"
+        "data leak",
+        "other",
+        "unauthorized access"
       ],
       "potential_records": null,
       "confidence": "medium",
@@ -14932,6 +14942,10 @@
         {
           "name": "毎日新聞",
           "url": "https://mainichi.jp/articles/20261211/kyd/00m/020/017000c"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/189608"
         }
       ],
       "affected_system": null,
@@ -14939,7 +14953,7 @@
       "affected_service": "出荷業務",
       "service_aliases": [],
       "added_at": "2026-12-12T05:22:15+00:00",
-      "updated_at": "2026-12-12T10:16:16+00:00"
+      "updated_at": "2026-12-23T13:14:43+00:00"
     },
     {
       "id": "91a908e979cc4527",
@@ -18969,6 +18983,35 @@
       "updated_at": "2026-12-12T03:20:42+00:00"
     },
     {
+      "id": "674e280158e43c1b",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "コアコンセプト・テクノロジー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "contents.xj-storage.jp",
+          "url": "https://contents.xj-storage.jp/xcontents/AS82666/4a971e90/0141/40db/a45c/6160b898416f/140120261223501825.pdf"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261223501825.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-23T11:14:45+00:00",
+      "updated_at": "2026-12-23T13:14:43+00:00"
+    },
+    {
       "id": "70c6012c98aa7668",
       "published_at": "2026-12-07T15:00:00+00:00",
       "disclosed_at": null,
@@ -19611,31 +19654,6 @@
       "service_aliases": [],
       "added_at": "2026-12-21T21:14:37+00:00",
       "updated_at": "2026-12-22T00:14:37+00:00"
-    },
-    {
-      "id": "674e280158e43c1b",
-      "published_at": "2026-12-07T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "コアコンセプト・テクノロジー",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "high",
-      "confidence_score": 80,
-      "related": [],
-      "sources": [
-        {
-          "name": "日本取引所グループ TDnet / JPX TDnet",
-          "url": "https://www.release.tdnet.info/inbs/140120261223501825.pdf"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "added_at": "2026-12-23T11:14:45+00:00",
-      "updated_at": "2026-12-23T11:14:45+00:00"
     },
     {
       "id": "5535d5837ec23e03",
@@ -22644,6 +22662,47 @@
       "service_aliases": [],
       "added_at": "2026-12-05T12:16:51+00:00",
       "updated_at": "2026-12-08T03:21:24+00:00"
+    },
+    {
+      "id": "9e067a088b153ae7",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "アクティバリューズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://activalues.com/articles/news/personal-information-incident-202612-01"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "問合せ・受付フォーム / 付帯サービスの予約・手配システム",
+      "service_aliases": [],
+      "affected_services": [
+        "問合せ・受付フォーム",
+        "付帯サービスの予約・手配システム"
+      ],
+      "service_details": [
+        {
+          "name": "問合せ・受付フォーム",
+          "aliases": []
+        },
+        {
+          "name": "付帯サービスの予約・手配システム",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-23T13:14:43+00:00",
+      "updated_at": "2026-12-23T13:14:43+00:00"
     },
     {
       "id": "a7c0ca311dd8f1dc",
