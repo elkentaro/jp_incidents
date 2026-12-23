@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-23T00:14:36+00:00",
-  "total": 2698,
+  "updated_at": "2026-12-23T01:14:34+00:00",
+  "total": 2704,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-23"
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 16
+      "count": 22
     },
     {
       "date": "2026-12-23",
@@ -467,7 +467,16 @@
       "potential_records": 247,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "ba7f86a63be8841d",
+          "relationship": "same_organization",
+          "evidence_url": "https://arumcode.com/wp2/wp-content/uploads/2026/12/12526189225dfc698ea76acd25823a87-1.pdf",
+          "evidence_urls": [
+            "https://arumcode.com/wp2/wp-content/uploads/2026/12/12526189225dfc698ea76acd25823a87-1.pdf"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "arumcode.com",
@@ -479,7 +488,7 @@
       "affected_service": "ARUM Factroy365",
       "service_aliases": [],
       "added_at": "2026-12-23T00:14:36+00:00",
-      "updated_at": "2026-12-23T00:14:36+00:00"
+      "updated_at": "2026-12-23T01:14:34+00:00"
     },
     {
       "id": "7c3188b1811c4bfb",
@@ -792,6 +801,39 @@
       "updated_at": "2026-12-22T05:14:43+00:00"
     },
     {
+      "id": "02c57dbc32fbc82a",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "仙台銀行",
+      "incident_type": "other",
+      "incident_categories": [
+        "other"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "d3be07b865786b8a",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf",
+          "evidence_urls": [
+            "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.kirayaka.co.jp",
+          "url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+        }
+      ],
+      "affected_service": "バンキングアプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-23T01:14:34+00:00",
+      "updated_at": "2026-12-23T01:14:34+00:00"
+    },
+    {
       "id": "051a8a1ec2efbfdc",
       "published_at": "2026-12-21T15:00:00+00:00",
       "disclosed_at": "2026-12-21T15:00:00+00:00",
@@ -821,6 +863,30 @@
       "service_aliases": [],
       "added_at": "2026-12-22T20:14:55+00:00",
       "updated_at": "2026-12-22T21:14:44+00:00"
+    },
+    {
+      "id": "105ce209e8c2f9ab",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社 きらやか銀 行",
+      "incident_type": "other",
+      "incident_categories": [
+        "other"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.kirayaka.co.jp",
+          "url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+        }
+      ],
+      "affected_service": "銀行アプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-23T01:14:34+00:00",
+      "updated_at": "2026-12-23T01:14:34+00:00"
     },
     {
       "id": "3c2f379d9e50ca6b",
@@ -873,6 +939,39 @@
       "updated_at": "2026-12-22T05:14:43+00:00"
     },
     {
+      "id": "466e32c5e616b2f9",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社きらやか銀行",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "b4d62ee5c37deaf1",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf",
+          "evidence_urls": [
+            "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.kirayaka.co.jp",
+          "url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+        }
+      ],
+      "affected_service": "ホームページ",
+      "service_aliases": [],
+      "added_at": "2026-12-23T01:14:34+00:00",
+      "updated_at": "2026-12-23T01:14:34+00:00"
+    },
+    {
       "id": "62771c2809082565",
       "published_at": "2026-12-21T15:00:00+00:00",
       "disclosed_at": null,
@@ -907,6 +1006,108 @@
       "service_aliases": [],
       "added_at": "2026-12-22T23:14:41+00:00",
       "updated_at": "2026-12-22T23:14:41+00:00"
+    },
+    {
+      "id": "9c0e70cd05af36ca",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社じもとホールディングス",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "b4d62ee5c37deaf1",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf",
+          "evidence_urls": [
+            "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.kirayaka.co.jp",
+          "url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+        }
+      ],
+      "affected_service": "ホームページ",
+      "service_aliases": [],
+      "added_at": "2026-12-23T01:14:34+00:00",
+      "updated_at": "2026-12-23T01:14:34+00:00"
+    },
+    {
+      "id": "ba7f86a63be8841d",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "アルム株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 247,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "4339cfec537ebe62",
+          "relationship": "same_organization",
+          "evidence_url": "https://arumcode.com/wp2/wp-content/uploads/2026/12/12526189225dfc698ea76acd25823a87-1.pdf",
+          "evidence_urls": [
+            "https://arumcode.com/wp2/wp-content/uploads/2026/12/12526189225dfc698ea76acd25823a87-1.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "arumcode.com",
+          "url": "https://arumcode.com/wp2/wp-content/uploads/2026/12/12526189225dfc698ea76acd25823a87-1.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "ARUM Factroy365",
+      "service_aliases": [],
+      "added_at": "2026-12-23T01:14:34+00:00",
+      "updated_at": "2026-12-23T01:14:34+00:00"
+    },
+    {
+      "id": "df9b5f582f0a09c5",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "仙台銀行",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "b4d62ee5c37deaf1",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf",
+          "evidence_urls": [
+            "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.kirayaka.co.jp",
+          "url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+        }
+      ],
+      "affected_service": "ホームページ",
+      "service_aliases": [],
+      "added_at": "2026-12-23T01:14:34+00:00",
+      "updated_at": "2026-12-23T01:14:34+00:00"
     },
     {
       "id": "3c4ae69ee4aab69c",
@@ -956,6 +1157,41 @@
       "date_basis": "publication",
       "added_at": "2026-12-21T21:14:37+00:00",
       "updated_at": "2026-12-22T06:14:51+00:00"
+    },
+    {
+      "id": "411c2cc6810ef3fa",
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "disclosed_at": "2026-12-21T15:00:00+00:00",
+      "organization": "REALITY",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 7000788,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://reality.inc/news/000596/"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/ede25a0bc5b9b50bca20d30d1d082b4927ce6af0"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "REALITY",
+      "service_aliases": [],
+      "added_at": "2026-12-22T21:14:44+00:00",
+      "updated_at": "2026-12-23T01:14:34+00:00"
     },
     {
       "id": "4b186d006dcddc70",
@@ -1503,37 +1739,6 @@
       "service_aliases": [],
       "added_at": "2026-12-22T00:14:37+00:00",
       "updated_at": "2026-12-22T02:14:44+00:00"
-    },
-    {
-      "id": "411c2cc6810ef3fa",
-      "published_at": "2026-12-20T15:00:00+00:00",
-      "disclosed_at": "2026-12-21T15:00:00+00:00",
-      "organization": "REALITY",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 7000788,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "ITmedia",
-          "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/ede25a0bc5b9b50bca20d30d1d082b4927ce6af0"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "occurrence",
-      "affected_service": "REALITY",
-      "service_aliases": [],
-      "added_at": "2026-12-22T21:14:44+00:00",
-      "updated_at": "2026-12-23T00:14:36+00:00"
     },
     {
       "id": "5a5ccab439b32a79",
@@ -3228,6 +3433,44 @@
       "service_aliases": [],
       "added_at": "2026-12-21T21:14:37+00:00",
       "updated_at": "2026-12-21T21:14:37+00:00"
+    },
+    {
+      "id": "2ede78984f4155a5",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社メイテツコム",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "75b6f5c3bf219877",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/airportline-meitetsucom-data-breach-risk-317512/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/airportline-meitetsucom-data-breach-risk-317512/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.meitetsucom.co.jp/?p=2617"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/airportline-meitetsucom-data-breach-risk-317512/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-21T03:14:36+00:00",
+      "updated_at": "2026-12-23T01:14:34+00:00"
     },
     {
       "id": "2fff31d8d083069e",
@@ -5058,39 +5301,6 @@
       ],
       "added_at": "2026-12-21T02:15:15+00:00",
       "updated_at": "2026-12-21T02:15:15+00:00"
-    },
-    {
-      "id": "2ede78984f4155a5",
-      "published_at": "2026-12-17T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "株式会社メイテツコム",
-      "incident_type": "unauthorized access",
-      "incident_categories": [
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "75b6f5c3bf219877",
-          "relationship": "affects",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/airportline-meitetsucom-data-breach-risk-317512/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/airportline-meitetsucom-data-breach-risk-317512/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/airportline-meitetsucom-data-breach-risk-317512/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "added_at": "2026-12-21T03:14:36+00:00",
-      "updated_at": "2026-12-21T03:14:36+00:00"
     },
     {
       "id": "621e3d26fae0d737",
@@ -7299,7 +7509,32 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "466e32c5e616b2f9",
+          "relationship": "affects",
+          "evidence_url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf",
+          "evidence_urls": [
+            "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+          ]
+        },
+        {
+          "incident_id": "9c0e70cd05af36ca",
+          "relationship": "affects",
+          "evidence_url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf",
+          "evidence_urls": [
+            "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+          ]
+        },
+        {
+          "incident_id": "df9b5f582f0a09c5",
+          "relationship": "affects",
+          "evidence_url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf",
+          "evidence_urls": [
+            "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "legalagent list",
@@ -7315,7 +7550,7 @@
       "affected_service": "TOPICA(TMCX Basic)",
       "service_aliases": [],
       "added_at": "2026-12-19T12:14:48+00:00",
-      "updated_at": "2026-12-21T02:15:15+00:00"
+      "updated_at": "2026-12-23T01:14:34+00:00"
     },
     {
       "id": "b7643b80a95168be",
@@ -7446,6 +7681,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "02c57dbc32fbc82a",
+          "relationship": "affects",
+          "evidence_url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf",
+          "evidence_urls": [
+            "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+          ]
+        },
+        {
           "incident_id": "02ea2673cddd363c",
           "relationship": "affects",
           "evidence_url": "https://www.nikkinonline.com/article/448841",
@@ -7536,7 +7779,7 @@
         }
       ],
       "added_at": "2026-12-17T11:15:24+00:00",
-      "updated_at": "2026-12-22T05:14:43+00:00"
+      "updated_at": "2026-12-23T01:14:34+00:00"
     },
     {
       "id": "d9ee34069e4a6c58",
@@ -20584,6 +20827,10 @@
           "url": "https://rocket-boys.co.jp/security-measures-lab/united-arrows-data-breach-5420000-second-report-20261222/"
         },
         {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/fca2fd15b0485205a86eaf026eefe3ee7e8fcdf5"
+        },
+        {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120274"
         },
@@ -20609,7 +20856,7 @@
       "affected_service": "オンラインストアの業務システム",
       "service_aliases": [],
       "added_at": "2026-12-08T04:20:25+00:00",
-      "updated_at": "2026-12-23T00:14:36+00:00"
+      "updated_at": "2026-12-23T01:14:34+00:00"
     },
     {
       "id": "5cea1ef142b3783a",
