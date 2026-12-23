@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-23T01:14:34+00:00",
-  "total": 2704,
+  "updated_at": "2026-12-23T02:14:32+00:00",
+  "total": 2712,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-23"
@@ -282,7 +282,7 @@
     },
     {
       "date": "2026-12-02",
-      "count": 31
+      "count": 32
     },
     {
       "date": "2026-12-03",
@@ -294,7 +294,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 21
+      "count": 22
     },
     {
       "date": "2026-12-06",
@@ -318,7 +318,7 @@
     },
     {
       "date": "2026-12-11",
-      "count": 30
+      "count": 31
     },
     {
       "date": "2026-12-12",
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 65
+      "count": 68
     },
     {
       "date": "2026-12-19",
@@ -366,10 +366,37 @@
     },
     {
       "date": "2026-12-23",
-      "count": 1
+      "count": 2
     }
   ],
   "incidents": [
+    {
+      "id": "3f074809d0bb08eb",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "和歌山県立医科大学",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.wakayama-med.ac.jp/info/osirase.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "経費精算システム",
+      "service_aliases": [],
+      "added_at": "2026-12-23T02:14:32+00:00",
+      "updated_at": "2026-12-23T02:14:32+00:00"
+    },
     {
       "id": "9987c704a1f39410",
       "published_at": "2026-12-22T15:00:00+00:00",
@@ -508,12 +535,16 @@
         {
           "name": "jmsb.or.jp",
           "url": "https://jmsb.or.jp/senmoni_news/%E3%80%88new%E3%80%89%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3/"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://jmsb.or.jp/senkoi_news/71910/"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-22T22:14:24+00:00",
-      "updated_at": "2026-12-22T22:14:24+00:00"
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "8ac8c5907152f35b",
@@ -3099,6 +3130,62 @@
       "updated_at": "2026-12-19T09:14:54+00:00"
     },
     {
+      "id": "03a4e97c68f730c6",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "富士フイルムビジネスイノベーション",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.fujifilm.com/fb/ja/news/14942"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "DocuWorksサブスクリプション / FUJIFILM IWpro / Working Folder / イー・クイックスのオンライン注文 / 電子請求書の発行サービス",
+      "service_aliases": [],
+      "affected_services": [
+        "DocuWorksサブスクリプション",
+        "FUJIFILM IWpro",
+        "Working Folder",
+        "イー・クイックスのオンライン注文",
+        "電子請求書の発行サービス"
+      ],
+      "service_details": [
+        {
+          "name": "DocuWorksサブスクリプション",
+          "aliases": []
+        },
+        {
+          "name": "FUJIFILM IWpro",
+          "aliases": []
+        },
+        {
+          "name": "Working Folder",
+          "aliases": []
+        },
+        {
+          "name": "イー・クイックスのオンライン注文",
+          "aliases": []
+        },
+        {
+          "name": "電子請求書の発行サービス",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-23T02:14:32+00:00",
+      "updated_at": "2026-12-23T02:14:32+00:00"
+    },
+    {
       "id": "07a79a60d3d12214",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -3268,6 +3355,55 @@
       "date_basis": "publication",
       "added_at": "2026-12-20T08:14:51+00:00",
       "updated_at": "2026-12-20T08:14:51+00:00"
+    },
+    {
+      "id": "1000da70247eff13",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "厚生労働省",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "c8ceac110c1c8bb9",
+          "relationship": "affects",
+          "evidence_url": "https://www.mhlw.go.jp/stf/newpage_78152.html",
+          "evidence_urls": [
+            "https://www.mhlw.go.jp/stf/newpage_78152.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.mhlw.go.jp/stf/newpage_78152.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "介護サービス情報公表システム / 電子申請・届出システム",
+      "service_aliases": [],
+      "affected_services": [
+        "介護サービス情報公表システム",
+        "電子申請・届出システム"
+      ],
+      "service_details": [
+        {
+          "name": "介護サービス情報公表システム",
+          "aliases": []
+        },
+        {
+          "name": "電子申請・届出システム",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-23T02:14:32+00:00",
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "1d128ad12523a5e2",
@@ -5636,6 +5772,41 @@
       "updated_at": "2026-12-21T13:14:52+00:00"
     },
     {
+      "id": "c8ceac110c1c8bb9",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "国民健康保険中央会",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "1000da70247eff13",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.mhlw.go.jp/stf/newpage_78152.html",
+          "evidence_urls": [
+            "https://www.mhlw.go.jp/stf/newpage_78152.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.mhlw.go.jp/stf/newpage_78152.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "電子請求受付システム",
+      "service_aliases": [],
+      "added_at": "2026-12-23T02:14:32+00:00",
+      "updated_at": "2026-12-23T02:14:32+00:00"
+    },
+    {
       "id": "cd1604376cfcf999",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": "2026-12-17T15:00:00+00:00",
@@ -7543,6 +7714,10 @@
         {
           "name": "legalagent list",
           "url": "https://www.holdings.toppan.com/ja/info/toppan_info20261219.pdf"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.holdings.toppan.com/ja/info/toppan_info20261221.pdf"
         }
       ],
       "affected_system": null,
@@ -7550,7 +7725,7 @@
       "affected_service": "TOPICA(TMCX Basic)",
       "service_aliases": [],
       "added_at": "2026-12-19T12:14:48+00:00",
-      "updated_at": "2026-12-23T01:14:34+00:00"
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "b7643b80a95168be",
@@ -7570,6 +7745,10 @@
         {
           "name": "hello.shiro-shiro.jp",
           "url": "https://hello.shiro-shiro.jp/news/2026/12/post-2.html"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://hello.shiro-shiro.jp/news/2026/12/post-3.html"
         }
       ],
       "affected_system": null,
@@ -7577,7 +7756,7 @@
       "affected_service": "SHIRO オンラインストア",
       "service_aliases": [],
       "added_at": "2026-12-17T23:15:36+00:00",
-      "updated_at": "2026-12-17T23:15:36+00:00"
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "cb6000f11d2e0185",
@@ -12854,6 +13033,33 @@
       "updated_at": "2026-12-12T05:22:15+00:00"
     },
     {
+      "id": "3ed2afb3f47d095c",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ミルボン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.milbon.com/ja/news/detail_003254.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "社内申請・承認ワークフローシステム",
+      "service_aliases": [],
+      "added_at": "2026-12-23T02:14:32+00:00",
+      "updated_at": "2026-12-23T02:14:32+00:00"
+    },
+    {
       "id": "42594ed366aa37e8",
       "published_at": "2026-12-10T15:00:00+00:00",
       "disclosed_at": "2026-12-10T15:00:00+00:00",
@@ -15948,6 +16154,10 @@
         {
           "name": "satimo list",
           "url": "https://www.gakken.co.jp/ja/news/20269370289940484.html"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57135.html"
         }
       ],
       "affected_system": null,
@@ -15955,7 +16165,7 @@
       "affected_service": "Gakken ID",
       "service_aliases": [],
       "added_at": "2026-12-10T07:20:59+00:00",
-      "updated_at": "2026-12-19T12:14:48+00:00"
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "581b3d0251e04e46",
@@ -18575,6 +18785,10 @@
           "url": "https://bravesoft.co.jp/news/20261211/"
         },
         {
+          "name": "satimo list",
+          "url": "https://eventos.tokyo/incident/"
+        },
+        {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120763"
         },
@@ -18588,7 +18802,7 @@
       "affected_service": "eventos",
       "service_aliases": [],
       "added_at": "2026-12-12T04:21:32+00:00",
-      "updated_at": "2026-12-21T08:14:47+00:00"
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "371176fea32f059c",
@@ -19277,6 +19491,50 @@
       "updated_at": "2026-12-17T15:15:19+00:00"
     },
     {
+      "id": "cfdfbff61bb27980",
+      "published_at": "2026-12-06T15:00:00+00:00",
+      "disclosed_at": "2026-12-09T15:00:00+00:00",
+      "organization": "ヒマラヤ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 162241,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3e8ac558dae50172",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.hmry.jp/news/news-5256/",
+          "evidence_urls": [
+            "https://www.hmry.jp/news/news-5256/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.hmry.jp/news/news-5295/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/himaraya-edisone-beyond-data-breach-162241-20261210/"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.hmry.jp/news/news-5275/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "EDISONE",
+      "service_aliases": [],
+      "added_at": "2026-12-11T21:20:25+00:00",
+      "updated_at": "2026-12-23T02:14:32+00:00"
+    },
+    {
       "id": "e42e9a81358bb0c8",
       "published_at": "2026-12-06T15:00:00+00:00",
       "disclosed_at": null,
@@ -19881,46 +20139,6 @@
       "updated_at": "2026-12-11T13:17:03+00:00"
     },
     {
-      "id": "cfdfbff61bb27980",
-      "published_at": "2026-12-06T15:00:00+00:00",
-      "disclosed_at": "2026-12-09T15:00:00+00:00",
-      "organization": "ヒマラヤ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 162241,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "3e8ac558dae50172",
-          "relationship": "same_organization",
-          "evidence_url": "https://www.hmry.jp/news/news-5256/",
-          "evidence_urls": [
-            "https://www.hmry.jp/news/news-5256/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/himaraya-edisone-beyond-data-breach-162241-20261210/"
-        },
-        {
-          "name": "satimo list",
-          "url": "https://www.hmry.jp/news/news-5275/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "EDISONE",
-      "service_aliases": [],
-      "added_at": "2026-12-11T21:20:25+00:00",
-      "updated_at": "2026-12-12T10:16:16+00:00"
-    },
-    {
       "id": "e1ddf772ce5e1dce",
       "published_at": "2026-12-06T15:00:00+00:00",
       "disclosed_at": null,
@@ -20283,6 +20501,10 @@
           "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000"
         },
         {
+          "name": "hatena-announce.hatenastaff.com",
+          "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/22/173000"
+        },
+        {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120759"
         },
@@ -20320,7 +20542,7 @@
         }
       ],
       "added_at": "2026-12-11T22:21:43+00:00",
-      "updated_at": "2026-12-14T07:17:11+00:00"
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "e9ceeecacd3ab400",
@@ -20794,6 +21016,33 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-04T21:16:29+00:00",
       "updated_at": "2026-12-04T21:16:29+00:00"
+    },
+    {
+      "id": "46a1ace16d5d420e",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ミルボン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 47245,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.milbon.com/ja/news/detail_003254.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "エデュケーションiD",
+      "service_aliases": [],
+      "added_at": "2026-12-23T02:14:32+00:00",
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "56f852a00e2449c0",
@@ -24408,6 +24657,10 @@
           "url": "https://www.montbell.jp/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.montbell.jp/generalpage/disp.php?id=1015"
+        },
+        {
           "name": "テクノエッジ TechnoEdge",
           "url": "https://www.techno-edge.net/article/2026/12/09/5945.html"
         },
@@ -24437,7 +24690,7 @@
         "montbell.jp"
       ],
       "added_at": "2026-12-08T19:24:06+00:00",
-      "updated_at": "2026-12-22T06:14:51+00:00"
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "ad3f94368f20d24f",
@@ -25703,6 +25956,33 @@
       "service_aliases": [],
       "added_at": "2026-12-02T10:15:28+00:00",
       "updated_at": "2026-12-18T02:14:32+00:00"
+    },
+    {
+      "id": "684307a2b44af09b",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "大丸鋲螺製作所",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1941,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://daimaru-neji.co.jp/user_data/news_20261221"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "オンラインショップ",
+      "service_aliases": [],
+      "added_at": "2026-12-23T02:14:32+00:00",
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "6e3ef96c70be6891",
@@ -42874,6 +43154,10 @@
           "url": "https://www.nttsolmare.com/press/2026/1118.html"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.nttsolmare.com/press/2026/1127.html"
+        },
+        {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/26/56906.html"
         }
@@ -42897,7 +43181,7 @@
         }
       ],
       "added_at": "2026-11-19T02:15:42+00:00",
-      "updated_at": "2026-11-26T00:16:31+00:00"
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "5bf28033535fe7f2",
@@ -96378,6 +96662,37 @@
       "updated_at": "2026-11-12T08:18:15+00:00"
     },
     {
+      "id": "cfc125ea7264298f",
+      "published_at": "2026-10-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "エスエスボディーガード",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 634,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.body-guard.jp/blog/page-27269.html"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194418"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "防犯グッズの通販サイト",
+      "service_aliases": [],
+      "added_at": "2026-12-22T22:14:24+00:00",
+      "updated_at": "2026-12-23T02:14:32+00:00"
+    },
+    {
       "id": "d00219ac4b03234d",
       "published_at": "2026-10-21T15:00:00+00:00",
       "disclosed_at": null,
@@ -97141,33 +97456,6 @@
       ],
       "added_at": "2026-10-22T07:28:30+00:00",
       "updated_at": "2026-10-22T07:28:30+00:00"
-    },
-    {
-      "id": "cfc125ea7264298f",
-      "published_at": "2026-10-21T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "エスエスボディーガード",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 634,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "Security NEXT",
-          "url": "https://www.security-next.com/194418"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "affected_service": "防犯グッズの通販サイト",
-      "service_aliases": [],
-      "added_at": "2026-12-22T22:14:24+00:00",
-      "updated_at": "2026-12-22T22:14:24+00:00"
     },
     {
       "id": "fc7a4ee01715da8c",
@@ -107509,6 +107797,10 @@
           "url": "https://oshirase.living.jp/news/20261109.html"
         },
         {
+          "name": "legalagent list",
+          "url": "https://oshirase.living.jp/news/20261222.html"
+        },
+        {
           "name": "www.pref.mie.lg.jp",
           "url": "https://www.pref.mie.lg.jp/TOPICS/m0346800027.htm"
         },
@@ -107518,7 +107810,7 @@
         }
       ],
       "added_at": "2026-10-22T21:15:57+00:00",
-      "updated_at": "2026-12-04T00:14:24+00:00"
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "912b38db2059ec17",
@@ -120262,6 +120554,10 @@
           "url": "https://starts-pub.jp/info20261001"
         },
         {
+          "name": "satimo list",
+          "url": "https://starts-pub.jp/info20261221"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261214596050.pdf"
         }
@@ -120271,7 +120567,7 @@
       "affected_service": "オズモール",
       "service_aliases": [],
       "added_at": "2026-12-03T17:14:11+00:00",
-      "updated_at": "2026-12-14T08:17:01+00:00"
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "cc5080b1ef87816f",
@@ -122899,6 +123195,33 @@
       "date_basis": "occurrence",
       "added_at": "2026-12-07T06:16:00+00:00",
       "updated_at": "2026-12-07T06:16:00+00:00"
+    },
+    {
+      "id": "55656aa5dfa367a3",
+      "published_at": "2026-03-11T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日本大学文理学部",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "other",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://chs.nihon-u.ac.jp/information/2026/06/04/32385/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "情報掲示板サイト(学生ポータルシステム)",
+      "service_aliases": [],
+      "added_at": "2026-12-23T02:14:32+00:00",
+      "updated_at": "2026-12-23T02:14:32+00:00"
     },
     {
       "id": "a11295b1cb43ada4",
