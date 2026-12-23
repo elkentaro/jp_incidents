@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-23T04:14:37+00:00",
-  "total": 2713,
+  "updated_at": "2026-12-23T05:14:50+00:00",
+  "total": 2718,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-23"
@@ -294,7 +294,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 22
+      "count": 23
     },
     {
       "date": "2026-12-06",
@@ -338,7 +338,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 31
+      "count": 32
     },
     {
       "date": "2026-12-17",
@@ -358,11 +358,11 @@
     },
     {
       "date": "2026-12-21",
-      "count": 38
+      "count": 39
     },
     {
       "date": "2026-12-22",
-      "count": 22
+      "count": 23
     },
     {
       "date": "2026-12-23",
@@ -388,6 +388,10 @@
         {
           "name": "satimo list",
           "url": "https://www.wakayama-med.ac.jp/info/osirase.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/ea3506ad954fc64b04a5297ebaa762f3e3b0a873"
         }
       ],
       "affected_system": null,
@@ -395,7 +399,7 @@
       "affected_service": "経費精算システム",
       "service_aliases": [],
       "added_at": "2026-12-23T02:14:32+00:00",
-      "updated_at": "2026-12-23T02:14:32+00:00"
+      "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
       "id": "9987c704a1f39410",
@@ -482,6 +486,10 @@
         {
           "name": "モデルプレス",
           "url": "https://mdpr.jp/news/detail/4898419"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC228220S6A221C2000000/"
         }
       ],
       "affected_system": null,
@@ -489,7 +497,7 @@
       "affected_service": "Discover Your Favorite(DYF)",
       "service_aliases": [],
       "added_at": "2026-12-22T20:14:55+00:00",
-      "updated_at": "2026-12-23T03:14:47+00:00"
+      "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
       "id": "0b7df902c009a84c",
@@ -559,6 +567,33 @@
       "service_aliases": [],
       "added_at": "2026-12-23T00:14:36+00:00",
       "updated_at": "2026-12-23T01:14:34+00:00"
+    },
+    {
+      "id": "6315e73bc72d37f6",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "三菱ふそうトラック・バス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.mitsubishi-fuso.com",
+          "url": "https://www.mitsubishi-fuso.com/ja/news-main/corporate-notices/2026/12/22/personal-data-notice/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "カタログ請求フォーム",
+      "service_aliases": [],
+      "added_at": "2026-12-23T05:14:50+00:00",
+      "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
       "id": "7c3188b1811c4bfb",
@@ -1440,6 +1475,42 @@
       "service_aliases": [],
       "added_at": "2026-12-21T13:14:52+00:00",
       "updated_at": "2026-12-22T00:14:37+00:00"
+    },
+    {
+      "id": "a56f3fac9f4221e3",
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "JR東日本",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2022,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "a81f518116c6c80f",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf",
+          "evidence_urls": [
+            "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "JR東日本 / JR East",
+          "url": "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "えきねっと",
+      "service_aliases": [],
+      "added_at": "2026-12-23T05:14:50+00:00",
+      "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
       "id": "bbc81464b3c50621",
@@ -4149,6 +4220,14 @@
           "evidence_urls": [
             "https://news.yahoo.co.jp/articles/15fcc04c1608e0d8e5b469f34903c377cbb342c6"
           ]
+        },
+        {
+          "incident_id": "a56f3fac9f4221e3",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf",
+          "evidence_urls": [
+            "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf"
+          ]
         }
       ],
       "sources": [
@@ -4186,7 +4265,7 @@
       "affected_service": "えきねっと",
       "service_aliases": [],
       "added_at": "2026-12-18T15:14:57+00:00",
-      "updated_at": "2026-12-19T13:15:26+00:00"
+      "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
       "id": "acac0f22e04031f3",
@@ -4741,7 +4820,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "a43eab87bc913457",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/yamakei-club-yamakei-impress-data-breach-20261221/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/yamakei-club-yamakei-impress-data-breach-20261221/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "internet.watch.impress.co.jp",
@@ -4797,7 +4885,7 @@
         }
       ],
       "added_at": "2026-12-19T13:15:26+00:00",
-      "updated_at": "2026-12-23T00:14:36+00:00"
+      "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
       "id": "f28129ec94668f11",
@@ -7655,6 +7743,40 @@
       "updated_at": "2026-12-18T02:14:32+00:00"
     },
     {
+      "id": "a43eab87bc913457",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": "2026-12-17T15:00:00+00:00",
+      "organization": "山と溪谷社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "e21a54298b036941",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/yamakei-club-yamakei-impress-data-breach-20261221/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/yamakei-club-yamakei-impress-data-breach-20261221/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/yamakei-club-yamakei-impress-data-breach-20261221/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-23T05:14:50+00:00",
+      "updated_at": "2026-12-23T05:14:50+00:00"
+    },
+    {
       "id": "a773aa58bd9d3c16",
       "published_at": "2026-12-15T15:00:00+00:00",
       "disclosed_at": null,
@@ -8850,6 +8972,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/236ee567d15378bb2f49d4d35f863930ee687704"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/8f23238fa1541cad2ee9b6c4b8e411c1ba88f811"
         }
       ],
       "affected_system": null,
@@ -8857,7 +8983,7 @@
       "affected_service": "ファンケルオンライン",
       "service_aliases": [],
       "added_at": "2026-12-21T20:14:19+00:00",
-      "updated_at": "2026-12-22T13:15:07+00:00"
+      "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
       "id": "6f260edf65479e1b",
@@ -21166,6 +21292,10 @@
         {
           "name": "NHKニュース",
           "url": "https://news.web.nhk/newsweb/na/nd-20261222de95927"
+        },
+        {
+          "name": "テクノエッジ TechnoEdge",
+          "url": "https://www.techno-edge.net/article/2026/12/23/6111.html"
         }
       ],
       "affected_system": null,
@@ -21173,7 +21303,7 @@
       "affected_service": "オンラインストアの業務システム",
       "service_aliases": [],
       "added_at": "2026-12-08T04:20:25+00:00",
-      "updated_at": "2026-12-23T01:14:34+00:00"
+      "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
       "id": "5cea1ef142b3783a",
@@ -21377,6 +21507,33 @@
       "service_aliases": [],
       "added_at": "2026-12-07T00:16:12+00:00",
       "updated_at": "2026-12-07T00:16:12+00:00"
+    },
+    {
+      "id": "b5745e7ed7fe0ae4",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "disclosed_at": "2026-12-21T15:00:00+00:00",
+      "organization": "ユナイテッドアローズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 5420000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "オンラインストア",
+      "service_aliases": [],
+      "added_at": "2026-12-23T05:14:50+00:00",
+      "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
       "id": "be835761fb50d587",
@@ -88680,6 +88837,10 @@
           "url": "https://www.meti.go.jp/press/2026/10/20261028003.html"
         },
         {
+          "name": "経済産業省 / Ministry of Economy, Trade and Industry",
+          "url": "https://www.meti.go.jp/press/2026/12/20261222004.html"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/690e2c4d0d0cfc96d7f7b055b7fc8052def4a388"
         },
@@ -88707,7 +88868,7 @@
       "affected_service": "デントリネット",
       "service_aliases": [],
       "added_at": "2026-10-28T13:16:27+00:00",
-      "updated_at": "2026-12-22T21:14:44+00:00"
+      "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
       "id": "cb16bec4edad0c15",
@@ -107869,6 +108030,10 @@
           "url": "https://oshirase.living.jp/news/20261222.html"
         },
         {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/sankei-living-newspaper-data-breach-1352663/"
+        },
+        {
           "name": "www.pref.mie.lg.jp",
           "url": "https://www.pref.mie.lg.jp/TOPICS/m0346800027.htm"
         },
@@ -107878,7 +108043,7 @@
         }
       ],
       "added_at": "2026-10-22T21:15:57+00:00",
-      "updated_at": "2026-12-23T02:14:32+00:00"
+      "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
       "id": "912b38db2059ec17",
@@ -120715,6 +120880,39 @@
       "updated_at": "2026-12-08T08:16:39+00:00"
     },
     {
+      "id": "2b54b4a2eab68c95",
+      "published_at": "2026-09-23T15:00:00+00:00",
+      "disclosed_at": "2026-09-27T15:00:00+00:00",
+      "organization": "大東ガス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 124000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "9e062c8ef6d5840c",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.daitogas.co.jp/info/211",
+          "evidence_urls": [
+            "https://www.daitogas.co.jp/info/211"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.daitogas.co.jp/info/211"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-23T05:14:50+00:00",
+      "updated_at": "2026-12-23T05:14:50+00:00"
+    },
+    {
       "id": "5a79a05b05b2a542",
       "published_at": "2026-09-22T15:00:00+00:00",
       "disclosed_at": "2026-09-22T15:00:00+00:00",
@@ -122176,6 +122374,14 @@
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0Q3bWJDaFFwWU03SWtfMHlBc1N6TzRLSEwxVXpxNk1RWHdsS25VZmhsNGVKdUdCN19TN1QwY0hVV3BHUDdSdUVFYWl1UzJhWkRwem42VldfMWRXWndkZXJtNFBQMndQZGFGUnctcXhwdnNoNFpUbmxxa2lVTm1CeUZzYTkwX1VrSmh2N29kal93bk5vOWlWZTdWUnpUMmxRbFN5bVRwNUZvdw?oc=5"
           ]
+        },
+        {
+          "incident_id": "2b54b4a2eab68c95",
+          "relationship": "affects",
+          "evidence_url": "https://www.daitogas.co.jp/info/211",
+          "evidence_urls": [
+            "https://www.daitogas.co.jp/info/211"
+          ]
         }
       ],
       "sources": [
@@ -122197,7 +122403,7 @@
         }
       ],
       "added_at": "2026-11-16T01:15:40+00:00",
-      "updated_at": "2026-12-09T09:17:00+00:00"
+      "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
       "id": "3eecc6921ae230c4",
@@ -123753,7 +123959,7 @@
     "cfc1701c27ff92d9": "0a08a3f6bcd30b82",
     "96b7c86f4a9c740f": "5c4a4403b5ca42b0",
     "7bb893711944852c": "3a17c0cb4c63f54a",
-    "3e6a54554f754df6": "851b262f559b5427",
-    "e70ce08ed5c690de": "cbdf6f7224141cb8"
+    "e70ce08ed5c690de": "cbdf6f7224141cb8",
+    "3e6a54554f754df6": "851b262f559b5427"
   }
 }
