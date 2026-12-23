@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-23T03:14:47+00:00",
-  "total": 2712,
+  "updated_at": "2026-12-23T04:14:37+00:00",
+  "total": 2713,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-23"
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026-12-19",
-      "count": 11
+      "count": 12
     },
     {
       "date": "2026-12-20",
@@ -421,6 +421,10 @@
           "url": "https://www.nhk.or.jp/info/pressrelease/assets/pdf/2026/20261222informationleak.pdf"
         },
         {
+          "name": "NHK ONE",
+          "url": "https://www.web.nhk/notification/xc341fin_r00"
+        },
+        {
           "name": "BigGo ファイナンス",
           "url": "https://finance.biggo.jp/news/041300da-366f-4059-ab0a-b5b2b7ea060c"
         },
@@ -450,7 +454,7 @@
       "affected_service": "NHK ONE",
       "service_aliases": [],
       "added_at": "2026-12-22T20:14:55+00:00",
-      "updated_at": "2026-12-23T03:14:47+00:00"
+      "updated_at": "2026-12-23T04:14:37+00:00"
     },
     {
       "id": "051a8a1ec2efbfdc",
@@ -915,7 +919,16 @@
       "potential_records": null,
       "confidence": "medium",
       "confidence_score": 30,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "d3be07b865786b8a",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf",
+          "evidence_urls": [
+            "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "www.kirayaka.co.jp",
@@ -925,7 +938,7 @@
       "affected_service": "銀行アプリ",
       "service_aliases": [],
       "added_at": "2026-12-23T01:14:34+00:00",
-      "updated_at": "2026-12-23T01:14:34+00:00"
+      "updated_at": "2026-12-23T04:14:37+00:00"
     },
     {
       "id": "3c2f379d9e50ca6b",
@@ -3112,6 +3125,45 @@
       "service_aliases": [],
       "added_at": "2026-12-19T12:14:48+00:00",
       "updated_at": "2026-12-19T12:14:48+00:00"
+    },
+    {
+      "id": "40f9bdd3816dc940",
+      "published_at": "2026-12-18T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "トレイダーズ証券",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://traderssec.com/pdf/20261221-security-notice.pdf"
+        }
+      ],
+      "affected_service": "みんなの FX / LIGHT FX",
+      "service_aliases": [],
+      "affected_services": [
+        "みんなの FX",
+        "LIGHT FX"
+      ],
+      "service_details": [
+        {
+          "name": "みんなの FX",
+          "aliases": []
+        },
+        {
+          "name": "LIGHT FX",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-23T04:14:37+00:00",
+      "updated_at": "2026-12-23T04:14:37+00:00"
     },
     {
       "id": "4192bdf39a28c429",
@@ -7895,6 +7947,14 @@
           ]
         },
         {
+          "incident_id": "105ce209e8c2f9ab",
+          "relationship": "affects",
+          "evidence_url": "https://www.kirayaka.co.jp/release/pdf/20261222.pdf",
+          "evidence_urls": [
+            "https://www.kirayaka.co.jp/release/pdf/20261222.pdf"
+          ]
+        },
+        {
           "incident_id": "15d5f68b6d9f5658",
           "relationship": "affects",
           "evidence_url": "https://www.yomiuri.co.jp/economy/20261217-GYT1T00442/",
@@ -7966,7 +8026,7 @@
         }
       ],
       "added_at": "2026-12-17T11:15:24+00:00",
-      "updated_at": "2026-12-23T01:14:34+00:00"
+      "updated_at": "2026-12-23T04:14:37+00:00"
     },
     {
       "id": "d9ee34069e4a6c58",
