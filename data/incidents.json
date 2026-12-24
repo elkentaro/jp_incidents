@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-24T19:17:25+00:00",
-  "total": 2805,
+  "updated_at": "2026-12-24T20:14:30+00:00",
+  "total": 2808,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-24"
@@ -322,7 +322,7 @@
     },
     {
       "date": "2026-12-14",
-      "count": 45
+      "count": 46
     },
     {
       "date": "2026-12-15",
@@ -338,7 +338,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 73
+      "count": 74
     },
     {
       "date": "2026-12-19",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 16
+      "count": 17
     },
     {
       "date": "2026-12-25",
@@ -370,6 +370,49 @@
     }
   ],
   "incidents": [
+    {
+      "id": "098fb9fd08b5e813",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京都",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 7891,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419",
+          "evidence_urls": [
+            "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419"
+          ]
+        },
+        {
+          "incident_id": "7cbbacf6bb6ad215",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419",
+          "evidence_urls": [
+            "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "東京都 / Tokyo Metropolitan Government",
+          "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "赤ちゃんファーストポイント交換サイト",
+      "service_aliases": [],
+      "added_at": "2026-12-24T20:14:30+00:00",
+      "updated_at": "2026-12-24T20:14:30+00:00"
+    },
     {
       "id": "31a56d8a56825dcf",
       "published_at": "2026-12-23T15:00:00+00:00",
@@ -477,12 +520,16 @@
         {
           "name": "Impress Watch",
           "url": "https://www.watch.impress.co.jp/docs/news/2167689.html"
+        },
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35256953/"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-24T01:15:15+00:00",
-      "updated_at": "2026-12-24T13:14:38+00:00"
+      "updated_at": "2026-12-24T20:14:30+00:00"
     },
     {
       "id": "a41093366540ab96",
@@ -2455,8 +2502,10 @@
           "url": "https://www.release.tdnet.info/inbs/140120261224502901.pdf"
         }
       ],
+      "affected_service": "cloud.config の運用レポート作成ツール",
+      "service_aliases": [],
       "added_at": "2026-12-24T19:17:25+00:00",
-      "updated_at": "2026-12-24T19:17:25+00:00"
+      "updated_at": "2026-12-24T20:14:30+00:00"
     },
     {
       "id": "02c57dbc32fbc82a",
@@ -3296,6 +3345,10 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004361/"
+        },
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35256909/"
         }
       ],
       "affected_system": null,
@@ -3322,7 +3375,7 @@
         }
       ],
       "added_at": "2026-12-23T12:14:53+00:00",
-      "updated_at": "2026-12-24T03:14:30+00:00"
+      "updated_at": "2026-12-24T20:14:30+00:00"
     },
     {
       "id": "d51d6b76a9be7e13",
@@ -8104,6 +8157,33 @@
       "updated_at": "2026-12-18T15:14:57+00:00"
     },
     {
+      "id": "a0c35156d39636d6",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": "2026-12-21T15:00:00+00:00",
+      "organization": "ムービーウォーカー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 43,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/moviewalker-movie-ticket-email-forwarding-data-breach-2026/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "映画鑑賞チケットのオンライン販売システム",
+      "service_aliases": [],
+      "added_at": "2026-12-24T20:14:30+00:00",
+      "updated_at": "2026-12-24T20:14:30+00:00"
+    },
+    {
       "id": "b619dc78536c5c5b",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -12368,6 +12448,33 @@
       "service_aliases": [],
       "added_at": "2026-12-14T10:22:48+00:00",
       "updated_at": "2026-12-16T11:16:49+00:00"
+    },
+    {
+      "id": "0ef998f25abca154",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "マインドフリー株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "mindfree.jp",
+          "url": "https://mindfree.jp/news/98089/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "お問い合わせ関連サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-24T20:14:30+00:00",
+      "updated_at": "2026-12-24T20:14:30+00:00"
     },
     {
       "id": "1ad80bea3f71376c",
@@ -49566,6 +49673,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "098fb9fd08b5e813",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419",
+          "evidence_urls": [
+            "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419"
+          ]
+        },
+        {
           "incident_id": "fd211f8704837b06",
           "relationship": "affected_by",
           "evidence_url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111905",
@@ -49617,7 +49732,7 @@
       "affected_service": "赤ちゃんファーストポイント交換サイト",
       "service_aliases": [],
       "added_at": "2026-11-19T13:18:58+00:00",
-      "updated_at": "2026-12-04T10:14:51+00:00"
+      "updated_at": "2026-12-24T20:14:30+00:00"
     },
     {
       "id": "8cb6d0590720520f",
@@ -99735,6 +99850,14 @@
           ]
         },
         {
+          "incident_id": "098fb9fd08b5e813",
+          "relationship": "affects",
+          "evidence_url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419",
+          "evidence_urls": [
+            "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419"
+          ]
+        },
+        {
           "incident_id": "0d5c0dd67d95f70a",
           "relationship": "affects",
           "evidence_url": "https://www.mtg.gr.jp/news/detail/2026/11/article_2692.html",
@@ -99959,7 +100082,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-24T12:14:47+00:00"
+      "updated_at": "2026-12-24T20:14:30+00:00"
     },
     {
       "id": "4220c745782e4b6d",
