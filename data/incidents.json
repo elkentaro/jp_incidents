@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-24T04:14:50+00:00",
-  "total": 2781,
+  "updated_at": "2026-12-24T05:14:51+00:00",
+  "total": 2783,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-24"
@@ -158,7 +158,7 @@
     },
     {
       "date": "2026-11-02",
-      "count": 68
+      "count": 69
     },
     {
       "date": "2026-11-03",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 6
+      "count": 7
     }
   ],
   "incidents": [
@@ -471,6 +471,41 @@
       "date_basis": "publication",
       "added_at": "2026-12-24T01:15:15+00:00",
       "updated_at": "2026-12-24T01:15:15+00:00"
+    },
+    {
+      "id": "a41093366540ab96",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京ステーションホテル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 202,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "dd9f049d5460c6ea",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.tokyostationhotel.jp/information/lpa4rl00000006m7",
+          "evidence_urls": [
+            "https://www.tokyostationhotel.jp/information/lpa4rl00000006m7"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.tokyostationhotel.jp/information/lpa4rl00000006m7"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "オプションアイテム予約フォーム",
+      "service_aliases": [],
+      "added_at": "2026-12-24T05:14:51+00:00",
+      "updated_at": "2026-12-24T05:14:51+00:00"
     },
     {
       "id": "c83f3d360322d85c",
@@ -24157,6 +24192,14 @@
           ]
         },
         {
+          "incident_id": "a41093366540ab96",
+          "relationship": "affects",
+          "evidence_url": "https://www.tokyostationhotel.jp/information/lpa4rl00000006m7",
+          "evidence_urls": [
+            "https://www.tokyostationhotel.jp/information/lpa4rl00000006m7"
+          ]
+        },
+        {
           "incident_id": "a7c0ca311dd8f1dc",
           "relationship": "affects",
           "evidence_url": "https://www.tokyodome-hotels.co.jp/news/information20261208/",
@@ -24205,7 +24248,7 @@
       "affected_service": "talkappi INQUIRY/ORDER",
       "service_aliases": [],
       "added_at": "2026-12-07T10:16:41+00:00",
-      "updated_at": "2026-12-23T20:14:51+00:00"
+      "updated_at": "2026-12-24T05:14:51+00:00"
     },
     {
       "id": "e6bb7fa27b33f3d5",
@@ -79069,6 +79112,42 @@
       "updated_at": "2026-11-21T01:16:22+00:00"
     },
     {
+      "id": "ab6aed74f96e0f9b",
+      "published_at": "2026-11-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ニッポンレンタカーサービス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "36d105653c0ed4da",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.nipponrentacar.co.jp/info/202611.html",
+          "evidence_urls": [
+            "https://www.nipponrentacar.co.jp/info/202611.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.nipponrentacar.co.jp/info/202611.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ロードサービス",
+      "service_aliases": [],
+      "added_at": "2026-12-24T05:14:51+00:00",
+      "updated_at": "2026-12-24T05:14:51+00:00"
+    },
+    {
       "id": "aea229161a1e59ef",
       "published_at": "2026-11-01T15:00:00+00:00",
       "disclosed_at": null,
@@ -85225,6 +85304,14 @@
           ]
         },
         {
+          "incident_id": "ab6aed74f96e0f9b",
+          "relationship": "affects",
+          "evidence_url": "https://www.nipponrentacar.co.jp/info/202611.html",
+          "evidence_urls": [
+            "https://www.nipponrentacar.co.jp/info/202611.html"
+          ]
+        },
+        {
           "incident_id": "afcb3d076d672205",
           "relationship": "affects",
           "evidence_url": "https://www.proto-g.co.jp/news/8693/",
@@ -85376,7 +85463,7 @@
       "affected_service": "ロードサービス等の受付・手配業務に使用する業務システム",
       "service_aliases": [],
       "added_at": "2026-11-02T10:00:14+00:00",
-      "updated_at": "2026-12-20T21:14:14+00:00"
+      "updated_at": "2026-12-24T05:14:51+00:00"
     },
     {
       "id": "2639da70d5b68f2c",
@@ -114251,12 +114338,16 @@
         {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/06/56693.html"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://ferret-one.com/notice/20261104"
         }
       ],
       "affected_service": "ferret One",
       "service_aliases": [],
       "added_at": "2026-10-27T07:15:28+00:00",
-      "updated_at": "2026-12-08T13:16:48+00:00"
+      "updated_at": "2026-12-24T05:14:51+00:00"
     },
     {
       "id": "4fd1728eea7ba700",
