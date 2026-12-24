@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-24T15:14:42+00:00",
-  "total": 2801,
+  "updated_at": "2026-12-24T19:17:25+00:00",
+  "total": 2805,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-24"
@@ -310,7 +310,7 @@
     },
     {
       "date": "2026-12-11",
-      "count": 34
+      "count": 35
     },
     {
       "date": "2026-12-12",
@@ -354,15 +354,15 @@
     },
     {
       "date": "2026-12-22",
-      "count": 26
+      "count": 27
     },
     {
       "date": "2026-12-23",
-      "count": 22
+      "count": 23
     },
     {
       "date": "2026-12-24",
-      "count": 15
+      "count": 16
     },
     {
       "date": "2026-12-25",
@@ -623,6 +623,38 @@
       "service_aliases": [],
       "added_at": "2026-12-24T09:14:42+00:00",
       "updated_at": "2026-12-24T12:14:47+00:00"
+    },
+    {
+      "id": "b8d23deeb388e1b9",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社ODKソリューションズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 7328,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [
+        {
+          "incident_id": "2b745565f312c462",
+          "relationship": "affects",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261224502838.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261224502838.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.release.tdnet.info",
+          "url": "https://www.release.tdnet.info/inbs/140120261224502838.pdf"
+        }
+      ],
+      "added_at": "2026-12-24T19:17:25+00:00",
+      "updated_at": "2026-12-24T19:17:25+00:00"
     },
     {
       "id": "21a3fafb38efa16d",
@@ -1644,6 +1676,40 @@
       "updated_at": "2026-12-23T09:14:42+00:00"
     },
     {
+      "id": "2b745565f312c462",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "国民生活センター",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 7238,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [
+        {
+          "incident_id": "b8d23deeb388e1b9",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261224502838.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261224502838.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261224502838.pdf"
+        }
+      ],
+      "affected_service": "教育研修事業総合サイト",
+      "service_aliases": [],
+      "added_at": "2026-12-24T19:17:25+00:00",
+      "updated_at": "2026-12-24T19:17:25+00:00"
+    },
+    {
       "id": "2636de8de45ecf96",
       "published_at": "2026-12-22T15:00:00+00:00",
       "disclosed_at": null,
@@ -2368,6 +2434,29 @@
       "service_aliases": [],
       "added_at": "2026-12-22T06:14:51+00:00",
       "updated_at": "2026-12-22T06:14:51+00:00"
+    },
+    {
+      "id": "28aab9e26204efb2",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社 FIXER",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261224502901.pdf"
+        }
+      ],
+      "added_at": "2026-12-24T19:17:25+00:00",
+      "updated_at": "2026-12-24T19:17:25+00:00"
     },
     {
       "id": "02c57dbc32fbc82a",
@@ -16663,6 +16752,31 @@
       "service_aliases": [],
       "added_at": "2026-12-18T17:14:22+00:00",
       "updated_at": "2026-12-18T17:14:22+00:00"
+    },
+    {
+      "id": "99fdaffa70960d61",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社 FIXER",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261224502901.pdf"
+        }
+      ],
+      "affected_service": "クラウド版GaiXer",
+      "service_aliases": [],
+      "added_at": "2026-12-24T19:17:25+00:00",
+      "updated_at": "2026-12-24T19:17:25+00:00"
     },
     {
       "id": "32ee11ea8310c638",
@@ -128160,6 +128274,7 @@
     "7bb893711944852c": "3a17c0cb4c63f54a",
     "e70ce08ed5c690de": "cbdf6f7224141cb8",
     "366e3e6cf9f7cd15": "9cc432cd02be3874",
-    "3e6a54554f754df6": "851b262f559b5427"
+    "3e6a54554f754df6": "851b262f559b5427",
+    "6e3e61f5b1068b1b": "2b745565f312c462"
   }
 }
