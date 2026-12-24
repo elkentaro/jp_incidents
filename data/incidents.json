@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-24T10:14:39+00:00",
-  "total": 2797,
+  "updated_at": "2026-12-24T11:14:33+00:00",
+  "total": 2798,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-24"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 11
+      "count": 12
     }
   ],
   "incidents": [
@@ -549,6 +549,41 @@
       "service_aliases": [],
       "added_at": "2026-12-24T03:14:30+00:00",
       "updated_at": "2026-12-24T10:14:39+00:00"
+    },
+    {
+      "id": "d0381eebf5ef86e3",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日本貨物鉄道",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "c18e54cb9abd1cae",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.jrfreight.co.jp/info/2026/files/20261224_01.pdf",
+          "evidence_urls": [
+            "https://www.jrfreight.co.jp/info/2026/files/20261224_01.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "JR貨物 / JR Freight",
+          "url": "https://www.jrfreight.co.jp/info/2026/files/20261224_01.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "隅田川駅貨物フェスティバル",
+      "service_aliases": [],
+      "added_at": "2026-12-24T11:14:32+00:00",
+      "updated_at": "2026-12-24T11:14:32+00:00"
     },
     {
       "id": "9c7afe521faf1021",
@@ -73348,6 +73383,14 @@
           ]
         },
         {
+          "incident_id": "d0381eebf5ef86e3",
+          "relationship": "affects",
+          "evidence_url": "https://www.jrfreight.co.jp/info/2026/files/20261224_01.pdf",
+          "evidence_urls": [
+            "https://www.jrfreight.co.jp/info/2026/files/20261224_01.pdf"
+          ]
+        },
+        {
           "incident_id": "eada15b927c4ae80",
           "relationship": "affects",
           "evidence_url": "https://www.fusosha.co.jp/teket_support.html",
@@ -73411,7 +73454,7 @@
         "テケト"
       ],
       "added_at": "2026-11-08T10:15:44+00:00",
-      "updated_at": "2026-12-09T18:22:26+00:00"
+      "updated_at": "2026-12-24T11:14:32+00:00"
     },
     {
       "id": "c89b09432d3c8d61",
