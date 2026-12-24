@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-23T23:14:23+00:00",
-  "total": 2770,
+  "updated_at": "2026-12-24T00:14:47+00:00",
+  "total": 2772,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-24"
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 71
+      "count": 72
     },
     {
       "date": "2026-12-19",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 1
+      "count": 2
     }
   ],
   "incidents": [
@@ -417,6 +417,41 @@
       "service_aliases": [],
       "added_at": "2026-12-23T22:14:51+00:00",
       "updated_at": "2026-12-23T22:14:51+00:00"
+    },
+    {
+      "id": "fd8c77e9322d019e",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "Aoba-BBT Global",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "1a957a75b2831849",
+          "relationship": "affected_by",
+          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57153.html",
+          "evidence_urls": [
+            "https://scan.netsecurity.ne.jp/article/2026/12/24/57153.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57153.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ハッチリンクジュニア",
+      "service_aliases": [],
+      "added_at": "2026-12-24T00:14:47+00:00",
+      "updated_at": "2026-12-24T00:14:47+00:00"
     },
     {
       "id": "00f1796a7d04b617",
@@ -4572,6 +4607,61 @@
       "service_aliases": [],
       "added_at": "2026-12-19T05:14:39+00:00",
       "updated_at": "2026-12-21T21:14:37+00:00"
+    },
+    {
+      "id": "0bc51f12fdb0c7dd",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "サードウェーブ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "4cab2298d99aca09",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.dospara.co.jp/event/info-261223.html",
+          "evidence_urls": [
+            "https://www.dospara.co.jp/event/info-261223.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.dospara.co.jp",
+          "url": "https://www.dospara.co.jp/event/info-261223.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "ドスパラ会員 / セーフティサービス / モバイルセーフティサービス",
+      "service_aliases": [],
+      "affected_services": [
+        "ドスパラ会員",
+        "セーフティサービス",
+        "モバイルセーフティサービス"
+      ],
+      "service_details": [
+        {
+          "name": "ドスパラ会員",
+          "aliases": []
+        },
+        {
+          "name": "セーフティサービス",
+          "aliases": []
+        },
+        {
+          "name": "モバイルセーフティサービス",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-24T00:14:47+00:00",
+      "updated_at": "2026-12-24T00:14:47+00:00"
     },
     {
       "id": "0fedf4f3e466673e",
@@ -13105,6 +13195,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "0bc51f12fdb0c7dd",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.dospara.co.jp/event/info-261223.html",
+          "evidence_urls": [
+            "https://www.dospara.co.jp/event/info-261223.html"
+          ]
+        },
+        {
           "incident_id": "e4c44627b95590e8",
           "relationship": "affected_by",
           "evidence_url": "https://cybersecurity-jp.com/news/121016",
@@ -13128,7 +13226,7 @@
       "affected_service": "ドスパラ",
       "service_aliases": [],
       "added_at": "2026-12-18T10:14:48+00:00",
-      "updated_at": "2026-12-20T07:14:25+00:00"
+      "updated_at": "2026-12-24T00:14:47+00:00"
     },
     {
       "id": "972181a4647785da",
@@ -14602,6 +14700,10 @@
         {
           "name": "Cybersecurity.jp news",
           "url": "https://cybersecurity-jp.com/news/120757"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57155.html"
         }
       ],
       "affected_system": null,
@@ -14612,7 +14714,7 @@
         "e-Micro"
       ],
       "added_at": "2026-12-11T12:16:16+00:00",
-      "updated_at": "2026-12-13T02:16:24+00:00"
+      "updated_at": "2026-12-24T00:14:47+00:00"
     },
     {
       "id": "2f39651e26a9ce31",
@@ -17184,7 +17286,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 80,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "fd8c77e9322d019e",
+          "relationship": "affects",
+          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57153.html",
+          "evidence_urls": [
+            "https://scan.netsecurity.ne.jp/article/2026/12/24/57153.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
@@ -17193,6 +17304,10 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261212595638.pdf"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57153.html"
         }
       ],
       "affected_system": null,
@@ -17200,7 +17315,7 @@
       "affected_service": "AirCampus",
       "service_aliases": [],
       "added_at": "2026-12-11T08:16:40+00:00",
-      "updated_at": "2026-12-14T01:23:28+00:00"
+      "updated_at": "2026-12-24T00:14:47+00:00"
     },
     {
       "id": "7f20824070acb37f",
@@ -17703,6 +17818,40 @@
       "service_aliases": [],
       "added_at": "2026-12-13T02:16:24+00:00",
       "updated_at": "2026-12-13T02:16:24+00:00"
+    },
+    {
+      "id": "0253f6b7c8da528a",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": "2026-12-10T15:00:00+00:00",
+      "organization": "昭和女子大学",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "ransomware",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57154.html"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/showa-womens-university-suspected-ransomware-2026/"
+        },
+        {
+          "name": "london3.jp",
+          "url": "https://london3.jp/sec/sokuhou/incidents/swu-ransomware-2026.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-15T16:16:32+00:00",
+      "updated_at": "2026-12-24T00:14:47+00:00"
     },
     {
       "id": "03635c9165cbfb15",
@@ -19085,36 +19234,6 @@
       "date_basis": "publication",
       "added_at": "2026-12-09T08:16:09+00:00",
       "updated_at": "2026-12-09T08:16:09+00:00"
-    },
-    {
-      "id": "0253f6b7c8da528a",
-      "published_at": "2026-12-08T15:00:00+00:00",
-      "disclosed_at": "2026-12-10T15:00:00+00:00",
-      "organization": "昭和女子大学",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "ransomware",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/showa-womens-university-suspected-ransomware-2026/"
-        },
-        {
-          "name": "london3.jp",
-          "url": "https://london3.jp/sec/sokuhou/incidents/swu-ransomware-2026.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "added_at": "2026-12-15T16:16:32+00:00",
-      "updated_at": "2026-12-17T15:15:19+00:00"
     },
     {
       "id": "254581f33b3831b3",
@@ -95110,6 +95229,10 @@
           "url": "https://news.nhk-book.co.jp/archives/35481"
         },
         {
+          "name": "legalagent list",
+          "url": "https://news.nhk-book.co.jp/archives/35516"
+        },
+        {
           "name": "NHKニュース",
           "url": "https://news.web.nhk/newsweb/na/nd-20261023de64585"
         },
@@ -95119,7 +95242,7 @@
         }
       ],
       "added_at": "2026-10-24T20:15:24+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-24T00:14:47+00:00"
     },
     {
       "id": "478fd4973890bc66",
@@ -110482,6 +110605,10 @@
           "url": "https://rocket-boys.co.jp/security-measures-lab/sankei-living-newspaper-data-breach-1352663/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://oshirase.living.jp/news/20261102.html"
+        },
+        {
           "name": "www.pref.mie.lg.jp",
           "url": "https://www.pref.mie.lg.jp/TOPICS/m0346800027.htm"
         },
@@ -110491,7 +110618,7 @@
         }
       ],
       "added_at": "2026-10-22T21:15:57+00:00",
-      "updated_at": "2026-12-23T05:14:50+00:00"
+      "updated_at": "2026-12-24T00:14:47+00:00"
     },
     {
       "id": "912b38db2059ec17",
@@ -126632,8 +126759,8 @@
     "cfc1701c27ff92d9": "0a08a3f6bcd30b82",
     "96b7c86f4a9c740f": "5c4a4403b5ca42b0",
     "7bb893711944852c": "3a17c0cb4c63f54a",
-    "366e3e6cf9f7cd15": "9cc432cd02be3874",
     "e70ce08ed5c690de": "cbdf6f7224141cb8",
+    "366e3e6cf9f7cd15": "9cc432cd02be3874",
     "3e6a54554f754df6": "851b262f559b5427"
   }
 }
