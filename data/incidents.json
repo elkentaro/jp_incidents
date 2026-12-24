@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-24T02:14:48+00:00",
-  "total": 2778,
+  "updated_at": "2026-12-24T03:14:30+00:00",
+  "total": 2781,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-24"
@@ -362,11 +362,11 @@
     },
     {
       "date": "2026-12-23",
-      "count": 19
+      "count": 21
     },
     {
       "date": "2026-12-24",
-      "count": 5
+      "count": 6
     }
   ],
   "incidents": [
@@ -473,6 +473,37 @@
       "updated_at": "2026-12-24T01:15:15+00:00"
     },
     {
+      "id": "c83f3d360322d85c",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "バンダイナムコエンターテインメント",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 500000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "ASCII.jp",
+          "url": "https://ascii.jp/elem/000/004/463/4463809/"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004359/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "アイドルマスター ミリオンライブ! シアターデイズ",
+      "service_aliases": [],
+      "added_at": "2026-12-24T03:14:30+00:00",
+      "updated_at": "2026-12-24T03:14:30+00:00"
+    },
+    {
       "id": "3c464c6bf764d2ed",
       "published_at": "2026-12-23T15:00:00+00:00",
       "disclosed_at": null,
@@ -512,8 +543,9 @@
       "published_at": "2026-12-23T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "JKA",
-      "incident_type": "unauthorized access",
+      "incident_type": "data leak",
       "incident_categories": [
+        "data leak",
         "unauthorized access"
       ],
       "potential_records": null,
@@ -524,14 +556,36 @@
         {
           "name": "news.yahoo.co.jp",
           "url": "https://news.yahoo.co.jp/articles/4d7009f241e039989e7c07ff491358c6eae29457"
+        },
+        {
+          "name": "47NEWS",
+          "url": "https://www.47news.jp/15425474.html"
+        },
+        {
+          "name": "上毛新聞電子版",
+          "url": "https://www.jomo-news.co.jp/articles/-/1093914"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/888e85dd5b3ce159791e909152fccddfe018defd"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/5b16377e73df58100867e2d5c203bf7200cf492a"
+        },
+        {
+          "name": "朝日新聞",
+          "url": "https://www.asahi.com/articles/ASVDS0CHQVDSUTIL005M.html"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "affected_service": "車両情報システム",
-      "service_aliases": [],
+      "service_aliases": [
+        "2022VIS"
+      ],
       "added_at": "2026-12-24T02:14:48+00:00",
-      "updated_at": "2026-12-24T02:14:48+00:00"
+      "updated_at": "2026-12-24T03:14:30+00:00"
     },
     {
       "id": "fd8c77e9322d019e",
@@ -850,6 +904,50 @@
       "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
+      "id": "585502b9ac6dd263",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "名古屋鉄道",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 30000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "01e58553502850f8",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.meitetsu.co.jp/info/1289588_8009.html",
+          "evidence_urls": [
+            "https://www.meitetsu.co.jp/info/1289588_8009.html"
+          ]
+        },
+        {
+          "incident_id": "4fc4fdeb845cfa20",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.meitetsu.co.jp/info/1289588_8009.html",
+          "evidence_urls": [
+            "https://www.meitetsu.co.jp/info/1289588_8009.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.meitetsu.co.jp/info/1289588_8009.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "旅行商品「でんしゃ旅」およびその他旅行商品",
+      "service_aliases": [],
+      "added_at": "2026-12-24T03:14:30+00:00",
+      "updated_at": "2026-12-24T03:14:30+00:00"
+    },
+    {
       "id": "7cca5e36305eeaf8",
       "published_at": "2026-12-22T15:00:00+00:00",
       "disclosed_at": null,
@@ -1054,6 +1152,32 @@
       "service_aliases": [],
       "added_at": "2026-12-22T20:14:55+00:00",
       "updated_at": "2026-12-23T21:14:36+00:00"
+    },
+    {
+      "id": "ae7f1b8edca13fdd",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "シヤチハタ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/shachihata-official-shop-cyberattack-data-breach-20261223/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "シヤチハタオフィシャルショップ",
+      "service_aliases": [],
+      "added_at": "2026-12-24T03:14:30+00:00",
+      "updated_at": "2026-12-24T03:14:30+00:00"
     },
     {
       "id": "b27e3161bf613da8",
@@ -2662,6 +2786,14 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC238E40T21C26A2000000/"
+        },
+        {
+          "name": "ASCII.jp",
+          "url": "https://ascii.jp/elem/000/004/463/4463810/"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004361/"
         }
       ],
       "affected_system": null,
@@ -2688,7 +2820,7 @@
         }
       ],
       "added_at": "2026-12-23T12:14:53+00:00",
-      "updated_at": "2026-12-24T02:14:48+00:00"
+      "updated_at": "2026-12-24T03:14:30+00:00"
     },
     {
       "id": "d51d6b76a9be7e13",
@@ -4843,6 +4975,10 @@
         {
           "name": "www.dospara.co.jp",
           "url": "https://www.dospara.co.jp/event/info-261223.html"
+        },
+        {
+          "name": "ASCII.jp",
+          "url": "https://ascii.jp/elem/000/004/463/4463808/"
         }
       ],
       "affected_system": null,
@@ -4869,7 +5005,7 @@
         }
       ],
       "added_at": "2026-12-24T00:14:47+00:00",
-      "updated_at": "2026-12-24T00:14:47+00:00"
+      "updated_at": "2026-12-24T03:14:30+00:00"
     },
     {
       "id": "0fedf4f3e466673e",
@@ -9071,7 +9207,16 @@
       "potential_records": 600000,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "585502b9ac6dd263",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.meitetsu.co.jp/info/1289588_8009.html",
+          "evidence_urls": [
+            "https://www.meitetsu.co.jp/info/1289588_8009.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "satimo list",
@@ -9099,7 +9244,7 @@
       "affected_service": "名鉄ミューズポイントサービス",
       "service_aliases": [],
       "added_at": "2026-12-17T15:15:19+00:00",
-      "updated_at": "2026-12-18T23:14:39+00:00"
+      "updated_at": "2026-12-24T03:14:30+00:00"
     },
     {
       "id": "67bb7a80aab13f38",
@@ -16260,6 +16405,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "585502b9ac6dd263",
+          "relationship": "affects",
+          "evidence_url": "https://www.meitetsu.co.jp/info/1289588_8009.html",
+          "evidence_urls": [
+            "https://www.meitetsu.co.jp/info/1289588_8009.html"
+          ]
+        },
+        {
           "incident_id": "7d7f0620312f96fd",
           "relationship": "same_organization",
           "evidence_url": "https://www.mwt.co.jp/press/2026/press_20261215.pdf",
@@ -16331,7 +16484,7 @@
       "affected_service": "旅行商品の予約などのWEBシステム",
       "service_aliases": [],
       "added_at": "2026-12-17T11:15:24+00:00",
-      "updated_at": "2026-12-18T23:14:39+00:00"
+      "updated_at": "2026-12-24T03:14:30+00:00"
     },
     {
       "id": "0d2c536a321bc9fe",
@@ -23881,6 +24034,10 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.united-arrows.co.jp/news/16762/"
         }
       ],
       "affected_system": null,
@@ -23888,7 +24045,7 @@
       "affected_service": "オンラインストア",
       "service_aliases": [],
       "added_at": "2026-12-23T05:14:50+00:00",
-      "updated_at": "2026-12-23T05:14:50+00:00"
+      "updated_at": "2026-12-24T03:14:30+00:00"
     },
     {
       "id": "be835761fb50d587",
