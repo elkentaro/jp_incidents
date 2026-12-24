@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-24T11:14:33+00:00",
-  "total": 2798,
+  "updated_at": "2026-12-24T12:14:47+00:00",
+  "total": 2801,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-24"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 12
+      "count": 15
     }
   ],
   "incidents": [
@@ -469,12 +469,16 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/4a9b64a9ebbfc6ea8dd847c7a5b206db3759ef3e"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-24T01:15:15+00:00",
-      "updated_at": "2026-12-24T10:14:39+00:00"
+      "updated_at": "2026-12-24T12:14:47+00:00"
     },
     {
       "id": "a41093366540ab96",
@@ -603,6 +607,10 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261224502681.pdf"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC246QQ0U6A221C2000000/"
         }
       ],
       "affected_system": null,
@@ -610,7 +618,32 @@
       "affected_service": "EQCS-Net",
       "service_aliases": [],
       "added_at": "2026-12-24T09:14:42+00:00",
-      "updated_at": "2026-12-24T09:14:42+00:00"
+      "updated_at": "2026-12-24T12:14:47+00:00"
+    },
+    {
+      "id": "21a3fafb38efa16d",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "カシオ計算機",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1350000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC22B9W0S6A221C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-24T12:14:47+00:00",
+      "updated_at": "2026-12-24T12:14:47+00:00"
     },
     {
       "id": "3c464c6bf764d2ed",
@@ -752,6 +785,41 @@
       "updated_at": "2026-12-24T10:14:39+00:00"
     },
     {
+      "id": "d21ece162018ba15",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "岡山県備前市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 145,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/7b8924ac089aef17633c618929af80dca3f22661",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/7b8924ac089aef17633c618929af80dca3f22661"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/7b8924ac089aef17633c618929af80dca3f22661"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ふるさと納税",
+      "service_aliases": [],
+      "added_at": "2026-12-24T12:14:47+00:00",
+      "updated_at": "2026-12-24T12:14:47+00:00"
+    },
+    {
       "id": "fd8c77e9322d019e",
       "published_at": "2026-12-23T15:00:00+00:00",
       "disclosed_at": null,
@@ -824,6 +892,39 @@
       "service_aliases": [],
       "added_at": "2026-12-24T09:14:42+00:00",
       "updated_at": "2026-12-24T09:14:42+00:00"
+    },
+    {
+      "id": "d4a94bbd899a2169",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "群馬県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "bcd0b994f1f4708b",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jomo-news.co.jp/articles/-/1093773",
+          "evidence_urls": [
+            "https://www.jomo-news.co.jp/articles/-/1093773"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "上毛新聞電子版",
+          "url": "https://www.jomo-news.co.jp/articles/-/1093773"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-24T12:14:47+00:00",
+      "updated_at": "2026-12-24T12:14:47+00:00"
     },
     {
       "id": "00f1796a7d04b617",
@@ -4391,12 +4492,16 @@
         {
           "name": "中部電力 / Chubu Electric Power",
           "url": "https://www.chuden.co.jp/publicity/press/1218896_3273.html"
+        },
+        {
+          "name": "朝日新聞",
+          "url": "https://www.asahi.com/articles/ASVDS2VDCVDSULFA01FM.html"
         }
       ],
       "affected_system": null,
       "date_basis": "discovery",
       "added_at": "2026-12-24T10:14:39+00:00",
-      "updated_at": "2026-12-24T10:14:39+00:00"
+      "updated_at": "2026-12-24T12:14:47+00:00"
     },
     {
       "id": "7a7fbc88aadda8f3",
@@ -5375,6 +5480,10 @@
         {
           "name": "朝日新聞",
           "url": "https://www.asahi.com/articles/ASVDS14PGVDSOXIE00YM.html"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC246FK0U6A221C2000000/"
         }
       ],
       "affected_system": null,
@@ -5401,7 +5510,7 @@
         }
       ],
       "added_at": "2026-12-24T00:14:47+00:00",
-      "updated_at": "2026-12-24T10:14:39+00:00"
+      "updated_at": "2026-12-24T12:14:47+00:00"
     },
     {
       "id": "0fedf4f3e466673e",
@@ -88067,6 +88176,14 @@
           "evidence_urls": [
             "https://cybersecurity-jp.com/news/119851"
           ]
+        },
+        {
+          "incident_id": "d4a94bbd899a2169",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.jomo-news.co.jp/articles/-/1093773",
+          "evidence_urls": [
+            "https://www.jomo-news.co.jp/articles/-/1093773"
+          ]
         }
       ],
       "sources": [
@@ -88076,7 +88193,7 @@
         }
       ],
       "added_at": "2026-10-29T04:15:31+00:00",
-      "updated_at": "2026-12-05T12:16:51+00:00"
+      "updated_at": "2026-12-24T12:14:47+00:00"
     },
     {
       "id": "c4ad7e975ccef6a7",
@@ -99594,6 +99711,14 @@
           ]
         },
         {
+          "incident_id": "d21ece162018ba15",
+          "relationship": "affects",
+          "evidence_url": "https://news.yahoo.co.jp/articles/7b8924ac089aef17633c618929af80dca3f22661",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/7b8924ac089aef17633c618929af80dca3f22661"
+          ]
+        },
+        {
           "incident_id": "de9a0397ae6b57cd",
           "relationship": "affects",
           "evidence_url": "https://www.sakigake.jp/news/article/20261022AK0034/",
@@ -99696,7 +99821,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-24T09:14:42+00:00"
+      "updated_at": "2026-12-24T12:14:47+00:00"
     },
     {
       "id": "4220c745782e4b6d",
