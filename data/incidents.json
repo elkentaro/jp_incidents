@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-25T17:15:02+00:00",
-  "total": 2881,
+  "updated_at": "2026-12-25T17:30:14+00:00",
+  "total": 2884,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-25"
@@ -322,7 +322,7 @@
     },
     {
       "date": "2026-12-15",
-      "count": 34
+      "count": 35
     },
     {
       "date": "2026-12-16",
@@ -358,11 +358,11 @@
     },
     {
       "date": "2026-12-24",
-      "count": 26
+      "count": 27
     },
     {
       "date": "2026-12-25",
-      "count": 17
+      "count": 18
     },
     {
       "date": "2026-12-26",
@@ -808,6 +808,41 @@
       "service_aliases": [],
       "added_at": "2026-12-25T14:14:30+00:00",
       "updated_at": "2026-12-25T14:14:30+00:00"
+    },
+    {
+      "id": "0891f7e19e0f133d",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "オーケー",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "2d0d6c1797ebfdcc",
+          "relationship": "same_organization",
+          "evidence_url": "https://ascii.jp/elem/000/004/464/4464505/",
+          "evidence_urls": [
+            "https://ascii.jp/elem/000/004/464/4464505/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ASCII.jp",
+          "url": "https://ascii.jp/elem/000/004/464/4464505/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "公式サイト",
+      "service_aliases": [],
+      "added_at": "2026-12-25T17:30:14+00:00",
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "659eb385d73f1b05",
@@ -2004,6 +2039,33 @@
       "date_basis": "discovery",
       "added_at": "2026-12-25T17:15:02+00:00",
       "updated_at": "2026-12-25T17:15:02+00:00"
+    },
+    {
+      "id": "aa8003f2e43c5cbd",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": "2026-12-23T15:00:00+00:00",
+      "organization": "西日本三菱自動車販売",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 9919,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/west-mitsubishi-motor-sales-microsoft365-data-breach-9919-final-report-20261224/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "Microsoft 365",
+      "service_aliases": [],
+      "added_at": "2026-12-25T17:30:14+00:00",
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "d4a94bbd899a2169",
@@ -4458,6 +4520,10 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261224503078.pdf"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261225504052.pdf"
         }
       ],
       "affected_system": null,
@@ -4465,7 +4531,7 @@
       "affected_service": "ferret One",
       "service_aliases": [],
       "added_at": "2026-12-21T12:14:58+00:00",
-      "updated_at": "2026-12-25T06:14:59+00:00"
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "5e6f3f663c2fe716",
@@ -4744,6 +4810,10 @@
         {
           "name": "CNET Japan",
           "url": "https://japan.cnet.com/article/35256909/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/f3a42dfdb62c3b648614ffccd1426dfcb53b5b71"
         }
       ],
       "affected_system": null,
@@ -4770,7 +4840,7 @@
         }
       ],
       "added_at": "2026-12-23T12:14:53+00:00",
-      "updated_at": "2026-12-24T20:14:30+00:00"
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "d51d6b76a9be7e13",
@@ -14642,6 +14712,31 @@
       "service_aliases": [],
       "added_at": "2026-12-15T11:16:56+00:00",
       "updated_at": "2026-12-15T11:16:56+00:00"
+    },
+    {
+      "id": "f9ae3fa0eef337d4",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": "2026-12-14T15:00:00+00:00",
+      "organization": "奈良中央三菱自動車販売",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/west-mitsubishi-motor-sales-microsoft365-data-breach-9919-final-report-20261224/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-25T17:30:14+00:00",
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "04767527599d7b7a",
@@ -44889,6 +44984,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "0891f7e19e0f133d",
+          "relationship": "same_organization",
+          "evidence_url": "https://ascii.jp/elem/000/004/464/4464505/",
+          "evidence_urls": [
+            "https://ascii.jp/elem/000/004/464/4464505/"
+          ]
+        },
+        {
           "incident_id": "8cf67a97b55e1d57",
           "relationship": "affected_by",
           "evidence_url": "https://www.nikkei.com/article/DGXZQOUC204BP0Q6A121C2000000/",
@@ -44918,7 +45021,7 @@
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-11-20T14:16:59+00:00",
-      "updated_at": "2026-12-18T10:14:48+00:00"
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "330ccdb8fc90d8b6",
@@ -72708,6 +72811,10 @@
           "url": "https://news.infoseek.co.jp/article/prtimes_000000326_000019259/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://prtimes.com/main/html/rd/p/000000326.000019259.html"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ZFNod1Rha0JjMm1jS0ZqcVo4MjYzU0lPak1kQlY0LXVMOGgzWnpnY0FCU1pEVk5KdUJQZlZ2RWk0LWw3NEJ4UHFpYllKVVZqVWswUUIzWkExUmFNTjc0SFlRcWV5clpZQWJpN20yLTZ3bloySlRoX3JEbVQ4N3M?oc=5"
         },
@@ -72764,7 +72871,7 @@
         }
       ],
       "added_at": "2026-11-06T11:16:38+00:00",
-      "updated_at": "2026-11-13T20:16:21+00:00"
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "33c4b3bcbd3cc18b",
@@ -73492,6 +73599,10 @@
         {
           "name": "パシフィックリーグマーケティング株式会社",
           "url": "https://www.pacificleague.jp/assets/pdf/pr261106_1.pdf"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://prtimes.com/main/html/rd/p/000000326.000019259.html"
         }
       ],
       "affected_service": "タカコレ / タカコレくじ",
@@ -73511,7 +73622,7 @@
         }
       ],
       "added_at": "2026-11-06T08:36:04+00:00",
-      "updated_at": "2026-11-30T04:16:20+00:00"
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "86408549406f50e6",
@@ -75145,6 +75256,66 @@
       "updated_at": "2026-12-18T16:14:33+00:00"
     },
     {
+      "id": "32623d2c5b058c4e",
+      "published_at": "2026-11-04T15:00:00+00:00",
+      "disclosed_at": "2026-11-04T15:00:00+00:00",
+      "organization": "北洋銀行",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "27c6fe562fd0baae",
+          "relationship": "affected_by",
+          "evidence_url": "https://newsdig.tbs.co.jp/articles/-/3065819?display=1",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/85b8057c59b14fb0a7fa9cb3dcad5b895aedccaa",
+            "https://news.yahoo.co.jp/articles/ec68ec8da05046b613a3c20de443955a5dfdf7c0",
+            "https://newsdig.tbs.co.jp/articles/-/3065819?display=1"
+          ]
+        },
+        {
+          "incident_id": "47e339e61d1ed872",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/de81e21bc8f62236196771ea5d7e7bc96dd044e5",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/de81e21bc8f62236196771ea5d7e7bc96dd044e5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.hokuyobank.co.jp/announcement/pdf/20261105_076991.pdf"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/85b8057c59b14fb0a7fa9cb3dcad5b895aedccaa"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/ec68ec8da05046b613a3c20de443955a5dfdf7c0"
+        },
+        {
+          "name": "日テレNEWS NNN",
+          "url": "https://news.ntv.co.jp/n/stv/category/society/st6f80378cc1a64b8c922cb6fc676e6457"
+        },
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3065819?display=1"
+        }
+      ],
+      "affected_service": "スーパーアルカ",
+      "service_aliases": [],
+      "added_at": "2026-11-05T14:17:23+00:00",
+      "updated_at": "2026-12-25T17:30:14+00:00"
+    },
+    {
       "id": "354d6671d33e6caa",
       "published_at": "2026-11-04T15:00:00+00:00",
       "disclosed_at": null,
@@ -75984,6 +76155,10 @@
           "url": "https://jo1.jp/news/detail/6497"
         },
         {
+          "name": "legalagent list",
+          "url": "https://fanplus.co.jp/static/fanplus/information/arara_notice_20261106.pdf"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/4dcb753a85642355a838a6c3c59cef2b3a7da5a1?source=rss"
         },
@@ -76017,7 +76192,7 @@
         }
       ],
       "added_at": "2026-11-05T08:16:07+00:00",
-      "updated_at": "2026-12-25T10:14:32+00:00"
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "92d3200bcdad1ce3",
@@ -77240,62 +77415,6 @@
       "updated_at": "2026-12-21T01:15:51+00:00"
     },
     {
-      "id": "32623d2c5b058c4e",
-      "published_at": "2026-11-04T15:00:00+00:00",
-      "disclosed_at": "2026-11-04T15:00:00+00:00",
-      "organization": "北洋銀行",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "27c6fe562fd0baae",
-          "relationship": "affected_by",
-          "evidence_url": "https://newsdig.tbs.co.jp/articles/-/3065819?display=1",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/85b8057c59b14fb0a7fa9cb3dcad5b895aedccaa",
-            "https://news.yahoo.co.jp/articles/ec68ec8da05046b613a3c20de443955a5dfdf7c0",
-            "https://newsdig.tbs.co.jp/articles/-/3065819?display=1"
-          ]
-        },
-        {
-          "incident_id": "47e339e61d1ed872",
-          "relationship": "same_organization",
-          "evidence_url": "https://news.yahoo.co.jp/articles/de81e21bc8f62236196771ea5d7e7bc96dd044e5",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/de81e21bc8f62236196771ea5d7e7bc96dd044e5"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/85b8057c59b14fb0a7fa9cb3dcad5b895aedccaa"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/ec68ec8da05046b613a3c20de443955a5dfdf7c0"
-        },
-        {
-          "name": "日テレNEWS NNN",
-          "url": "https://news.ntv.co.jp/n/stv/category/society/st6f80378cc1a64b8c922cb6fc676e6457"
-        },
-        {
-          "name": "TBS NEWS DIG",
-          "url": "https://newsdig.tbs.co.jp/articles/-/3065819?display=1"
-        }
-      ],
-      "affected_service": "スーパーアルカ",
-      "service_aliases": [],
-      "added_at": "2026-11-05T14:17:23+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
-    },
-    {
       "id": "36ed892d8fd238ed",
       "published_at": "2026-11-04T15:00:00+00:00",
       "disclosed_at": null,
@@ -78006,6 +78125,10 @@
         {
           "name": "パシフィックリーグマーケティング株式会社",
           "url": "https://www.pacificleague.jp/assets/pdf/pr261106_1.pdf"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://prtimes.com/main/html/rd/p/000000326.000019259.html"
         }
       ],
       "affected_system": null,
@@ -78013,7 +78136,7 @@
       "affected_service": "速報メルマガ",
       "service_aliases": [],
       "added_at": "2026-11-18T01:17:02+00:00",
-      "updated_at": "2026-11-18T01:17:02+00:00"
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "6bc0fd59b1a9afd0",
@@ -78049,6 +78172,10 @@
         {
           "name": "パシフィックリーグマーケティング株式会社",
           "url": "https://www.pacificleague.jp/assets/pdf/pr261106_1.pdf"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://prtimes.com/main/html/rd/p/000000326.000019259.html"
         }
       ],
       "affected_system": null,
@@ -78056,7 +78183,7 @@
       "affected_service": "試合速報メルマガ",
       "service_aliases": [],
       "added_at": "2026-11-18T01:17:02+00:00",
-      "updated_at": "2026-11-18T01:17:02+00:00"
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "8eca317c830fcaa9",
@@ -78084,6 +78211,10 @@
         {
           "name": "パシフィックリーグマーケティング株式会社",
           "url": "https://www.pacificleague.jp/assets/pdf/pr261106_1.pdf"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://prtimes.com/main/html/rd/p/000000326.000019259.html"
         }
       ],
       "affected_system": null,
@@ -78091,7 +78222,7 @@
       "affected_service": "試合速報メルマガ",
       "service_aliases": [],
       "added_at": "2026-11-18T01:17:02+00:00",
-      "updated_at": "2026-11-18T01:17:02+00:00"
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "bc2f973d5c8a9381",
@@ -78155,6 +78286,10 @@
         {
           "name": "パシフィックリーグマーケティング株式会社",
           "url": "https://www.pacificleague.jp/assets/pdf/pr261106_1.pdf"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://prtimes.com/main/html/rd/p/000000326.000019259.html"
         }
       ],
       "affected_system": null,
@@ -78162,7 +78297,7 @@
       "affected_service": "試合速報メルマガ",
       "service_aliases": [],
       "added_at": "2026-11-18T01:17:02+00:00",
-      "updated_at": "2026-11-18T01:17:02+00:00"
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "08f81b2c1a1c8810",
@@ -84935,10 +85070,14 @@
         {
           "name": "satimo list",
           "url": "https://fanplus.co.jp/static/fanplus/information/arara_notice_20261102.pdf"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://fanplus.co.jp/static/fanplus/information/arara_notice_20261106.pdf"
         }
       ],
       "added_at": "2026-11-08T01:16:16+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
+      "updated_at": "2026-12-25T17:30:14+00:00"
     },
     {
       "id": "590917c47f5ba4f5",
