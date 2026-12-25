@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-25T01:14:45+00:00",
-  "total": 2835,
+  "updated_at": "2026-12-25T02:14:49+00:00",
+  "total": 2839,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-25"
@@ -326,11 +326,11 @@
     },
     {
       "date": "2026-12-15",
-      "count": 32
+      "count": 33
     },
     {
       "date": "2026-12-16",
-      "count": 37
+      "count": 38
     },
     {
       "date": "2026-12-17",
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 24
+      "count": 25
     },
     {
       "date": "2026-12-24",
@@ -366,10 +366,37 @@
     },
     {
       "date": "2026-12-25",
-      "count": 2
+      "count": 3
     }
   ],
   "incidents": [
+    {
+      "id": "68178e3cc86e4351",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日本ゴルフ協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 12400,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.jga.or.jp",
+          "url": "https://www.jga.or.jp/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "競技運営システム",
+      "service_aliases": [],
+      "added_at": "2026-12-25T02:14:49+00:00",
+      "updated_at": "2026-12-25T02:14:49+00:00"
+    },
     {
       "id": "b362a7c09b43b016",
       "published_at": "2026-12-24T15:00:00+00:00",
@@ -1542,6 +1569,10 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261224502754.pdf"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC247HU0U6A221C2000000/"
         }
       ],
       "affected_system": null,
@@ -1578,7 +1609,7 @@
         }
       ],
       "added_at": "2026-12-23T11:14:45+00:00",
-      "updated_at": "2026-12-24T10:14:39+00:00"
+      "updated_at": "2026-12-25T02:14:49+00:00"
     },
     {
       "id": "2b745565f312c462",
@@ -1658,6 +1689,40 @@
       ],
       "added_at": "2026-12-23T12:14:53+00:00",
       "updated_at": "2026-12-23T12:14:53+00:00"
+    },
+    {
+      "id": "341d43bd51be09bb",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "丸大食品",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "87f218998db1816c",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.marudai.jp/news/cts/00001513.pdf",
+          "evidence_urls": [
+            "https://www.marudai.jp/news/cts/00001513.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.marudai.jp",
+          "url": "https://www.marudai.jp/news/cts/00001513.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-25T02:14:49+00:00",
+      "updated_at": "2026-12-25T02:14:49+00:00"
     },
     {
       "id": "34cd3308e7a25639",
@@ -3490,6 +3555,10 @@
           "url": "https://ferret-one.com/notice/20261027"
         },
         {
+          "name": "basicinc.jp",
+          "url": "https://basicinc.jp/5602556"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261221500200.pdf"
         },
@@ -3503,7 +3572,7 @@
       "affected_service": "ferret One",
       "service_aliases": [],
       "added_at": "2026-12-21T12:14:58+00:00",
-      "updated_at": "2026-12-24T21:14:34+00:00"
+      "updated_at": "2026-12-25T02:14:49+00:00"
     },
     {
       "id": "5e6f3f663c2fe716",
@@ -5029,6 +5098,53 @@
       "updated_at": "2026-12-22T00:14:37+00:00"
     },
     {
+      "id": "920252889677ef76",
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東北電気保安協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 6000000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "7a7fbc88aadda8f3",
+          "relationship": "affects",
+          "evidence_url": "https://newsdig.tbs.co.jp/articles/-/3179541?display=1",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2xUZzJtOUNfWUtWelhNeVItU1p0Vzl5YnRBZnBRX0ViQ1AxbEhvNkF3LTlHUVJ3Uk9HWHgtQzRvc2w4eVFxb3hoT0pwbk9LRVNQSnpTQ2ZNT2J4aXN6SzJJVDVBUWhDYmZvWmVxbE1rQW0tamlZQlFMM3g5Qms?oc=5",
+            "https://newsdig.tbs.co.jp/articles/-/3179541?display=1"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.t-hoan.or.jp/topics/detail.php?id=280"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/86405af54f96680dcac9c2b79310d1dfbf954144"
+        },
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3179541?display=1"
+        },
+        {
+          "name": "KFB福島放送",
+          "url": "https://www.kfb.co.jp/news/article/17159741"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-23T21:14:36+00:00",
+      "updated_at": "2026-12-25T02:14:49+00:00"
+    },
+    {
       "id": "a45c31a1957a9c4b",
       "published_at": "2026-12-19T15:00:00+00:00",
       "disclosed_at": null,
@@ -5200,49 +5316,6 @@
         }
       ],
       "added_at": "2026-12-23T22:14:51+00:00",
-      "updated_at": "2026-12-24T09:14:42+00:00"
-    },
-    {
-      "id": "920252889677ef76",
-      "published_at": "2026-12-19T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "東北電気保安協会",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 6000000,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "7a7fbc88aadda8f3",
-          "relationship": "affects",
-          "evidence_url": "https://newsdig.tbs.co.jp/articles/-/3179541?display=1",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2xUZzJtOUNfWUtWelhNeVItU1p0Vzl5YnRBZnBRX0ViQ1AxbEhvNkF3LTlHUVJ3Uk9HWHgtQzRvc2w4eVFxb3hoT0pwbk9LRVNQSnpTQ2ZNT2J4aXN6SzJJVDVBUWhDYmZvWmVxbE1rQW0tamlZQlFMM3g5Qms?oc=5",
-            "https://newsdig.tbs.co.jp/articles/-/3179541?display=1"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/86405af54f96680dcac9c2b79310d1dfbf954144"
-        },
-        {
-          "name": "TBS NEWS DIG",
-          "url": "https://newsdig.tbs.co.jp/articles/-/3179541?display=1"
-        },
-        {
-          "name": "KFB福島放送",
-          "url": "https://www.kfb.co.jp/news/article/17159741"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "added_at": "2026-12-23T21:14:36+00:00",
       "updated_at": "2026-12-24T09:14:42+00:00"
     },
     {
@@ -10577,6 +10650,33 @@
       "updated_at": "2026-12-21T21:14:37+00:00"
     },
     {
+      "id": "499f1a55299a6ec6",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "スピンシェル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "spinshell.com",
+          "url": "https://spinshell.com/news/542/?PageSpeed=noscript"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "LiveCall",
+      "service_aliases": [],
+      "added_at": "2026-12-25T02:14:49+00:00",
+      "updated_at": "2026-12-25T02:14:49+00:00"
+    },
+    {
       "id": "4e8752362b9aadc1",
       "published_at": "2026-12-15T15:00:00+00:00",
       "disclosed_at": null,
@@ -12720,6 +12820,33 @@
       "service_aliases": [],
       "added_at": "2026-12-15T17:16:29+00:00",
       "updated_at": "2026-12-19T12:14:48+00:00"
+    },
+    {
+      "id": "cf669c3eac27b3bf",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "射水ケーブルネットワーク",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 3953,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.canet.ne.jp",
+          "url": "https://www.canet.ne.jp/news_important/unauthorized_access/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "デジタルギフト",
+      "service_aliases": [],
+      "added_at": "2026-12-25T02:14:49+00:00",
+      "updated_at": "2026-12-25T02:14:49+00:00"
     },
     {
       "id": "dc2e51e4e17aa98b",
@@ -39703,7 +39830,16 @@
       "potential_records": 1,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "341d43bd51be09bb",
+          "relationship": "affects",
+          "evidence_url": "https://www.marudai.jp/news/cts/00001513.pdf",
+          "evidence_urls": [
+            "https://www.marudai.jp/news/cts/00001513.pdf"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "WHI Holdings",
@@ -39725,7 +39861,7 @@
       "affected_service": "COMPANY Talent Management 2.0",
       "service_aliases": [],
       "added_at": "2026-11-26T04:16:07+00:00",
-      "updated_at": "2026-12-01T23:15:58+00:00"
+      "updated_at": "2026-12-25T02:14:49+00:00"
     },
     {
       "id": "9e21ebb7b6285cd1",
@@ -94127,6 +94263,46 @@
       "updated_at": "2026-12-11T00:21:54+00:00"
     },
     {
+      "id": "f9fc5621f41abb0c",
+      "published_at": "2026-10-26T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "フジッコ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "7e647fcc0bac0b06",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.fujicco.co.jp/upload/pr_261027.pdf",
+          "evidence_urls": [
+            "https://www.fujicco.co.jp/upload/pr_261027.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.fujicco.co.jp/upload/pr_261223.pdf"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.fujicco.co.jp/upload/pr_261027.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "フジッコ通信",
+      "service_aliases": [],
+      "added_at": "2026-12-24T01:15:15+00:00",
+      "updated_at": "2026-12-25T02:14:49+00:00"
+    },
+    {
       "id": "0c9314ca30f7015a",
       "published_at": "2026-10-26T15:00:00+00:00",
       "disclosed_at": null,
@@ -94968,42 +95144,6 @@
       ],
       "added_at": "2026-11-05T01:16:21+00:00",
       "updated_at": "2026-11-12T07:15:39+00:00"
-    },
-    {
-      "id": "f9fc5621f41abb0c",
-      "published_at": "2026-10-26T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "フジッコ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "7e647fcc0bac0b06",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.fujicco.co.jp/upload/pr_261027.pdf",
-          "evidence_urls": [
-            "https://www.fujicco.co.jp/upload/pr_261027.pdf"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "legalagent list",
-          "url": "https://www.fujicco.co.jp/upload/pr_261027.pdf"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "affected_service": "フジッコ通信",
-      "service_aliases": [],
-      "added_at": "2026-12-24T01:15:15+00:00",
-      "updated_at": "2026-12-24T01:15:15+00:00"
     },
     {
       "id": "057f822d645443ee",
@@ -105508,10 +105648,14 @@
         {
           "name": "legalagent list",
           "url": "https://www.fujicco.co.jp/newsrelease/archive/detail_2907.html"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.fujicco.co.jp/upload/pr_261223.pdf"
         }
       ],
       "added_at": "2026-10-23T01:00:27+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-25T02:14:49+00:00"
     },
     {
       "id": "e759bea76b8ebf60",
@@ -107553,6 +107697,10 @@
           "url": "https://internet.gmo/ir/pdf/irlibrary/gmointernet_j_disclose_20261106.pdf"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.onamae.com/news/article/11744"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261106567874.pdf"
         },
@@ -107580,7 +107728,7 @@
       "affected_service": "お名前.com デスクトップクラウド",
       "service_aliases": [],
       "added_at": "2026-10-21T00:23:43+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-25T02:14:49+00:00"
     },
     {
       "id": "3451e3d72659e6f6",
@@ -109942,6 +110090,10 @@
           "url": "https://www.nikkei.com/article/DGXZQOUF246ME0U6A221C2000000/"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.joshin.co.jp/ja/ir/news/auto_20261222500557/pdfFile.pdf"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261019552813.pdf"
         },
@@ -109969,7 +110121,7 @@
       "affected_service": "ジョーシンのサブスク",
       "service_aliases": [],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-24T22:14:33+00:00"
+      "updated_at": "2026-12-25T02:14:49+00:00"
     },
     {
       "id": "1d31f267af87c931",
