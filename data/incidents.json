@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-25T15:14:37+00:00",
-  "total": 2865,
+  "updated_at": "2026-12-25T16:14:37+00:00",
+  "total": 2869,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-25"
@@ -322,11 +322,11 @@
     },
     {
       "date": "2026-12-15",
-      "count": 33
+      "count": 34
     },
     {
       "date": "2026-12-16",
-      "count": 38
+      "count": 39
     },
     {
       "date": "2026-12-17",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 11
+      "count": 13
     },
     {
       "date": "2026-12-26",
@@ -370,6 +370,42 @@
     }
   ],
   "incidents": [
+    {
+      "id": "03778a00f00747cc",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": "2026-12-24T15:00:00+00:00",
+      "organization": "フクダ電子",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/fukuda-denshi-sagawa-patient-data-breach-risk/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/fukuda-denshi-sagawa-patient-data-breach-risk/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/fukuda-denshi-sagawa-patient-data-breach-risk/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "送り状データ",
+      "service_aliases": [],
+      "added_at": "2026-12-25T16:14:36+00:00",
+      "updated_at": "2026-12-25T16:14:36+00:00"
+    },
     {
       "id": "0da2f37ff3563625",
       "published_at": "2026-12-24T15:00:00+00:00",
@@ -772,6 +808,42 @@
       "service_aliases": [],
       "added_at": "2026-12-25T06:14:59+00:00",
       "updated_at": "2026-12-25T06:14:59+00:00"
+    },
+    {
+      "id": "c452086c88bcd42e",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": "2026-12-24T15:00:00+00:00",
+      "organization": "中国電力",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 350,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "b34703c922a10ef8",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.ksb.co.jp/article/17165174",
+          "evidence_urls": [
+            "https://news.ksb.co.jp/article/17165174"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "KSBニュース",
+          "url": "https://news.ksb.co.jp/article/17165174"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "発電者マイページ",
+      "service_aliases": [],
+      "added_at": "2026-12-25T16:14:36+00:00",
+      "updated_at": "2026-12-25T16:14:36+00:00"
     },
     {
       "id": "ec09ce1674987fe7",
@@ -12751,6 +12823,33 @@
       "updated_at": "2026-12-16T21:15:59+00:00"
     },
     {
+      "id": "7eea2106f843f421",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "国土交通省",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/2c6594d5a7b616731ea2f1ab5d8c43aba5aa38a0"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "メールシステム",
+      "service_aliases": [],
+      "added_at": "2026-12-25T16:14:36+00:00",
+      "updated_at": "2026-12-25T16:14:36+00:00"
+    },
+    {
       "id": "bc02553943f48343",
       "published_at": "2026-12-15T15:00:00+00:00",
       "disclosed_at": null,
@@ -12960,6 +13059,33 @@
       "service_aliases": [],
       "added_at": "2026-12-17T15:15:19+00:00",
       "updated_at": "2026-12-19T11:15:25+00:00"
+    },
+    {
+      "id": "113605e06e674ff7",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京ガスネットワーク",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 4000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "東京ガス / Tokyo Gas",
+          "url": "https://www.tokyo-gas.co.jp/network/news/press/20261225-02.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "自動検針・集中監視サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-25T16:14:36+00:00",
+      "updated_at": "2026-12-25T16:14:36+00:00"
     },
     {
       "id": "16eb60b369c5d91d",
@@ -14306,12 +14432,16 @@
         {
           "name": "東京ガス / Tokyo Gas",
           "url": "https://www.tokyo-gas.co.jp/news/press/20261223-01.html"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC23B850T21C26A2000000/"
         }
       ],
       "affected_service": "ガス工事代金や各種サービス料金等の請求情報と入金情報",
       "service_aliases": [],
       "added_at": "2026-12-23T11:14:45+00:00",
-      "updated_at": "2026-12-23T11:14:45+00:00"
+      "updated_at": "2026-12-25T16:14:36+00:00"
     },
     {
       "id": "228f786739ce6484",
@@ -15794,6 +15924,44 @@
       "updated_at": "2026-12-18T01:14:56+00:00"
     },
     {
+      "id": "ffe3c077decede5b",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京ガスネットワーク",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "454543650e979b25",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.tokyo-gas.co.jp/news/press/20261223-01.html",
+          "evidence_urls": [
+            "https://www.tokyo-gas.co.jp/news/press/20261223-01.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "東京ガス / Tokyo Gas",
+          "url": "https://www.tokyo-gas.co.jp/news/press/20261223-01.html"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC23B850T21C26A2000000/"
+        }
+      ],
+      "affected_service": "ガス工事代金や各種サービス料金等の請求情報と入金情報",
+      "service_aliases": [],
+      "added_at": "2026-12-23T11:14:45+00:00",
+      "updated_at": "2026-12-25T16:14:36+00:00"
+    },
+    {
       "id": "27695540d48b6ee9",
       "published_at": "2026-12-13T15:00:00+00:00",
       "disclosed_at": null,
@@ -16015,40 +16183,6 @@
       "service_aliases": [],
       "added_at": "2026-12-19T07:14:36+00:00",
       "updated_at": "2026-12-19T07:14:36+00:00"
-    },
-    {
-      "id": "ffe3c077decede5b",
-      "published_at": "2026-12-13T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "東京ガスネットワーク",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "454543650e979b25",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.tokyo-gas.co.jp/news/press/20261223-01.html",
-          "evidence_urls": [
-            "https://www.tokyo-gas.co.jp/news/press/20261223-01.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "東京ガス / Tokyo Gas",
-          "url": "https://www.tokyo-gas.co.jp/news/press/20261223-01.html"
-        }
-      ],
-      "affected_service": "ガス工事代金や各種サービス料金等の請求情報と入金情報",
-      "service_aliases": [],
-      "added_at": "2026-12-23T11:14:45+00:00",
-      "updated_at": "2026-12-23T11:14:45+00:00"
     },
     {
       "id": "1fe18dffc549079f",
@@ -75598,10 +75732,14 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/118245"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/giken-ransomware-data-breach-risk-3165-final-report-20261223/"
         }
       ],
       "added_at": "2026-11-10T02:16:08+00:00",
-      "updated_at": "2026-12-25T04:14:43+00:00"
+      "updated_at": "2026-12-25T16:14:36+00:00"
     },
     {
       "id": "a8b6d5a8016e0283",
@@ -88958,6 +89096,14 @@
             "https://news.yahoo.co.jp/articles/b69c313291bcd91d2e2df4738728cd94adc5f257",
             "https://www.47news.jp/15157335.html"
           ]
+        },
+        {
+          "incident_id": "c452086c88bcd42e",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.ksb.co.jp/article/17165174",
+          "evidence_urls": [
+            "https://news.ksb.co.jp/article/17165174"
+          ]
         }
       ],
       "sources": [
@@ -88989,7 +89135,7 @@
       "affected_service": "ぐっとずっと。クラブ",
       "service_aliases": [],
       "added_at": "2026-10-29T10:15:51+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
+      "updated_at": "2026-12-25T16:14:36+00:00"
     },
     {
       "id": "bc5fdef644578240",
@@ -102212,6 +102358,14 @@
           ]
         },
         {
+          "incident_id": "03778a00f00747cc",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/fukuda-denshi-sagawa-patient-data-breach-risk/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/fukuda-denshi-sagawa-patient-data-breach-risk/"
+          ]
+        },
+        {
           "incident_id": "098fb9fd08b5e813",
           "relationship": "affects",
           "evidence_url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122419",
@@ -102461,7 +102615,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-25T13:14:46+00:00"
+      "updated_at": "2026-12-25T16:14:36+00:00"
     },
     {
       "id": "4220c745782e4b6d",
@@ -127758,8 +127912,10 @@
       "published_at": "2026-09-20T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "池上通信機株式会社",
-      "incident_type": "unauthorized access",
+      "incident_type": "data leak",
       "incident_categories": [
+        "data leak",
+        "ransomware",
         "unauthorized access"
       ],
       "potential_records": null,
@@ -127774,10 +127930,14 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261130588308.pdf"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261223501541.pdf"
         }
       ],
       "added_at": "2026-11-30T10:16:12+00:00",
-      "updated_at": "2026-11-30T10:16:12+00:00"
+      "updated_at": "2026-12-25T16:14:36+00:00"
     },
     {
       "id": "f328b3cc89ef9ed8",
