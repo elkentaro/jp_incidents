@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-25T10:14:32+00:00",
-  "total": 2857,
+  "updated_at": "2026-12-25T11:14:31+00:00",
+  "total": 2860,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-25"
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-19",
-      "count": 14
+      "count": 15
     },
     {
       "date": "2026-12-20",
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 28
+      "count": 30
     },
     {
       "date": "2026-12-23",
@@ -2903,6 +2903,40 @@
       "updated_at": "2026-12-23T21:14:36+00:00"
     },
     {
+      "id": "18e2fdff0ee566af",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "養老町",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 17319,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "ab1b389a75c07468",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html",
+          "evidence_urls": [
+            "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "養老町公式ホームページ",
+          "url": "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-25T11:14:31+00:00",
+      "updated_at": "2026-12-25T11:14:31+00:00"
+    },
+    {
       "id": "356889660852d614",
       "published_at": "2026-12-21T15:00:00+00:00",
       "disclosed_at": "2026-12-21T15:00:00+00:00",
@@ -3667,6 +3701,42 @@
       "service_aliases": [],
       "added_at": "2026-12-22T23:14:41+00:00",
       "updated_at": "2026-12-22T23:14:41+00:00"
+    },
+    {
+      "id": "ab1b389a75c07468",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社リブネット",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "18e2fdff0ee566af",
+          "relationship": "affects",
+          "evidence_url": "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html",
+          "evidence_urls": [
+            "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "養老町公式ホームページ",
+          "url": "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "図書館システム",
+      "service_aliases": [],
+      "added_at": "2026-12-25T11:14:31+00:00",
+      "updated_at": "2026-12-25T11:14:31+00:00"
     },
     {
       "id": "ba7f86a63be8841d",
@@ -5976,6 +6046,33 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-19T10:14:40+00:00",
       "updated_at": "2026-12-19T10:14:40+00:00"
+    },
+    {
+      "id": "81867a3f08a0f6b3",
+      "published_at": "2026-12-18T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "エディオン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 135862,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "エディオン / EDION",
+          "url": "https://www.edion.co.jp/system/files/news-release/pdf/ja/2026-12/20261225_pr_1_0.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "リフォームの見積・案件管理を行う業務システム",
+      "service_aliases": [],
+      "added_at": "2026-12-25T11:14:31+00:00",
+      "updated_at": "2026-12-25T11:14:31+00:00"
     },
     {
       "id": "851b262f559b5427",
@@ -75439,10 +75536,14 @@
         {
           "name": "www.koeki-u.ac.jp",
           "url": "https://www.koeki-u.ac.jp/site/about-us/20261222-apology-notice.html"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261224de96888"
         }
       ],
       "added_at": "2026-12-23T21:14:36+00:00",
-      "updated_at": "2026-12-24T09:14:42+00:00"
+      "updated_at": "2026-12-25T11:14:31+00:00"
     },
     {
       "id": "ad5ef3b1b1a0b732",
