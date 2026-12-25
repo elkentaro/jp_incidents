@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-25T03:14:34+00:00",
-  "total": 2841,
+  "updated_at": "2026-12-25T04:14:43+00:00",
+  "total": 2843,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-25"
@@ -22,7 +22,7 @@
     },
     {
       "date": "2026-09-30",
-      "count": 6
+      "count": 7
     },
     {
       "date": "2026-10-01",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 3
+      "count": 4
     }
   ],
   "incidents": [
@@ -392,6 +392,10 @@
         {
           "name": "www.jga.or.jp",
           "url": "https://www.jga.or.jp/jga/jsp/index.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/720f5d419ff0024a0dfe7d1da8d2f91e7c3d5de0"
         }
       ],
       "affected_system": null,
@@ -399,7 +403,7 @@
       "affected_service": "競技運営システム",
       "service_aliases": [],
       "added_at": "2026-12-25T02:14:49+00:00",
-      "updated_at": "2026-12-25T03:14:34+00:00"
+      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "b362a7c09b43b016",
@@ -463,6 +467,64 @@
       "service_aliases": [],
       "added_at": "2026-12-24T22:14:33+00:00",
       "updated_at": "2026-12-24T22:14:33+00:00"
+    },
+    {
+      "id": "ec09ce1674987fe7",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "インフォマート",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "other"
+      ],
+      "potential_records": 12500,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "e5137c0c72ed6941",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/"
+          ]
+        },
+        {
+          "incident_id": "f21465a208ec881c",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "F-Portal / V-Manage",
+      "service_aliases": [],
+      "affected_services": [
+        "F-Portal",
+        "V-Manage"
+      ],
+      "service_details": [
+        {
+          "name": "F-Portal",
+          "aliases": []
+        },
+        {
+          "name": "V-Manage",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-25T04:14:43+00:00",
+      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "098fb9fd08b5e813",
@@ -1054,12 +1116,16 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/121562"
+        },
+        {
+          "name": "ASCII.jp",
+          "url": "https://ascii.jp/elem/000/004/464/4464220/"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-24T12:14:47+00:00",
-      "updated_at": "2026-12-25T01:14:45+00:00"
+      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "3c464c6bf764d2ed",
@@ -2740,12 +2806,16 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/jmsb-doctors-data-breach-120k-sale-claim-20261223/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/561b698bb23c942cad4e1420573f8991dd95768c"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-22T22:14:24+00:00",
-      "updated_at": "2026-12-24T07:14:54+00:00"
+      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "8ac8c5907152f35b",
@@ -5155,9 +5225,10 @@
         {
           "incident_id": "7a7fbc88aadda8f3",
           "relationship": "affects",
-          "evidence_url": "https://newsdig.tbs.co.jp/articles/tbc/3180097?display=1",
+          "evidence_url": "https://news.yahoo.co.jp/articles/d6c6d45a282c6dd195e224c53677de8f36d66810",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2xUZzJtOUNfWUtWelhNeVItU1p0Vzl5YnRBZnBRX0ViQ1AxbEhvNkF3LTlHUVJ3Uk9HWHgtQzRvc2w4eVFxb3hoT0pwbk9LRVNQSnpTQ2ZNT2J4aXN6SzJJVDVBUWhDYmZvWmVxbE1rQW0tamlZQlFMM3g5Qms?oc=5",
+            "https://news.yahoo.co.jp/articles/d6c6d45a282c6dd195e224c53677de8f36d66810",
             "https://newsdig.tbs.co.jp/articles/-/3179541?display=1",
             "https://newsdig.tbs.co.jp/articles/tbc/3180097?display=1"
           ]
@@ -5192,7 +5263,7 @@
       "affected_system": null,
       "date_basis": "discovery",
       "added_at": "2026-12-23T21:14:36+00:00",
-      "updated_at": "2026-12-25T03:14:34+00:00"
+      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "a45c31a1957a9c4b",
@@ -5348,9 +5419,10 @@
         {
           "incident_id": "920252889677ef76",
           "relationship": "affected_by",
-          "evidence_url": "https://newsdig.tbs.co.jp/articles/tbc/3180097?display=1",
+          "evidence_url": "https://news.yahoo.co.jp/articles/d6c6d45a282c6dd195e224c53677de8f36d66810",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMif0FVX3lxTE96N2xUZzJtOUNfWUtWelhNeVItU1p0Vzl5YnRBZnBRX0ViQ1AxbEhvNkF3LTlHUVJ3Uk9HWHgtQzRvc2w4eVFxb3hoT0pwbk9LRVNQSnpTQ2ZNT2J4aXN6SzJJVDVBUWhDYmZvWmVxbE1rQW0tamlZQlFMM3g5Qms?oc=5",
+            "https://news.yahoo.co.jp/articles/d6c6d45a282c6dd195e224c53677de8f36d66810",
             "https://newsdig.tbs.co.jp/articles/-/3179541?display=1",
             "https://newsdig.tbs.co.jp/articles/tbc/3180097?display=1"
           ]
@@ -5368,10 +5440,14 @@
         {
           "name": "TBS NEWS DIG",
           "url": "https://newsdig.tbs.co.jp/articles/tbc/3180097?display=1"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/d6c6d45a282c6dd195e224c53677de8f36d66810"
         }
       ],
       "added_at": "2026-12-23T22:14:51+00:00",
-      "updated_at": "2026-12-25T03:14:34+00:00"
+      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "e543184463ed1896",
@@ -5472,6 +5548,14 @@
         {
           "name": "legalagent list",
           "url": "https://2nd-rtl.com/news/82023/"
+        },
+        {
+          "name": "www.release.tdnet.info",
+          "url": "https://www.release.tdnet.info/inbs/140120261225503545.pdf"
+        },
+        {
+          "name": "ASCII.jp",
+          "url": "https://ascii.jp/elem/000/004/464/4464342/"
         }
       ],
       "affected_system": null,
@@ -5498,7 +5582,7 @@
         }
       ],
       "added_at": "2026-12-21T11:14:24+00:00",
-      "updated_at": "2026-12-23T07:14:31+00:00"
+      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "75bce31f5576ca6a",
@@ -8051,12 +8135,16 @@
         {
           "name": "TBS NEWS DIG",
           "url": "https://newsdig.tbs.co.jp/articles/-/3179648?display=1"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/27368b7278a366f5db6edf3fb4b19f494295845d"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-19T03:14:46+00:00",
-      "updated_at": "2026-12-24T08:14:46+00:00"
+      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "f51dbd847e37ca97",
@@ -14604,6 +14692,14 @@
           "evidence_urls": [
             "https://corp.infomart.co.jp/news/20261214_6228/"
           ]
+        },
+        {
+          "incident_id": "ec09ce1674987fe7",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/"
+          ]
         }
       ],
       "sources": [
@@ -14621,7 +14717,7 @@
       "affected_service": "BtoBプラットフォーム 請求書",
       "service_aliases": [],
       "added_at": "2026-12-15T08:16:40+00:00",
-      "updated_at": "2026-12-15T08:16:40+00:00"
+      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "e52ae1a5fbced9be",
@@ -51815,6 +51911,14 @@
           "evidence_urls": [
             "https://rocket-boys.co.jp/security-measures-lab/infomart_karte_2735267_customer_data_leak_20261118/"
           ]
+        },
+        {
+          "incident_id": "ec09ce1674987fe7",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/"
+          ]
         }
       ],
       "sources": [
@@ -51830,7 +51934,7 @@
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-11-17T23:16:16+00:00",
-      "updated_at": "2026-11-19T07:17:28+00:00"
+      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "fac6adb7925cee16",
@@ -74289,6 +74393,44 @@
       "updated_at": "2026-11-13T08:15:22+00:00"
     },
     {
+      "id": "82453d9671204d4b",
+      "published_at": "2026-11-04T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "三井不動産",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 133323,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "e0bf7f8e71d6ba85",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/9e1c8c7bc8f9831315dc69730da58835ff2d35ed",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/9e1c8c7bc8f9831315dc69730da58835ff2d35ed"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1105/download/sonota/20261105.pdf"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/9e1c8c7bc8f9831315dc69730da58835ff2d35ed"
+        }
+      ],
+      "affected_service": "メールマガジン「&BIZ」",
+      "service_aliases": [],
+      "added_at": "2026-11-05T08:16:07+00:00",
+      "updated_at": "2026-12-25T04:14:43+00:00"
+    },
+    {
       "id": "8335db2347126322",
       "published_at": "2026-11-04T15:00:00+00:00",
       "disclosed_at": null,
@@ -74650,6 +74792,10 @@
           "url": "https://act1.co.jp/2026-11-10-03/"
         },
         {
+          "name": "www.giken.com",
+          "url": "https://www.giken.com/ja/news/notices/notice_20261223/"
+        },
+        {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/giken_ransomware_3200_potential_data_leak_20261109/"
         },
@@ -74659,7 +74805,7 @@
         }
       ],
       "added_at": "2026-11-10T02:16:08+00:00",
-      "updated_at": "2026-11-16T13:16:58+00:00"
+      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "a8b6d5a8016e0283",
@@ -75929,40 +76075,6 @@
       "service_aliases": [],
       "added_at": "2026-11-05T21:15:39+00:00",
       "updated_at": "2026-11-05T21:15:39+00:00"
-    },
-    {
-      "id": "82453d9671204d4b",
-      "published_at": "2026-11-04T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "三井不動産",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 133323,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "e0bf7f8e71d6ba85",
-          "relationship": "affected_by",
-          "evidence_url": "https://news.yahoo.co.jp/articles/9e1c8c7bc8f9831315dc69730da58835ff2d35ed",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/9e1c8c7bc8f9831315dc69730da58835ff2d35ed"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/9e1c8c7bc8f9831315dc69730da58835ff2d35ed"
-        }
-      ],
-      "affected_service": "メールマガジン「&BIZ」",
-      "service_aliases": [],
-      "added_at": "2026-11-05T08:16:07+00:00",
-      "updated_at": "2026-11-05T08:16:07+00:00"
     },
     {
       "id": "8720f3e6c09263ff",
@@ -101230,6 +101342,14 @@
           ]
         },
         {
+          "incident_id": "4c11239d0fe26976",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.toyama.jp/1002/press/20261225hoppou.html",
+          "evidence_urls": [
+            "https://www.pref.toyama.jp/1002/press/20261225hoppou.html"
+          ]
+        },
+        {
           "incident_id": "621e3d26fae0d737",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/buysell-sagawa-data-breach-risk-45511-20261218/",
@@ -101413,7 +101533,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-24T20:14:30+00:00"
+      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "4220c745782e4b6d",
@@ -125930,6 +126050,38 @@
       ],
       "added_at": "2026-11-16T01:15:40+00:00",
       "updated_at": "2026-11-16T02:16:06+00:00"
+    },
+    {
+      "id": "4c11239d0fe26976",
+      "published_at": "2026-09-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "富山県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.toyama.jp/1002/press/20261225hoppou.html",
+          "evidence_urls": [
+            "https://www.pref.toyama.jp/1002/press/20261225hoppou.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "富山県 / Toyama",
+          "url": "https://www.pref.toyama.jp/1002/press/20261225hoppou.html"
+        }
+      ],
+      "added_at": "2026-12-25T04:14:43+00:00",
+      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "f587bd286fd60bcb",
