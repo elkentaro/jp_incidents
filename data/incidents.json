@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-25T04:14:43+00:00",
-  "total": 2843,
+  "updated_at": "2026-12-25T05:14:40+00:00",
+  "total": 2845,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-25"
@@ -166,7 +166,7 @@
     },
     {
       "date": "2026-11-05",
-      "count": 64
+      "count": 65
     },
     {
       "date": "2026-11-06",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 4
+      "count": 5
     }
   ],
   "incidents": [
@@ -396,6 +396,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/720f5d419ff0024a0dfe7d1da8d2f91e7c3d5de0"
+        },
+        {
+          "name": "Infoseek",
+          "url": "https://news.infoseek.co.jp/article/sponichin_20261225_0102/"
         }
       ],
       "affected_system": null,
@@ -403,7 +407,7 @@
       "affected_service": "競技運営システム",
       "service_aliases": [],
       "added_at": "2026-12-25T02:14:49+00:00",
-      "updated_at": "2026-12-25T04:14:43+00:00"
+      "updated_at": "2026-12-25T05:14:40+00:00"
     },
     {
       "id": "b362a7c09b43b016",
@@ -431,6 +435,47 @@
       "service_aliases": [],
       "added_at": "2026-12-24T22:14:33+00:00",
       "updated_at": "2026-12-24T22:14:33+00:00"
+    },
+    {
+      "id": "10f2d8c59fc9d817",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": "2026-12-24T15:00:00+00:00",
+      "organization": "チューリッヒ生命保険",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1500000,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "テクノエッジ TechnoEdge",
+          "url": "https://www.techno-edge.net/article/2026/12/25/6163.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "マイページ/Z-Life / Z-Navi",
+      "service_aliases": [],
+      "affected_services": [
+        "マイページ/Z-Life",
+        "Z-Navi"
+      ],
+      "service_details": [
+        {
+          "name": "マイページ/Z-Life",
+          "aliases": []
+        },
+        {
+          "name": "Z-Navi",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-25T05:14:40+00:00",
+      "updated_at": "2026-12-25T05:14:40+00:00"
     },
     {
       "id": "659eb385d73f1b05",
@@ -2560,6 +2605,10 @@
         {
           "name": "Cybersecurity.jp news",
           "url": "https://cybersecurity-jp.com/news/121410"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/8e9536dc2e834da421246bd385d80c5dbcb7b84c"
         }
       ],
       "affected_system": null,
@@ -2567,7 +2616,7 @@
       "affected_service": "Discover Your Favorite(DYF)",
       "service_aliases": [],
       "added_at": "2026-12-22T20:14:55+00:00",
-      "updated_at": "2026-12-23T11:14:45+00:00"
+      "updated_at": "2026-12-25T05:14:40+00:00"
     },
     {
       "id": "060f3ae35c3589b0",
@@ -74678,6 +74727,42 @@
       "updated_at": "2026-12-23T08:14:41+00:00"
     },
     {
+      "id": "962ce17ee1362138",
+      "published_at": "2026-11-04T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "GMOメディア",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "0a86ecb2b2d87e50",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pointtown.com/information/434",
+          "evidence_urls": [
+            "https://www.pointtown.com/information/434"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.pointtown.com/information/434"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "メールマガジン",
+      "service_aliases": [],
+      "added_at": "2026-12-25T05:14:40+00:00",
+      "updated_at": "2026-12-25T05:14:40+00:00"
+    },
+    {
       "id": "97383ba8dce8d5dd",
       "published_at": "2026-11-04T15:00:00+00:00",
       "disclosed_at": null,
@@ -85862,12 +85947,16 @@
           "url": "https://www.fancrew.co.jp/news/news-press-release/2609_final-report-unauthorized-account-access.html"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.fancrew.co.jp/news/news-press-release/2611_maintenance.html"
+        },
+        {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/fancrew-4217663-partner-members-data-leak-third-report-2026/"
         }
       ],
       "added_at": "2026-11-06T01:16:14+00:00",
-      "updated_at": "2026-11-17T21:16:22+00:00"
+      "updated_at": "2026-12-25T05:14:40+00:00"
     },
     {
       "id": "1ff5db5f85b18422",
@@ -110112,6 +110201,14 @@
           ]
         },
         {
+          "incident_id": "962ce17ee1362138",
+          "relationship": "affects",
+          "evidence_url": "https://www.pointtown.com/information/434",
+          "evidence_urls": [
+            "https://www.pointtown.com/information/434"
+          ]
+        },
+        {
           "incident_id": "9ff5b318ac8bfaaa",
           "relationship": "affects",
           "evidence_url": "https://honto.jp/info/detail_041000135344.html",
@@ -110310,7 +110407,7 @@
         }
       ],
       "added_at": "2026-10-19T13:14:57+00:00",
-      "updated_at": "2026-12-08T14:16:37+00:00"
+      "updated_at": "2026-12-25T05:14:40+00:00"
     },
     {
       "id": "15204b629222c010",
