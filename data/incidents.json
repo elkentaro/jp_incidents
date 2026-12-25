@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-25T21:15:00+00:00",
-  "total": 2888,
+  "updated_at": "2026-12-25T22:14:35+00:00",
+  "total": 2893,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-25"
@@ -330,7 +330,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 38
+      "count": 39
     },
     {
       "date": "2026-12-18",
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 31
+      "count": 32
     },
     {
       "date": "2026-12-23",
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 28
+      "count": 29
     },
     {
       "date": "2026-12-25",
@@ -505,6 +505,54 @@
       "service_aliases": [],
       "added_at": "2026-12-25T06:14:59+00:00",
       "updated_at": "2026-12-25T17:15:02+00:00"
+    },
+    {
+      "id": "2798136e1fda9ed9",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "埼玉県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 300,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "9428ceaa7ab271d2",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.saitama.lg.jp/a0603/news/news2026122501.html",
+          "evidence_urls": [
+            "https://www.pref.saitama.lg.jp/a0603/news/news2026122501.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "埼玉県 / Saitama",
+          "url": "https://www.pref.saitama.lg.jp/a0603/news/news2026122501.html"
+        }
+      ],
+      "affected_service": "介護職員キャリアアップ研修事業業務 / 介護職員バーチャル合同入職式・表彰式事業",
+      "service_aliases": [],
+      "affected_services": [
+        "介護職員キャリアアップ研修事業業務",
+        "介護職員バーチャル合同入職式・表彰式事業"
+      ],
+      "service_details": [
+        {
+          "name": "介護職員キャリアアップ研修事業業務",
+          "aliases": []
+        },
+        {
+          "name": "介護職員バーチャル合同入職式・表彰式事業",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-25T22:14:35+00:00",
+      "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
       "id": "4d86e42a3007d8c8",
@@ -811,38 +859,16 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUB254VN0V21C26A2000000/"
+        },
+        {
+          "name": "ニッキンONLINE",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ib2dvQkJTa2NrVnhmMFRNX0RGRlFkOUVtUUJ3VzAzR0w1UjlTUjN0d2p3RnFYOVpyU0lSdkprRk90MHU3d0dSdExDQ1B2aUF2Vl9ZNDR3?oc=5"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-25T17:15:02+00:00",
-      "updated_at": "2026-12-25T17:15:02+00:00"
-    },
-    {
-      "id": "a324b3d1ed4eaf96",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "オーケー",
-      "incident_type": "unauthorized access",
-      "incident_categories": [
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "Infoseek",
-          "url": "https://news.infoseek.co.jp/article/asciijp_4464505/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "affected_service": "公式サイト",
-      "service_aliases": [],
-      "added_at": "2026-12-25T14:14:30+00:00",
-      "updated_at": "2026-12-25T14:14:30+00:00"
+      "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
       "id": "0891f7e19e0f133d",
@@ -870,6 +896,10 @@
         {
           "name": "ASCII.jp",
           "url": "https://ascii.jp/elem/000/004/464/4464505/"
+        },
+        {
+          "name": "Infoseek",
+          "url": "https://news.infoseek.co.jp/article/asciijp_4464505/"
         }
       ],
       "affected_system": null,
@@ -877,7 +907,7 @@
       "affected_service": "公式サイト",
       "service_aliases": [],
       "added_at": "2026-12-25T17:30:14+00:00",
-      "updated_at": "2026-12-25T17:30:14+00:00"
+      "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
       "id": "659eb385d73f1b05",
@@ -2133,6 +2163,39 @@
       "date_basis": "discovery",
       "added_at": "2026-12-25T17:15:02+00:00",
       "updated_at": "2026-12-25T17:15:02+00:00"
+    },
+    {
+      "id": "8b217eb3d5a3ba8d",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": "2026-12-23T15:00:00+00:00",
+      "organization": "オオゼキ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "bbc81464b3c50621",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5"
+        }
+      ],
+      "affected_service": "劇団四季キャンペーン",
+      "service_aliases": [],
+      "added_at": "2026-12-25T22:14:35+00:00",
+      "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
       "id": "aa8003f2e43c5cbd",
@@ -3470,6 +3533,10 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261222501031.pdf"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261225503435.pdf"
         }
       ],
       "affected_system": null,
@@ -3477,7 +3544,7 @@
       "affected_service": "MOS",
       "service_aliases": [],
       "added_at": "2026-12-22T22:14:24+00:00",
-      "updated_at": "2026-12-23T21:14:36+00:00"
+      "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
       "id": "18e2fdff0ee566af",
@@ -4253,6 +4320,39 @@
       "updated_at": "2026-12-22T01:14:31+00:00"
     },
     {
+      "id": "3cc8a61675f27d14",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": "2026-12-21T15:00:00+00:00",
+      "organization": "ピーコック魔法瓶",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "bbc81464b3c50621",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5"
+        }
+      ],
+      "affected_service": "レトルト魔法瓶であったかごはん。キャンペーン",
+      "service_aliases": [],
+      "added_at": "2026-12-25T22:14:35+00:00",
+      "updated_at": "2026-12-25T22:14:35+00:00"
+    },
+    {
       "id": "3f4af7b3e1769b27",
       "published_at": "2026-12-21T15:00:00+00:00",
       "disclosed_at": null,
@@ -4297,7 +4397,8 @@
           "relationship": "affected_by",
           "evidence_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94c29SemNpekVXdnJKN0RIcTZXRUFLNEJObnhkakdQVDU5X2x2Z0NCTVJzOE9VQjZHLU9rNGFRaUN6MHVhbUZFWlZ1b052cU1vRUxyTg?oc=5",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94c29SemNpekVXdnJKN0RIcTZXRUFLNEJObnhkakdQVDU5X2x2Z0NCTVJzOE9VQjZHLU9rNGFRaUN6MHVhbUZFWlZ1b052cU1vRUxyTg?oc=5"
+            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94c29SemNpekVXdnJKN0RIcTZXRUFLNEJObnhkakdQVDU5X2x2Z0NCTVJzOE9VQjZHLU9rNGFRaUN6MHVhbUZFWlZ1b052cU1vRUxyTg?oc=5",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5"
           ]
         }
       ],
@@ -4305,6 +4406,10 @@
         {
           "name": "オエノングループ",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94c29SemNpekVXdnJKN0RIcTZXRUFLNEJObnhkakdQVDU5X2x2Z0NCTVJzOE9VQjZHLU9rNGFRaUN6MHVhbUZFWlZ1b052cU1vRUxyTg?oc=5"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5"
         }
       ],
       "affected_system": null,
@@ -4312,7 +4417,7 @@
       "affected_service": "博多の華 1億本突破キャンペーン",
       "service_aliases": [],
       "added_at": "2026-12-22T23:14:41+00:00",
-      "updated_at": "2026-12-22T23:14:41+00:00"
+      "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
       "id": "ab1b389a75c07468",
@@ -4828,11 +4933,20 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "3cc8a61675f27d14",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5"
+          ]
+        },
+        {
           "incident_id": "62771c2809082565",
           "relationship": "affects",
           "evidence_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94c29SemNpekVXdnJKN0RIcTZXRUFLNEJObnhkakdQVDU5X2x2Z0NCTVJzOE9VQjZHLU9rNGFRaUN6MHVhbUZFWlZ1b052cU1vRUxyTg?oc=5",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94c29SemNpekVXdnJKN0RIcTZXRUFLNEJObnhkakdQVDU5X2x2Z0NCTVJzOE9VQjZHLU9rNGFRaUN6MHVhbUZFWlZ1b052cU1vRUxyTg?oc=5"
+            "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94c29SemNpekVXdnJKN0RIcTZXRUFLNEJObnhkakdQVDU5X2x2Z0NCTVJzOE9VQjZHLU9rNGFRaUN6MHVhbUZFWlZ1b052cU1vRUxyTg?oc=5",
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5"
           ]
         },
         {
@@ -4842,12 +4956,24 @@
           "evidence_urls": [
             "https://www.pref.kagawa.lg.jp/kensei/koho-kocho/1017699/1018144/1030075.html"
           ]
+        },
+        {
+          "incident_id": "8b217eb3d5a3ba8d",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5"
+          ]
         }
       ],
       "sources": [
         {
           "name": "www.popalpha.co.jp",
           "url": "https://www.popalpha.co.jp/news/post-5324/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5"
         }
       ],
       "affected_system": null,
@@ -4855,7 +4981,7 @@
       "affected_service": "キャンペーンシステム",
       "service_aliases": [],
       "added_at": "2026-12-21T21:14:37+00:00",
-      "updated_at": "2026-12-22T23:14:41+00:00"
+      "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
       "id": "cff32f937b273430",
@@ -11860,6 +11986,33 @@
       "service_aliases": [],
       "added_at": "2026-12-18T21:14:37+00:00",
       "updated_at": "2026-12-18T21:14:37+00:00"
+    },
+    {
+      "id": "b465ab08d3446847",
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "姫路市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 5684,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/news/himeji/202612/0021173343.shtml"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "ひめじポイント",
+      "service_aliases": [],
+      "added_at": "2026-12-25T22:14:35+00:00",
+      "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
       "id": "edee0875db7bdf19",
@@ -31133,6 +31286,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "2798136e1fda9ed9",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.saitama.lg.jp/a0603/news/news2026122501.html",
+          "evidence_urls": [
+            "https://www.pref.saitama.lg.jp/a0603/news/news2026122501.html"
+          ]
+        },
+        {
           "incident_id": "8cf67a97b55e1d57",
           "relationship": "affected_by",
           "evidence_url": "https://www.nikkei.com/article/DGXZQOUC02BXL0S6A201C2000000/",
@@ -31192,7 +31353,7 @@
         }
       ],
       "added_at": "2026-12-02T16:16:38+00:00",
-      "updated_at": "2026-12-03T06:15:03+00:00"
+      "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
       "id": "97c75d48e7cd2daf",
@@ -48919,12 +49080,16 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVHNsZmMwNFBvVUcyTVk3SnJUV3lRU2dxWGFzeFpjVURaOW05WDRxUk52dkM5OU5jNFEtdldURWFzTnVSeWNsNEVWZVNxS0cxMVBoZHY0LW9nWmJvajdKVDNMOHhsRXhjeHRQc20wa3lrek5qd1M2MnJGenNYMVg4WkZsNnIzdjhzaC1CdHVQbDNVZHJzVHNNLUw0T1UxTTJIS0tobGEzczE0TG8?oc=5"
+        },
+        {
+          "name": "www.zurich.co.jp",
+          "url": "https://www.zurich.co.jp/aboutus/news/news/2026/1222/"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-18T23:23:22+00:00",
-      "updated_at": "2026-12-23T09:14:42+00:00"
+      "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
       "id": "45dc27d4ed705060",
@@ -77461,6 +77626,10 @@
         {
           "name": "satimo list",
           "url": "https://www2.jpx.co.jp/disc/74940/140120261105565832.pdf"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.konaka.co.jp/ir/assets/2026/11/261105.pdf"
         }
       ],
       "affected_service": "サマンサタバサ公式オンラインショップ / バーンデストローズ公式オンラインショップ / フィットハウスアプリ / フィットハウス公式オンラインショップ",
@@ -77490,7 +77659,7 @@
         }
       ],
       "added_at": "2026-11-05T07:17:31+00:00",
-      "updated_at": "2026-12-21T08:14:47+00:00"
+      "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
       "id": "024b3401d64a391b",
@@ -130653,6 +130822,40 @@
       "updated_at": "2026-12-10T09:16:24+00:00"
     },
     {
+      "id": "231725ef7dbd68bd",
+      "published_at": "2026-07-18T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日本気象協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2691,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "e16cd7cbba83e180",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xbG85bG4xS2JvYXVyUENPdzRXTFFFQWRxb0JVRmRraFNMYkt0STM1RVA1T19tdDZaR0RudDZKeWVQY3VIaUhEVUMtQm5DWTlncmFV?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xbG85bG4xS2JvYXVyUENPdzRXTFFFQWRxb0JVRmRraFNMYkt0STM1RVA1T19tdDZaR0RudDZKeWVQY3VIaUhEVUMtQm5DWTlncmFV?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "一般財団法人 日本気象協会",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xbG85bG4xS2JvYXVyUENPdzRXTFFFQWRxb0JVRmRraFNMYkt0STM1RVA1T19tdDZaR0RudDZKeWVQY3VIaUhEVUMtQm5DWTlncmFV?oc=5"
+        }
+      ],
+      "affected_service": "熱中症ゼロへ」プロジェクトの公式サイト",
+      "service_aliases": [],
+      "added_at": "2026-12-25T22:14:35+00:00",
+      "updated_at": "2026-12-25T22:14:35+00:00"
+    },
+    {
       "id": "576bb97fd9d583ab",
       "published_at": "2026-07-16T15:00:00+00:00",
       "disclosed_at": "2026-11-08T15:00:00+00:00",
@@ -130699,6 +130902,38 @@
       ],
       "added_at": "2026-11-09T20:16:13+00:00",
       "updated_at": "2026-11-09T20:16:13+00:00"
+    },
+    {
+      "id": "e16cd7cbba83e180",
+      "published_at": "2026-07-16T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社ヒロモリ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "231725ef7dbd68bd",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xbG85bG4xS2JvYXVyUENPdzRXTFFFQWRxb0JVRmRraFNMYkt0STM1RVA1T19tdDZaR0RudDZKeWVQY3VIaUhEVUMtQm5DWTlncmFV?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xbG85bG4xS2JvYXVyUENPdzRXTFFFQWRxb0JVRmRraFNMYkt0STM1RVA1T19tdDZaR0RudDZKeWVQY3VIaUhEVUMtQm5DWTlncmFV?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.hiromori.co.jp",
+          "url": "https://www.hiromori.co.jp/column/info/a223"
+        }
+      ],
+      "added_at": "2026-12-25T22:14:35+00:00",
+      "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
       "id": "25b8c5c0666ac4aa",
@@ -131931,6 +132166,7 @@
     "3c4ae69ee4aab69c": "ee4cbc624164ebfa",
     "366e3e6cf9f7cd15": "9cc432cd02be3874",
     "ecb38e323a72dfa2": "de8382dd3ae25eca",
-    "6e3e61f5b1068b1b": "2b745565f312c462"
+    "6e3e61f5b1068b1b": "2b745565f312c462",
+    "a324b3d1ed4eaf96": "0891f7e19e0f133d"
   }
 }
