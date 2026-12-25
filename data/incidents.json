@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-25T08:14:32+00:00",
-  "total": 2852,
+  "updated_at": "2026-12-25T09:14:59+00:00",
+  "total": 2856,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-25"
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 6
+      "count": 9
     },
     {
       "date": "2026-12-21",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 7
+      "count": 8
     }
   ],
   "incidents": [
@@ -461,6 +461,39 @@
       "service_aliases": [],
       "added_at": "2026-12-25T06:14:59+00:00",
       "updated_at": "2026-12-25T06:14:59+00:00"
+    },
+    {
+      "id": "4d86e42a3007d8c8",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "伊藤忠食品",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.itochu-shokuhin.com/wp-content/uploads/2026/12/457325ef35fdfd468bb71e7582620089.pdf",
+          "evidence_urls": [
+            "https://www.itochu-shokuhin.com/wp-content/uploads/2026/12/457325ef35fdfd468bb71e7582620089.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "伊藤忠食品 / Itochu-Shokuhin",
+          "url": "https://www.itochu-shokuhin.com/wp-content/uploads/2026/12/457325ef35fdfd468bb71e7582620089.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-25T09:14:59+00:00",
+      "updated_at": "2026-12-25T09:14:59+00:00"
     },
     {
       "id": "68178e3cc86e4351",
@@ -5589,6 +5622,101 @@
       "updated_at": "2026-12-24T21:14:34+00:00"
     },
     {
+      "id": "04048863ac34daaa",
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社デジタル・ナレッジ",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [
+        {
+          "incident_id": "bdfd224b3961f3b0",
+          "relationship": "affects",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261225503498.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261225503498.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261225503498.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "映像学習システム",
+      "service_aliases": [],
+      "added_at": "2026-12-25T09:14:59+00:00",
+      "updated_at": "2026-12-25T09:14:59+00:00"
+    },
+    {
+      "id": "2e7fd41a01a557cc",
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "フジッコ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "other",
+        "unauthorized access"
+      ],
+      "potential_records": 2434597,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261225503636.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-25T09:14:59+00:00",
+      "updated_at": "2026-12-25T09:14:59+00:00"
+    },
+    {
+      "id": "bdfd224b3961f3b0",
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社秀英予備校",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 9,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [
+        {
+          "incident_id": "04048863ac34daaa",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261225503498.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261225503498.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261225503498.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-25T09:14:59+00:00",
+      "updated_at": "2026-12-25T09:14:59+00:00"
+    },
+    {
       "id": "7a7fbc88aadda8f3",
       "published_at": "2026-12-19T15:00:00+00:00",
       "disclosed_at": null,
@@ -5741,6 +5869,10 @@
         {
           "name": "ASCII.jp",
           "url": "https://ascii.jp/elem/000/004/464/4464342/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/0816ba65be4c77bdd0fffa83d2da97e132f17204"
         }
       ],
       "affected_system": null,
@@ -5767,7 +5899,7 @@
         }
       ],
       "added_at": "2026-12-21T11:14:24+00:00",
-      "updated_at": "2026-12-25T04:14:43+00:00"
+      "updated_at": "2026-12-25T09:14:59+00:00"
     },
     {
       "id": "75bce31f5576ca6a",
@@ -92786,6 +92918,10 @@
           "url": "https://www.arara.com/news/info/20261029_arara"
         },
         {
+          "name": "legalagent list",
+          "url": "https://www.arara.com/dcms_media/other/arara_20261106_.pdf"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261029558961.pdf"
         },
@@ -92811,7 +92947,7 @@
         }
       ],
       "added_at": "2026-10-29T01:16:22+00:00",
-      "updated_at": "2026-12-25T06:14:59+00:00"
+      "updated_at": "2026-12-25T09:14:59+00:00"
     },
     {
       "id": "e9aee8b5e4ee9ebb",
@@ -101805,6 +101941,14 @@
           ]
         },
         {
+          "incident_id": "4d86e42a3007d8c8",
+          "relationship": "affects",
+          "evidence_url": "https://www.itochu-shokuhin.com/wp-content/uploads/2026/12/457325ef35fdfd468bb71e7582620089.pdf",
+          "evidence_urls": [
+            "https://www.itochu-shokuhin.com/wp-content/uploads/2026/12/457325ef35fdfd468bb71e7582620089.pdf"
+          ]
+        },
+        {
           "incident_id": "621e3d26fae0d737",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/buysell-sagawa-data-breach-risk-45511-20261218/",
@@ -101988,7 +102132,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-25T04:14:43+00:00"
+      "updated_at": "2026-12-25T09:14:59+00:00"
     },
     {
       "id": "4220c745782e4b6d",
@@ -123314,6 +123458,46 @@
       "updated_at": "2026-11-12T08:18:15+00:00"
     },
     {
+      "id": "95a4f1c77a4a322c",
+      "published_at": "2026-10-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "小田急トラベル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 63006,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "e0bf7f8e71d6ba85",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.odakyu-travel.co.jp/web/info_20261102.html",
+          "evidence_urls": [
+            "https://www.odakyu-travel.co.jp/web/info_20261102.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.odakyu-travel.co.jp/web/info_20261106.html"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.odakyu-travel.co.jp/web/info_20261102.html"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/118100"
+        }
+      ],
+      "added_at": "2026-11-03T02:16:05+00:00",
+      "updated_at": "2026-12-25T09:14:59+00:00"
+    },
+    {
       "id": "9974d69269ae360b",
       "published_at": "2026-10-07T15:00:00+00:00",
       "disclosed_at": null,
@@ -123592,42 +123776,6 @@
       ],
       "added_at": "2026-10-19T21:15:34+00:00",
       "updated_at": "2026-10-20T07:24:24+00:00"
-    },
-    {
-      "id": "95a4f1c77a4a322c",
-      "published_at": "2026-10-07T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "小田急トラベル",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 63006,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "e0bf7f8e71d6ba85",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.odakyu-travel.co.jp/web/info_20261102.html",
-          "evidence_urls": [
-            "https://www.odakyu-travel.co.jp/web/info_20261102.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "satimo list",
-          "url": "https://www.odakyu-travel.co.jp/web/info_20261102.html"
-        },
-        {
-          "name": "Cybersecurity.jp",
-          "url": "https://cybersecurity-jp.com/news/118100"
-        }
-      ],
-      "added_at": "2026-11-03T02:16:05+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
     },
     {
       "id": "6b03b7f8c81e9d61",
