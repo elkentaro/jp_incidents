@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-24T23:14:36+00:00",
-  "total": 2828,
+  "updated_at": "2026-12-25T00:15:03+00:00",
+  "total": 2830,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-25"
@@ -326,7 +326,7 @@
     },
     {
       "date": "2026-12-15",
-      "count": 31
+      "count": 32
     },
     {
       "date": "2026-12-16",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 22
+      "count": 23
     },
     {
       "date": "2026-12-25",
@@ -593,6 +593,41 @@
       "date_basis": "publication",
       "added_at": "2026-12-24T01:15:15+00:00",
       "updated_at": "2026-12-24T20:14:30+00:00"
+    },
+    {
+      "id": "98d4e76112af2a4b",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "トマト銀行",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "d3be07b865786b8a",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.tomatobank.co.jp/mt/pdf2/2026/news_20261224_o1.pdf",
+          "evidence_urls": [
+            "https://www.tomatobank.co.jp/mt/pdf2/2026/news_20261224_o1.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.tomatobank.co.jp",
+          "url": "https://www.tomatobank.co.jp/mt/pdf2/2026/news_20261224_o1.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "トマト銀行アプリ",
+      "service_aliases": [],
+      "added_at": "2026-12-25T00:15:02+00:00",
+      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "a41093366540ab96",
@@ -10772,6 +10807,10 @@
           "url": "https://www.nippon-rad.co.jp/ir/release/data/20261216.pdf"
         },
         {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57169.html"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261216597855.pdf"
         },
@@ -10785,7 +10824,7 @@
       "affected_service": "アタボ―5on Azure",
       "service_aliases": [],
       "added_at": "2026-12-16T21:15:59+00:00",
-      "updated_at": "2026-12-18T02:14:32+00:00"
+      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "a43eab87bc913457",
@@ -11182,6 +11221,14 @@
           ]
         },
         {
+          "incident_id": "98d4e76112af2a4b",
+          "relationship": "affects",
+          "evidence_url": "https://www.tomatobank.co.jp/mt/pdf2/2026/news_20261224_o1.pdf",
+          "evidence_urls": [
+            "https://www.tomatobank.co.jp/mt/pdf2/2026/news_20261224_o1.pdf"
+          ]
+        },
+        {
           "incident_id": "a1a5b5ba8890acd7",
           "relationship": "affects",
           "evidence_url": "https://www.yomiuri.co.jp/economy/20261217-GYT1T00442/",
@@ -11237,7 +11284,7 @@
         }
       ],
       "added_at": "2026-12-17T11:15:24+00:00",
-      "updated_at": "2026-12-24T02:14:48+00:00"
+      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "d9ee34069e4a6c58",
@@ -12192,6 +12239,33 @@
       ],
       "added_at": "2026-12-18T15:14:57+00:00",
       "updated_at": "2026-12-18T15:14:57+00:00"
+    },
+    {
+      "id": "7873b9df7c79cc5c",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "disclosed_at": "2026-12-14T15:00:00+00:00",
+      "organization": "finetrack",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 183,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57164.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "finetrack.com",
+      "service_aliases": [],
+      "added_at": "2026-12-25T00:15:02+00:00",
+      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "7a2b25976f5e8dc9",
@@ -13225,6 +13299,10 @@
           "url": "https://www.justmyshop.com/top/info/info_2026121401.html"
         },
         {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57161.html"
+        },
+        {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/120872"
         },
@@ -13246,7 +13324,7 @@
       "affected_service": "Just MyShop",
       "service_aliases": [],
       "added_at": "2026-12-15T08:16:40+00:00",
-      "updated_at": "2026-12-21T04:14:54+00:00"
+      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "323c959cec5c110a",
@@ -15068,6 +15146,10 @@
         {
           "name": "aqlife.co.jp",
           "url": "https://aqlife.co.jp/post20261213-2/"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57168.html"
         }
       ],
       "affected_system": null,
@@ -15075,7 +15157,7 @@
       "affected_service": "EGG-NAVI",
       "service_aliases": [],
       "added_at": "2026-12-17T02:15:04+00:00",
-      "updated_at": "2026-12-17T02:15:04+00:00"
+      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "d52a2bf9d4e3be83",
@@ -18914,6 +18996,10 @@
           "url": "https://www.densan-s.co.jp/wp/wp-content/uploads/2026/12/20261215.pdf"
         },
         {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57165.html"
+        },
+        {
           "name": "pdf.irpocket.com",
           "url": "https://pdf.irpocket.com/C4072/xoA3/EAVq/FbfN/iM8y.pdf"
         }
@@ -18957,7 +19043,7 @@
         }
       ],
       "added_at": "2026-12-21T02:15:15+00:00",
-      "updated_at": "2026-12-23T12:14:53+00:00"
+      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "91674b72e0ccf4d1",
@@ -19134,6 +19220,10 @@
         {
           "name": "INTERNET Watch",
           "url": "https://internet.watch.impress.co.jp/docs/news/2163869.html"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57160.html"
         }
       ],
       "affected_system": null,
@@ -19141,7 +19231,7 @@
       "affected_service": "あんしんWPサーバー",
       "service_aliases": [],
       "added_at": "2026-12-11T06:19:11+00:00",
-      "updated_at": "2026-12-18T20:18:14+00:00"
+      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "b745216eae0cf35e",
@@ -26309,9 +26399,10 @@
         {
           "incident_id": "760e442e04d9be6c",
           "relationship": "affects",
-          "evidence_url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
+          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html",
           "evidence_urls": [
-            "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043"
+            "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
+            "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html"
           ]
         }
       ],
@@ -26358,7 +26449,7 @@
       "affected_service": "Josys",
       "service_aliases": [],
       "added_at": "2026-12-07T00:16:12+00:00",
-      "updated_at": "2026-12-16T01:16:51+00:00"
+      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "31d9d1b525a30c95",
@@ -27575,9 +27666,10 @@
         {
           "incident_id": "3091a5053d2c731f",
           "relationship": "affected_by",
-          "evidence_url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
+          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html",
           "evidence_urls": [
-            "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043"
+            "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
+            "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html"
           ]
         }
       ],
@@ -27589,12 +27681,16 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-16T01:16:51+00:00",
-      "updated_at": "2026-12-18T22:14:37+00:00"
+      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "775f21fb00e15c07",
@@ -39388,6 +39484,40 @@
       "updated_at": "2026-11-29T22:15:52+00:00"
     },
     {
+      "id": "853d59c30e1e4723",
+      "published_at": "2026-11-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "熊谷市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2319,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "e0bf7f8e71d6ba85",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.kumagaya.lg.jp/kurashi/tetsuzuki/1002723/1009192.html",
+          "evidence_urls": [
+            "https://www.city.kumagaya.lg.jp/kurashi/tetsuzuki/1002723/1009192.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.city.kumagaya.lg.jp/kurashi/tetsuzuki/1002723/1009192.html"
+        }
+      ],
+      "affected_service": "マイナンバーカード交付予約・管理システム",
+      "service_aliases": [],
+      "added_at": "2026-12-06T03:16:34+00:00",
+      "updated_at": "2026-12-25T00:15:02+00:00"
+    },
+    {
       "id": "87f218998db1816c",
       "published_at": "2026-11-24T15:00:00+00:00",
       "disclosed_at": "2026-11-24T15:00:00+00:00",
@@ -40376,40 +40506,6 @@
       "service_aliases": [],
       "added_at": "2026-12-10T10:16:48+00:00",
       "updated_at": "2026-12-10T16:21:08+00:00"
-    },
-    {
-      "id": "853d59c30e1e4723",
-      "published_at": "2026-11-24T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "熊谷市",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 2319,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "e0bf7f8e71d6ba85",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.city.kumagaya.lg.jp/kurashi/tetsuzuki/1002723/1009192.html",
-          "evidence_urls": [
-            "https://www.city.kumagaya.lg.jp/kurashi/tetsuzuki/1002723/1009192.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "legalagent list",
-          "url": "https://www.city.kumagaya.lg.jp/kurashi/tetsuzuki/1002723/1009192.html"
-        }
-      ],
-      "affected_service": "マイナンバーカード交付予約・管理システム",
-      "service_aliases": [],
-      "added_at": "2026-12-06T03:16:34+00:00",
-      "updated_at": "2026-12-06T03:16:34+00:00"
     },
     {
       "id": "971ab24928fe6ab3",
@@ -45567,6 +45663,10 @@
           "url": "https://www.hankoya.org/contents/press/20261214.html"
         },
         {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57162.html"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/b2c537d73c0b3b983b471e553a1c2b7de89221eb"
         },
@@ -45578,7 +45678,7 @@
       "affected_system": null,
       "date_basis": "first_disclosure",
       "added_at": "2026-11-20T13:17:33+00:00",
-      "updated_at": "2026-12-18T21:14:37+00:00"
+      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "460d4d2bb13bb48c",
@@ -103676,6 +103776,10 @@
           "url": "https://pages.daj.jp/webtopics/1367/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://download.daj.co.jp/cs/index.php?page=dl&filename=daj2326_unauthorized-access_faq.pdf"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261021554017.pdf"
         },
@@ -103697,7 +103801,7 @@
         }
       ],
       "added_at": "2026-10-21T08:05:23+00:00",
-      "updated_at": "2026-12-23T22:14:51+00:00"
+      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "53ec72ba13cb644f",
@@ -126341,6 +126445,10 @@
         {
           "name": "www.commerce-design.net",
           "url": "https://www.commerce-design.net/news/2026/1201-4/"
+        },
+        {
+          "name": "rocket-boys.co.jp",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/commerce-design-aws-unauthorized-access-rms-ftp-credentials-2026/"
         }
       ],
       "affected_system": null,
@@ -126422,7 +126530,7 @@
         }
       ],
       "added_at": "2026-12-23T12:14:53+00:00",
-      "updated_at": "2026-12-23T12:14:53+00:00"
+      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "54787feba481fe18",
