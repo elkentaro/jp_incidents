@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-25T12:14:39+00:00",
-  "total": 2863,
+  "updated_at": "2026-12-25T13:14:46+00:00",
+  "total": 2864,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-25"
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 26
+      "count": 27
     },
     {
       "date": "2026-12-24",
@@ -529,6 +529,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/7ac823a20f48a0e51c548c7f45aee2eff1682c6a"
+        },
+        {
+          "name": "読売新聞",
+          "url": "https://www.yomiuri.co.jp/economy/20261225-GYT1T00200/"
         }
       ],
       "affected_system": null,
@@ -536,7 +540,7 @@
       "affected_service": "競技運営システム",
       "service_aliases": [],
       "added_at": "2026-12-25T02:14:49+00:00",
-      "updated_at": "2026-12-25T10:14:32+00:00"
+      "updated_at": "2026-12-25T13:14:46+00:00"
     },
     {
       "id": "b362a7c09b43b016",
@@ -592,33 +596,6 @@
       "updated_at": "2026-12-25T10:14:32+00:00"
     },
     {
-      "id": "3a8c3c5f3178f97d",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "disclosed_at": "2026-12-24T15:00:00+00:00",
-      "organization": "三栄",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/119e7ba49d7ca59a6115f74c3b99a063ae96651d"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "affected_service": "オンラインオートサロン",
-      "service_aliases": [],
-      "added_at": "2026-12-25T12:14:39+00:00",
-      "updated_at": "2026-12-25T12:14:39+00:00"
-    },
-    {
       "id": "10f2d8c59fc9d817",
       "published_at": "2026-12-24T15:00:00+00:00",
       "disclosed_at": "2026-12-24T15:00:00+00:00",
@@ -630,7 +607,7 @@
       ],
       "potential_records": 1500000,
       "confidence": "medium",
-      "confidence_score": 30,
+      "confidence_score": 50,
       "related": [],
       "sources": [
         {
@@ -640,6 +617,10 @@
         {
           "name": "CNET Japan",
           "url": "https://japan.cnet.com/article/35257011/"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUB253GH0V21C26A2000000/"
         }
       ],
       "affected_system": null,
@@ -661,7 +642,38 @@
         }
       ],
       "added_at": "2026-12-25T05:14:40+00:00",
-      "updated_at": "2026-12-25T10:14:32+00:00"
+      "updated_at": "2026-12-25T13:14:46+00:00"
+    },
+    {
+      "id": "3a8c3c5f3178f97d",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": "2026-12-24T15:00:00+00:00",
+      "organization": "三栄",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/119e7ba49d7ca59a6115f74c3b99a063ae96651d"
+        },
+        {
+          "name": "carview!",
+          "url": "https://carview.yahoo.co.jp/news/detail/b6949eba0a913376605e84bc78ad66d1ddd96572/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "オンラインオートサロン",
+      "service_aliases": [],
+      "added_at": "2026-12-25T12:14:39+00:00",
+      "updated_at": "2026-12-25T13:14:46+00:00"
     },
     {
       "id": "659eb385d73f1b05",
@@ -1577,8 +1589,9 @@
         {
           "incident_id": "3b4432bc847a1336",
           "relationship": "affected_by",
-          "evidence_url": "https://news.yahoo.co.jp/articles/7b8924ac089aef17633c618929af80dca3f22661",
+          "evidence_url": "https://news.ksb.co.jp/article/17161553",
           "evidence_urls": [
+            "https://news.ksb.co.jp/article/17161553",
             "https://news.yahoo.co.jp/articles/7b8924ac089aef17633c618929af80dca3f22661"
           ]
         }
@@ -1587,6 +1600,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/7b8924ac089aef17633c618929af80dca3f22661"
+        },
+        {
+          "name": "KSBニュース",
+          "url": "https://news.ksb.co.jp/article/17161553"
         }
       ],
       "affected_system": null,
@@ -1594,7 +1611,7 @@
       "affected_service": "ふるさと納税",
       "service_aliases": [],
       "added_at": "2026-12-24T12:14:47+00:00",
-      "updated_at": "2026-12-24T12:14:47+00:00"
+      "updated_at": "2026-12-25T13:14:46+00:00"
     },
     {
       "id": "fd8c77e9322d019e",
@@ -2788,6 +2805,31 @@
       "date_basis": "publication",
       "added_at": "2026-12-23T11:14:45+00:00",
       "updated_at": "2026-12-23T11:14:45+00:00"
+    },
+    {
+      "id": "e5daa4733ebe93d5",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "disclosed_at": "2026-12-22T15:00:00+00:00",
+      "organization": "アルソシア建設",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 15839,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "Howl.link",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/arsocia-construction-miletos-data-breach-823-20261223/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-25T13:14:46+00:00",
+      "updated_at": "2026-12-25T13:14:46+00:00"
     },
     {
       "id": "f3b097ec96eb15ae",
@@ -15100,6 +15142,10 @@
           "url": "https://www.release.tdnet.info/inbs/140120261214596403.pdf"
         },
         {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261225503529.pdf"
+        },
+        {
           "name": "CNET Japan",
           "url": "https://japan.cnet.com/article/35256282/"
         },
@@ -15114,10 +15160,6 @@
         {
           "name": "BigGo ファイナンス",
           "url": "https://finance.biggo.jp/news/59cfde65-9c05-4eaa-9858-142b1533162e"
-        },
-        {
-          "name": "Cybersecurity.jp",
-          "url": "https://cybersecurity-jp.com/news/120853"
         }
       ],
       "affected_system": null,
@@ -15169,7 +15211,7 @@
         }
       ],
       "added_at": "2026-12-13T22:20:27+00:00",
-      "updated_at": "2026-12-24T02:14:48+00:00"
+      "updated_at": "2026-12-25T13:14:46+00:00"
     },
     {
       "id": "c9807c12f2cbd6c7",
@@ -102256,8 +102298,9 @@
         {
           "incident_id": "d21ece162018ba15",
           "relationship": "affects",
-          "evidence_url": "https://news.yahoo.co.jp/articles/7b8924ac089aef17633c618929af80dca3f22661",
+          "evidence_url": "https://news.ksb.co.jp/article/17161553",
           "evidence_urls": [
+            "https://news.ksb.co.jp/article/17161553",
             "https://news.yahoo.co.jp/articles/7b8924ac089aef17633c618929af80dca3f22661"
           ]
         },
@@ -102364,7 +102407,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-25T09:14:59+00:00"
+      "updated_at": "2026-12-25T13:14:46+00:00"
     },
     {
       "id": "4220c745782e4b6d",
