@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-26T12:14:47+00:00",
-  "total": 2904,
+  "updated_at": "2026-12-26T13:14:54+00:00",
+  "total": 2909,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-26"
@@ -334,7 +334,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 78
+      "count": 80
     },
     {
       "date": "2026-12-19",
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-21",
-      "count": 43
+      "count": 44
     },
     {
       "date": "2026-12-22",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 23
+      "count": 25
     },
     {
       "date": "2026-12-26",
@@ -370,6 +370,37 @@
     }
   ],
   "incidents": [
+    {
+      "id": "d3f866aa2b2d4ea0",
+      "published_at": "2026-12-25T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ゆうちょ銀行",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
+        },
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35257038/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "ゆうちょの国際送金",
+      "service_aliases": [],
+      "added_at": "2026-12-26T11:30:45+00:00",
+      "updated_at": "2026-12-26T13:14:54+00:00"
+    },
     {
       "id": "45e95f44ef7d4f41",
       "published_at": "2026-12-25T15:00:00+00:00",
@@ -398,33 +429,6 @@
       ],
       "added_at": "2026-12-26T12:14:47+00:00",
       "updated_at": "2026-12-26T12:14:47+00:00"
-    },
-    {
-      "id": "d3f866aa2b2d4ea0",
-      "published_at": "2026-12-25T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "ゆうちょ銀行",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [],
-      "sources": [
-        {
-          "name": "CNET Japan",
-          "url": "https://japan.cnet.com/article/35257038/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "affected_service": "ゆうちょの国際送金",
-      "service_aliases": [],
-      "added_at": "2026-12-26T11:30:45+00:00",
-      "updated_at": "2026-12-26T11:30:45+00:00"
     },
     {
       "id": "016b6720dc1650f9",
@@ -588,6 +592,63 @@
       "service_aliases": [],
       "added_at": "2026-12-25T06:14:59+00:00",
       "updated_at": "2026-12-25T17:15:02+00:00"
+    },
+    {
+      "id": "10f2d8c59fc9d817",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": "2026-12-24T15:00:00+00:00",
+      "organization": "チューリッヒ生命保険",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1500000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.zurichlife.co.jp/notice/info-20261225"
+        },
+        {
+          "name": "テクノエッジ TechnoEdge",
+          "url": "https://www.techno-edge.net/article/2026/12/25/6163.html"
+        },
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35257011/"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUB253GH0V21C26A2000000/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/9957c4c827f8ce83c32394e83f09d8d84cbb7328"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "マイページ/Z-Life / Z-Navi",
+      "service_aliases": [],
+      "affected_services": [
+        "マイページ/Z-Life",
+        "Z-Navi"
+      ],
+      "service_details": [
+        {
+          "name": "マイページ/Z-Life",
+          "aliases": []
+        },
+        {
+          "name": "Z-Navi",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-25T05:14:40+00:00",
+      "updated_at": "2026-12-26T13:14:54+00:00"
     },
     {
       "id": "2798136e1fda9ed9",
@@ -788,6 +849,58 @@
       "updated_at": "2026-12-25T17:15:02+00:00"
     },
     {
+      "id": "96c0f502828c1369",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日本医療研究開発機構",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "47NEWS",
+          "url": "https://www.47news.jp/15435510.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "研究課題評価システム",
+      "service_aliases": [],
+      "added_at": "2026-12-26T13:14:54+00:00",
+      "updated_at": "2026-12-26T13:14:54+00:00"
+    },
+    {
+      "id": "98377582a5975f65",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "太陽有限責任監査法人",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.grantthornton.jp/news-topics/assurance/20261225/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-26T13:14:54+00:00",
+      "updated_at": "2026-12-26T13:14:54+00:00"
+    },
+    {
       "id": "b362a7c09b43b016",
       "published_at": "2026-12-24T15:00:00+00:00",
       "disclosed_at": null,
@@ -909,59 +1022,6 @@
       "service_aliases": [],
       "added_at": "2026-12-25T10:14:32+00:00",
       "updated_at": "2026-12-25T10:14:32+00:00"
-    },
-    {
-      "id": "10f2d8c59fc9d817",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "disclosed_at": "2026-12-24T15:00:00+00:00",
-      "organization": "チューリッヒ生命保険",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 1500000,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "テクノエッジ TechnoEdge",
-          "url": "https://www.techno-edge.net/article/2026/12/25/6163.html"
-        },
-        {
-          "name": "CNET Japan",
-          "url": "https://japan.cnet.com/article/35257011/"
-        },
-        {
-          "name": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOUB253GH0V21C26A2000000/"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/9957c4c827f8ce83c32394e83f09d8d84cbb7328"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "affected_service": "マイページ/Z-Life / Z-Navi",
-      "service_aliases": [],
-      "affected_services": [
-        "マイページ/Z-Life",
-        "Z-Navi"
-      ],
-      "service_details": [
-        {
-          "name": "マイページ/Z-Life",
-          "aliases": []
-        },
-        {
-          "name": "Z-Navi",
-          "aliases": []
-        }
-      ],
-      "added_at": "2026-12-25T05:14:40+00:00",
-      "updated_at": "2026-12-25T17:15:02+00:00"
     },
     {
       "id": "3a8c3c5f3178f97d",
@@ -1486,6 +1546,10 @@
           "url": "https://www.keirin-autorace.or.jp/NEWS/important/20261224.html"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.keirin-autorace.or.jp/NEWS/important/20261225_03.html"
+        },
+        {
           "name": "news.yahoo.co.jp",
           "url": "https://news.yahoo.co.jp/articles/4d7009f241e039989e7c07ff491358c6eae29457"
         },
@@ -1518,7 +1582,7 @@
         "競輪の基幹システムである車両情報システム"
       ],
       "added_at": "2026-12-24T02:14:48+00:00",
-      "updated_at": "2026-12-25T03:14:34+00:00"
+      "updated_at": "2026-12-26T13:14:54+00:00"
     },
     {
       "id": "50ddb2f2044e4360",
@@ -1726,6 +1790,37 @@
       ],
       "added_at": "2026-12-24T21:14:34+00:00",
       "updated_at": "2026-12-24T21:14:34+00:00"
+    },
+    {
+      "id": "af97a0582d9ba211",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "NHK",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 535,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.nhk.or.jp/info/pressrelease/assets/pdf/2026/20261224_2.pdf"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97199"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "日本賞映像祭",
+      "service_aliases": [],
+      "added_at": "2026-12-25T01:14:45+00:00",
+      "updated_at": "2026-12-26T13:14:54+00:00"
     },
     {
       "id": "c83f3d360322d85c",
@@ -2090,33 +2185,6 @@
       "service_aliases": [],
       "added_at": "2026-12-24T10:14:39+00:00",
       "updated_at": "2026-12-24T10:14:39+00:00"
-    },
-    {
-      "id": "af97a0582d9ba211",
-      "published_at": "2026-12-23T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "NHK",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 535,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "NHKニュース",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261224de97199"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "affected_service": "日本賞映像祭",
-      "service_aliases": [],
-      "added_at": "2026-12-25T01:14:45+00:00",
-      "updated_at": "2026-12-25T01:14:45+00:00"
     },
     {
       "id": "b945c6574b0f76b5",
@@ -4129,6 +4197,46 @@
       "updated_at": "2026-12-24T07:14:54+00:00"
     },
     {
+      "id": "ab1b389a75c07468",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社リブネット",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "18e2fdff0ee566af",
+          "relationship": "affects",
+          "evidence_url": "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html",
+          "evidence_urls": [
+            "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.libnet.co.jp/news/entry-928.html"
+        },
+        {
+          "name": "養老町公式ホームページ",
+          "url": "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "図書館システム",
+      "service_aliases": [],
+      "added_at": "2026-12-25T11:14:31+00:00",
+      "updated_at": "2026-12-26T13:14:54+00:00"
+    },
+    {
       "id": "b9d430e49a1ce35e",
       "published_at": "2026-12-21T15:00:00+00:00",
       "disclosed_at": "2026-12-22T15:00:00+00:00",
@@ -4629,42 +4737,6 @@
       "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
-      "id": "ab1b389a75c07468",
-      "published_at": "2026-12-21T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "株式会社リブネット",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "18e2fdff0ee566af",
-          "relationship": "affects",
-          "evidence_url": "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html",
-          "evidence_urls": [
-            "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "養老町公式ホームページ",
-          "url": "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "affected_service": "図書館システム",
-      "service_aliases": [],
-      "added_at": "2026-12-25T11:14:31+00:00",
-      "updated_at": "2026-12-25T11:14:31+00:00"
-    },
-    {
       "id": "ba7f86a63be8841d",
       "published_at": "2026-12-21T15:00:00+00:00",
       "disclosed_at": null,
@@ -4993,6 +5065,10 @@
         {
           "name": "www.stream.co.jp",
           "url": "https://www.stream.co.jp/news/news-77385/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/f68ac4d6dba8eceb983cb95b78bdc09635ba9894"
         }
       ],
       "affected_system": null,
@@ -5000,7 +5076,34 @@
       "affected_service": "Webinar Stream",
       "service_aliases": [],
       "added_at": "2026-12-24T22:14:33+00:00",
-      "updated_at": "2026-12-24T22:14:33+00:00"
+      "updated_at": "2026-12-26T13:14:54+00:00"
+    },
+    {
+      "id": "66c7951ebb9ef50e",
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "SHIFT",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.shiftinc.jp",
+          "url": "https://www.shiftinc.jp/news/20261225/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "お問い合わせ・お申込みフォーム",
+      "service_aliases": [],
+      "added_at": "2026-12-26T13:14:54+00:00",
+      "updated_at": "2026-12-26T13:14:54+00:00"
     },
     {
       "id": "844c251d228d39fc",
@@ -6541,6 +6644,36 @@
       "updated_at": "2026-12-22T00:14:37+00:00"
     },
     {
+      "id": "2e7fd41a01a557cc",
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "フジッコ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "other",
+        "unauthorized access"
+      ],
+      "potential_records": 2434597,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.fujicco.co.jp/upload/pr_261225.pdf"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261225503636.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-25T09:14:59+00:00",
+      "updated_at": "2026-12-26T13:14:54+00:00"
+    },
+    {
       "id": "920252889677ef76",
       "published_at": "2026-12-19T15:00:00+00:00",
       "disclosed_at": null,
@@ -6767,32 +6900,6 @@
       "date_basis": "occurrence",
       "affected_service": "映像学習システム",
       "service_aliases": [],
-      "added_at": "2026-12-25T09:14:59+00:00",
-      "updated_at": "2026-12-25T09:14:59+00:00"
-    },
-    {
-      "id": "2e7fd41a01a557cc",
-      "published_at": "2026-12-19T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "フジッコ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "other",
-        "unauthorized access"
-      ],
-      "potential_records": 2434597,
-      "confidence": "high",
-      "confidence_score": 80,
-      "related": [],
-      "sources": [
-        {
-          "name": "日本取引所グループ TDnet / JPX TDnet",
-          "url": "https://www.release.tdnet.info/inbs/140120261225503636.pdf"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "occurrence",
       "added_at": "2026-12-25T09:14:59+00:00",
       "updated_at": "2026-12-25T09:14:59+00:00"
     },
@@ -9542,6 +9649,42 @@
       "updated_at": "2026-12-23T11:14:45+00:00"
     },
     {
+      "id": "df6e3f5529661a81",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "群馬県企業局",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "4338696d1cfaf44a",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.gunma.jp/site/houdou/788405.html",
+          "evidence_urls": [
+            "https://www.pref.gunma.jp/site/houdou/788405.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.pref.gunma.jp/site/houdou/788405.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "財務会計システム",
+      "service_aliases": [],
+      "added_at": "2026-12-26T13:14:54+00:00",
+      "updated_at": "2026-12-26T13:14:54+00:00"
+    },
+    {
       "id": "e21a54298b036941",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": "2026-12-17T15:00:00+00:00",
@@ -10314,6 +10457,42 @@
       ],
       "added_at": "2026-12-21T02:15:15+00:00",
       "updated_at": "2026-12-21T02:15:15+00:00"
+    },
+    {
+      "id": "4338696d1cfaf44a",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社フューチャーイン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "df6e3f5529661a81",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.gunma.jp/site/houdou/788405.html",
+          "evidence_urls": [
+            "https://www.pref.gunma.jp/site/houdou/788405.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.pref.gunma.jp/site/houdou/788405.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "KeepMIRAI",
+      "service_aliases": [],
+      "added_at": "2026-12-26T13:14:54+00:00",
+      "updated_at": "2026-12-26T13:14:54+00:00"
     },
     {
       "id": "621e3d26fae0d737",
@@ -21019,6 +21198,10 @@
           "url": "https://company.tv-asahi.co.jp/contents/press/0127/files/YdTbwa0uey.pdf"
         },
         {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57133.html"
+        },
+        {
           "name": "朝日新聞",
           "url": "https://www.asahi.com/articles/ASVDB4F1GVDBUCVL043M.html"
         },
@@ -21048,7 +21231,7 @@
       "affected_service": "社内の業務システム",
       "service_aliases": [],
       "added_at": "2026-12-10T20:20:46+00:00",
-      "updated_at": "2026-12-12T10:16:16+00:00"
+      "updated_at": "2026-12-26T13:14:54+00:00"
     },
     {
       "id": "36b9131d2c6baeeb",
@@ -110609,6 +110792,33 @@
       "updated_at": "2026-11-12T08:18:15+00:00"
     },
     {
+      "id": "49941c505d528700",
+      "published_at": "2026-10-19T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "Globee",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 10834,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www2.jpx.co.jp/disc/55750/140120261020553707.pdf"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261020553707.pdf"
+        }
+      ],
+      "added_at": "2026-10-21T05:10:52+00:00",
+      "updated_at": "2026-12-26T13:14:54+00:00"
+    },
+    {
       "id": "7f1b0048e5679d7e",
       "published_at": "2026-10-19T15:00:00+00:00",
       "disclosed_at": "2026-10-19T15:00:00+00:00",
@@ -111198,29 +111408,6 @@
         }
       ],
       "added_at": "2026-10-21T03:20:19+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
-    },
-    {
-      "id": "49941c505d528700",
-      "published_at": "2026-10-19T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "Globee",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 10834,
-      "confidence": "high",
-      "confidence_score": 80,
-      "related": [],
-      "sources": [
-        {
-          "name": "日本取引所グループ TDnet / JPX TDnet",
-          "url": "https://www.release.tdnet.info/inbs/140120261020553707.pdf"
-        }
-      ],
-      "added_at": "2026-10-21T05:10:52+00:00",
       "updated_at": "2026-11-12T08:18:15+00:00"
     },
     {
