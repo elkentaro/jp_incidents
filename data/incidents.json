@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-26T08:14:25+00:00",
-  "total": 2899,
+  "updated_at": "2026-12-26T11:14:37+00:00",
+  "total": 2901,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-25"
@@ -314,7 +314,7 @@
     },
     {
       "date": "2026-12-13",
-      "count": 19
+      "count": 20
     },
     {
       "date": "2026-12-14",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 21
+      "count": 22
     },
     {
       "date": "2026-12-26",
@@ -633,6 +633,33 @@
       "service_aliases": [],
       "added_at": "2026-12-25T02:14:49+00:00",
       "updated_at": "2026-12-25T13:14:46+00:00"
+    },
+    {
+      "id": "8a2b162802f2bb5d",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "国土交通省",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.mlit.go.jp",
+          "url": "https://www.mlit.go.jp/report/press/joho02_hh_000008.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "メールシステム",
+      "service_aliases": [],
+      "added_at": "2026-12-26T11:14:37+00:00",
+      "updated_at": "2026-12-26T11:14:37+00:00"
     },
     {
       "id": "956d3969a2538742",
@@ -1933,6 +1960,10 @@
         {
           "name": "Aviation Wire",
           "url": "https://www.aviationwire.jp/archives/357240"
+        },
+        {
+          "name": "QAB 琉球朝日放送",
+          "url": "https://www.qab.co.jp/quebee/video/000557713/"
         }
       ],
       "affected_system": null,
@@ -1940,7 +1971,7 @@
       "affected_service": "海外ツアーの手配などで利用しているシステム",
       "service_aliases": [],
       "added_at": "2026-12-24T09:14:42+00:00",
-      "updated_at": "2026-12-25T01:14:45+00:00"
+      "updated_at": "2026-12-26T11:14:37+00:00"
     },
     {
       "id": "9228806c99ab90ef",
@@ -2695,12 +2726,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/5b4c9c0617d905e539a8077ef7b6273766e8437e"
+        },
+        {
+          "name": "QAB 琉球朝日放送",
+          "url": "https://www.qab.co.jp/quebee/video/000557713/"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-24T09:14:42+00:00",
-      "updated_at": "2026-12-24T23:14:36+00:00"
+      "updated_at": "2026-12-26T11:14:37+00:00"
     },
     {
       "id": "3f074809d0bb08eb",
@@ -17258,6 +17293,42 @@
       "updated_at": "2026-12-25T01:14:45+00:00"
     },
     {
+      "id": "871a7539e82a7d0f",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "スノーピーク",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 189457,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "e4c44627b95590e8",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.snowpeak.co.jp/news/p20261225/",
+          "evidence_urls": [
+            "https://www.snowpeak.co.jp/news/p20261225/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "スノーピーク ＊ Snow Peak",
+          "url": "https://www.snowpeak.co.jp/news/p20261225/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "公式オンラインストアの商品レビュー機能",
+      "service_aliases": [],
+      "added_at": "2026-12-26T11:14:37+00:00",
+      "updated_at": "2026-12-26T11:14:37+00:00"
+    },
+    {
       "id": "972181a4647785da",
       "published_at": "2026-12-12T15:00:00+00:00",
       "disclosed_at": null,
@@ -17689,6 +17760,14 @@
           ]
         },
         {
+          "incident_id": "871a7539e82a7d0f",
+          "relationship": "affects",
+          "evidence_url": "https://www.snowpeak.co.jp/news/p20261225/",
+          "evidence_urls": [
+            "https://www.snowpeak.co.jp/news/p20261225/"
+          ]
+        },
+        {
           "incident_id": "908661633833c571",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/hamee-iface-yotpo-data-breach-267982-20261217/",
@@ -17706,7 +17785,7 @@
       "affected_system": null,
       "date_basis": "discovery",
       "added_at": "2026-12-18T03:14:22+00:00",
-      "updated_at": "2026-12-19T00:21:51+00:00"
+      "updated_at": "2026-12-26T11:14:37+00:00"
     },
     {
       "id": "ee8a2054ccd28576",
@@ -18482,6 +18561,43 @@
       "updated_at": "2026-12-13T02:16:24+00:00"
     },
     {
+      "id": "a3bbdabee20a32f0",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "disclosed_at": "2026-12-24T15:00:00+00:00",
+      "organization": "東京ガスファシリティサービス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "ransomware",
+        "unauthorized access"
+      ],
+      "potential_records": 655000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "fcc908ed3a7dab57",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97845"
+        }
+      ],
+      "added_at": "2026-12-26T08:14:24+00:00",
+      "updated_at": "2026-12-26T11:14:37+00:00"
+    },
+    {
       "id": "acf6f1bc67386a5d",
       "published_at": "2026-12-11T15:00:00+00:00",
       "disclosed_at": null,
@@ -18682,39 +18798,6 @@
       "service_aliases": [],
       "added_at": "2026-12-24T10:14:39+00:00",
       "updated_at": "2026-12-24T10:14:39+00:00"
-    },
-    {
-      "id": "a3bbdabee20a32f0",
-      "published_at": "2026-12-11T15:00:00+00:00",
-      "disclosed_at": "2026-12-24T15:00:00+00:00",
-      "organization": "東京ガスファシリティサービス",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "ransomware",
-        "unauthorized access"
-      ],
-      "potential_records": 655000,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "fcc908ed3a7dab57",
-          "relationship": "affected_by",
-          "evidence_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5"
-        }
-      ],
-      "added_at": "2026-12-26T08:14:24+00:00",
-      "updated_at": "2026-12-26T08:14:24+00:00"
     },
     {
       "id": "fa66e2e730bb6d88",
