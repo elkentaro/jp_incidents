@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-26T16:14:32+00:00",
-  "total": 2919,
+  "updated_at": "2026-12-26T17:14:46+00:00",
+  "total": 2921,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-26"
@@ -294,7 +294,7 @@
     },
     {
       "date": "2026-12-09",
-      "count": 36
+      "count": 37
     },
     {
       "date": "2026-12-10",
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 28
+      "count": 29
     },
     {
       "date": "2026-12-26",
@@ -539,6 +539,49 @@
       "service_aliases": [],
       "added_at": "2026-12-25T16:14:36+00:00",
       "updated_at": "2026-12-25T16:14:36+00:00"
+    },
+    {
+      "id": "0891f7e19e0f133d",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "オーケー",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "2d0d6c1797ebfdcc",
+          "relationship": "same_organization",
+          "evidence_url": "https://ascii.jp/elem/000/004/464/4464505/",
+          "evidence_urls": [
+            "https://ascii.jp/elem/000/004/464/4464505/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.ok-corporation.jp/notice"
+        },
+        {
+          "name": "ASCII.jp",
+          "url": "https://ascii.jp/elem/000/004/464/4464505/"
+        },
+        {
+          "name": "Infoseek",
+          "url": "https://news.infoseek.co.jp/article/asciijp_4464505/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "公式サイト",
+      "service_aliases": [],
+      "added_at": "2026-12-25T17:30:14+00:00",
+      "updated_at": "2026-12-26T17:14:46+00:00"
     },
     {
       "id": "0da2f37ff3563625",
@@ -1049,6 +1092,10 @@
           "url": "https://news.yahoo.co.jp/articles/bccaed3696fefbbea9e3ef1569f02e0afcfde3c3"
         },
         {
+          "name": "www.amed.go.jp",
+          "url": "https://www.amed.go.jp/news/other/20261225.html"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/c2f2c78c2383bee92b851bd1fa8b64fddd68778f"
         },
@@ -1062,7 +1109,7 @@
       "affected_service": "研究課題評価システム",
       "service_aliases": [],
       "added_at": "2026-12-26T13:14:54+00:00",
-      "updated_at": "2026-12-26T16:14:32+00:00"
+      "updated_at": "2026-12-26T17:14:46+00:00"
     },
     {
       "id": "98377582a5975f65",
@@ -1213,6 +1260,33 @@
       "updated_at": "2026-12-25T10:14:32+00:00"
     },
     {
+      "id": "1f1ea05185b21440",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "藤田医大",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/b35bc4da92f47c942a323221758e3971f4f7c6b3"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "インターネット出願システム",
+      "service_aliases": [],
+      "added_at": "2026-12-26T17:14:46+00:00",
+      "updated_at": "2026-12-26T17:14:46+00:00"
+    },
+    {
       "id": "3a8c3c5f3178f97d",
       "published_at": "2026-12-24T15:00:00+00:00",
       "disclosed_at": "2026-12-24T15:00:00+00:00",
@@ -1270,45 +1344,6 @@
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-25T17:15:02+00:00",
-      "updated_at": "2026-12-25T22:14:35+00:00"
-    },
-    {
-      "id": "0891f7e19e0f133d",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "オーケー",
-      "incident_type": "unauthorized access",
-      "incident_categories": [
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "2d0d6c1797ebfdcc",
-          "relationship": "same_organization",
-          "evidence_url": "https://ascii.jp/elem/000/004/464/4464505/",
-          "evidence_urls": [
-            "https://ascii.jp/elem/000/004/464/4464505/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "ASCII.jp",
-          "url": "https://ascii.jp/elem/000/004/464/4464505/"
-        },
-        {
-          "name": "Infoseek",
-          "url": "https://news.infoseek.co.jp/article/asciijp_4464505/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "affected_service": "公式サイト",
-      "service_aliases": [],
-      "added_at": "2026-12-25T17:30:14+00:00",
       "updated_at": "2026-12-25T22:14:35+00:00"
     },
     {
@@ -4288,12 +4323,16 @@
         {
           "name": "日経メディカル",
           "url": "https://medical.nikkeibp.co.jp/leaf/mem/pub/hotnews/int/202612/595725.html"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/jmsb-doctor-identity-theft-medical-license-data-breach-accountability-2026/"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-22T22:14:24+00:00",
-      "updated_at": "2026-12-25T10:14:32+00:00"
+      "updated_at": "2026-12-26T17:14:46+00:00"
     },
     {
       "id": "8ac8c5907152f35b",
@@ -8922,6 +8961,10 @@
         {
           "name": "TIS",
           "url": "https://www.tisi.jp/documents/jp/news/2026/tisi_info/20261225_1.pdf"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC188I50Y6A211C2000000/"
         }
       ],
       "affected_system": null,
@@ -8929,7 +8972,7 @@
       "affected_service": "Dialog Play",
       "service_aliases": [],
       "added_at": "2026-12-25T08:14:32+00:00",
-      "updated_at": "2026-12-25T08:14:32+00:00"
+      "updated_at": "2026-12-26T17:14:46+00:00"
     },
     {
       "id": "75b6f5c3bf219877",
@@ -16863,6 +16906,10 @@
           "url": "https://wantedlyinc.com/notice/5.html"
         },
         {
+          "name": "satimo list",
+          "url": "https://wantedlyinc.com/notice/6.html"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261214596403.pdf"
         },
@@ -16936,7 +16983,7 @@
         }
       ],
       "added_at": "2026-12-13T22:20:27+00:00",
-      "updated_at": "2026-12-25T13:14:46+00:00"
+      "updated_at": "2026-12-26T17:14:46+00:00"
     },
     {
       "id": "c9807c12f2cbd6c7",
@@ -19309,10 +19356,14 @@
         {
           "name": "NHKニュース",
           "url": "https://news.web.nhk/newsweb/na/nd-20261225de97845"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC25BLX0V21C26A2000000/"
         }
       ],
       "added_at": "2026-12-26T08:14:24+00:00",
-      "updated_at": "2026-12-26T11:14:37+00:00"
+      "updated_at": "2026-12-26T17:14:46+00:00"
     },
     {
       "id": "acf6f1bc67386a5d",
@@ -23293,6 +23344,33 @@
       ],
       "added_at": "2026-12-09T04:21:09+00:00",
       "updated_at": "2026-12-12T03:20:42+00:00"
+    },
+    {
+      "id": "38a297355759f4e4",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "新潟大学",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "新潟大学",
+          "url": "https://www.niigata-u.ac.jp/news/2026/1312237/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "スーパー英語 Academic Express 3",
+      "service_aliases": [],
+      "added_at": "2026-12-26T17:14:46+00:00",
+      "updated_at": "2026-12-26T17:14:46+00:00"
     },
     {
       "id": "3da19b9576f55b3e",
