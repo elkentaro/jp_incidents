@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-26T06:14:28+00:00",
-  "total": 2895,
+  "updated_at": "2026-12-26T08:14:25+00:00",
+  "total": 2899,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-25"
@@ -310,11 +310,11 @@
     },
     {
       "date": "2026-12-12",
-      "count": 22
+      "count": 23
     },
     {
       "date": "2026-12-13",
-      "count": 18
+      "count": 19
     },
     {
       "date": "2026-12-14",
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 28
+      "count": 29
     },
     {
       "date": "2026-12-24",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 20
+      "count": 21
     },
     {
       "date": "2026-12-26",
@@ -730,6 +730,41 @@
       "service_aliases": [],
       "added_at": "2026-12-25T19:21:05+00:00",
       "updated_at": "2026-12-25T19:21:05+00:00"
+    },
+    {
+      "id": "f4b0c648af6714a0",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "伊藤忠食品",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 43,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "bbc81464b3c50621",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.itochu-shokuhin.com/wp-content/uploads/2026/12/651f39e920121dc09e58e3a16913d801.pdf",
+          "evidence_urls": [
+            "https://www.itochu-shokuhin.com/wp-content/uploads/2026/12/651f39e920121dc09e58e3a16913d801.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "伊藤忠食品 / Itochu-Shokuhin",
+          "url": "https://www.itochu-shokuhin.com/wp-content/uploads/2026/12/651f39e920121dc09e58e3a16913d801.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "冬ギフトキャンペーン(2026 年)",
+      "service_aliases": [],
+      "added_at": "2026-12-26T08:14:24+00:00",
+      "updated_at": "2026-12-26T08:14:24+00:00"
     },
     {
       "id": "4fb455301592921f",
@@ -1240,7 +1275,7 @@
         "data leak",
         "unauthorized access"
       ],
-      "potential_records": null,
+      "potential_records": 1169,
       "confidence": "high",
       "confidence_score": 90,
       "related": [],
@@ -1248,6 +1283,10 @@
         {
           "name": "www.jiji.com",
           "url": "https://www.jiji.com/jc/article?k=2026122400812&g=spo"
+        },
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194719"
         }
       ],
       "affected_system": null,
@@ -1255,7 +1294,7 @@
       "affected_service": "申請関連業務に使用されているシステム",
       "service_aliases": [],
       "added_at": "2026-12-25T01:14:45+00:00",
-      "updated_at": "2026-12-25T01:14:45+00:00"
+      "updated_at": "2026-12-26T08:14:24+00:00"
     },
     {
       "id": "31a56d8a56825dcf",
@@ -3254,6 +3293,37 @@
       "updated_at": "2026-12-25T17:15:02+00:00"
     },
     {
+      "id": "4530acbcc7cb8917",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "disclosed_at": "2026-12-22T15:00:00+00:00",
+      "organization": "東京ガスネットワーク",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 4000,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "fcc908ed3a7dab57",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5"
+        }
+      ],
+      "added_at": "2026-12-26T08:14:24+00:00",
+      "updated_at": "2026-12-26T08:14:24+00:00"
+    },
+    {
       "id": "5f5e75e4ee2b7f8b",
       "published_at": "2026-12-22T15:00:00+00:00",
       "disclosed_at": null,
@@ -4977,6 +5047,14 @@
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElGY0RGYzJNTXlldGpEXzBDWmdCT1ViekxLSTBVQWdQaUJDLVk0d19tZ0dscmNXWHplSDBpdTBSWXhFX254V3VZeXpudC02RjFOMm94MHZMdmwzOTRhQ2gzUldmTXpCZVFENGJMbHJvNjhMVi1XVFB4WGt5eVRra0g0bkZOSDg0NmF4WXRXWE1hSzlkZ0FJdXBDOVR3Sl94cWUxM3dIMVBmN1VFckVV?oc=5"
           ]
+        },
+        {
+          "incident_id": "f4b0c648af6714a0",
+          "relationship": "affects",
+          "evidence_url": "https://www.itochu-shokuhin.com/wp-content/uploads/2026/12/651f39e920121dc09e58e3a16913d801.pdf",
+          "evidence_urls": [
+            "https://www.itochu-shokuhin.com/wp-content/uploads/2026/12/651f39e920121dc09e58e3a16913d801.pdf"
+          ]
         }
       ],
       "sources": [
@@ -4994,7 +5072,7 @@
       "affected_service": "キャンペーンシステム",
       "service_aliases": [],
       "added_at": "2026-12-21T21:14:37+00:00",
-      "updated_at": "2026-12-25T22:14:35+00:00"
+      "updated_at": "2026-12-26T08:14:24+00:00"
     },
     {
       "id": "cff32f937b273430",
@@ -17658,6 +17736,47 @@
       "updated_at": "2026-12-17T15:15:19+00:00"
     },
     {
+      "id": "fcc908ed3a7dab57",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社エム・アイ・ティシステム研究所",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "ransomware",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "4530acbcc7cb8917",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5"
+          ]
+        },
+        {
+          "incident_id": "a3bbdabee20a32f0",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5"
+        }
+      ],
+      "added_at": "2026-12-26T08:14:24+00:00",
+      "updated_at": "2026-12-26T08:14:24+00:00"
+    },
+    {
       "id": "212b6bce9d7a1d25",
       "published_at": "2026-12-11T15:00:00+00:00",
       "disclosed_at": null,
@@ -18563,6 +18682,39 @@
       "service_aliases": [],
       "added_at": "2026-12-24T10:14:39+00:00",
       "updated_at": "2026-12-24T10:14:39+00:00"
+    },
+    {
+      "id": "a3bbdabee20a32f0",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "disclosed_at": "2026-12-24T15:00:00+00:00",
+      "organization": "東京ガスファシリティサービス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "ransomware",
+        "unauthorized access"
+      ],
+      "potential_records": 655000,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "fcc908ed3a7dab57",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbVZNWTZEMVlxOTkxSXplLUVYWkxtcF91aG9lRFI1UFNENE9heGllTnBnbkY2TzRGV09acU5nTWNFNjJmUXlXWndpYy1RbXQ2cWRsUzdDdWp2anQ2OVFxUHR6NnBiaWkwUjZJUHdSaGV0b2pzRk9tSXVCUWVQSTJ0WVc1bm5MbTNSN29LdE1UV2FMSlBwM3lXNGxnNURFZ3EtSk9fTjJ3b1NwWGJCcUdSRXBvNWdENnZRTU45RDNWTGk?oc=5"
+        }
+      ],
+      "added_at": "2026-12-26T08:14:24+00:00",
+      "updated_at": "2026-12-26T08:14:24+00:00"
     },
     {
       "id": "fa66e2e730bb6d88",
