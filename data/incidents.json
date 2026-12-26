@@ -1,17 +1,13 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-26T14:14:45+00:00",
-  "total": 2912,
+  "updated_at": "2026-12-26T15:14:36+00:00",
+  "total": 2915,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-26"
   },
   "daily_counts_90d": [
-    {
-      "date": "2026-09-28",
-      "count": 3
-    },
     {
       "date": "2026-09-29",
       "count": 4
@@ -318,7 +314,7 @@
     },
     {
       "date": "2026-12-14",
-      "count": 48
+      "count": 49
     },
     {
       "date": "2026-12-15",
@@ -330,7 +326,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 39
+      "count": 40
     },
     {
       "date": "2026-12-18",
@@ -362,11 +358,15 @@
     },
     {
       "date": "2026-12-25",
-      "count": 26
+      "count": 27
     },
     {
       "date": "2026-12-26",
       "count": 2
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0
     }
   ],
   "incidents": [
@@ -396,6 +396,14 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/55fe0a2b44f150bb3cf17a968fd9ec1edc80df74"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/7f74d28de0aede7794d770a84eef242bb6e2f2eb"
+        },
+        {
+          "name": "FNNプライムオンライン",
+          "url": "https://www.fnn.jp/articles/-/1179306"
         }
       ],
       "affected_system": null,
@@ -403,7 +411,7 @@
       "affected_service": "ゆうちょの国際送金",
       "service_aliases": [],
       "added_at": "2026-12-26T11:30:45+00:00",
-      "updated_at": "2026-12-26T14:14:45+00:00"
+      "updated_at": "2026-12-26T15:14:36+00:00"
     },
     {
       "id": "45e95f44ef7d4f41",
@@ -617,6 +625,10 @@
           "url": "https://www.zurichlife.co.jp/notice/info-20261225"
         },
         {
+          "name": "www.zurichlife.co.jp",
+          "url": "https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225"
+        },
+        {
           "name": "テクノエッジ TechnoEdge",
           "url": "https://www.techno-edge.net/article/2026/12/25/6163.html"
         },
@@ -652,7 +664,7 @@
         }
       ],
       "added_at": "2026-12-25T05:14:40+00:00",
-      "updated_at": "2026-12-26T13:14:54+00:00"
+      "updated_at": "2026-12-26T15:14:36+00:00"
     },
     {
       "id": "17759499f3f786a1",
@@ -661,7 +673,8 @@
       "organization": "インターメスティック",
       "incident_type": "data leak",
       "incident_categories": [
-        "data leak"
+        "data leak",
+        "unauthorized access"
       ],
       "potential_records": null,
       "confidence": "high",
@@ -680,12 +693,16 @@
         {
           "name": "株式会社インターメスティック",
           "url": "https://www.zoff.com/news/20261226-9415/"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC260UC0W6A221C2000000/"
         }
       ],
       "affected_system": null,
       "date_basis": "occurrence",
       "added_at": "2026-12-26T14:14:45+00:00",
-      "updated_at": "2026-12-26T14:14:45+00:00"
+      "updated_at": "2026-12-26T15:14:36+00:00"
     },
     {
       "id": "2798136e1fda9ed9",
@@ -734,6 +751,68 @@
       ],
       "added_at": "2026-12-25T22:14:35+00:00",
       "updated_at": "2026-12-25T22:14:35+00:00"
+    },
+    {
+      "id": "3e70adb666e6ad18",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ワールドフィット",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/world-fit-beyond-b-monster-cyberattack-data-breach-risk-20261225/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "BEYOND / b-monster / CRONOS / NYX Pilates CLUB / Pilates KASANE",
+      "service_aliases": [
+        "ビヨンド"
+      ],
+      "affected_services": [
+        "BEYOND",
+        "b-monster",
+        "CRONOS",
+        "NYX Pilates CLUB",
+        "Pilates KASANE"
+      ],
+      "service_details": [
+        {
+          "name": "BEYOND",
+          "aliases": [
+            "ビヨンド"
+          ]
+        },
+        {
+          "name": "b-monster",
+          "aliases": [
+            "ビーモンスター"
+          ]
+        },
+        {
+          "name": "CRONOS",
+          "aliases": []
+        },
+        {
+          "name": "NYX Pilates CLUB",
+          "aliases": []
+        },
+        {
+          "name": "Pilates KASANE",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-26T15:14:36+00:00",
+      "updated_at": "2026-12-26T15:14:36+00:00"
     },
     {
       "id": "4d86e42a3007d8c8",
@@ -903,6 +982,10 @@
         {
           "name": "47NEWS",
           "url": "https://www.47news.jp/15435510.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/c2f2c78c2383bee92b851bd1fa8b64fddd68778f"
         }
       ],
       "affected_system": null,
@@ -910,7 +993,7 @@
       "affected_service": "研究課題評価システム",
       "service_aliases": [],
       "added_at": "2026-12-26T13:14:54+00:00",
-      "updated_at": "2026-12-26T13:14:54+00:00"
+      "updated_at": "2026-12-26T15:14:36+00:00"
     },
     {
       "id": "98377582a5975f65",
@@ -2201,6 +2284,43 @@
       "updated_at": "2026-12-26T11:14:37+00:00"
     },
     {
+      "id": "80d671e23ac3bcde",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ベネッセコーポレーション",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "648b846d4b79a1fa",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.techno-edge.net/article/2026/12/25/6168.html",
+          "evidence_urls": [
+            "https://www.techno-edge.net/article/2026/12/25/6168.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "テクノエッジ TechnoEdge",
+          "url": "https://www.techno-edge.net/article/2026/12/25/6168.html"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-25T17:15:02+00:00",
+      "updated_at": "2026-12-26T15:14:36+00:00"
+    },
+    {
       "id": "9228806c99ab90ef",
       "published_at": "2026-12-23T15:00:00+00:00",
       "disclosed_at": null,
@@ -2449,39 +2569,6 @@
       "service_aliases": [],
       "added_at": "2026-12-24T09:14:42+00:00",
       "updated_at": "2026-12-24T09:14:42+00:00"
-    },
-    {
-      "id": "80d671e23ac3bcde",
-      "published_at": "2026-12-23T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "ベネッセコーポレーション",
-      "incident_type": "unauthorized access",
-      "incident_categories": [
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "648b846d4b79a1fa",
-          "relationship": "same_organization",
-          "evidence_url": "https://www.techno-edge.net/article/2026/12/25/6168.html",
-          "evidence_urls": [
-            "https://www.techno-edge.net/article/2026/12/25/6168.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "テクノエッジ TechnoEdge",
-          "url": "https://www.techno-edge.net/article/2026/12/25/6168.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "added_at": "2026-12-25T17:15:02+00:00",
-      "updated_at": "2026-12-25T17:15:02+00:00"
     },
     {
       "id": "8b217eb3d5a3ba8d",
@@ -3398,6 +3485,39 @@
       "updated_at": "2026-12-23T08:14:41+00:00"
     },
     {
+      "id": "f3b097ec96eb15ae",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "disclosed_at": "2026-12-24T15:00:00+00:00",
+      "organization": "関西テレビ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 228,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "ktv.jp",
+          "url": "https://www.ktv.jp/news/articles/?id=31882"
+        },
+        {
+          "name": "ktv.jp",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZT2I1R19WVGwtcXpwQWk3a282eHFyVkZLSG1KSkFpZjZfVWtkRWR1N0s1Yk52NmNVZUNJTUNBMjY4ZVg5UXBXb0I0YjJaUk1XMUVZYmpYeU9WQQ?oc=5"
+        },
+        {
+          "name": "Infoseek",
+          "url": "https://news.infoseek.co.jp/article/nikkansports_202612250001550/"
+        }
+      ],
+      "affected_service": "宣伝情報を共有するためのシステム(ハチセン)",
+      "service_aliases": [],
+      "added_at": "2026-12-25T12:14:39+00:00",
+      "updated_at": "2026-12-26T15:14:36+00:00"
+    },
+    {
       "id": "fb37f3de17311367",
       "published_at": "2026-12-22T15:00:00+00:00",
       "disclosed_at": null,
@@ -3567,35 +3687,6 @@
       "date_basis": "publication",
       "added_at": "2026-12-23T11:14:45+00:00",
       "updated_at": "2026-12-23T22:14:51+00:00"
-    },
-    {
-      "id": "f3b097ec96eb15ae",
-      "published_at": "2026-12-22T15:00:00+00:00",
-      "disclosed_at": "2026-12-24T15:00:00+00:00",
-      "organization": "関西テレビ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 228,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "ktv.jp",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZT2I1R19WVGwtcXpwQWk3a282eHFyVkZLSG1KSkFpZjZfVWtkRWR1N0s1Yk52NmNVZUNJTUNBMjY4ZVg5UXBXb0I0YjJaUk1XMUVZYmpYeU9WQQ?oc=5"
-        },
-        {
-          "name": "Infoseek",
-          "url": "https://news.infoseek.co.jp/article/nikkansports_202612250001550/"
-        }
-      ],
-      "affected_service": "宣伝情報を共有するためのシステム(ハチセン)",
-      "service_aliases": [],
-      "added_at": "2026-12-25T12:14:39+00:00",
-      "updated_at": "2026-12-25T17:15:02+00:00"
     },
     {
       "id": "4530acbcc7cb8917",
@@ -5089,6 +5180,14 @@
           "evidence_urls": [
             "https://corporate.resocia.jp/info/news/20261224_info"
           ]
+        },
+        {
+          "incident_id": "e34f455c24e61dad",
+          "relationship": "affects",
+          "evidence_url": "https://www.rescuenow.co.jp/release/20261225",
+          "evidence_urls": [
+            "https://www.rescuenow.co.jp/release/20261225"
+          ]
         }
       ],
       "sources": [
@@ -5122,7 +5221,7 @@
       "affected_service": "ferret One",
       "service_aliases": [],
       "added_at": "2026-12-21T12:14:58+00:00",
-      "updated_at": "2026-12-25T17:30:14+00:00"
+      "updated_at": "2026-12-26T15:14:36+00:00"
     },
     {
       "id": "5e6f3f663c2fe716",
@@ -11707,6 +11806,48 @@
       "updated_at": "2026-12-18T16:14:33+00:00"
     },
     {
+      "id": "e34f455c24e61dad",
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社レスキューナウ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "5b8a3540f2cc8c21",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.rescuenow.co.jp/release/20261225",
+          "evidence_urls": [
+            "https://www.rescuenow.co.jp/release/20261225"
+          ]
+        },
+        {
+          "incident_id": "f409430e72f11f3d",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.rescuenow.co.jp/release/20261225",
+          "evidence_urls": [
+            "https://www.rescuenow.co.jp/release/20261225"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "株式会社レスキューナウ",
+          "url": "https://www.rescuenow.co.jp/release/20261225"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-26T15:14:36+00:00",
+      "updated_at": "2026-12-26T15:14:36+00:00"
+    },
+    {
       "id": "f5b0086335554273",
       "published_at": "2026-12-16T15:00:00+00:00",
       "disclosed_at": null,
@@ -16317,6 +16458,33 @@
       "service_aliases": [],
       "added_at": "2026-12-14T13:21:18+00:00",
       "updated_at": "2026-12-17T02:15:04+00:00"
+    },
+    {
+      "id": "ada0ac00f90dafd1",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "フジッコ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.fujicco.co.jp/upload/pr_261225_2.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "当社ホームページ",
+      "service_aliases": [],
+      "added_at": "2026-12-26T15:14:36+00:00",
+      "updated_at": "2026-12-26T15:14:36+00:00"
     },
     {
       "id": "b0f04bd840033428",
@@ -108800,6 +108968,14 @@
           "evidence_urls": [
             "https://www.rescuenow.co.jp/release/20261021"
           ]
+        },
+        {
+          "incident_id": "e34f455c24e61dad",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.rescuenow.co.jp/release/20261225",
+          "evidence_urls": [
+            "https://www.rescuenow.co.jp/release/20261225"
+          ]
         }
       ],
       "sources": [
@@ -108809,7 +108985,7 @@
         }
       ],
       "added_at": "2026-10-23T08:33:10+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-26T15:14:36+00:00"
     },
     {
       "id": "b065bc7081e203e4",
