@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-26T13:14:54+00:00",
-  "total": 2909,
+  "updated_at": "2026-12-26T14:14:45+00:00",
+  "total": 2912,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-26"
@@ -358,11 +358,11 @@
     },
     {
       "date": "2026-12-24",
-      "count": 29
+      "count": 31
     },
     {
       "date": "2026-12-25",
-      "count": 25
+      "count": 26
     },
     {
       "date": "2026-12-26",
@@ -392,6 +392,10 @@
         {
           "name": "CNET Japan",
           "url": "https://japan.cnet.com/article/35257038/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/55fe0a2b44f150bb3cf17a968fd9ec1edc80df74"
         }
       ],
       "affected_system": null,
@@ -399,7 +403,7 @@
       "affected_service": "ゆうちょの国際送金",
       "service_aliases": [],
       "added_at": "2026-12-26T11:30:45+00:00",
-      "updated_at": "2026-12-26T13:14:54+00:00"
+      "updated_at": "2026-12-26T14:14:45+00:00"
     },
     {
       "id": "45e95f44ef7d4f41",
@@ -649,6 +653,39 @@
       ],
       "added_at": "2026-12-25T05:14:40+00:00",
       "updated_at": "2026-12-26T13:14:54+00:00"
+    },
+    {
+      "id": "17759499f3f786a1",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "インターメスティック",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.zoff.com/news/20261226-9415/",
+          "evidence_urls": [
+            "https://www.zoff.com/news/20261226-9415/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "株式会社インターメスティック",
+          "url": "https://www.zoff.com/news/20261226-9415/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-26T14:14:45+00:00",
+      "updated_at": "2026-12-26T14:14:45+00:00"
     },
     {
       "id": "2798136e1fda9ed9",
@@ -2061,12 +2098,16 @@
         {
           "name": "ASCII.jp",
           "url": "https://ascii.jp/elem/000/004/464/4464220/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/e290042a90c6855a2b721008e4f5f7bb3ad9ac62"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-24T12:14:47+00:00",
-      "updated_at": "2026-12-25T04:14:43+00:00"
+      "updated_at": "2026-12-26T14:14:45+00:00"
     },
     {
       "id": "3c464c6bf764d2ed",
@@ -2305,6 +2346,42 @@
       "updated_at": "2026-12-24T07:14:54+00:00"
     },
     {
+      "id": "370cd4192db028c0",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": "2026-12-23T15:00:00+00:00",
+      "organization": "WAmazing",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "c2bdaab4280d10fb",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/shigakogen-mountain-resort-wamazing-lift-ticket-data-breach-20261224/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/shigakogen-mountain-resort-wamazing-lift-ticket-data-breach-20261224/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/shigakogen-mountain-resort-wamazing-lift-ticket-data-breach-20261224/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "スキーリフト券の予約・販売管理システム",
+      "service_aliases": [],
+      "added_at": "2026-12-26T14:14:45+00:00",
+      "updated_at": "2026-12-26T14:14:45+00:00"
+    },
+    {
       "id": "6893d30f626bd1b5",
       "published_at": "2026-12-23T15:00:00+00:00",
       "disclosed_at": null,
@@ -2465,6 +2542,40 @@
       "service_aliases": [],
       "added_at": "2026-12-25T17:30:14+00:00",
       "updated_at": "2026-12-25T17:30:14+00:00"
+    },
+    {
+      "id": "c2bdaab4280d10fb",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": "2026-12-23T15:00:00+00:00",
+      "organization": "志賀高原索道協会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "370cd4192db028c0",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/shigakogen-mountain-resort-wamazing-lift-ticket-data-breach-20261224/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/shigakogen-mountain-resort-wamazing-lift-ticket-data-breach-20261224/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/shigakogen-mountain-resort-wamazing-lift-ticket-data-breach-20261224/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2026-12-26T14:14:45+00:00",
+      "updated_at": "2026-12-26T14:14:45+00:00"
     },
     {
       "id": "d4a94bbd899a2169",
@@ -17682,6 +17793,10 @@
         {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57168.html"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://aqlife.co.jp/post20261213/"
         }
       ],
       "affected_system": null,
@@ -17689,7 +17804,7 @@
       "affected_service": "EGG-NAVI",
       "service_aliases": [],
       "added_at": "2026-12-17T02:15:04+00:00",
-      "updated_at": "2026-12-25T00:15:02+00:00"
+      "updated_at": "2026-12-26T14:14:45+00:00"
     },
     {
       "id": "d52a2bf9d4e3be83",
@@ -103943,6 +104058,14 @@
           ]
         },
         {
+          "incident_id": "17759499f3f786a1",
+          "relationship": "affects",
+          "evidence_url": "https://www.zoff.com/news/20261226-9415/",
+          "evidence_urls": [
+            "https://www.zoff.com/news/20261226-9415/"
+          ]
+        },
+        {
           "incident_id": "31a56d8a56825dcf",
           "relationship": "affects",
           "evidence_url": "https://www.nikkei.com/article/DGXZQOUF23C7W0T21C26A2000000/",
@@ -104191,7 +104314,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-25T19:21:05+00:00"
+      "updated_at": "2026-12-26T14:14:45+00:00"
     },
     {
       "id": "4220c745782e4b6d",
