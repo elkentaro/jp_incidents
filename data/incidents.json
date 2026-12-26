@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-26T17:14:46+00:00",
+  "updated_at": "2026-12-26T18:14:32+00:00",
   "total": 2921,
   "date_range": {
     "start": "2021-01-29",
@@ -1373,6 +1373,10 @@
         {
           "name": "加東市",
           "url": "https://www.city.kato.lg.jp/kakukanogoannai/hospital/katoshiminbyoin/oshirase/18328.html"
+        },
+        {
+          "name": "加東市",
+          "url": "https://www.city.kato.lg.jp/hospital/news/18344.html"
         }
       ],
       "affected_system": null,
@@ -1380,7 +1384,7 @@
       "affected_service": "医療費支払支援(CADA払い)サービス",
       "service_aliases": [],
       "added_at": "2026-12-24T22:14:33+00:00",
-      "updated_at": "2026-12-24T22:14:33+00:00"
+      "updated_at": "2026-12-26T18:14:32+00:00"
     },
     {
       "id": "951116d5e1ac7576",
@@ -18162,6 +18166,10 @@
           "url": "https://aqlife.co.jp/post20261213-2/"
         },
         {
+          "name": "legalagent list",
+          "url": "https://aqlife.co.jp/post20261211/"
+        },
+        {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57168.html"
         },
@@ -18175,7 +18183,7 @@
       "affected_service": "EGG-NAVI",
       "service_aliases": [],
       "added_at": "2026-12-17T02:15:04+00:00",
-      "updated_at": "2026-12-26T14:14:45+00:00"
+      "updated_at": "2026-12-26T18:14:32+00:00"
     },
     {
       "id": "d52a2bf9d4e3be83",
@@ -30137,6 +30145,53 @@
       "updated_at": "2026-12-15T11:16:56+00:00"
     },
     {
+      "id": "760e442e04d9be6c",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "disclosed_at": "2026-12-14T15:00:00+00:00",
+      "organization": "コロプラ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 146,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3091a5053d2c731f",
+          "relationship": "affected_by",
+          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html",
+          "evidence_urls": [
+            "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
+            "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://colopl.co.jp/news/other/2026121502.php"
+        },
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-16T01:16:51+00:00",
+      "updated_at": "2026-12-26T18:14:32+00:00"
+    },
+    {
       "id": "7e82692a10eb92d8",
       "published_at": "2026-12-03T15:00:00+00:00",
       "disclosed_at": "2026-12-03T15:00:00+00:00",
@@ -30892,49 +30947,6 @@
       ],
       "added_at": "2026-12-04T12:16:43+00:00",
       "updated_at": "2026-12-04T20:13:29+00:00"
-    },
-    {
-      "id": "760e442e04d9be6c",
-      "published_at": "2026-12-03T15:00:00+00:00",
-      "disclosed_at": "2026-12-14T15:00:00+00:00",
-      "organization": "コロプラ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 146,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "3091a5053d2c731f",
-          "relationship": "affected_by",
-          "evidence_url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html",
-          "evidence_urls": [
-            "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
-            "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "piyolog",
-          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043"
-        },
-        {
-          "name": "ITmedia",
-          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/"
-        },
-        {
-          "name": "ScanNetSecurity",
-          "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "occurrence",
-      "added_at": "2026-12-16T01:16:51+00:00",
-      "updated_at": "2026-12-25T00:15:02+00:00"
     },
     {
       "id": "775f21fb00e15c07",
@@ -68776,6 +68788,10 @@
           "url": "https://internet.watch.impress.co.jp/docs/news/2156617.html"
         },
         {
+          "name": "legalagent list",
+          "url": "https://goq.co.jp/security-incident/"
+        },
+        {
           "name": "satimo list",
           "url": "https://goq.co.jp/security-incident-4.html"
         },
@@ -68806,10 +68822,6 @@
         {
           "name": "NOVAIST",
           "url": "https://novaist.jp/articles/goqsystem-data-breach/"
-        },
-        {
-          "name": "legalagent list",
-          "url": "https://goq.co.jp/security-incident/"
         }
       ],
       "affected_system": null,
