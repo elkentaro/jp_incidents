@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-26T01:14:25+00:00",
-  "total": 2893,
+  "updated_at": "2026-12-26T06:14:28+00:00",
+  "total": 2895,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-25"
@@ -246,7 +246,7 @@
     },
     {
       "date": "2026-11-26",
-      "count": 27
+      "count": 28
     },
     {
       "date": "2026-11-27",
@@ -286,7 +286,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 13
+      "count": 14
     },
     {
       "date": "2026-12-07",
@@ -1969,11 +1969,24 @@
       "potential_records": 4579,
       "confidence": "medium",
       "confidence_score": 50,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "8132159128c70bb6",
+          "relationship": "affected_by",
+          "evidence_url": "https://cybersecurity-jp.com/news/121625",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/121625"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "読売新聞",
           "url": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00336/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121625"
         }
       ],
       "affected_system": null,
@@ -1981,7 +1994,7 @@
       "affected_service": "ユニディ",
       "service_aliases": [],
       "added_at": "2026-12-24T22:14:33+00:00",
-      "updated_at": "2026-12-24T22:14:33+00:00"
+      "updated_at": "2026-12-26T06:14:27+00:00"
     },
     {
       "id": "d21ece162018ba15",
@@ -26790,6 +26803,33 @@
       "updated_at": "2026-12-12T01:22:52+00:00"
     },
     {
+      "id": "97c0557530634c1c",
+      "published_at": "2026-12-05T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "サミーネットワークス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "portal.gapoli.net",
+          "url": "https://portal.gapoli.net/info/important-20261225/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "GAPOLI",
+      "service_aliases": [],
+      "added_at": "2026-12-26T06:14:27+00:00",
+      "updated_at": "2026-12-26T06:14:27+00:00"
+    },
+    {
       "id": "a9c33eb5f3be288b",
       "published_at": "2026-12-05T15:00:00+00:00",
       "disclosed_at": null,
@@ -40329,6 +40369,30 @@
       "service_aliases": [],
       "added_at": "2026-11-26T22:16:01+00:00",
       "updated_at": "2026-11-27T02:16:39+00:00"
+    },
+    {
+      "id": "ae5edac7a328032b",
+      "published_at": "2026-11-25T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "財務局",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "lfb.mof.go.jp",
+          "url": "https://lfb.mof.go.jp/gyomu/huseiakusesu_20261225.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-26T06:14:27+00:00",
+      "updated_at": "2026-12-26T06:14:27+00:00"
     },
     {
       "id": "b79b4a918f3bda40",
@@ -88962,7 +89026,16 @@
       "potential_records": 8750000,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "b945c6574b0f76b5",
+          "relationship": "affects",
+          "evidence_url": "https://cybersecurity-jp.com/news/121625",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/121625"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "satimo list",
@@ -89027,7 +89100,7 @@
         }
       ],
       "added_at": "2026-10-30T01:13:09+00:00",
-      "updated_at": "2026-12-24T22:14:33+00:00"
+      "updated_at": "2026-12-26T06:14:27+00:00"
     },
     {
       "id": "862f0a5454308701",
