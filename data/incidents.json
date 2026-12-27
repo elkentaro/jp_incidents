@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-27T03:14:43+00:00",
-  "total": 2931,
+  "updated_at": "2026-12-27T04:14:31+00:00",
+  "total": 2932,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-26"
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 32
+      "count": 33
     },
     {
       "date": "2026-12-25",
@@ -1144,6 +1144,44 @@
       "updated_at": "2026-12-26T11:14:37+00:00"
     },
     {
+      "id": "8d801d3a45137a70",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "NiX JAPAN株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "1c419aec0e22586c",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html",
+          "evidence_urls": [
+            "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "nix-japan.co.jp",
+          "url": "https://nix-japan.co.jp/news/20261225"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-27T01:14:46+00:00",
+      "updated_at": "2026-12-27T04:14:31+00:00"
+    },
+    {
       "id": "956d3969a2538742",
       "published_at": "2026-12-24T15:00:00+00:00",
       "disclosed_at": null,
@@ -1572,40 +1610,6 @@
       "service_aliases": [],
       "added_at": "2026-12-24T22:14:33+00:00",
       "updated_at": "2026-12-26T18:14:32+00:00"
-    },
-    {
-      "id": "8d801d3a45137a70",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "NiX JAPAN株式会社",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "1c419aec0e22586c",
-          "relationship": "affects",
-          "evidence_url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html",
-          "evidence_urls": [
-            "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "satimo list",
-          "url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "added_at": "2026-12-27T01:14:46+00:00",
-      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "951116d5e1ac7576",
@@ -3037,6 +3041,42 @@
       "date_basis": "first_disclosure",
       "added_at": "2026-12-26T14:14:45+00:00",
       "updated_at": "2026-12-26T14:14:45+00:00"
+    },
+    {
+      "id": "ce7d9d3769a2703a",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": "2026-12-24T15:00:00+00:00",
+      "organization": "グランビスタ ホテル＆リゾート",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 92,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "330ccdb8fc90d8b6",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/granvista-granvillage-membership-cyberattack-data-breach-92-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/granvista-granvillage-membership-cyberattack-data-breach-92-20261225/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/granvista-granvillage-membership-cyberattack-data-breach-92-20261225/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "グランビレッジ",
+      "service_aliases": [],
+      "added_at": "2026-12-27T04:14:31+00:00",
+      "updated_at": "2026-12-27T04:14:31+00:00"
     },
     {
       "id": "d4a94bbd899a2169",
@@ -46946,6 +46986,14 @@
           "evidence_urls": [
             "https://www.granvista.co.jp/news/detail/1434"
           ]
+        },
+        {
+          "incident_id": "ce7d9d3769a2703a",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/granvista-granvillage-membership-cyberattack-data-breach-92-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/granvista-granvillage-membership-cyberattack-data-breach-92-20261225/"
+          ]
         }
       ],
       "sources": [
@@ -46978,7 +47026,7 @@
         }
       ],
       "added_at": "2026-11-20T05:17:21+00:00",
-      "updated_at": "2026-11-20T05:17:21+00:00"
+      "updated_at": "2026-12-27T04:14:31+00:00"
     },
     {
       "id": "40ec9376ad192be4",
@@ -132621,12 +132669,16 @@
         {
           "name": "一般財団法人 日本気象協会",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xbG85bG4xS2JvYXVyUENPdzRXTFFFQWRxb0JVRmRraFNMYkt0STM1RVA1T19tdDZaR0RudDZKeWVQY3VIaUhEVUMtQm5DWTlncmFV?oc=5"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/japan-weather-association-netsuzero-wordpress-cyberattack-data-breach-risk-2691-20261225/"
         }
       ],
       "affected_service": "熱中症ゼロへ」プロジェクトの公式サイト",
       "service_aliases": [],
       "added_at": "2026-12-25T22:14:35+00:00",
-      "updated_at": "2026-12-25T22:14:35+00:00"
+      "updated_at": "2026-12-27T04:14:31+00:00"
     },
     {
       "id": "576bb97fd9d583ab",
