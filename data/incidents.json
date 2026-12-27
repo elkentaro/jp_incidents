@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-27T00:14:44+00:00",
-  "total": 2927,
+  "updated_at": "2026-12-27T01:14:46+00:00",
+  "total": 2931,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-26"
@@ -350,15 +350,15 @@
     },
     {
       "date": "2026-12-23",
-      "count": 30
-    },
-    {
-      "date": "2026-12-24",
       "count": 31
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-24",
       "count": 32
+    },
+    {
+      "date": "2026-12-25",
+      "count": 34
     },
     {
       "date": "2026-12-26",
@@ -721,6 +721,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/9957c4c827f8ce83c32394e83f09d8d84cbb7328"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121643"
         }
       ],
       "affected_system": null,
@@ -742,7 +746,7 @@
         }
       ],
       "added_at": "2026-12-25T05:14:40+00:00",
-      "updated_at": "2026-12-26T15:14:36+00:00"
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "17759499f3f786a1",
@@ -781,6 +785,42 @@
       "date_basis": "occurrence",
       "added_at": "2026-12-26T14:14:45+00:00",
       "updated_at": "2026-12-26T15:14:36+00:00"
+    },
+    {
+      "id": "1c419aec0e22586c",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "富山県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1006,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8d801d3a45137a70",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html",
+          "evidence_urls": [
+            "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "富山県道路維持管理クラウドサービス",
+      "service_aliases": [],
+      "added_at": "2026-12-27T01:14:46+00:00",
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "2798136e1fda9ed9",
@@ -984,12 +1024,22 @@
       "organization": "イケア・ジャパン",
       "incident_type": "data leak",
       "incident_categories": [
-        "data leak"
+        "data leak",
+        "unauthorized access"
       ],
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "e4c44627b95590e8",
+          "relationship": "affected_by",
+          "evidence_url": "https://cybersecurity-jp.com/news/121662",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/121662"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "www.ikea.com",
@@ -998,6 +1048,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC25CD60V21C26A2000000/"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121662"
         }
       ],
       "affected_system": null,
@@ -1005,7 +1059,7 @@
       "affected_service": "IKEA Family",
       "service_aliases": [],
       "added_at": "2026-12-26T16:14:32+00:00",
-      "updated_at": "2026-12-26T20:15:20+00:00"
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "68178e3cc86e4351",
@@ -1464,12 +1518,16 @@
         {
           "name": "ニッキンONLINE",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ib2dvQkJTa2NrVnhmMFRNX0RGRlFkOUVtUUJ3VzAzR0w1UjlTUjN0d2p3RnFYOVpyU0lSdkprRk90MHU3d0dSdExDQ1B2aUF2Vl9ZNDR3?oc=5"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.sumitomolife.co.jp/news/news_file/file/261225.pdf"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-25T17:15:02+00:00",
-      "updated_at": "2026-12-25T22:14:35+00:00"
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "659eb385d73f1b05",
@@ -1510,6 +1568,40 @@
       "service_aliases": [],
       "added_at": "2026-12-24T22:14:33+00:00",
       "updated_at": "2026-12-26T18:14:32+00:00"
+    },
+    {
+      "id": "8d801d3a45137a70",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "NiX JAPAN株式会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "1c419aec0e22586c",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html",
+          "evidence_urls": [
+            "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-27T01:14:46+00:00",
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "951116d5e1ac7576",
@@ -2030,6 +2122,39 @@
       "date_basis": "discovery",
       "added_at": "2026-12-25T19:21:05+00:00",
       "updated_at": "2026-12-25T19:21:05+00:00"
+    },
+    {
+      "id": "68c5206dd47665bf",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "三省堂書店",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.books-sanseido.co.jp/news/2866952",
+          "evidence_urls": [
+            "https://www.books-sanseido.co.jp/news/2866952"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.books-sanseido.co.jp/news/2866952"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-27T01:14:46+00:00",
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "98d4e76112af2a4b",
@@ -3371,6 +3496,48 @@
       "updated_at": "2026-12-23T05:14:50+00:00"
     },
     {
+      "id": "4be000561a799491",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "サッポロビール",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "9ed56c750450672d",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.sapporobreweries.com/notice/detail/20261225000030.html",
+          "evidence_urls": [
+            "https://www.sapporobreweries.com/notice/detail/20261225000030.html"
+          ]
+        },
+        {
+          "incident_id": "bbc81464b3c50621",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.sapporobreweries.com/notice/detail/20261225000030.html",
+          "evidence_urls": [
+            "https://www.sapporobreweries.com/notice/detail/20261225000030.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.sapporobreweries.com/notice/detail/20261225000030.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-27T01:14:46+00:00",
+      "updated_at": "2026-12-27T01:14:46+00:00"
+    },
+    {
       "id": "585502b9ac6dd263",
       "published_at": "2026-12-22T15:00:00+00:00",
       "disclosed_at": null,
@@ -4483,6 +4650,10 @@
           "url": "https://jmsb.or.jp/kiko_news/%E3%80%88new%E3%80%89%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3"
         },
         {
+          "name": "jmsb.or.jp",
+          "url": "https://jmsb.or.jp/kiko_news/%e3%80%88new%e3%80%89%e5%80%8b%e4%ba%ba%e6%83%85%e5%a0%b1%e6%bc%8f%e3%81%88%e3%81%84%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%81%a8%e3%81%8a%e8%a9%ab%e3%81%b3/"
+        },
+        {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/121458"
         },
@@ -4510,7 +4681,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-22T22:14:24+00:00",
-      "updated_at": "2026-12-26T17:14:46+00:00"
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "8ac8c5907152f35b",
@@ -5372,6 +5543,10 @@
           "url": "https://reality.inc/news/000596/"
         },
         {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121679"
+        },
+        {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/"
         },
@@ -5385,7 +5560,7 @@
       "affected_service": "REALITY",
       "service_aliases": [],
       "added_at": "2026-12-22T21:14:44+00:00",
-      "updated_at": "2026-12-23T01:14:34+00:00"
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "4b186d006dcddc70",
@@ -5830,6 +6005,14 @@
           ]
         },
         {
+          "incident_id": "4be000561a799491",
+          "relationship": "affects",
+          "evidence_url": "https://www.sapporobreweries.com/notice/detail/20261225000030.html",
+          "evidence_urls": [
+            "https://www.sapporobreweries.com/notice/detail/20261225000030.html"
+          ]
+        },
+        {
           "incident_id": "62771c2809082565",
           "relationship": "affects",
           "evidence_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94c29SemNpekVXdnJKN0RIcTZXRUFLNEJObnhkakdQVDU5X2x2Z0NCTVJzOE9VQjZHLU9rNGFRaUN6MHVhbUZFWlZ1b052cU1vRUxyTg?oc=5",
@@ -5898,7 +6081,7 @@
       "affected_service": "キャンペーンシステム",
       "service_aliases": [],
       "added_at": "2026-12-21T21:14:37+00:00",
-      "updated_at": "2026-12-27T00:14:44+00:00"
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "cff32f937b273430",
@@ -7663,6 +7846,14 @@
           "url": "https://rocket-boys.co.jp/security-measures-lab/secondstreet-credit-card-data-breach-54059-20261225/"
         },
         {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121644"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/column/121684"
+        },
+        {
           "name": "www.release.tdnet.info",
           "url": "https://www.release.tdnet.info/inbs/140120261225503545.pdf"
         },
@@ -7711,7 +7902,7 @@
         }
       ],
       "added_at": "2026-12-21T11:14:24+00:00",
-      "updated_at": "2026-12-26T00:14:39+00:00"
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "75bce31f5576ca6a",
@@ -9460,7 +9651,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "4be000561a799491",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.sapporobreweries.com/notice/detail/20261225000030.html",
+          "evidence_urls": [
+            "https://www.sapporobreweries.com/notice/detail/20261225000030.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "www.sapporobreweries.com",
@@ -9470,7 +9670,7 @@
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-18T02:14:32+00:00",
-      "updated_at": "2026-12-18T02:14:32+00:00"
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "a81f518116c6c80f",
@@ -10422,6 +10622,10 @@
           "url": "https://www.kaigo-center.or.jp/content/files/honbu/2026_fusei_access.pdf"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.kaigo-center.or.jp/content/files/honbu/2026_fusei_access_2-3.pdf"
+        },
+        {
           "name": "島根県 / Shimane",
           "url": "https://www.pref.shimane.lg.jp/press_release/2026/emul8jcbkgfw.html"
         },
@@ -10441,7 +10645,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-19T03:14:46+00:00",
-      "updated_at": "2026-12-25T04:14:43+00:00"
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "f51dbd847e37ca97",
@@ -18770,6 +18974,14 @@
           ]
         },
         {
+          "incident_id": "571a04404d70e263",
+          "relationship": "affects",
+          "evidence_url": "https://cybersecurity-jp.com/news/121662",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/121662"
+          ]
+        },
+        {
           "incident_id": "76707f9dff2c5769",
           "relationship": "affects",
           "evidence_url": "https://jp.iface.com/blogs/news/info-10021",
@@ -18803,7 +19015,7 @@
       "affected_system": null,
       "date_basis": "discovery",
       "added_at": "2026-12-18T03:14:22+00:00",
-      "updated_at": "2026-12-26T11:14:37+00:00"
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "ee8a2054ccd28576",
@@ -104810,6 +105022,14 @@
           ]
         },
         {
+          "incident_id": "68c5206dd47665bf",
+          "relationship": "affects",
+          "evidence_url": "https://www.books-sanseido.co.jp/news/2866952",
+          "evidence_urls": [
+            "https://www.books-sanseido.co.jp/news/2866952"
+          ]
+        },
+        {
           "incident_id": "761de35f2c92e12b",
           "relationship": "affects",
           "evidence_url": "https://www.tfm.co.jp/company/about/ir/news/108110",
@@ -105034,7 +105254,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-26T23:15:11+00:00"
+      "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
       "id": "4220c745782e4b6d",
