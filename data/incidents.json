@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-27T15:14:41+00:00",
-  "total": 2933,
+  "updated_at": "2026-12-27T16:14:22+00:00",
+  "total": 2935,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-27"
@@ -318,7 +318,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 41
+      "count": 42
     },
     {
       "date": "2026-12-17",
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 33
+      "count": 34
     },
     {
       "date": "2026-12-25",
@@ -1083,6 +1083,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/778377753053d21f9f6dcb43bb9ae4a7e8ae39c7"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/189732"
         }
       ],
       "affected_system": null,
@@ -1090,7 +1094,7 @@
       "affected_service": "IKEA Family",
       "service_aliases": [],
       "added_at": "2026-12-26T16:14:32+00:00",
-      "updated_at": "2026-12-27T07:14:30+00:00"
+      "updated_at": "2026-12-27T16:14:22+00:00"
     },
     {
       "id": "68178e3cc86e4351",
@@ -2773,6 +2777,44 @@
       "service_aliases": [],
       "added_at": "2026-12-24T10:14:39+00:00",
       "updated_at": "2026-12-24T10:14:39+00:00"
+    },
+    {
+      "id": "b842a6c5837ddc61",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": "2026-12-26T15:00:00+00:00",
+      "organization": "クレディセゾン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 5919,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "3d5ea19f8c80fc7f",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/aed184a2c28e5eb654874f82139dea09752267d8",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/aed184a2c28e5eb654874f82139dea09752267d8"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/aed184a2c28e5eb654874f82139dea09752267d8"
+        },
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35257077/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-27T16:14:22+00:00",
+      "updated_at": "2026-12-27T16:14:22+00:00"
     },
     {
       "id": "b945c6574b0f76b5",
@@ -6088,6 +6130,14 @@
           ]
         },
         {
+          "incident_id": "6f068c101f8a6919",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/direx-osaka-ohsho-alpha-campaign-data-breach-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/direx-osaka-ohsho-alpha-campaign-data-breach-20261225/"
+          ]
+        },
+        {
           "incident_id": "8ac8c5907152f35b",
           "relationship": "affects",
           "evidence_url": "https://www.pref.kagawa.lg.jp/kensei/koho-kocho/1017699/1018144/1030075.html",
@@ -6147,7 +6197,7 @@
       "affected_service": "キャンペーンシステム",
       "service_aliases": [],
       "added_at": "2026-12-21T21:14:37+00:00",
-      "updated_at": "2026-12-27T01:14:46+00:00"
+      "updated_at": "2026-12-27T16:14:22+00:00"
     },
     {
       "id": "cff32f937b273430",
@@ -13843,6 +13893,42 @@
       "service_aliases": [],
       "added_at": "2026-12-21T13:14:52+00:00",
       "updated_at": "2026-12-24T21:14:34+00:00"
+    },
+    {
+      "id": "6f068c101f8a6919",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": "2026-12-24T15:00:00+00:00",
+      "organization": "ダイレックス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "bbc81464b3c50621",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/direx-osaka-ohsho-alpha-campaign-data-breach-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/direx-osaka-ohsho-alpha-campaign-data-breach-20261225/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/direx-osaka-ohsho-alpha-campaign-data-breach-20261225/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "ダイレックス創業40周年 大阪王将 街中華キャンペーン",
+      "service_aliases": [],
+      "added_at": "2026-12-27T16:14:22+00:00",
+      "updated_at": "2026-12-27T16:14:22+00:00"
     },
     {
       "id": "76707f9dff2c5769",
@@ -92064,7 +92150,16 @@
       "potential_records": 1889,
       "confidence": "medium",
       "confidence_score": 30,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "b842a6c5837ddc61",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/aed184a2c28e5eb654874f82139dea09752267d8",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/aed184a2c28e5eb654874f82139dea09752267d8"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "legalagent list",
@@ -92074,7 +92169,7 @@
       "affected_service": "セゾンのスマート不動産投資",
       "service_aliases": [],
       "added_at": "2026-11-02T01:16:01+00:00",
-      "updated_at": "2026-11-12T07:15:39+00:00"
+      "updated_at": "2026-12-27T16:14:22+00:00"
     },
     {
       "id": "9bcce8ee38db1427",
