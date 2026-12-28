@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-28T00:14:45+00:00",
-  "total": 2939,
+  "updated_at": "2026-12-28T01:16:02+00:00",
+  "total": 2942,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-28"
@@ -238,7 +238,7 @@
     },
     {
       "date": "2026-11-26",
-      "count": 28
+      "count": 29
     },
     {
       "date": "2026-11-27",
@@ -318,7 +318,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 42
+      "count": 43
     },
     {
       "date": "2026-12-17",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-27",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-12-28",
@@ -404,6 +404,31 @@
       "service_aliases": [],
       "added_at": "2026-12-28T00:14:45+00:00",
       "updated_at": "2026-12-28T00:14:45+00:00"
+    },
+    {
+      "id": "7bff62e8a7960c30",
+      "published_at": "2026-12-26T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "武蔵野学院大学",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.musashino.ac.jp/mgu/news/16234/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-28T01:16:02+00:00",
+      "updated_at": "2026-12-28T01:16:02+00:00"
     },
     {
       "id": "7dc78dc563443c14",
@@ -8138,6 +8163,10 @@
           "url": "https://cybersecurity-jp.com/column/121684"
         },
         {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/credit-card-information-leakage-merchant-incident-response-guide/"
+        },
+        {
           "name": "www.release.tdnet.info",
           "url": "https://www.release.tdnet.info/inbs/140120261225503545.pdf"
         },
@@ -8186,7 +8215,7 @@
         }
       ],
       "added_at": "2026-12-21T11:14:24+00:00",
-      "updated_at": "2026-12-27T01:14:46+00:00"
+      "updated_at": "2026-12-28T01:16:02+00:00"
     },
     {
       "id": "75bce31f5576ca6a",
@@ -14823,6 +14852,33 @@
       ],
       "added_at": "2026-12-22T00:14:37+00:00",
       "updated_at": "2026-12-22T02:14:44+00:00"
+    },
+    {
+      "id": "db279003524d6695",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": "2026-12-15T15:00:00+00:00",
+      "organization": "エキスパート",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/28/57176.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "旧チャプロ",
+      "service_aliases": [],
+      "added_at": "2026-12-28T01:16:02+00:00",
+      "updated_at": "2026-12-28T01:16:02+00:00"
     },
     {
       "id": "e4d10a2e7b1d686c",
@@ -37882,6 +37938,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "0905664fd323097d",
+          "relationship": "affects",
+          "evidence_url": "https://vitabrid.co.jp/information/20261226_01/",
+          "evidence_urls": [
+            "https://vitabrid.co.jp/information/20261226_01/"
+          ]
+        },
+        {
           "incident_id": "0ebffc483a38ccce",
           "relationship": "affects",
           "evidence_url": "https://appleworld.co.jp/news/qm91-s6yl",
@@ -37969,7 +38033,7 @@
         }
       ],
       "added_at": "2026-11-30T11:16:20+00:00",
-      "updated_at": "2026-12-12T01:22:52+00:00"
+      "updated_at": "2026-12-28T01:16:02+00:00"
     },
     {
       "id": "89dccdd29900b779",
@@ -41855,6 +41919,48 @@
       "date_basis": "publication",
       "added_at": "2026-11-26T19:16:02+00:00",
       "updated_at": "2026-12-10T00:20:58+00:00"
+    },
+    {
+      "id": "0905664fd323097d",
+      "published_at": "2026-11-25T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ビタブリッドジャパン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "89317549083d282f",
+          "relationship": "affected_by",
+          "evidence_url": "https://vitabrid.co.jp/information/20261226_01/",
+          "evidence_urls": [
+            "https://vitabrid.co.jp/information/20261226_01/"
+          ]
+        },
+        {
+          "incident_id": "bb8e95db5a3e6193",
+          "relationship": "same_organization",
+          "evidence_url": "https://vitabrid.co.jp/information/20261226_01/",
+          "evidence_urls": [
+            "https://vitabrid.co.jp/information/20261226_01/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://vitabrid.co.jp/information/20261226_01/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-28T01:16:02+00:00",
+      "updated_at": "2026-12-28T01:16:02+00:00"
     },
     {
       "id": "0bb13feb02fa7d59",
@@ -50320,6 +50426,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "0905664fd323097d",
+          "relationship": "same_organization",
+          "evidence_url": "https://vitabrid.co.jp/information/20261226_01/",
+          "evidence_urls": [
+            "https://vitabrid.co.jp/information/20261226_01/"
+          ]
+        },
+        {
           "incident_id": "8cf67a97b55e1d57",
           "relationship": "affected_by",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/vitabrid_japan_karte_11590_data_breach_202611/",
@@ -50343,7 +50457,7 @@
       "affected_service": "公式ECサイト",
       "service_aliases": [],
       "added_at": "2026-11-20T02:19:03+00:00",
-      "updated_at": "2026-11-21T02:16:04+00:00"
+      "updated_at": "2026-12-28T01:16:02+00:00"
     },
     {
       "id": "c185bf248c4a7d3d",
@@ -85640,6 +85754,37 @@
       "updated_at": "2026-12-05T02:14:47+00:00"
     },
     {
+      "id": "c276e7e40d83eae8",
+      "published_at": "2026-11-01T15:00:00+00:00",
+      "disclosed_at": "2026-11-26T15:00:00+00:00",
+      "organization": "日本マンション管理士会連合会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2626,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.nikkanren.org/info/20261127/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/nikkanren-nisshinfire-data-breach-2626-3699-20261127/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "マンション管理適正化診断サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-04T13:16:58+00:00",
+      "updated_at": "2026-12-28T01:16:02+00:00"
+    },
+    {
       "id": "c43cf10975841a94",
       "published_at": "2026-11-01T15:00:00+00:00",
       "disclosed_at": null,
@@ -87256,33 +87401,6 @@
       "service_aliases": [],
       "added_at": "2026-12-21T01:15:51+00:00",
       "updated_at": "2026-12-21T01:15:51+00:00"
-    },
-    {
-      "id": "c276e7e40d83eae8",
-      "published_at": "2026-11-01T15:00:00+00:00",
-      "disclosed_at": "2026-11-26T15:00:00+00:00",
-      "organization": "日本マンション管理士会連合会",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 2626,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/nikkanren-nisshinfire-data-breach-2626-3699-20261127/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "occurrence",
-      "affected_service": "マンション管理適正化診断サービス",
-      "service_aliases": [],
-      "added_at": "2026-12-04T13:16:58+00:00",
-      "updated_at": "2026-12-04T13:16:58+00:00"
     },
     {
       "id": "c5286701125111b4",
