@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-28T11:14:46+00:00",
-  "total": 2958,
+  "updated_at": "2026-12-28T12:14:48+00:00",
+  "total": 2961,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-28"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-28",
-      "count": 8
+      "count": 11
     }
   ],
   "incidents": [
@@ -405,6 +405,42 @@
       "service_aliases": [],
       "added_at": "2026-12-28T06:14:59+00:00",
       "updated_at": "2026-12-28T09:14:37+00:00"
+    },
+    {
+      "id": "1bde96dd00b43164",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "和泉市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "851b262f559b5427",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kikaku/osirase/mynaportal_incident.html",
+          "evidence_urls": [
+            "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kikaku/osirase/mynaportal_incident.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "和泉市",
+          "url": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kikaku/osirase/mynaportal_incident.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "マイナポータルを利用したオンライン申請システム",
+      "service_aliases": [],
+      "added_at": "2026-12-28T12:14:47+00:00",
+      "updated_at": "2026-12-28T12:14:47+00:00"
     },
     {
       "id": "1eeed1572960d443",
@@ -583,6 +619,10 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/967b4436b27b4529818b2753fdc30bd5c5878b3f"
         }
       ],
       "affected_system": null,
@@ -590,7 +630,87 @@
       "affected_service": "イオンネットスーパー",
       "service_aliases": [],
       "added_at": "2026-12-28T08:15:02+00:00",
-      "updated_at": "2026-12-28T11:14:46+00:00"
+      "updated_at": "2026-12-28T12:14:47+00:00"
+    },
+    {
+      "id": "3dfbbc5a6b8459bb",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "海洋研究開発機構",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 267,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF2847G0Y6A221C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "かいめい / 新青丸 / 白鳳丸",
+      "service_aliases": [],
+      "affected_services": [
+        "かいめい",
+        "新青丸",
+        "白鳳丸"
+      ],
+      "service_details": [
+        {
+          "name": "かいめい",
+          "aliases": []
+        },
+        {
+          "name": "新青丸",
+          "aliases": []
+        },
+        {
+          "name": "白鳳丸",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-28T12:14:47+00:00",
+      "updated_at": "2026-12-28T12:14:47+00:00"
+    },
+    {
+      "id": "ec9562b3fe70830e",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "大林組",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "b745216eae0cf35e",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC283IU0Y6A221C2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC283IU0Y6A221C2000000/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC283IU0Y6A221C2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-28T12:14:47+00:00",
+      "updated_at": "2026-12-28T12:14:47+00:00"
     },
     {
       "id": "1ef3019ac5868d14",
@@ -8824,6 +8944,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "1bde96dd00b43164",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kikaku/osirase/mynaportal_incident.html",
+          "evidence_urls": [
+            "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kikaku/osirase/mynaportal_incident.html"
+          ]
+        },
+        {
           "incident_id": "8b9ef04d72ec50ae",
           "relationship": "same_organization",
           "evidence_url": "https://news.tv-asahi.co.jp/news_economy/articles/000556977.html",
@@ -8907,7 +9035,7 @@
         }
       ],
       "added_at": "2026-12-22T06:14:51+00:00",
-      "updated_at": "2026-12-25T18:14:46+00:00"
+      "updated_at": "2026-12-28T12:14:47+00:00"
     },
     {
       "id": "85cc9dbef1bfc259",
@@ -23928,7 +24056,16 @@
       "potential_records": 462,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "ec9562b3fe70830e",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC283IU0Y6A221C2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC283IU0Y6A221C2000000/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "satimo list",
@@ -23954,7 +24091,7 @@
         }
       ],
       "added_at": "2026-12-18T22:14:37+00:00",
-      "updated_at": "2026-12-18T22:14:37+00:00"
+      "updated_at": "2026-12-28T12:14:47+00:00"
     },
     {
       "id": "c620f716fd06a65f",
