@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-28T08:15:02+00:00",
-  "total": 2950,
+  "updated_at": "2026-12-28T09:14:37+00:00",
+  "total": 2955,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-28"
@@ -338,7 +338,7 @@
     },
     {
       "date": "2026-12-21",
-      "count": 45
+      "count": 46
     },
     {
       "date": "2026-12-22",
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 37
+      "count": 38
     },
     {
       "date": "2026-12-25",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-28",
-      "count": 4
+      "count": 7
     }
   ],
   "incidents": [
@@ -383,7 +383,16 @@
       "potential_records": 8,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "7ad76b144a684ea4",
+          "relationship": "affects",
+          "evidence_url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/seikatu/koukyoukoutu/1/8775.html",
+          "evidence_urls": [
+            "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/seikatu/koukyoukoutu/1/8775.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "WILLER",
@@ -395,7 +404,7 @@
       "affected_service": "mobi",
       "service_aliases": [],
       "added_at": "2026-12-28T06:14:59+00:00",
-      "updated_at": "2026-12-28T06:14:59+00:00"
+      "updated_at": "2026-12-28T09:14:37+00:00"
     },
     {
       "id": "1eeed1572960d443",
@@ -434,6 +443,115 @@
       "updated_at": "2026-12-28T07:14:41+00:00"
     },
     {
+      "id": "c551b52d499622c5",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "中央区勤労者サービス公社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "中央区 / Chuo",
+          "url": "https://www.city.chuo.lg.jp/a0016/shigoto/koyouroudou/kinrousha/kosyaosirase.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ライフサポート倶楽部",
+      "service_aliases": [],
+      "added_at": "2026-12-28T09:14:37+00:00",
+      "updated_at": "2026-12-28T09:14:37+00:00"
+    },
+    {
+      "id": "d6affa6ab7b119ba",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "奈良県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8acdfc8459902e15",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.pref.nara.lg.jp/n136/p133092.html",
+          "evidence_urls": [
+            "https://www.pref.nara.lg.jp/n136/p133092.html"
+          ]
+        },
+        {
+          "incident_id": "8d801d3a45137a70",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.nara.lg.jp/n136/p133092.html",
+          "evidence_urls": [
+            "https://www.pref.nara.lg.jp/n136/p133092.html"
+          ]
+        },
+        {
+          "incident_id": "bbfed7032bc9b07d",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.pref.nara.lg.jp/n136/p133092.html",
+          "evidence_urls": [
+            "https://www.pref.nara.lg.jp/n136/p133092.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "奈良県 / Nara",
+          "url": "https://www.pref.nara.lg.jp/n136/p133092.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "奈良県道路維持管理クラウドサービス",
+      "service_aliases": [],
+      "added_at": "2026-12-28T09:14:37+00:00",
+      "updated_at": "2026-12-28T09:14:37+00:00"
+    },
+    {
+      "id": "e3b81a113ef8c8bc",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "イオンリテール",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "au Webポータル",
+          "url": "https://article.auone.jp/3d82a280-04e0-4298-be55-ab3df9bea591"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/28ea59536fd69e8cfecbf074f5555504731f4505"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "イオンネットスーパー",
+      "service_aliases": [],
+      "added_at": "2026-12-28T08:15:02+00:00",
+      "updated_at": "2026-12-28T09:14:37+00:00"
+    },
+    {
       "id": "1ef3019ac5868d14",
       "published_at": "2026-12-27T15:00:00+00:00",
       "disclosed_at": null,
@@ -469,30 +587,45 @@
       "updated_at": "2026-12-28T00:14:45+00:00"
     },
     {
-      "id": "e3b81a113ef8c8bc",
+      "id": "7ad76b144a684ea4",
       "published_at": "2026-12-27T15:00:00+00:00",
       "disclosed_at": null,
-      "organization": "イオンリテール",
-      "incident_type": "unauthorized access",
+      "organization": "利府町",
+      "incident_type": "data leak",
       "incident_categories": [
-        "unauthorized access"
+        "data leak"
       ],
-      "potential_records": null,
+      "potential_records": 1,
       "confidence": "medium",
       "confidence_score": 30,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "05feb1721145c6cb",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/seikatu/koukyoukoutu/1/8775.html",
+          "evidence_urls": [
+            "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/seikatu/koukyoukoutu/1/8775.html"
+          ]
+        },
+        {
+          "incident_id": "e0403c1a25f4ecfc",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/seikatu/koukyoukoutu/1/8775.html",
+          "evidence_urls": [
+            "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/seikatu/koukyoukoutu/1/8775.html"
+          ]
+        }
+      ],
       "sources": [
         {
-          "name": "au Webポータル",
-          "url": "https://article.auone.jp/3d82a280-04e0-4298-be55-ab3df9bea591"
+          "name": "利府町",
+          "url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/seikatu/koukyoukoutu/1/8775.html"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
-      "affected_service": "イオンネットスーパー",
-      "service_aliases": [],
-      "added_at": "2026-12-28T08:15:02+00:00",
-      "updated_at": "2026-12-28T08:15:02+00:00"
+      "added_at": "2026-12-28T09:14:37+00:00",
+      "updated_at": "2026-12-28T09:14:37+00:00"
     },
     {
       "id": "7bff62e8a7960c30",
@@ -1406,6 +1539,14 @@
           "evidence_urls": [
             "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
           ]
+        },
+        {
+          "incident_id": "d6affa6ab7b119ba",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.nara.lg.jp/n136/p133092.html",
+          "evidence_urls": [
+            "https://www.pref.nara.lg.jp/n136/p133092.html"
+          ]
         }
       ],
       "sources": [
@@ -1421,7 +1562,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-27T01:14:46+00:00",
-      "updated_at": "2026-12-27T04:14:31+00:00"
+      "updated_at": "2026-12-28T09:14:37+00:00"
     },
     {
       "id": "956d3969a2538742",
@@ -2949,6 +3090,30 @@
       "service_aliases": [],
       "added_at": "2026-12-24T09:14:42+00:00",
       "updated_at": "2026-12-24T12:14:47+00:00"
+    },
+    {
+      "id": "ab1e28f49e31ade2",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "インテリックスホールディングス",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261228504583.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-28T09:14:37+00:00",
+      "updated_at": "2026-12-28T09:14:37+00:00"
     },
     {
       "id": "b8d23deeb388e1b9",
@@ -6716,6 +6881,40 @@
       "service_aliases": [],
       "added_at": "2026-12-21T20:14:19+00:00",
       "updated_at": "2026-12-22T00:14:37+00:00"
+    },
+    {
+      "id": "dbdcdc2251e95dee",
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ベルテックス静岡",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://veltex-shop.jp/blogs/news/20261228",
+          "evidence_urls": [
+            "https://veltex-shop.jp/blogs/news/20261228"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Howl.link",
+          "url": "https://veltex-shop.jp/blogs/news/20261228"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-28T09:14:37+00:00",
+      "updated_at": "2026-12-28T09:14:37+00:00"
     },
     {
       "id": "de8382dd3ae25eca",
@@ -10567,6 +10766,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "d6affa6ab7b119ba",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.pref.nara.lg.jp/n136/p133092.html",
+          "evidence_urls": [
+            "https://www.pref.nara.lg.jp/n136/p133092.html"
+          ]
+        },
+        {
           "incident_id": "f28129ec94668f11",
           "relationship": "affected_by",
           "evidence_url": "https://www.pref.nara.lg.jp/n067/p015063.html",
@@ -10590,7 +10797,7 @@
       "affected_service": "介護生産性向上総合相談センター運営事業",
       "service_aliases": [],
       "added_at": "2026-12-21T09:14:30+00:00",
-      "updated_at": "2026-12-28T08:15:02+00:00"
+      "updated_at": "2026-12-28T09:14:37+00:00"
     },
     {
       "id": "bd5585a036072782",
@@ -48117,6 +48324,14 @@
           "evidence_urls": [
             "https://news.yahoo.co.jp/articles/fbbc2dada833725edf0e5cef73fc551f96b09b6d"
           ]
+        },
+        {
+          "incident_id": "d6affa6ab7b119ba",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.pref.nara.lg.jp/n136/p133092.html",
+          "evidence_urls": [
+            "https://www.pref.nara.lg.jp/n136/p133092.html"
+          ]
         }
       ],
       "sources": [
@@ -48136,7 +48351,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-11-20T13:17:33+00:00",
-      "updated_at": "2026-12-21T02:15:15+00:00"
+      "updated_at": "2026-12-28T09:14:37+00:00"
     },
     {
       "id": "8dce8d51322f6011",
@@ -88771,6 +88986,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "7ad76b144a684ea4",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/seikatu/koukyoukoutu/1/8775.html",
+          "evidence_urls": [
+            "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/seikatu/koukyoukoutu/1/8775.html"
+          ]
+        },
+        {
           "incident_id": "e0bf7f8e71d6ba85",
           "relationship": "affected_by",
           "evidence_url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/tyoumin/koseki/myna/8709.html",
@@ -88790,7 +89013,7 @@
       "affected_service": "マイナンバーカード予約管理システム",
       "service_aliases": [],
       "added_at": "2026-12-12T00:20:51+00:00",
-      "updated_at": "2026-12-12T00:20:51+00:00"
+      "updated_at": "2026-12-28T09:14:37+00:00"
     },
     {
       "id": "747ff37bca4130bd",
@@ -106077,6 +106300,14 @@
           ]
         },
         {
+          "incident_id": "dbdcdc2251e95dee",
+          "relationship": "affects",
+          "evidence_url": "https://veltex-shop.jp/blogs/news/20261228",
+          "evidence_urls": [
+            "https://veltex-shop.jp/blogs/news/20261228"
+          ]
+        },
+        {
           "incident_id": "de9a0397ae6b57cd",
           "relationship": "affects",
           "evidence_url": "https://www.sakigake.jp/news/article/20261022AK0034/",
@@ -106195,7 +106426,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-28T00:14:45+00:00"
+      "updated_at": "2026-12-28T09:14:37+00:00"
     },
     {
       "id": "4220c745782e4b6d",
