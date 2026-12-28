@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-28T09:14:37+00:00",
-  "total": 2955,
+  "updated_at": "2026-12-28T10:14:44+00:00",
+  "total": 2957,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-28"
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 35
+      "count": 36
     },
     {
       "date": "2026-12-26",
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-28",
-      "count": 7
+      "count": 8
     }
   ],
   "incidents": [
@@ -441,6 +441,39 @@
       "service_aliases": [],
       "added_at": "2026-12-28T07:14:41+00:00",
       "updated_at": "2026-12-28T07:14:41+00:00"
+    },
+    {
+      "id": "49866411b7df13a1",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "江戸川区",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "499f1a55299a6ec6",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.edogawa.tokyo.jp/e004/kuseijoho/kohokocho/press/2026/12/1228.html",
+          "evidence_urls": [
+            "https://www.city.edogawa.tokyo.jp/e004/kuseijoho/kohokocho/press/2026/12/1228.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "江戸川区 / Edogawa",
+          "url": "https://www.city.edogawa.tokyo.jp/e004/kuseijoho/kohokocho/press/2026/12/1228.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-28T10:14:44+00:00",
+      "updated_at": "2026-12-28T10:14:44+00:00"
     },
     {
       "id": "c551b52d499622c5",
@@ -531,10 +564,14 @@
         "unauthorized access"
       ],
       "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
+      "confidence": "high",
+      "confidence_score": 90,
       "related": [],
       "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC282LP0Y6A221C2000000/"
+        },
         {
           "name": "au Webポータル",
           "url": "https://article.auone.jp/3d82a280-04e0-4298-be55-ab3df9bea591"
@@ -549,7 +586,7 @@
       "affected_service": "イオンネットスーパー",
       "service_aliases": [],
       "added_at": "2026-12-28T08:15:02+00:00",
-      "updated_at": "2026-12-28T09:14:37+00:00"
+      "updated_at": "2026-12-28T10:14:44+00:00"
     },
     {
       "id": "1ef3019ac5868d14",
@@ -1762,6 +1799,33 @@
       "service_aliases": [],
       "added_at": "2026-12-27T20:20:02+00:00",
       "updated_at": "2026-12-27T20:20:02+00:00"
+    },
+    {
+      "id": "beab1795758e0b8e",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": "2026-12-27T15:00:00+00:00",
+      "organization": "ボーンデジタル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "CGWORLD.jp",
+          "url": "https://cgworld.jp/flashnews/2612-information.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "マイページ",
+      "service_aliases": [],
+      "added_at": "2026-12-28T10:14:44+00:00",
+      "updated_at": "2026-12-28T10:14:44+00:00"
     },
     {
       "id": "f06f52b1c168a2df",
@@ -14363,7 +14427,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "49866411b7df13a1",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.edogawa.tokyo.jp/e004/kuseijoho/kohokocho/press/2026/12/1228.html",
+          "evidence_urls": [
+            "https://www.city.edogawa.tokyo.jp/e004/kuseijoho/kohokocho/press/2026/12/1228.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "spinshell.com",
@@ -14375,7 +14448,7 @@
       "affected_service": "LiveCall",
       "service_aliases": [],
       "added_at": "2026-12-25T02:14:49+00:00",
-      "updated_at": "2026-12-25T02:14:49+00:00"
+      "updated_at": "2026-12-28T10:14:44+00:00"
     },
     {
       "id": "4e8752362b9aadc1",
@@ -66736,6 +66809,10 @@
           "url": "https://www.digital.go.jp/news/2026-0911-01"
         },
         {
+          "name": "デジタル庁 / Digital Agency",
+          "url": "https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315"
+        },
+        {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/f71b47521e17088aafa958b47bb71a6bbe13221b"
         },
@@ -66765,7 +66842,7 @@
       "affected_service": "ファイル共有サービス",
       "service_aliases": [],
       "added_at": "2026-11-20T09:33:22+00:00",
-      "updated_at": "2026-12-22T20:14:55+00:00"
+      "updated_at": "2026-12-28T10:14:44+00:00"
     },
     {
       "id": "a0016c01a7ea9f7e",
