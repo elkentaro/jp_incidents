@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-27T22:14:28+00:00",
-  "total": 2938,
+  "updated_at": "2026-12-28T00:14:45+00:00",
+  "total": 2939,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-27"
+    "end": "2026-12-28"
   },
   "daily_counts_90d": [
     {
@@ -366,10 +366,45 @@
     },
     {
       "date": "2026-12-28",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "1ef3019ac5868d14",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "岐阜バス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "01e58553502850f8",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.gifubus.co.jp/travel/info/news/post945",
+          "evidence_urls": [
+            "https://www.gifubus.co.jp/travel/info/news/post945"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://www.gifubus.co.jp/travel/info/news/post945"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "名鉄観光サービスが主催する旅行商品",
+      "service_aliases": [],
+      "added_at": "2026-12-28T00:14:45+00:00",
+      "updated_at": "2026-12-28T00:14:45+00:00"
+    },
     {
       "id": "7dc78dc563443c14",
       "published_at": "2026-12-26T15:00:00+00:00",
@@ -2466,6 +2501,56 @@
       "updated_at": "2026-12-26T13:14:54+00:00"
     },
     {
+      "id": "b842a6c5837ddc61",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": "2026-12-26T15:00:00+00:00",
+      "organization": "クレディセゾン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 5919,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3d5ea19f8c80fc7f",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/aed184a2c28e5eb654874f82139dea09752267d8",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/aed184a2c28e5eb654874f82139dea09752267d8"
+          ]
+        },
+        {
+          "incident_id": "91715f030cd465ba",
+          "relationship": "affects",
+          "evidence_url": "https://www2.uccard.co.jp/important/pop/20261227_uc.html",
+          "evidence_urls": [
+            "https://www2.uccard.co.jp/important/pop/20261227_uc.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "legalagent list",
+          "url": "https://corporate.saisoncard.co.jp/wr_html/news_data/irhhcv00000008dg-att/20261227_Release.pdf"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/aed184a2c28e5eb654874f82139dea09752267d8"
+        },
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35257077/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-27T16:14:22+00:00",
+      "updated_at": "2026-12-28T00:14:45+00:00"
+    },
+    {
       "id": "c83f3d360322d85c",
       "published_at": "2026-12-23T15:00:00+00:00",
       "disclosed_at": null,
@@ -2877,52 +2962,6 @@
       "service_aliases": [],
       "added_at": "2026-12-24T10:14:39+00:00",
       "updated_at": "2026-12-24T10:14:39+00:00"
-    },
-    {
-      "id": "b842a6c5837ddc61",
-      "published_at": "2026-12-23T15:00:00+00:00",
-      "disclosed_at": "2026-12-26T15:00:00+00:00",
-      "organization": "クレディセゾン",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 5919,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "3d5ea19f8c80fc7f",
-          "relationship": "same_organization",
-          "evidence_url": "https://news.yahoo.co.jp/articles/aed184a2c28e5eb654874f82139dea09752267d8",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/aed184a2c28e5eb654874f82139dea09752267d8"
-          ]
-        },
-        {
-          "incident_id": "91715f030cd465ba",
-          "relationship": "affects",
-          "evidence_url": "https://www2.uccard.co.jp/important/pop/20261227_uc.html",
-          "evidence_urls": [
-            "https://www2.uccard.co.jp/important/pop/20261227_uc.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/aed184a2c28e5eb654874f82139dea09752267d8"
-        },
-        {
-          "name": "CNET Japan",
-          "url": "https://japan.cnet.com/article/35257077/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "added_at": "2026-12-27T16:14:22+00:00",
-      "updated_at": "2026-12-27T19:14:37+00:00"
     },
     {
       "id": "b945c6574b0f76b5",
@@ -12510,12 +12549,16 @@
         {
           "name": "岐阜県 / Gifu",
           "url": "https://www.pref.gifu.lg.jp/page/532583.html"
+        },
+        {
+          "name": "legalagent list",
+          "url": "https://www.pref.gifu.lg.jp/site/pressrelease/532583.html"
         }
       ],
       "affected_service": "第28回全国ため池フォーラム",
       "service_aliases": [],
       "added_at": "2026-12-17T12:15:27+00:00",
-      "updated_at": "2026-12-18T16:14:33+00:00"
+      "updated_at": "2026-12-28T00:14:45+00:00"
     },
     {
       "id": "b3c620e8d7e001d9",
@@ -21904,6 +21947,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "1ef3019ac5868d14",
+          "relationship": "affects",
+          "evidence_url": "https://www.gifubus.co.jp/travel/info/news/post945",
+          "evidence_urls": [
+            "https://www.gifubus.co.jp/travel/info/news/post945"
+          ]
+        },
+        {
           "incident_id": "585502b9ac6dd263",
           "relationship": "affects",
           "evidence_url": "https://www.meitetsu.co.jp/info/1289588_8009.html",
@@ -21983,7 +22034,7 @@
       "affected_service": "旅行商品の予約などのWEBシステム",
       "service_aliases": [],
       "added_at": "2026-12-17T11:15:24+00:00",
-      "updated_at": "2026-12-24T03:14:30+00:00"
+      "updated_at": "2026-12-28T00:14:45+00:00"
     },
     {
       "id": "0d2c536a321bc9fe",
@@ -74941,6 +74992,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.cybird.co.jp/news/2026122501/",
+          "evidence_urls": [
+            "https://www.cybird.co.jp/news/2026122501/"
+          ]
+        },
+        {
           "incident_id": "e0bf7f8e71d6ba85",
           "relationship": "affected_by",
           "evidence_url": "https://www.cybird.co.jp/news/2026110602/",
@@ -74953,10 +75012,14 @@
         {
           "name": "株式会社サイバード",
           "url": "https://www.cybird.co.jp/news/2026110602/"
+        },
+        {
+          "name": "CYBIRD",
+          "url": "https://www.cybird.co.jp/news/2026122501/"
         }
       ],
       "added_at": "2026-11-06T07:15:40+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-28T00:14:45+00:00"
     },
     {
       "id": "17c81b2eb2f5cc95",
@@ -105303,6 +105366,14 @@
           ]
         },
         {
+          "incident_id": "152cc6835ec6bb99",
+          "relationship": "affects",
+          "evidence_url": "https://www.cybird.co.jp/news/2026122501/",
+          "evidence_urls": [
+            "https://www.cybird.co.jp/news/2026122501/"
+          ]
+        },
+        {
           "incident_id": "16b154d5be96cc79",
           "relationship": "affects",
           "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/dcm-online-xprice-sagawa-data-breach-risk-20261222/",
@@ -105599,7 +105670,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-27T01:14:46+00:00"
+      "updated_at": "2026-12-28T00:14:45+00:00"
     },
     {
       "id": "4220c745782e4b6d",
