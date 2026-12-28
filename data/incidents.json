@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-28T06:14:59+00:00",
-  "total": 2947,
+  "updated_at": "2026-12-28T07:14:41+00:00",
+  "total": 2948,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-28"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-28",
-      "count": 2
+      "count": 3
     }
   ],
   "incidents": [
@@ -396,6 +396,42 @@
       "service_aliases": [],
       "added_at": "2026-12-28T06:14:59+00:00",
       "updated_at": "2026-12-28T06:14:59+00:00"
+    },
+    {
+      "id": "1eeed1572960d443",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ジークスター東京",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "e9ceeecacd3ab400",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.zeekstar.tokyo/news/info/30419/",
+          "evidence_urls": [
+            "https://www.zeekstar.tokyo/news/info/30419/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ZEEKSTAR TOKYO",
+          "url": "https://www.zeekstar.tokyo/news/info/30419/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "チケット販売サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-28T07:14:41+00:00",
+      "updated_at": "2026-12-28T07:14:41+00:00"
     },
     {
       "id": "1ef3019ac5868d14",
@@ -29237,6 +29273,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "1eeed1572960d443",
+          "relationship": "affects",
+          "evidence_url": "https://www.zeekstar.tokyo/news/info/30419/",
+          "evidence_urls": [
+            "https://www.zeekstar.tokyo/news/info/30419/"
+          ]
+        },
+        {
           "incident_id": "2375ca1d71c251a4",
           "relationship": "affects",
           "evidence_url": "https://diskunion.net/news/detail/4770",
@@ -29420,7 +29464,7 @@
         }
       ],
       "added_at": "2026-12-08T02:21:47+00:00",
-      "updated_at": "2026-12-24T21:14:34+00:00"
+      "updated_at": "2026-12-28T07:14:41+00:00"
     },
     {
       "id": "261b795fc522b782",
@@ -114965,6 +115009,10 @@
           "url": "https://www.joshin.co.jp/ja/ir/news/auto_20261222500557/pdfFile.pdf"
         },
         {
+          "name": "Westeria list",
+          "url": "https://westeria.jp/security-incidents/cases/joshin-2026/"
+        },
+        {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261019552813.pdf"
         },
@@ -115011,7 +115059,7 @@
         }
       ],
       "added_at": "2026-10-19T08:49:15+00:00",
-      "updated_at": "2026-12-26T20:15:20+00:00"
+      "updated_at": "2026-12-28T07:14:41+00:00"
     },
     {
       "id": "1d31f267af87c931",
