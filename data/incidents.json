@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-28T20:14:22+00:00",
-  "total": 2985,
+  "updated_at": "2026-12-28T22:14:25+00:00",
+  "total": 2986,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-29"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-29",
-      "count": 1
+      "count": 2
     }
   ],
   "incidents": [
@@ -393,6 +393,33 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-28T20:14:22+00:00",
       "updated_at": "2026-12-28T20:14:22+00:00"
+    },
+    {
+      "id": "4ec28825e6494550",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "LINEヤフー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 15200,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35257105/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "LINE MUSIC",
+      "service_aliases": [],
+      "added_at": "2026-12-28T22:14:25+00:00",
+      "updated_at": "2026-12-28T22:14:25+00:00"
     },
     {
       "id": "05feb1721145c6cb",
@@ -610,6 +637,10 @@
         {
           "name": "47NEWS",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13SzJHTER6YjAtX3ZqOTRuSjNhbXpFY05yclN3OWVuVkZQeXpKNFhEdWV3dEFkWVRiM0dGQ19mbDQ3YWdRaDN5aGhJMA?oc=5"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/99d88ba339960f480e521ee3a52b21cbcb3c5562"
         }
       ],
       "affected_system": null,
@@ -641,7 +672,7 @@
         }
       ],
       "added_at": "2026-12-28T12:14:47+00:00",
-      "updated_at": "2026-12-28T20:14:22+00:00"
+      "updated_at": "2026-12-28T22:14:25+00:00"
     },
     {
       "id": "49866411b7df13a1",
@@ -2450,6 +2481,100 @@
       "updated_at": "2026-12-27T08:14:25+00:00"
     },
     {
+      "id": "b17424802649770b",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社天地人",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "8d82df37316f81ba",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.shiga.lg.jp/dd00/press-release/36162.html",
+          "evidence_urls": [
+            "https://www.pref.shiga.lg.jp/dd00/press-release/36162.html"
+          ]
+        },
+        {
+          "incident_id": "8dc614e0287d0e8f",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.fukuoka.lg.jp/suido/gyoumuitakusakihenofuseiakusesu_2026.html",
+          "evidence_urls": [
+            "https://www.city.fukuoka.lg.jp/suido/gyoumuitakusakihenofuseiakusesu_2026.html"
+          ]
+        },
+        {
+          "incident_id": "951116d5e1ac7576",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html",
+          "evidence_urls": [
+            "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html"
+          ]
+        },
+        {
+          "incident_id": "956d3969a2538742",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html",
+          "evidence_urls": [
+            "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html"
+          ]
+        },
+        {
+          "incident_id": "c280c6236384ef36",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.shizuoka.lg.jp/s4283/s012233.html",
+          "evidence_urls": [
+            "https://www.city.shizuoka.lg.jp/s4283/s012233.html"
+          ]
+        },
+        {
+          "incident_id": "e998f22add2d7272",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.shizuoka.lg.jp/s4283/s012233.html",
+          "evidence_urls": [
+            "https://www.city.shizuoka.lg.jp/s4283/s012233.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "tenchijin.co.jp",
+          "url": "https://tenchijin.co.jp/ja/notice/94887107-71fc-4307-86e9-0055518c96aa/"
+        },
+        {
+          "name": "滋賀県 / Shiga",
+          "url": "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "宇宙水道局 / 天地人コンパス",
+      "service_aliases": [],
+      "affected_services": [
+        "宇宙水道局",
+        "天地人コンパス"
+      ],
+      "service_details": [
+        {
+          "name": "宇宙水道局",
+          "aliases": []
+        },
+        {
+          "name": "天地人コンパス",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-25T17:15:02+00:00",
+      "updated_at": "2026-12-28T22:14:25+00:00"
+    },
+    {
       "id": "b362a7c09b43b016",
       "published_at": "2026-12-24T15:00:00+00:00",
       "disclosed_at": null,
@@ -2943,80 +3068,6 @@
       "service_aliases": [],
       "added_at": "2026-12-25T06:14:59+00:00",
       "updated_at": "2026-12-25T06:14:59+00:00"
-    },
-    {
-      "id": "b17424802649770b",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "株式会社天地人",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "8d82df37316f81ba",
-          "relationship": "affects",
-          "evidence_url": "https://www.pref.shiga.lg.jp/dd00/press-release/36162.html",
-          "evidence_urls": [
-            "https://www.pref.shiga.lg.jp/dd00/press-release/36162.html"
-          ]
-        },
-        {
-          "incident_id": "8dc614e0287d0e8f",
-          "relationship": "affects",
-          "evidence_url": "https://www.city.fukuoka.lg.jp/suido/gyoumuitakusakihenofuseiakusesu_2026.html",
-          "evidence_urls": [
-            "https://www.city.fukuoka.lg.jp/suido/gyoumuitakusakihenofuseiakusesu_2026.html"
-          ]
-        },
-        {
-          "incident_id": "951116d5e1ac7576",
-          "relationship": "affects",
-          "evidence_url": "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html",
-          "evidence_urls": [
-            "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html"
-          ]
-        },
-        {
-          "incident_id": "956d3969a2538742",
-          "relationship": "affects",
-          "evidence_url": "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html",
-          "evidence_urls": [
-            "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html"
-          ]
-        },
-        {
-          "incident_id": "c280c6236384ef36",
-          "relationship": "affects",
-          "evidence_url": "https://www.city.shizuoka.lg.jp/s4283/s012233.html",
-          "evidence_urls": [
-            "https://www.city.shizuoka.lg.jp/s4283/s012233.html"
-          ]
-        },
-        {
-          "incident_id": "e998f22add2d7272",
-          "relationship": "affects",
-          "evidence_url": "https://www.city.shizuoka.lg.jp/s4283/s012233.html",
-          "evidence_urls": [
-            "https://www.city.shizuoka.lg.jp/s4283/s012233.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "滋賀県 / Shiga",
-          "url": "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "added_at": "2026-12-25T17:15:02+00:00",
-      "updated_at": "2026-12-28T20:14:22+00:00"
     },
     {
       "id": "c09c911f92f1bce7",
