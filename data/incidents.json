@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-28T16:14:28+00:00",
-  "total": 2975,
+  "updated_at": "2026-12-28T19:14:35+00:00",
+  "total": 2977,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-28"
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 37
+      "count": 38
     },
     {
       "date": "2026-12-26",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-28",
-      "count": 21
+      "count": 22
     },
     {
       "date": "2026-12-29",
@@ -554,6 +554,39 @@
       "date_basis": "occurrence",
       "added_at": "2026-12-28T10:14:44+00:00",
       "updated_at": "2026-12-28T10:14:44+00:00"
+    },
+    {
+      "id": "5d9a14be96654f38",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京都北区",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "80d671e23ac3bcde",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.kita.lg.jp/children-edu/schools/1018650/1027288.html",
+          "evidence_urls": [
+            "https://www.city.kita.lg.jp/children-edu/schools/1018650/1027288.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "北区 / Kita",
+          "url": "https://www.city.kita.lg.jp/children-edu/schools/1018650/1027288.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "added_at": "2026-12-28T19:14:34+00:00",
+      "updated_at": "2026-12-28T19:14:34+00:00"
     },
     {
       "id": "c1a37b75aaeca700",
@@ -2386,6 +2419,39 @@
       "updated_at": "2026-12-28T10:14:44+00:00"
     },
     {
+      "id": "cdbceb02692c0f45",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東京都",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 220,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122801",
+          "evidence_urls": [
+            "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122801"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "東京都 / Tokyo Metropolitan Government",
+          "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122801"
+        }
+      ],
+      "affected_service": "医療機関に対するPCR検査等の精度管理支援事業",
+      "service_aliases": [],
+      "added_at": "2026-12-28T19:14:34+00:00",
+      "updated_at": "2026-12-28T19:14:34+00:00"
+    },
+    {
       "id": "cf353d39a94b4191",
       "published_at": "2026-12-24T15:00:00+00:00",
       "disclosed_at": null,
@@ -3987,6 +4053,14 @@
       "confidence_score": 50,
       "related": [
         {
+          "incident_id": "5d9a14be96654f38",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.kita.lg.jp/children-edu/schools/1018650/1027288.html",
+          "evidence_urls": [
+            "https://www.city.kita.lg.jp/children-edu/schools/1018650/1027288.html"
+          ]
+        },
+        {
           "incident_id": "648b846d4b79a1fa",
           "relationship": "same_organization",
           "evidence_url": "https://www.techno-edge.net/article/2026/12/25/6168.html",
@@ -4024,7 +4098,7 @@
       "affected_system": null,
       "date_basis": "discovery",
       "added_at": "2026-12-25T17:15:02+00:00",
-      "updated_at": "2026-12-28T16:14:28+00:00"
+      "updated_at": "2026-12-28T19:14:34+00:00"
     },
     {
       "id": "9228806c99ab90ef",
@@ -107151,6 +107225,14 @@
           ]
         },
         {
+          "incident_id": "cdbceb02692c0f45",
+          "relationship": "affects",
+          "evidence_url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122801",
+          "evidence_urls": [
+            "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122801"
+          ]
+        },
+        {
           "incident_id": "d21ece162018ba15",
           "relationship": "affects",
           "evidence_url": "https://news.ksb.co.jp/article/17161553",
@@ -107294,7 +107376,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-28T16:14:28+00:00"
+      "updated_at": "2026-12-28T19:14:34+00:00"
     },
     {
       "id": "4220c745782e4b6d",
