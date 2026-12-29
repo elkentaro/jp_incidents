@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-29T19:14:25+00:00",
-  "total": 3014,
+  "updated_at": "2026-12-29T20:14:38+00:00",
+  "total": 3015,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-29"
@@ -290,7 +290,7 @@
     },
     {
       "date": "2026-12-11",
-      "count": 36
+      "count": 37
     },
     {
       "date": "2026-12-12",
@@ -3476,14 +3476,32 @@
         {
           "name": "伊藤忠食品 / Itochu-Shokuhin",
           "url": "https://www.itochu-shokuhin.com/wp-content/uploads/2026/12/651f39e920121dc09e58e3a16913d801.pdf"
+        },
+        {
+          "name": "伊藤忠食品 / Itochu-Shokuhin",
+          "url": "https://www.itochu-shokuhin.com/wp-content/uploads/2026/12/331b4d1fbdcb015658cc17514c5e0545.pdf"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
-      "affected_service": "冬ギフトキャンペーン(2026 年)",
+      "affected_service": "冬ギフトキャンペーン(2026 年) / 冬ギフトキャンペーン(2025 年)",
       "service_aliases": [],
+      "affected_services": [
+        "冬ギフトキャンペーン(2026 年)",
+        "冬ギフトキャンペーン(2025 年)"
+      ],
+      "service_details": [
+        {
+          "name": "冬ギフトキャンペーン(2026 年)",
+          "aliases": []
+        },
+        {
+          "name": "冬ギフトキャンペーン(2025 年)",
+          "aliases": []
+        }
+      ],
       "added_at": "2026-12-26T08:14:24+00:00",
-      "updated_at": "2026-12-26T08:14:24+00:00"
+      "updated_at": "2026-12-29T20:14:38+00:00"
     },
     {
       "id": "ffa88d95eb09e2fb",
@@ -24668,6 +24686,42 @@
       "updated_at": "2026-12-12T05:22:15+00:00"
     },
     {
+      "id": "ab2f70aca76649b8",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "山梨県中央市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 642,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "b62ba8893b657d44",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02TmdXcGtGMWNlVlJiWlo4Ykg0SGc1aU1VN180dXZUOUc2V1lLc3lGeWNFTTUzTWpKMktmLWNNWFV6RlJrRFBXZm9hYjhHLVlWdFlWWFJYbnJvUHpwX2lnOXFiSzRfT0p5NkppZXVvek9PSEM5QVNN?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMid0FVX3lxTE02TmdXcGtGMWNlVlJiWlo4Ykg0SGc1aU1VN180dXZUOUc2V1lLc3lGeWNFTTUzTWpKMktmLWNNWFV6RlJrRFBXZm9hYjhHLVlWdFlWWFJYbnJvUHpwX2lnOXFiSzRfT0p5NkppZXVvek9PSEM5QVNN?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "山梨県中央市ホームページ",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02TmdXcGtGMWNlVlJiWlo4Ykg0SGc1aU1VN180dXZUOUc2V1lLc3lGeWNFTTUzTWpKMktmLWNNWFV6RlJrRFBXZm9hYjhHLVlWdFlWWFJYbnJvUHpwX2lnOXFiSzRfT0p5NkppZXVvek9PSEM5QVNN?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ふるさと納税",
+      "service_aliases": [],
+      "added_at": "2026-12-29T20:14:38+00:00",
+      "updated_at": "2026-12-29T20:14:38+00:00"
+    },
+    {
       "id": "bc1c172a315b8a2c",
       "published_at": "2026-12-10T15:00:00+00:00",
       "disclosed_at": "2026-12-17T15:00:00+00:00",
@@ -39335,6 +39389,14 @@
           ]
         },
         {
+          "incident_id": "ab2f70aca76649b8",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02TmdXcGtGMWNlVlJiWlo4Ykg0SGc1aU1VN180dXZUOUc2V1lLc3lGeWNFTTUzTWpKMktmLWNNWFV6RlJrRFBXZm9hYjhHLVlWdFlWWFJYbnJvUHpwX2lnOXFiSzRfT0p5NkppZXVvek9PSEM5QVNN?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMid0FVX3lxTE02TmdXcGtGMWNlVlJiWlo4Ykg0SGc1aU1VN180dXZUOUc2V1lLc3lGeWNFTTUzTWpKMktmLWNNWFV6RlJrRFBXZm9hYjhHLVlWdFlWWFJYbnJvUHpwX2lnOXFiSzRfT0p5NkppZXVvek9PSEM5QVNN?oc=5"
+          ]
+        },
+        {
           "incident_id": "ab72af70a498912d",
           "relationship": "affects",
           "evidence_url": "https://www.city.hitoyoshi.lg.jp/toppage/jyuyo/2524740",
@@ -39373,7 +39435,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-01T21:15:58+00:00",
-      "updated_at": "2026-12-23T12:14:53+00:00"
+      "updated_at": "2026-12-29T20:14:38+00:00"
     },
     {
       "id": "ba3e02cdebfa84f8",
