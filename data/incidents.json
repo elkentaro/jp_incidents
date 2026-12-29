@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-29T08:14:35+00:00",
-  "total": 3004,
+  "updated_at": "2026-12-29T09:14:43+00:00",
+  "total": 3006,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-29"
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 42
+      "count": 43
     },
     {
       "date": "2026-12-26",
@@ -2370,6 +2370,49 @@
       ],
       "added_at": "2026-12-26T15:14:36+00:00",
       "updated_at": "2026-12-26T15:14:36+00:00"
+    },
+    {
+      "id": "408ad33e394ae3a5",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "立山町",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kikakuseisakuka/kikakukohogakari/3/2_1/12471.html",
+          "evidence_urls": [
+            "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kikakuseisakuka/kikakukohogakari/3/2_1/12471.html"
+          ]
+        },
+        {
+          "incident_id": "6d11da96173d448e",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kikakuseisakuka/kikakukohogakari/3/2_1/12471.html",
+          "evidence_urls": [
+            "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kikakuseisakuka/kikakukohogakari/3/2_1/12471.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "立山町",
+          "url": "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kikakuseisakuka/kikakukohogakari/3/2_1/12471.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ふるさと納税",
+      "service_aliases": [],
+      "added_at": "2026-12-29T09:14:42+00:00",
+      "updated_at": "2026-12-29T09:14:42+00:00"
     },
     {
       "id": "4a558c575fd515b0",
@@ -108151,6 +108194,14 @@
           ]
         },
         {
+          "incident_id": "408ad33e394ae3a5",
+          "relationship": "affects",
+          "evidence_url": "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kikakuseisakuka/kikakukohogakari/3/2_1/12471.html",
+          "evidence_urls": [
+            "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kikakuseisakuka/kikakukohogakari/3/2_1/12471.html"
+          ]
+        },
+        {
           "incident_id": "41ee5e46723f8a2c",
           "relationship": "affects",
           "evidence_url": "https://www.risktaisaku.com/articles/-/116811",
@@ -108455,7 +108506,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-28T23:14:35+00:00"
+      "updated_at": "2026-12-29T09:14:42+00:00"
     },
     {
       "id": "4220c745782e4b6d",
@@ -113753,6 +113804,14 @@
           "evidence_urls": [
             "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kikakuseisakuka/kikakukohogakari/3/2_1/12351.html"
           ]
+        },
+        {
+          "incident_id": "408ad33e394ae3a5",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kikakuseisakuka/kikakukohogakari/3/2_1/12471.html",
+          "evidence_urls": [
+            "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kikakuseisakuka/kikakukohogakari/3/2_1/12471.html"
+          ]
         }
       ],
       "sources": [
@@ -113762,7 +113821,7 @@
         }
       ],
       "added_at": "2026-10-22T07:38:51+00:00",
-      "updated_at": "2026-10-22T07:38:51+00:00"
+      "updated_at": "2026-12-29T09:14:42+00:00"
     },
     {
       "id": "7d1ab66c3b3e4e78",
@@ -133862,6 +133921,31 @@
       "date_basis": "discovery",
       "added_at": "2026-12-23T05:14:50+00:00",
       "updated_at": "2026-12-27T05:14:45+00:00"
+    },
+    {
+      "id": "f13698781e94db99",
+      "published_at": "2026-09-23T15:00:00+00:00",
+      "disclosed_at": "2026-09-23T15:00:00+00:00",
+      "organization": "アクセルファクター",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 28434,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "PR TIMES",
+          "url": "https://prtimes.com/main/html/rd/p/000000003.000188691.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "added_at": "2026-12-29T09:14:42+00:00",
+      "updated_at": "2026-12-29T09:14:42+00:00"
     },
     {
       "id": "5a79a05b05b2a542",
