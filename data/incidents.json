@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-29T09:14:43+00:00",
-  "total": 3006,
+  "updated_at": "2026-12-29T10:14:39+00:00",
+  "total": 3007,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-29"
@@ -366,7 +366,7 @@
     },
     {
       "date": "2026-12-29",
-      "count": 7
+      "count": 8
     }
   ],
   "incidents": [
@@ -493,6 +493,33 @@
       "service_aliases": [],
       "added_at": "2026-12-29T02:14:40+00:00",
       "updated_at": "2026-12-29T02:14:40+00:00"
+    },
+    {
+      "id": "f79185c8a12cbbc9",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "トレジャー・ファクトリー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1261,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261229504936.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "トレファクONLINE",
+      "service_aliases": [],
+      "added_at": "2026-12-29T10:14:39+00:00",
+      "updated_at": "2026-12-29T10:14:39+00:00"
     },
     {
       "id": "1904ec3463ad1e67",
@@ -840,6 +867,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/99d88ba339960f480e521ee3a52b21cbcb3c5562"
+        },
+        {
+          "name": "朝日新聞",
+          "url": "https://www.asahi.com/articles/ASVDX3ST7VDXUTFL016M.html"
         }
       ],
       "affected_system": null,
@@ -871,7 +902,7 @@
         }
       ],
       "added_at": "2026-12-28T12:14:47+00:00",
-      "updated_at": "2026-12-28T22:14:25+00:00"
+      "updated_at": "2026-12-29T10:14:39+00:00"
     },
     {
       "id": "49866411b7df13a1",
@@ -1305,6 +1336,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/121744"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/a49a50dfb033621686e8df7bb5eddea2bb75d2d1"
         }
       ],
       "affected_system": null,
@@ -1315,7 +1350,7 @@
         "GSS"
       ],
       "added_at": "2026-12-28T16:14:28+00:00",
-      "updated_at": "2026-12-29T03:16:22+00:00"
+      "updated_at": "2026-12-29T10:14:39+00:00"
     },
     {
       "id": "3e1b07b7f4ee8a03",
@@ -2665,6 +2700,10 @@
         {
           "name": "福島市公式ホームページ",
           "url": "https://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121774"
         }
       ],
       "affected_system": null,
@@ -2672,7 +2711,7 @@
       "affected_service": "人工衛星画像を用いた漏水リスク評価業務委託",
       "service_aliases": [],
       "added_at": "2026-12-28T23:14:35+00:00",
-      "updated_at": "2026-12-28T23:14:35+00:00"
+      "updated_at": "2026-12-29T10:14:39+00:00"
     },
     {
       "id": "7752722e7cec8f32",
@@ -3418,6 +3457,68 @@
       "updated_at": "2026-12-27T03:14:43+00:00"
     },
     {
+      "id": "ec09ce1674987fe7",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "インフォマート",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "other"
+      ],
+      "potential_records": 12500,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "e5137c0c72ed6941",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/"
+          ]
+        },
+        {
+          "incident_id": "f21465a208ec881c",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/f4c5133112b98e8fdfe9da59c617d099fc35d7fd"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "F-Portal / V-Manage",
+      "service_aliases": [],
+      "affected_services": [
+        "F-Portal",
+        "V-Manage"
+      ],
+      "service_details": [
+        {
+          "name": "F-Portal",
+          "aliases": []
+        },
+        {
+          "name": "V-Manage",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-25T04:14:43+00:00",
+      "updated_at": "2026-12-29T10:14:39+00:00"
+    },
+    {
       "id": "659eb385d73f1b05",
       "published_at": "2026-12-24T15:00:00+00:00",
       "disclosed_at": null,
@@ -3642,64 +3743,6 @@
       "date_basis": "first_disclosure",
       "added_at": "2026-12-28T20:14:22+00:00",
       "updated_at": "2026-12-28T20:14:22+00:00"
-    },
-    {
-      "id": "ec09ce1674987fe7",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "インフォマート",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "other"
-      ],
-      "potential_records": 12500,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "e5137c0c72ed6941",
-          "relationship": "same_organization",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/"
-          ]
-        },
-        {
-          "incident_id": "f21465a208ec881c",
-          "relationship": "same_organization",
-          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/",
-          "evidence_urls": [
-            "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "合同会社ロケットボーイズ",
-          "url": "https://rocket-boys.co.jp/security-measures-lab/infomart-f-portal-v-manage-cyberattack-data-breach-12500-20261225/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "affected_service": "F-Portal / V-Manage",
-      "service_aliases": [],
-      "affected_services": [
-        "F-Portal",
-        "V-Manage"
-      ],
-      "service_details": [
-        {
-          "name": "F-Portal",
-          "aliases": []
-        },
-        {
-          "name": "V-Manage",
-          "aliases": []
-        }
-      ],
-      "added_at": "2026-12-25T04:14:43+00:00",
-      "updated_at": "2026-12-25T04:14:43+00:00"
     },
     {
       "id": "098fb9fd08b5e813",
