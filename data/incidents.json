@@ -1,17 +1,13 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-29T14:14:42+00:00",
-  "total": 3011,
+  "updated_at": "2026-12-29T15:14:28+00:00",
+  "total": 3013,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-29"
   },
   "daily_counts_90d": [
-    {
-      "date": "2026-10-01",
-      "count": 13
-    },
     {
       "date": "2026-10-02",
       "count": 6
@@ -366,7 +362,11 @@
     },
     {
       "date": "2026-12-29",
-      "count": 10
+      "count": 12
+    },
+    {
+      "date": "2026-12-30",
+      "count": 0
     }
   ],
   "incidents": [
@@ -634,6 +634,71 @@
       "date_basis": "publication",
       "added_at": "2026-12-29T12:14:41+00:00",
       "updated_at": "2026-12-29T12:14:41+00:00"
+    },
+    {
+      "id": "dd5222bea7af2201",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "NTTPCコミュニケーションズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "c5286701125111b4",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "仮想専用サーバー(VPS)サービス",
+      "service_aliases": [],
+      "added_at": "2026-12-29T15:14:28+00:00",
+      "updated_at": "2026-12-29T15:14:28+00:00"
+    },
+    {
+      "id": "ee6c31fc5a98891c",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "シャープ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/64484d3786a6caff557adb0ecaa0c59085371ea0"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "COCORO STORE",
+      "service_aliases": [
+        "ココロストア"
+      ],
+      "added_at": "2026-12-29T15:14:28+00:00",
+      "updated_at": "2026-12-29T15:14:28+00:00"
     },
     {
       "id": "31e7a94208ffd522",
@@ -13329,7 +13394,8 @@
       "organization": "東邦ガス",
       "incident_type": "data leak",
       "incident_categories": [
-        "data leak"
+        "data leak",
+        "unauthorized access"
       ],
       "potential_records": 261,
       "confidence": "high",
@@ -13369,6 +13435,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/7e64d77de0cebfd5b09c66d45b267c5312a7f96a"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFD282H10Y6A221C2000000/"
         }
       ],
       "affected_system": null,
@@ -13390,7 +13460,7 @@
         }
       ],
       "added_at": "2026-12-28T06:14:59+00:00",
-      "updated_at": "2026-12-28T20:14:22+00:00"
+      "updated_at": "2026-12-29T15:14:28+00:00"
     },
     {
       "id": "f28129ec94668f11",
@@ -90269,6 +90339,14 @@
           "evidence_urls": [
             "https://rocket-boys.co.jp/security-measures-lab/nttpc_cuenote_fc_email_data_leak_60929_20261104/"
           ]
+        },
+        {
+          "incident_id": "dd5222bea7af2201",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/",
+          "evidence_urls": [
+            "https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/"
+          ]
         }
       ],
       "sources": [
@@ -90282,7 +90360,7 @@
         }
       ],
       "added_at": "2026-11-04T13:16:52+00:00",
-      "updated_at": "2026-11-27T13:17:14+00:00"
+      "updated_at": "2026-12-29T15:14:28+00:00"
     },
     {
       "id": "dc9c96985afbdb4a",
