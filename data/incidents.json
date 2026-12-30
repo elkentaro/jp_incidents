@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-30T17:15:03+00:00",
-  "total": 3031,
+  "updated_at": "2026-12-30T18:14:41+00:00",
+  "total": 3034,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-30"
@@ -290,7 +290,7 @@
     },
     {
       "date": "2026-12-12",
-      "count": 23
+      "count": 24
     },
     {
       "date": "2026-12-13",
@@ -358,11 +358,11 @@
     },
     {
       "date": "2026-12-29",
-      "count": 15
+      "count": 16
     },
     {
       "date": "2026-12-30",
-      "count": 4
+      "count": 5
     },
     {
       "date": "2026-12-31",
@@ -370,6 +370,37 @@
     }
   ],
   "incidents": [
+    {
+      "id": "1bdee4a278cb5188",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "マツダ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 10831,
+      "confidence": "high",
+      "confidence_score": 80,
+      "related": [],
+      "sources": [
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261230505055.pdf"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/51a145b7669fd436fbc915e69209e0b6b71d7dfa"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "認証システム",
+      "service_aliases": [],
+      "added_at": "2026-12-30T18:14:41+00:00",
+      "updated_at": "2026-12-30T18:14:41+00:00"
+    },
     {
       "id": "1ddf88cd9c668a5f",
       "published_at": "2026-12-29T15:00:00+00:00",
@@ -489,6 +520,42 @@
       "service_aliases": [],
       "added_at": "2026-12-30T11:14:22+00:00",
       "updated_at": "2026-12-30T11:14:22+00:00"
+    },
+    {
+      "id": "1c454e6c52c59450",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "深川市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 13079,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "b62ba8893b657d44",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.city.fukagawa.lg.jp/cms/section/shokoro/ju279l0000000fpu.html",
+          "evidence_urls": [
+            "https://www.city.fukagawa.lg.jp/cms/section/shokoro/ju279l0000000fpu.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.city.fukagawa.lg.jp/cms/section/shokoro/ju279l0000000fpu.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ふるさと納税",
+      "service_aliases": [],
+      "added_at": "2026-12-30T18:14:41+00:00",
+      "updated_at": "2026-12-30T18:14:41+00:00"
     },
     {
       "id": "4ec28825e6494550",
@@ -695,14 +762,32 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261229504936.pdf"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC293GA0Z21C26A2000000/"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
-      "affected_service": "トレファクONLINE",
+      "affected_service": "トレファクONLINE / TREFAC FASHION",
       "service_aliases": [],
+      "affected_services": [
+        "トレファクONLINE",
+        "TREFAC FASHION"
+      ],
+      "service_details": [
+        {
+          "name": "トレファクONLINE",
+          "aliases": []
+        },
+        {
+          "name": "TREFAC FASHION",
+          "aliases": []
+        }
+      ],
       "added_at": "2026-12-29T10:14:39+00:00",
-      "updated_at": "2026-12-29T13:14:32+00:00"
+      "updated_at": "2026-12-30T18:14:41+00:00"
     },
     {
       "id": "1904ec3463ad1e67",
@@ -1422,7 +1507,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "ec9562b3fe70830e",
+          "relationship": "affects",
+          "evidence_url": "https://japan.cnet.com/article/35257128/",
+          "evidence_urls": [
+            "https://japan.cnet.com/article/35257128/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "www.multisoup.co.jp",
@@ -1432,7 +1526,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-29T06:14:42+00:00",
-      "updated_at": "2026-12-29T06:14:42+00:00"
+      "updated_at": "2026-12-30T18:14:41+00:00"
     },
     {
       "id": "c1a37b75aaeca700",
@@ -1787,6 +1881,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "a1fff74a7c7e7099",
+          "relationship": "affected_by",
+          "evidence_url": "https://japan.cnet.com/article/35257128/",
+          "evidence_urls": [
+            "https://japan.cnet.com/article/35257128/"
+          ]
+        },
+        {
           "incident_id": "b745216eae0cf35e",
           "relationship": "same_organization",
           "evidence_url": "https://www.nikkei.com/article/DGXZQOUC283IU0Y6A221C2000000/",
@@ -1803,12 +1905,16 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC283IU0Y6A221C2000000/"
+        },
+        {
+          "name": "CNET Japan",
+          "url": "https://japan.cnet.com/article/35257128/"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-28T12:14:47+00:00",
-      "updated_at": "2026-12-29T04:14:24+00:00"
+      "updated_at": "2026-12-30T18:14:41+00:00"
     },
     {
       "id": "2421bbe5564cef23",
@@ -23167,6 +23273,33 @@
       "updated_at": "2026-12-24T01:15:15+00:00"
     },
     {
+      "id": "d1559bd0322a669b",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "バリューブックス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 66587,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.valuebooks.jp",
+          "url": "https://www.valuebooks.jp/notice/20261230"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "販売管理に関わる業務システム",
+      "service_aliases": [],
+      "added_at": "2026-12-30T18:14:41+00:00",
+      "updated_at": "2026-12-30T18:14:41+00:00"
+    },
+    {
       "id": "e97ae1b54aef8267",
       "published_at": "2026-12-11T15:00:00+00:00",
       "disclosed_at": null,
@@ -39813,6 +39946,14 @@
           ]
         },
         {
+          "incident_id": "1c454e6c52c59450",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.fukagawa.lg.jp/cms/section/shokoro/ju279l0000000fpu.html",
+          "evidence_urls": [
+            "https://www.city.fukagawa.lg.jp/cms/section/shokoro/ju279l0000000fpu.html"
+          ]
+        },
+        {
           "incident_id": "6a416291c83ffd5d",
           "relationship": "affects",
           "evidence_url": "https://news.yahoo.co.jp/articles/b8457a49d2ee4fe93322d4699e7a62f923beb27b",
@@ -39887,7 +40028,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-01T21:15:58+00:00",
-      "updated_at": "2026-12-29T21:14:38+00:00"
+      "updated_at": "2026-12-30T18:14:41+00:00"
     },
     {
       "id": "ba3e02cdebfa84f8",
@@ -135526,6 +135667,10 @@
         {
           "name": "日本取引所グループ TDnet / JPX TDnet",
           "url": "https://www.release.tdnet.info/inbs/140120261229504883.pdf"
+        },
+        {
+          "name": "news.yahoo.co.jp",
+          "url": "https://news.yahoo.co.jp/articles/5ecfd41118b238075fd69cca91f67dc4a04e635a"
         }
       ],
       "affected_system": null,
@@ -135547,7 +135692,7 @@
         }
       ],
       "added_at": "2026-12-30T02:14:49+00:00",
-      "updated_at": "2026-12-30T13:14:31+00:00"
+      "updated_at": "2026-12-30T18:14:41+00:00"
     },
     {
       "id": "46c5cc05d4df089a",
