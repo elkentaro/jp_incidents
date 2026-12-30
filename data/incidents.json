@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-30T19:15:05+00:00",
-  "total": 3034,
+  "updated_at": "2026-12-30T20:14:43+00:00",
+  "total": 3037,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-30"
@@ -322,7 +322,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 10
+      "count": 11
     },
     {
       "date": "2026-12-21",
@@ -358,11 +358,11 @@
     },
     {
       "date": "2026-12-29",
-      "count": 16
+      "count": 17
     },
     {
       "date": "2026-12-30",
-      "count": 5
+      "count": 6
     },
     {
       "date": "2026-12-31",
@@ -414,6 +414,37 @@
       "updated_at": "2026-12-30T19:15:05+00:00"
     },
     {
+      "id": "d7bca56771ae0de7",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ベル少額短期保険",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 96000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.bell-shotan.co.jp",
+          "url": "https://www.bell-shotan.co.jp/wp/wp-content/uploads/2026/12/pressrelease_20261230.pdf"
+        },
+        {
+          "name": "株式会社鎌倉新書",
+          "url": "https://www.release.tdnet.info/inbs/140120261230505050.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "Web申込サイト",
+      "service_aliases": [],
+      "added_at": "2026-12-30T20:14:43+00:00",
+      "updated_at": "2026-12-30T20:14:43+00:00"
+    },
+    {
       "id": "1ddf88cd9c668a5f",
       "published_at": "2026-12-29T15:00:00+00:00",
       "disclosed_at": null,
@@ -461,6 +492,18 @@
         {
           "name": "神戸新聞",
           "url": "https://www.kobe-np.co.jp/news/society/202612/0021186565.shtml"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56Mzl0blBPRW9QV2ZiX3hLRDBPdjgydlNHTTRqMk50TUN2SDdHMzB6VG93UW5qYVpTQUxnYzVTYnI0RFlOVVlrMTJYX3V1dHpjaU9TcFljaEp5dEpoTW1UWXRlWkw3YUlVbW9NM2gxMzFZMFNzVVdLdzNZUE5GUHM?oc=5"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lc1FnNXY0ZjhCaGJMeDZ6eEpnOWtJRjdfTVJsX2JUT0ZmZnh2YjFzTVhpRzBkdWQ1RjM1VTg1N095eU13ZHRkTHdzakczZzlZVF9Sa0NaRE9vLTJUNUFvdEh4Y2lIeUh5TEs5ZWVvRkVqRERmQUtlV0dPUWY2ZlU?oc=5"
+        },
+        {
+          "name": "47NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02a05mcmdfQzk4MkNrb0REMnFrTFlVWEVfeVJKOGhIb3c3WjBES2JVQVZSXzVGZUhibmpwdGxzNjctczdxbVBGcHZCaw?oc=5"
         }
       ],
       "affected_system": null,
@@ -468,7 +511,7 @@
       "affected_service": "非常時の情報共有システム",
       "service_aliases": [],
       "added_at": "2026-12-30T09:14:54+00:00",
-      "updated_at": "2026-12-30T10:14:29+00:00"
+      "updated_at": "2026-12-30T20:14:43+00:00"
     },
     {
       "id": "48bc07db93dbb56a",
@@ -568,6 +611,41 @@
       "service_aliases": [],
       "added_at": "2026-12-30T18:14:41+00:00",
       "updated_at": "2026-12-30T18:14:41+00:00"
+    },
+    {
+      "id": "40365e7a3d580dd0",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "サーモス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 78,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "bbc81464b3c50621",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.thermos.jp/info/detail/20261229120053.html",
+          "evidence_urls": [
+            "https://www.thermos.jp/info/detail/20261229120053.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.thermos.jp",
+          "url": "https://www.thermos.jp/info/detail/20261229120053.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "サーモス ぬくもり感じるお買い物キャンペーン",
+      "service_aliases": [],
+      "added_at": "2026-12-30T20:14:43+00:00",
+      "updated_at": "2026-12-30T20:14:43+00:00"
     },
     {
       "id": "4ec28825e6494550",
@@ -689,6 +767,66 @@
       "date_basis": "publication",
       "added_at": "2026-12-30T02:14:49+00:00",
       "updated_at": "2026-12-30T02:14:49+00:00"
+    },
+    {
+      "id": "9fdf0088e9ada236",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": "2026-12-28T15:00:00+00:00",
+      "organization": "小学館",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2280000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "bd2d832f478781fb",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.shogakukan.co.jp",
+          "url": "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5"
+        },
+        {
+          "name": "朝日新聞",
+          "url": "https://www.asahi.com/articles/ASVDY4DV1VDYUCVL019M.html"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261229de99318"
+        },
+        {
+          "name": "TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3190103?display=1"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/6222c4f3ab2dc7a4292795be8fe48cdf8eb4a888"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121796"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "小学館ID",
+      "service_aliases": [],
+      "added_at": "2026-12-30T09:14:54+00:00",
+      "updated_at": "2026-12-30T20:14:43+00:00"
     },
     {
       "id": "d98785a77e7d7cd6",
@@ -824,62 +962,6 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-28T20:14:22+00:00",
       "updated_at": "2026-12-28T20:14:22+00:00"
-    },
-    {
-      "id": "9fdf0088e9ada236",
-      "published_at": "2026-12-28T15:00:00+00:00",
-      "disclosed_at": "2026-12-28T15:00:00+00:00",
-      "organization": "小学館",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 2280000,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "bd2d832f478781fb",
-          "relationship": "same_organization",
-          "evidence_url": "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5"
-        },
-        {
-          "name": "朝日新聞",
-          "url": "https://www.asahi.com/articles/ASVDY4DV1VDYUCVL019M.html"
-        },
-        {
-          "name": "NHKニュース",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261229de99318"
-        },
-        {
-          "name": "TBS NEWS DIG",
-          "url": "https://newsdig.tbs.co.jp/articles/-/3190103?display=1"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/6222c4f3ab2dc7a4292795be8fe48cdf8eb4a888"
-        },
-        {
-          "name": "Cybersecurity.jp",
-          "url": "https://cybersecurity-jp.com/news/121796"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "affected_service": "小学館ID",
-      "service_aliases": [],
-      "added_at": "2026-12-30T09:14:54+00:00",
-      "updated_at": "2026-12-30T11:14:22+00:00"
     },
     {
       "id": "c5a6ea7a294850d4",
@@ -9203,6 +9285,14 @@
           ]
         },
         {
+          "incident_id": "40365e7a3d580dd0",
+          "relationship": "affects",
+          "evidence_url": "https://www.thermos.jp/info/detail/20261229120053.html",
+          "evidence_urls": [
+            "https://www.thermos.jp/info/detail/20261229120053.html"
+          ]
+        },
+        {
           "incident_id": "4a558c575fd515b0",
           "relationship": "affects",
           "evidence_url": "https://www.dcm-hldgs.co.jp/grp/news/news_file/file/20261225news.pdf",
@@ -9307,7 +9397,7 @@
       "affected_service": "キャンペーンシステム",
       "service_aliases": [],
       "added_at": "2026-12-21T21:14:37+00:00",
-      "updated_at": "2026-12-30T02:14:49+00:00"
+      "updated_at": "2026-12-30T20:14:43+00:00"
     },
     {
       "id": "cff32f937b273430",
@@ -10644,6 +10734,40 @@
       "updated_at": "2026-12-22T00:14:37+00:00"
     },
     {
+      "id": "1a2aac8076c2123b",
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日立製作所",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 4711,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "a45c31a1957a9c4b",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.hitachi.com/ja-jp/information/articles/2026/1229/",
+          "evidence_urls": [
+            "https://www.hitachi.com/ja-jp/information/articles/2026/1229/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.hitachi.com",
+          "url": "https://www.hitachi.com/ja-jp/information/articles/2026/1229/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-30T20:14:43+00:00",
+      "updated_at": "2026-12-30T20:14:43+00:00"
+    },
+    {
       "id": "2e7fd41a01a557cc",
       "published_at": "2026-12-19T15:00:00+00:00",
       "disclosed_at": null,
@@ -10792,6 +10916,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "1a2aac8076c2123b",
+          "relationship": "affects",
+          "evidence_url": "https://www.hitachi.com/ja-jp/information/articles/2026/1229/",
+          "evidence_urls": [
+            "https://www.hitachi.com/ja-jp/information/articles/2026/1229/"
+          ]
+        },
+        {
           "incident_id": "1aa0b03eea2dae1e",
           "relationship": "affects",
           "evidence_url": "https://www.nichiigakkan.co.jp/topics/assets/4c44ff3f37033628e0847faf463b171e942ed480.pdf",
@@ -10840,6 +10972,10 @@
         {
           "name": "satimo list",
           "url": "https://talentx.co.jp/news/info/n261222"
+        },
+        {
+          "name": "www.hitachi.com",
+          "url": "https://www.hitachi.com/ja-jp/information/articles/2026/1229/"
         }
       ],
       "affected_system": null,
@@ -10847,7 +10983,7 @@
       "affected_service": "MyTalent CRM",
       "service_aliases": [],
       "added_at": "2026-12-21T22:14:23+00:00",
-      "updated_at": "2026-12-30T02:14:49+00:00"
+      "updated_at": "2026-12-30T20:14:43+00:00"
     },
     {
       "id": "a705bf7b351154dd",
