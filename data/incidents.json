@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-30T07:14:45+00:00",
-  "total": 3021,
+  "updated_at": "2026-12-30T09:14:54+00:00",
+  "total": 3023,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-29"
+    "end": "2026-12-30"
   },
   "daily_counts_90d": [
     {
@@ -362,14 +362,41 @@
     },
     {
       "date": "2026-12-29",
-      "count": 14
+      "count": 15
     },
     {
       "date": "2026-12-30",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "3049e433973ae51a",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "本州四国連絡高速道路会社",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 192,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/ebae47439252a6b7871b87afd48c16430465310d"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "非常時の情報共有システム",
+      "service_aliases": [],
+      "added_at": "2026-12-30T09:14:54+00:00",
+      "updated_at": "2026-12-30T09:14:54+00:00"
+    },
     {
       "id": "4ec28825e6494550",
       "published_at": "2026-12-28T15:00:00+00:00",
@@ -583,6 +610,42 @@
       "updated_at": "2026-12-28T20:14:22+00:00"
     },
     {
+      "id": "9fdf0088e9ada236",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": "2026-12-28T15:00:00+00:00",
+      "organization": "小学館",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2280000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "bd2d832f478781fb",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "小学館ID",
+      "service_aliases": [],
+      "added_at": "2026-12-30T09:14:54+00:00",
+      "updated_at": "2026-12-30T09:14:54+00:00"
+    },
+    {
       "id": "ac6d68c7426cbae6",
       "published_at": "2026-12-28T15:00:00+00:00",
       "disclosed_at": null,
@@ -773,6 +836,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUF292O30Z21C26A2000000/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/e794af2b2de85d5ad04f9d03128e63fb2200e4ad"
         }
       ],
       "affected_system": null,
@@ -782,7 +849,7 @@
         "ココロストア"
       ],
       "added_at": "2026-12-29T15:14:28+00:00",
-      "updated_at": "2026-12-30T05:14:35+00:00"
+      "updated_at": "2026-12-30T09:14:54+00:00"
     },
     {
       "id": "31e7a94208ffd522",
@@ -6661,6 +6728,10 @@
         {
           "name": "村田製作所 / Murata Manufacturing",
           "url": "https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1229"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF301CW0Q6A231C2000000/"
         }
       ],
       "affected_system": null,
@@ -6668,7 +6739,7 @@
       "affected_service": "my Murata",
       "service_aliases": [],
       "added_at": "2026-12-29T08:14:35+00:00",
-      "updated_at": "2026-12-29T08:14:35+00:00"
+      "updated_at": "2026-12-30T09:14:54+00:00"
     },
     {
       "id": "d257a4679b905f74",
@@ -12919,6 +12990,10 @@
           "url": "https://www.ymfg.co.jp/news/info20261225-1/"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.ymfg.co.jp/news/info20261228-3/"
+        },
+        {
           "name": "47NEWS",
           "url": "https://www.47news.jp/15394790.html"
         },
@@ -12942,7 +13017,7 @@
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-18T09:19:49+00:00",
-      "updated_at": "2026-12-27T02:20:26+00:00"
+      "updated_at": "2026-12-30T09:14:54+00:00"
     },
     {
       "id": "b27344ebe52f5e5e",
@@ -88885,6 +88960,14 @@
           ]
         },
         {
+          "incident_id": "9fdf0088e9ada236",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5"
+          ]
+        },
+        {
           "incident_id": "e0bf7f8e71d6ba85",
           "relationship": "affected_by",
           "evidence_url": "https://www.sankei.com/article/20261109-PCPIAMPU2FAVDP4KDNYRKCOA6U/",
@@ -88921,7 +89004,7 @@
         }
       ],
       "added_at": "2026-11-08T15:16:16+00:00",
-      "updated_at": "2026-11-12T08:18:15+00:00"
+      "updated_at": "2026-12-30T09:14:54+00:00"
     },
     {
       "id": "c0fbbb0ab3173161",
