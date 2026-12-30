@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-30T20:14:43+00:00",
-  "total": 3037,
+  "updated_at": "2026-12-30T21:14:34+00:00",
+  "total": 3039,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-30"
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 45
+      "count": 46
     },
     {
       "date": "2026-12-26",
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-28",
-      "count": 30
+      "count": 31
     },
     {
       "date": "2026-12-29",
@@ -1377,6 +1377,40 @@
       "service_aliases": [],
       "added_at": "2026-12-28T07:14:41+00:00",
       "updated_at": "2026-12-28T07:14:41+00:00"
+    },
+    {
+      "id": "333135568dddb063",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社りらく",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 15432,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "7a31281ecb6d0909",
+          "relationship": "same_organization",
+          "evidence_url": "https://relxle.com/usr/news/detail/8296",
+          "evidence_urls": [
+            "https://relxle.com/usr/news/detail/8296"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "relxle.com",
+          "url": "https://relxle.com/usr/news/detail/8296"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-30T21:14:34+00:00",
+      "updated_at": "2026-12-30T21:14:34+00:00"
     },
     {
       "id": "3b47de8e1a7c4c37",
@@ -3385,6 +3419,10 @@
         {
           "name": "時事通信ニュース",
           "url": "https://sp.m.jiji.com/article/show/3939784?free=1"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/5c744d137af4c8d4caae42f7caa94bd1a197e767"
         }
       ],
       "affected_system": null,
@@ -3392,7 +3430,7 @@
       "affected_service": "競技運営システム",
       "service_aliases": [],
       "added_at": "2026-12-25T02:14:49+00:00",
-      "updated_at": "2026-12-27T18:14:47+00:00"
+      "updated_at": "2026-12-30T21:14:34+00:00"
     },
     {
       "id": "6b34518d108a65e4",
@@ -4001,6 +4039,47 @@
       "service_aliases": [],
       "added_at": "2026-12-25T18:14:46+00:00",
       "updated_at": "2026-12-28T13:15:22+00:00"
+    },
+    {
+      "id": "d7177724316d6535",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "アニコム損害保険",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 510,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.anicom-sompo.co.jp",
+          "url": "https://www.anicom-sompo.co.jp/news-release/2026/20261228/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "マイページ / 契約有効性確認システム",
+      "service_aliases": [],
+      "affected_services": [
+        "マイページ",
+        "契約有効性確認システム"
+      ],
+      "service_details": [
+        {
+          "name": "マイページ",
+          "aliases": []
+        },
+        {
+          "name": "契約有効性確認システム",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-30T21:14:34+00:00",
+      "updated_at": "2026-12-30T21:14:34+00:00"
     },
     {
       "id": "f06f52b1c168a2df",
@@ -32051,6 +32130,14 @@
       "confidence_score": 30,
       "related": [
         {
+          "incident_id": "333135568dddb063",
+          "relationship": "same_organization",
+          "evidence_url": "https://relxle.com/usr/news/detail/8296",
+          "evidence_urls": [
+            "https://relxle.com/usr/news/detail/8296"
+          ]
+        },
+        {
           "incident_id": "e9ceeecacd3ab400",
           "relationship": "affected_by",
           "evidence_url": "https://relxle.com/usr/news/detail/8248",
@@ -32068,7 +32155,7 @@
       "affected_service": "リマインドメール",
       "service_aliases": [],
       "added_at": "2026-12-22T00:14:37+00:00",
-      "updated_at": "2026-12-22T00:14:37+00:00"
+      "updated_at": "2026-12-30T21:14:34+00:00"
     },
     {
       "id": "b0b612de0adf310c",
