@@ -1,17 +1,13 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-30T13:14:31+00:00",
-  "total": 3030,
+  "updated_at": "2026-12-30T15:14:46+00:00",
+  "total": 3031,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-30"
   },
   "daily_counts_90d": [
-    {
-      "date": "2026-10-02",
-      "count": 6
-    },
     {
       "date": "2026-10-03",
       "count": 4
@@ -346,7 +342,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 44
+      "count": 45
     },
     {
       "date": "2026-12-26",
@@ -367,6 +363,10 @@
     {
       "date": "2026-12-30",
       "count": 4
+    },
+    {
+      "date": "2026-12-31",
+      "count": 0
     }
   ],
   "incidents": [
@@ -3185,6 +3185,42 @@
       "service_aliases": [],
       "added_at": "2026-12-25T02:14:49+00:00",
       "updated_at": "2026-12-27T18:14:47+00:00"
+    },
+    {
+      "id": "6b34518d108a65e4",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社ラストワンマイル",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 31098,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://lomgrp.co.jp/wp-content/uploads/2026/12/Informationleak_261228.pdf",
+          "evidence_urls": [
+            "https://lomgrp.co.jp/wp-content/uploads/2026/12/Informationleak_261228.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://lomgrp.co.jp/wp-content/uploads/2026/12/Informationleak_261228.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "まるっとウォーター",
+      "service_aliases": [],
+      "added_at": "2026-12-30T15:14:46+00:00",
+      "updated_at": "2026-12-30T15:14:46+00:00"
     },
     {
       "id": "703e32e89d673eea",
@@ -109218,6 +109254,14 @@
           ]
         },
         {
+          "incident_id": "6b34518d108a65e4",
+          "relationship": "affects",
+          "evidence_url": "https://lomgrp.co.jp/wp-content/uploads/2026/12/Informationleak_261228.pdf",
+          "evidence_urls": [
+            "https://lomgrp.co.jp/wp-content/uploads/2026/12/Informationleak_261228.pdf"
+          ]
+        },
+        {
           "incident_id": "6fca4541d57d1ec1",
           "relationship": "affects",
           "evidence_url": "https://www.yakult-swallows.co.jp/news/detail/32809",
@@ -109498,7 +109542,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-30T11:14:22+00:00"
+      "updated_at": "2026-12-30T15:14:46+00:00"
     },
     {
       "id": "4220c745782e4b6d",
