@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-30T10:14:29+00:00",
-  "total": 3024,
+  "updated_at": "2026-12-30T11:14:22+00:00",
+  "total": 3029,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-30"
@@ -150,7 +150,7 @@
     },
     {
       "date": "2026-11-06",
-      "count": 56
+      "count": 58
     },
     {
       "date": "2026-11-07",
@@ -166,7 +166,7 @@
     },
     {
       "date": "2026-11-10",
-      "count": 61
+      "count": 62
     },
     {
       "date": "2026-11-11",
@@ -366,10 +366,36 @@
     },
     {
       "date": "2026-12-30",
-      "count": 1
+      "count": 3
     }
   ],
   "incidents": [
+    {
+      "id": "1ddf88cd9c668a5f",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "朝日新聞社",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.asahi.com",
+          "url": "https://www.asahi.com/corporate/info/17172211"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "朝日新聞デジタル版の記事検索などを行うシステム",
+      "service_aliases": [],
+      "added_at": "2026-12-30T11:14:22+00:00",
+      "updated_at": "2026-12-30T11:14:22+00:00"
+    },
     {
       "id": "3049e433973ae51a",
       "published_at": "2026-12-29T15:00:00+00:00",
@@ -400,6 +426,42 @@
       "service_aliases": [],
       "added_at": "2026-12-30T09:14:54+00:00",
       "updated_at": "2026-12-30T10:14:29+00:00"
+    },
+    {
+      "id": "6fca4541d57d1ec1",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ヤクルト球団",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "3b4432bc847a1336",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.yakult-swallows.co.jp/news/detail/32809",
+          "evidence_urls": [
+            "https://www.yakult-swallows.co.jp/news/detail/32809"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.yakult-swallows.co.jp/news/detail/32809"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ファンクラブ「Swallows CREW」のポイント交換(WEB)アイテムの配送",
+      "service_aliases": [],
+      "added_at": "2026-12-30T11:14:22+00:00",
+      "updated_at": "2026-12-30T11:14:22+00:00"
     },
     {
       "id": "4ec28825e6494550",
@@ -435,6 +497,32 @@
       "service_aliases": [],
       "added_at": "2026-12-28T22:14:25+00:00",
       "updated_at": "2026-12-29T06:14:42+00:00"
+    },
+    {
+      "id": "4ee2cde0cf16bb9e",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "知多メディアスネットワーク",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.medias.co.jp",
+          "url": "https://www.medias.co.jp/index.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "当社ホームページ",
+      "service_aliases": [],
+      "added_at": "2026-12-30T11:14:22+00:00",
+      "updated_at": "2026-12-30T11:14:22+00:00"
     },
     {
       "id": "5ab4f41cd3ca229b",
@@ -640,30 +728,7 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "first_disclosure",
-      "affected_service": "小学館ID",
-      "service_aliases": [],
-      "added_at": "2026-12-30T09:14:54+00:00",
-      "updated_at": "2026-12-30T09:14:54+00:00"
-    },
-    {
-      "id": "ac6d68c7426cbae6",
-      "published_at": "2026-12-28T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "小学館",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 2280000,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
+        },
         {
           "name": "朝日新聞",
           "url": "https://www.asahi.com/articles/ASVDY4DV1VDYUCVL019M.html"
@@ -683,18 +748,14 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/121796"
-        },
-        {
-          "name": "47NEWS",
-          "url": "https://www.47news.jp/15451462.html"
         }
       ],
       "affected_system": null,
-      "date_basis": "publication",
+      "date_basis": "first_disclosure",
       "affected_service": "小学館ID",
       "service_aliases": [],
-      "added_at": "2026-12-29T16:14:31+00:00",
-      "updated_at": "2026-12-30T00:14:42+00:00"
+      "added_at": "2026-12-30T09:14:54+00:00",
+      "updated_at": "2026-12-30T11:14:22+00:00"
     },
     {
       "id": "c5a6ea7a294850d4",
@@ -809,6 +870,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/"
+        },
+        {
+          "name": "www.nttpc.co.jp",
+          "url": "https://www.nttpc.co.jp/press/info/2026/12/202612291000.html"
         }
       ],
       "affected_system": null,
@@ -816,7 +881,7 @@
       "affected_service": "仮想専用サーバー(VPS)サービス",
       "service_aliases": [],
       "added_at": "2026-12-29T15:14:28+00:00",
-      "updated_at": "2026-12-29T15:14:28+00:00"
+      "updated_at": "2026-12-30T11:14:22+00:00"
     },
     {
       "id": "ee6c31fc5a98891c",
@@ -2256,6 +2321,10 @@
         {
           "name": "ビジネス+IT",
           "url": "https://www.sbbit.jp/article/cont1/189738"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.jrs.co.jp/news/info/6319/"
         }
       ],
       "affected_system": null,
@@ -2263,7 +2332,7 @@
       "affected_service": "らく通",
       "service_aliases": [],
       "added_at": "2026-12-28T03:14:37+00:00",
-      "updated_at": "2026-12-29T03:16:22+00:00"
+      "updated_at": "2026-12-30T11:14:22+00:00"
     },
     {
       "id": "d3f866aa2b2d4ea0",
@@ -75049,6 +75118,29 @@
       "updated_at": "2026-11-21T00:16:43+00:00"
     },
     {
+      "id": "f1a3d653b6d71e7a",
+      "published_at": "2026-11-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "PKSHA Technology",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.pkshatech.com",
+          "url": "https://www.pkshatech.com/news/20261204/"
+        }
+      ],
+      "upstream_status": "outside_japan",
+      "added_at": "2026-12-30T11:14:22+00:00",
+      "updated_at": "2026-12-30T11:14:22+00:00"
+    },
+    {
       "id": "0725fe914c798f25",
       "published_at": "2026-11-08T15:00:00+00:00",
       "disclosed_at": null,
@@ -80363,6 +80455,38 @@
       "updated_at": "2026-11-12T07:15:39+00:00"
     },
     {
+      "id": "112523046cf3a848",
+      "published_at": "2026-11-05T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ソフマップ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 110798,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "779f43a06703e4f8",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.sofmap.com/contents/?id=info&sid=261229",
+          "evidence_urls": [
+            "https://www.sofmap.com/contents/?id=info&sid=261229"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.sofmap.com",
+          "url": "https://www.sofmap.com/contents/?id=info&sid=261229"
+        }
+      ],
+      "added_at": "2026-12-30T11:14:22+00:00",
+      "updated_at": "2026-12-30T11:14:22+00:00"
+    },
+    {
       "id": "370d932c88ef3790",
       "published_at": "2026-11-05T15:00:00+00:00",
       "disclosed_at": null,
@@ -80464,6 +80588,38 @@
       ],
       "added_at": "2026-11-08T15:16:16+00:00",
       "updated_at": "2026-11-08T15:16:16+00:00"
+    },
+    {
+      "id": "779f43a06703e4f8",
+      "published_at": "2026-11-05T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社PKSHA Technology",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "112523046cf3a848",
+          "relationship": "affects",
+          "evidence_url": "https://www.sofmap.com/contents/?id=info&sid=261229",
+          "evidence_urls": [
+            "https://www.sofmap.com/contents/?id=info&sid=261229"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.sofmap.com",
+          "url": "https://www.sofmap.com/contents/?id=info&sid=261229"
+        }
+      ],
+      "added_at": "2026-12-30T11:14:22+00:00",
+      "updated_at": "2026-12-30T11:14:22+00:00"
     },
     {
       "id": "7e9f2251a4fe0a24",
@@ -109035,6 +109191,14 @@
           ]
         },
         {
+          "incident_id": "6fca4541d57d1ec1",
+          "relationship": "affects",
+          "evidence_url": "https://www.yakult-swallows.co.jp/news/detail/32809",
+          "evidence_urls": [
+            "https://www.yakult-swallows.co.jp/news/detail/32809"
+          ]
+        },
+        {
           "incident_id": "761de35f2c92e12b",
           "relationship": "affects",
           "evidence_url": "https://www.tfm.co.jp/company/about/ir/news/108110",
@@ -109307,7 +109471,7 @@
       "affected_service": "お荷物問い合わせサービス",
       "service_aliases": [],
       "added_at": "2026-10-22T10:24:30+00:00",
-      "updated_at": "2026-12-29T12:14:41+00:00"
+      "updated_at": "2026-12-30T11:14:22+00:00"
     },
     {
       "id": "4220c745782e4b6d",
@@ -138152,6 +138316,7 @@
     "4530acbcc7cb8917": "113605e06e674ff7",
     "a324b3d1ed4eaf96": "0891f7e19e0f133d",
     "792c9e594566f60a": "aa9bc3fcfc85d71d",
-    "4ee8c71598dba9e8": "4ec28825e6494550"
+    "4ee8c71598dba9e8": "4ec28825e6494550",
+    "ac6d68c7426cbae6": "9fdf0088e9ada236"
   }
 }
