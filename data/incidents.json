@@ -1,17 +1,13 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-31T09:14:24+00:00",
-  "total": 3048,
+  "updated_at": "2026-12-31T15:14:48+00:00",
+  "total": 3052,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-30"
   },
   "daily_counts_90d": [
-    {
-      "date": "2026-10-03",
-      "count": 4
-    },
     {
       "date": "2026-10-04",
       "count": 1
@@ -306,7 +302,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 43
+      "count": 44
     },
     {
       "date": "2026-12-17",
@@ -358,7 +354,7 @@
     },
     {
       "date": "2026-12-29",
-      "count": 20
+      "count": 23
     },
     {
       "date": "2026-12-30",
@@ -366,6 +362,10 @@
     },
     {
       "date": "2026-12-31",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
       "count": 0
     }
   ],
@@ -741,6 +741,42 @@
       "service_aliases": [],
       "added_at": "2026-12-31T03:14:50+00:00",
       "updated_at": "2026-12-31T08:14:37+00:00"
+    },
+    {
+      "id": "3162a0f6eb5518d9",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": "2026-12-29T15:00:00+00:00",
+      "organization": "さくらインターネット",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 137,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "b9884016a2ca736e",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/",
+          "evidence_urls": [
+            "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "さくらインターネット / Sakura Internet",
+          "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "Blooming Camp",
+      "service_aliases": [],
+      "added_at": "2026-12-31T15:14:48+00:00",
+      "updated_at": "2026-12-31T15:14:48+00:00"
     },
     {
       "id": "40365e7a3d580dd0",
@@ -1393,6 +1429,10 @@
         {
           "name": "山陽新聞",
           "url": "https://www.sanyonews.jp/article/2045960"
+        },
+        {
+          "name": "中国新聞デジタル",
+          "url": "https://www.chugoku-np.co.jp/articles/-/946859"
         }
       ],
       "affected_system": null,
@@ -1400,7 +1440,70 @@
       "affected_service": "ふるさと納税",
       "service_aliases": [],
       "added_at": "2026-12-28T23:14:35+00:00",
-      "updated_at": "2026-12-28T23:14:35+00:00"
+      "updated_at": "2026-12-31T15:14:48+00:00"
+    },
+    {
+      "id": "b9884016a2ca736e",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社ATOMica",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "3162a0f6eb5518d9",
+          "relationship": "affects",
+          "evidence_url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/",
+          "evidence_urls": [
+            "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "さくらインターネット / Sakura Internet",
+          "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "knotPLACE",
+      "service_aliases": [],
+      "added_at": "2026-12-31T15:14:48+00:00",
+      "updated_at": "2026-12-31T15:14:48+00:00"
+    },
+    {
+      "id": "e51fd733569ddc09",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "兵庫県立人と自然の博物館",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "神戸新聞",
+          "url": "https://www.kobe-np.co.jp/news/society/202612/0021184416.shtml"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "メールサービス「ひとはくセミナー俱楽部」",
+      "service_aliases": [],
+      "added_at": "2026-12-31T15:14:48+00:00",
+      "updated_at": "2026-12-31T15:14:48+00:00"
     },
     {
       "id": "eceadbb8a10cc546",
@@ -2771,6 +2874,10 @@
         {
           "name": "nodasougou-hp.jp",
           "url": "https://nodasougou-hp.jp/important/20261227-5260/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/noda-general-hospital-remote-imaging-unauthorized-access-20261227/"
         }
       ],
       "affected_system": null,
@@ -2778,7 +2885,7 @@
       "affected_service": "遠隔読影用システム",
       "service_aliases": [],
       "added_at": "2026-12-28T23:14:35+00:00",
-      "updated_at": "2026-12-28T23:14:35+00:00"
+      "updated_at": "2026-12-31T15:14:48+00:00"
     },
     {
       "id": "63aaf79188489e14",
@@ -2850,6 +2957,10 @@
           "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
         },
         {
+          "name": "NOVAIST",
+          "url": "https://novaist.jp/articles/japan-post-bank-data-breach/"
+        },
+        {
           "name": "CNET Japan",
           "url": "https://japan.cnet.com/article/35257038/"
         },
@@ -2879,7 +2990,7 @@
       "affected_service": "ゆうちょの国際送金",
       "service_aliases": [],
       "added_at": "2026-12-26T11:30:45+00:00",
-      "updated_at": "2026-12-26T16:14:32+00:00"
+      "updated_at": "2026-12-31T15:14:48+00:00"
     },
     {
       "id": "b704fe1f759af32d",
@@ -8622,6 +8733,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOCC217B60R21C26A2000000/"
+        },
+        {
+          "name": "ニッキンONLINE",
+          "url": "https://www.nikkinonline.com/article/451522"
         }
       ],
       "affected_system": null,
@@ -8629,7 +8744,7 @@
       "affected_service": "つくばアプリ",
       "service_aliases": [],
       "added_at": "2026-12-22T05:14:43+00:00",
-      "updated_at": "2026-12-30T02:14:49+00:00"
+      "updated_at": "2026-12-31T15:14:48+00:00"
     },
     {
       "id": "28aab9e26204efb2",
@@ -9732,6 +9847,14 @@
           ]
         },
         {
+          "incident_id": "a7b36f5ae55caa1a",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/ishii-food-alpha-campaign-data-breach-risk-20261228/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/ishii-food-alpha-campaign-data-breach-risk-20261228/"
+          ]
+        },
+        {
           "incident_id": "c19707bfcd2e671d",
           "relationship": "affects",
           "evidence_url": "https://www.nisshin-oillio.com/company/news/down2.php?attach_id=2087&uid=9940",
@@ -9787,7 +9910,7 @@
       "affected_service": "キャンペーンシステム",
       "service_aliases": [],
       "added_at": "2026-12-21T21:14:37+00:00",
-      "updated_at": "2026-12-31T06:14:47+00:00"
+      "updated_at": "2026-12-31T15:14:48+00:00"
     },
     {
       "id": "cff32f937b273430",
@@ -19234,6 +19357,42 @@
       "updated_at": "2026-12-22T02:14:44+00:00"
     },
     {
+      "id": "a7b36f5ae55caa1a",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "disclosed_at": "2026-12-27T15:00:00+00:00",
+      "organization": "石井食品",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "bbc81464b3c50621",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/ishii-food-alpha-campaign-data-breach-risk-20261228/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/ishii-food-alpha-campaign-data-breach-risk-20261228/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/ishii-food-alpha-campaign-data-breach-risk-20261228/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "おつまみの流儀キャンペーン",
+      "service_aliases": [],
+      "added_at": "2026-12-31T15:14:48+00:00",
+      "updated_at": "2026-12-31T15:14:48+00:00"
+    },
+    {
       "id": "d4ed3dcbdcf1d533",
       "published_at": "2026-12-15T15:00:00+00:00",
       "disclosed_at": null,
@@ -26206,12 +26365,16 @@
         {
           "name": "jp.toto.com",
           "url": "https://jp.toto.com/importantnews/info20261225_1/"
+        },
+        {
+          "name": "株式会社アクト",
+          "url": "https://act1.co.jp/2026-12-28-04/"
         }
       ],
       "affected_system": null,
       "date_basis": "discovery",
       "added_at": "2026-12-29T02:14:40+00:00",
-      "updated_at": "2026-12-29T02:14:40+00:00"
+      "updated_at": "2026-12-31T15:14:48+00:00"
     },
     {
       "id": "2605488df069a51d",
@@ -80877,10 +81040,14 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC2926S0Z21C26A2000000/"
+        },
+        {
+          "name": "NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261229de99282"
         }
       ],
       "added_at": "2026-12-30T11:14:22+00:00",
-      "updated_at": "2026-12-31T09:14:24+00:00"
+      "updated_at": "2026-12-31T15:14:48+00:00"
     },
     {
       "id": "1583762f17e5b832",
