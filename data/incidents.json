@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-31T15:14:48+00:00",
-  "total": 3052,
+  "updated_at": "2026-12-31T16:14:58+00:00",
+  "total": 3053,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-30"
@@ -242,7 +242,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 42
+      "count": 43
     },
     {
       "date": "2026-12-02",
@@ -435,6 +435,10 @@
         {
           "name": "ニコニコニュース",
           "url": "https://news.nicovideo.jp/watch/nw20191547?news_ref=watch_60_nw20137267"
+        },
+        {
+          "name": "ニコニコニュース",
+          "url": "https://news.nicovideo.jp/watch/nw20191547?news_ref=top_newComments"
         }
       ],
       "affected_system": null,
@@ -481,7 +485,7 @@
         }
       ],
       "added_at": "2026-12-31T01:14:46+00:00",
-      "updated_at": "2026-12-31T05:14:29+00:00"
+      "updated_at": "2026-12-31T16:14:58+00:00"
     },
     {
       "id": "d7bca56771ae0de7",
@@ -5755,6 +5759,10 @@
         {
           "name": "日鉄ソリューションズ / NSSOL",
           "url": "https://www.nssol.nipponsteel.com/press/2026/20261231_170000.html"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC311LR0R31C26A2000000/"
         }
       ],
       "affected_system": null,
@@ -5762,7 +5770,7 @@
       "affected_service": "採用活動における情報配信サービス",
       "service_aliases": [],
       "added_at": "2026-12-31T09:14:24+00:00",
-      "updated_at": "2026-12-31T09:14:24+00:00"
+      "updated_at": "2026-12-31T16:14:58+00:00"
     },
     {
       "id": "d0381eebf5ef86e3",
@@ -41534,6 +41542,40 @@
       "updated_at": "2026-12-01T23:15:58+00:00"
     },
     {
+      "id": "1f2a92b68b475b59",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "厚生労働省",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1662,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "971ab24928fe6ab3",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LcjJNRnBGTlRlYXkxMDUwZkFBTldoX0t6VEV4SERsSmlNTVVqREtDR2kxR0FGNnA4SlNma3dzcjFvUmNrNS1DUDRtTm9WSzlTYlF0R2EzM2o?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LcjJNRnBGTlRlYXkxMDUwZkFBTldoX0t6VEV4SERsSmlNTVVqREtDR2kxR0FGNnA4SlNma3dzcjFvUmNrNS1DUDRtTm9WSzlTYlF0R2EzM2o?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "厚生労働省",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LcjJNRnBGTlRlYXkxMDUwZkFBTldoX0t6VEV4SERsSmlNTVVqREtDR2kxR0FGNnA4SlNma3dzcjFvUmNrNS1DUDRtTm9WSzlTYlF0R2EzM2o?oc=5"
+        }
+      ],
+      "affected_service": "災害・感染症に係る看護職員確保事業",
+      "service_aliases": [],
+      "added_at": "2026-12-31T16:14:58+00:00",
+      "updated_at": "2026-12-31T16:14:58+00:00"
+    },
+    {
       "id": "23c7ffeba64e7ffa",
       "published_at": "2026-11-30T15:00:00+00:00",
       "disclosed_at": null,
@@ -49091,6 +49133,14 @@
           ]
         },
         {
+          "incident_id": "1f2a92b68b475b59",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LcjJNRnBGTlRlYXkxMDUwZkFBTldoX0t6VEV4SERsSmlNTVVqREtDR2kxR0FGNnA4SlNma3dzcjFvUmNrNS1DUDRtTm9WSzlTYlF0R2EzM2o?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LcjJNRnBGTlRlYXkxMDUwZkFBTldoX0t6VEV4SERsSmlNTVVqREtDR2kxR0FGNnA4SlNma3dzcjFvUmNrNS1DUDRtTm9WSzlTYlF0R2EzM2o?oc=5"
+          ]
+        },
+        {
           "incident_id": "1fb0105a5369b349",
           "relationship": "affects",
           "evidence_url": "https://www.hna.or.jp/news/training/entry-4683.html",
@@ -49347,7 +49397,7 @@
         }
       ],
       "added_at": "2026-12-04T15:14:11+00:00",
-      "updated_at": "2026-12-23T06:15:24+00:00"
+      "updated_at": "2026-12-31T16:14:58+00:00"
     },
     {
       "id": "e08e68693adeeae4",
