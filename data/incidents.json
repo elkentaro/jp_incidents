@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-30T21:14:34+00:00",
-  "total": 3039,
+  "updated_at": "2026-12-31T01:14:46+00:00",
+  "total": 3041,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-30"
@@ -326,7 +326,7 @@
     },
     {
       "date": "2026-12-21",
-      "count": 46
+      "count": 47
     },
     {
       "date": "2026-12-22",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-30",
-      "count": 6
+      "count": 7
     },
     {
       "date": "2026-12-31",
@@ -412,6 +412,72 @@
       "service_aliases": [],
       "added_at": "2026-12-30T18:14:41+00:00",
       "updated_at": "2026-12-30T19:15:05+00:00"
+    },
+    {
+      "id": "5258b29f10c1b33d",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "プエンテ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://prtimes.com/main/html/rd/p/000000094.000161935.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "MCP Hub / AI CEO Simulator / ALIVE Casino / KEN→RINGO / M&A Portal / 知識の複利ループ / 補助金AI",
+      "service_aliases": [],
+      "affected_services": [
+        "MCP Hub",
+        "AI CEO Simulator",
+        "ALIVE Casino",
+        "KEN→RINGO",
+        "M&A Portal",
+        "知識の複利ループ",
+        "補助金AI"
+      ],
+      "service_details": [
+        {
+          "name": "MCP Hub",
+          "aliases": []
+        },
+        {
+          "name": "AI CEO Simulator",
+          "aliases": []
+        },
+        {
+          "name": "ALIVE Casino",
+          "aliases": []
+        },
+        {
+          "name": "KEN→RINGO",
+          "aliases": []
+        },
+        {
+          "name": "M&A Portal",
+          "aliases": []
+        },
+        {
+          "name": "知識の複利ループ",
+          "aliases": []
+        },
+        {
+          "name": "補助金AI",
+          "aliases": []
+        }
+      ],
+      "added_at": "2026-12-31T01:14:46+00:00",
+      "updated_at": "2026-12-31T01:14:46+00:00"
     },
     {
       "id": "d7bca56771ae0de7",
@@ -829,6 +895,55 @@
       "updated_at": "2026-12-30T20:14:43+00:00"
     },
     {
+      "id": "ce0f488aae5b998e",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "あいおいニッセイ同和損害保険",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "57a40b2bf2b57970",
+          "relationship": "same_organization",
+          "evidence_url": "https://news.yahoo.co.jp/articles/52e52ad72d5056b39a83f59315a51c3c418f26ee",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/52e52ad72d5056b39a83f59315a51c3c418f26ee"
+          ]
+        },
+        {
+          "incident_id": "a45c31a1957a9c4b",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.yahoo.co.jp/articles/52e52ad72d5056b39a83f59315a51c3c418f26ee",
+          "evidence_urls": [
+            "https://news.yahoo.co.jp/articles/52e52ad72d5056b39a83f59315a51c3c418f26ee"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2026/news_2026122901543.pdf"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/52e52ad72d5056b39a83f59315a51c3c418f26ee"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/153bab05d3da19265bd0bce457471ce50c39e871"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2026-12-29T12:14:41+00:00",
+      "updated_at": "2026-12-31T01:14:46+00:00"
+    },
+    {
       "id": "d98785a77e7d7cd6",
       "published_at": "2026-12-28T15:00:00+00:00",
       "disclosed_at": null,
@@ -1001,51 +1116,6 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUB292SA0Z21C26A2000000/"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/153bab05d3da19265bd0bce457471ce50c39e871"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "added_at": "2026-12-29T12:14:41+00:00",
-      "updated_at": "2026-12-30T17:15:03+00:00"
-    },
-    {
-      "id": "ce0f488aae5b998e",
-      "published_at": "2026-12-28T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "あいおいニッセイ同和損害保険",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "57a40b2bf2b57970",
-          "relationship": "same_organization",
-          "evidence_url": "https://news.yahoo.co.jp/articles/52e52ad72d5056b39a83f59315a51c3c418f26ee",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/52e52ad72d5056b39a83f59315a51c3c418f26ee"
-          ]
-        },
-        {
-          "incident_id": "a45c31a1957a9c4b",
-          "relationship": "affected_by",
-          "evidence_url": "https://news.yahoo.co.jp/articles/52e52ad72d5056b39a83f59315a51c3c418f26ee",
-          "evidence_urls": [
-            "https://news.yahoo.co.jp/articles/52e52ad72d5056b39a83f59315a51c3c418f26ee"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/52e52ad72d5056b39a83f59315a51c3c418f26ee"
         },
         {
           "name": "Yahoo!ニュース",
@@ -9821,6 +9891,33 @@
       "updated_at": "2026-12-22T00:14:37+00:00"
     },
     {
+      "id": "fc38463ef05415c3",
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "佐久浅間農業協同組合",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 26907,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.ja-sakuasama.iijan.or.jp/information/%E8%B3%87%E6%9D%90%E5%8F%97%E6%B3%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%95%E3%81%8F%E3%81%A3%E3%81%A8%E3%82%AB%E3%83%BC%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E3%81%8A%E3%81%9D%E3%82%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "資材受注システム(さくっとカート)",
+      "service_aliases": [],
+      "added_at": "2026-12-31T01:14:46+00:00",
+      "updated_at": "2026-12-31T01:14:46+00:00"
+    },
+    {
       "id": "fcc833beffe8def8",
       "published_at": "2026-12-20T15:00:00+00:00",
       "disclosed_at": null,
@@ -11777,12 +11874,16 @@
         {
           "name": "satimo list",
           "url": "https://www.akishimagas.co.jp/wp-content/uploads/2026/12/2026.12.19.pdf"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.akishimagas.co.jp/wp-content/uploads/2026/12/2026.12.29owabi.pdf"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-21T01:15:51+00:00",
-      "updated_at": "2026-12-21T04:14:54+00:00"
+      "updated_at": "2026-12-31T01:14:46+00:00"
     },
     {
       "id": "163fe2e752e4604b",
