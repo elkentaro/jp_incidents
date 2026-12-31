@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-31T01:14:46+00:00",
-  "total": 3041,
+  "updated_at": "2026-12-31T02:15:07+00:00",
+  "total": 3042,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-30"
@@ -318,7 +318,7 @@
     },
     {
       "date": "2026-12-19",
-      "count": 15
+      "count": 16
     },
     {
       "date": "2026-12-20",
@@ -1006,6 +1006,47 @@
       "updated_at": "2026-12-29T02:14:40+00:00"
     },
     {
+      "id": "ee6c31fc5a98891c",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "シャープ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://corporate.jp.sharp/info/notices/261229-a.html"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/64484d3786a6caff557adb0ecaa0c59085371ea0"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUF292O30Z21C26A2000000/"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/e794af2b2de85d5ad04f9d03128e63fb2200e4ad"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "COCORO STORE",
+      "service_aliases": [
+        "ココロストア"
+      ],
+      "added_at": "2026-12-29T15:14:28+00:00",
+      "updated_at": "2026-12-31T02:15:07+00:00"
+    },
+    {
       "id": "f79185c8a12cbbc9",
       "published_at": "2026-12-28T15:00:00+00:00",
       "disclosed_at": null,
@@ -1166,43 +1207,6 @@
       "service_aliases": [],
       "added_at": "2026-12-29T15:14:28+00:00",
       "updated_at": "2026-12-30T11:14:22+00:00"
-    },
-    {
-      "id": "ee6c31fc5a98891c",
-      "published_at": "2026-12-28T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "シャープ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/64484d3786a6caff557adb0ecaa0c59085371ea0"
-        },
-        {
-          "name": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOUF292O30Z21C26A2000000/"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/e794af2b2de85d5ad04f9d03128e63fb2200e4ad"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "publication",
-      "affected_service": "COCORO STORE",
-      "service_aliases": [
-        "ココロストア"
-      ],
-      "added_at": "2026-12-29T15:14:28+00:00",
-      "updated_at": "2026-12-30T09:14:54+00:00"
     },
     {
       "id": "31e7a94208ffd522",
@@ -11414,7 +11418,16 @@
       "potential_records": null,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "b9ff0b69962d8f04",
+          "relationship": "affects",
+          "evidence_url": "https://bank.82group.jp/hojin/oshirase/2026/20261229.html",
+          "evidence_urls": [
+            "https://bank.82group.jp/hojin/oshirase/2026/20261229.html"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "corp.olta.co.jp",
@@ -11440,7 +11453,7 @@
         }
       ],
       "added_at": "2026-12-22T21:14:44+00:00",
-      "updated_at": "2026-12-22T21:14:44+00:00"
+      "updated_at": "2026-12-31T02:15:07+00:00"
     },
     {
       "id": "57154120e56081a8",
@@ -11755,6 +11768,42 @@
       ],
       "added_at": "2026-12-21T02:15:15+00:00",
       "updated_at": "2026-12-21T02:15:15+00:00"
+    },
+    {
+      "id": "b9ff0b69962d8f04",
+      "published_at": "2026-12-18T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "八十二長野銀行",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "30a555f2827c3985",
+          "relationship": "affected_by",
+          "evidence_url": "https://bank.82group.jp/hojin/oshirase/2026/20261229.html",
+          "evidence_urls": [
+            "https://bank.82group.jp/hojin/oshirase/2026/20261229.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://bank.82group.jp/hojin/oshirase/2026/20261229.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "OLTAクラウドファクタリング supported by 八十二長野銀行",
+      "service_aliases": [],
+      "added_at": "2026-12-31T02:15:07+00:00",
+      "updated_at": "2026-12-31T02:15:07+00:00"
     },
     {
       "id": "d402723c795a2ac9",
@@ -13819,6 +13868,56 @@
       "updated_at": "2026-12-18T04:14:29+00:00"
     },
     {
+      "id": "bf8bade46d6769c9",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "阪急阪神ホテルズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 119,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "3dd725c447809ec8",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261223501587.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261223501587.pdf"
+          ]
+        },
+        {
+          "incident_id": "9dceac14b9f09c44",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.release.tdnet.info/inbs/140120261223501587.pdf",
+          "evidence_urls": [
+            "https://www.release.tdnet.info/inbs/140120261223501587.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.hankyu-hotel.com/topics/2026/20261229"
+        },
+        {
+          "name": "日本取引所グループ TDnet / JPX TDnet",
+          "url": "https://www.release.tdnet.info/inbs/140120261223501587.pdf"
+        },
+        {
+          "name": "ncsa.jp",
+          "url": "https://ncsa.jp/application/files/3917/9798/5780/oshirase_20261222.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-23T10:14:33+00:00",
+      "updated_at": "2026-12-31T02:15:07+00:00"
+    },
+    {
       "id": "c061fecc0f297d2c",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -14649,52 +14748,6 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-20T08:14:51+00:00",
       "updated_at": "2026-12-29T00:19:59+00:00"
-    },
-    {
-      "id": "bf8bade46d6769c9",
-      "published_at": "2026-12-17T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "阪急阪神ホテルズ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 119,
-      "confidence": "high",
-      "confidence_score": 80,
-      "related": [
-        {
-          "incident_id": "3dd725c447809ec8",
-          "relationship": "same_organization",
-          "evidence_url": "https://www.release.tdnet.info/inbs/140120261223501587.pdf",
-          "evidence_urls": [
-            "https://www.release.tdnet.info/inbs/140120261223501587.pdf"
-          ]
-        },
-        {
-          "incident_id": "9dceac14b9f09c44",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.release.tdnet.info/inbs/140120261223501587.pdf",
-          "evidence_urls": [
-            "https://www.release.tdnet.info/inbs/140120261223501587.pdf"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "日本取引所グループ TDnet / JPX TDnet",
-          "url": "https://www.release.tdnet.info/inbs/140120261223501587.pdf"
-        },
-        {
-          "name": "ncsa.jp",
-          "url": "https://ncsa.jp/application/files/3917/9798/5780/oshirase_20261222.pdf"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "added_at": "2026-12-23T10:14:33+00:00",
-      "updated_at": "2026-12-23T21:14:36+00:00"
     },
     {
       "id": "d567766aa01a00b9",
@@ -18032,8 +18085,9 @@
       "published_at": "2026-12-15T15:00:00+00:00",
       "disclosed_at": null,
       "organization": "TOPPANホールディングス",
-      "incident_type": "unauthorized access",
+      "incident_type": "data leak",
       "incident_categories": [
+        "data leak",
         "unauthorized access"
       ],
       "potential_records": null,
@@ -18077,6 +18131,10 @@
         {
           "name": "satimo list",
           "url": "https://www.holdings.toppan.com/ja/info/toppan_info20261221.pdf"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.holdings.toppan.com/ja/info/toppan_info20261229.pdf"
         }
       ],
       "affected_system": null,
@@ -18084,7 +18142,7 @@
       "affected_service": "TOPICA(TMCX Basic)",
       "service_aliases": [],
       "added_at": "2026-12-19T12:14:48+00:00",
-      "updated_at": "2026-12-23T02:14:32+00:00"
+      "updated_at": "2026-12-31T02:15:07+00:00"
     },
     {
       "id": "b7643b80a95168be",
