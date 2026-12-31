@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-31T02:15:07+00:00",
-  "total": 3042,
+  "updated_at": "2026-12-31T03:14:50+00:00",
+  "total": 3044,
   "date_range": {
     "start": "2021-01-29",
     "end": "2026-12-30"
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-12-29",
-      "count": 17
+      "count": 19
     },
     {
       "date": "2026-12-30",
@@ -936,12 +936,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/153bab05d3da19265bd0bce457471ce50c39e871"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121808"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-29T12:14:41+00:00",
-      "updated_at": "2026-12-31T01:14:46+00:00"
+      "updated_at": "2026-12-31T03:14:50+00:00"
     },
     {
       "id": "d98785a77e7d7cd6",
@@ -1120,6 +1124,60 @@
       "updated_at": "2026-12-28T20:14:22+00:00"
     },
     {
+      "id": "1c477eb97697889e",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "愛媛県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 29,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "日テレNEWS NNN",
+          "url": "https://news.ntv.co.jp/n/rnb/category/society/rbb28a67fd9a164ed6ad3cd81c86f6c604"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "E:N BASE",
+      "service_aliases": [],
+      "added_at": "2026-12-31T03:14:50+00:00",
+      "updated_at": "2026-12-31T03:14:50+00:00"
+    },
+    {
+      "id": "96a58f91e5ea21ba",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": "2026-12-28T15:00:00+00:00",
+      "organization": "シャープ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 198466,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121809"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "COCORO STORE",
+      "service_aliases": [],
+      "added_at": "2026-12-31T03:14:50+00:00",
+      "updated_at": "2026-12-31T03:14:50+00:00"
+    },
+    {
       "id": "c5a6ea7a294850d4",
       "published_at": "2026-12-28T15:00:00+00:00",
       "disclosed_at": null,
@@ -1161,12 +1219,16 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/153bab05d3da19265bd0bce457471ce50c39e871"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121808"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-29T12:14:41+00:00",
-      "updated_at": "2026-12-30T17:15:03+00:00"
+      "updated_at": "2026-12-31T03:14:50+00:00"
     },
     {
       "id": "dd5222bea7af2201",
@@ -80581,6 +80643,43 @@
       "updated_at": "2026-11-06T21:40:24+00:00"
     },
     {
+      "id": "112523046cf3a848",
+      "published_at": "2026-11-05T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ソフマップ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 110798,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "779f43a06703e4f8",
+          "relationship": "affected_by",
+          "evidence_url": "https://cybersecurity-jp.com/news/121807",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/121807",
+            "https://www.sofmap.com/contents/?id=info&sid=261229"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "www.sofmap.com",
+          "url": "https://www.sofmap.com/contents/?id=info&sid=261229"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121807"
+        }
+      ],
+      "added_at": "2026-12-30T11:14:22+00:00",
+      "updated_at": "2026-12-31T03:14:50+00:00"
+    },
+    {
       "id": "1583762f17e5b832",
       "published_at": "2026-11-05T15:00:00+00:00",
       "disclosed_at": "2026-11-05T15:00:00+00:00",
@@ -81061,38 +81160,6 @@
       "updated_at": "2026-11-12T07:15:39+00:00"
     },
     {
-      "id": "112523046cf3a848",
-      "published_at": "2026-11-05T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "ソフマップ",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 110798,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [
-        {
-          "incident_id": "779f43a06703e4f8",
-          "relationship": "affected_by",
-          "evidence_url": "https://www.sofmap.com/contents/?id=info&sid=261229",
-          "evidence_urls": [
-            "https://www.sofmap.com/contents/?id=info&sid=261229"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "www.sofmap.com",
-          "url": "https://www.sofmap.com/contents/?id=info&sid=261229"
-        }
-      ],
-      "added_at": "2026-12-30T11:14:22+00:00",
-      "updated_at": "2026-12-30T11:14:22+00:00"
-    },
-    {
       "id": "370d932c88ef3790",
       "published_at": "2026-11-05T15:00:00+00:00",
       "disclosed_at": null,
@@ -81212,8 +81279,9 @@
         {
           "incident_id": "112523046cf3a848",
           "relationship": "affects",
-          "evidence_url": "https://www.sofmap.com/contents/?id=info&sid=261229",
+          "evidence_url": "https://cybersecurity-jp.com/news/121807",
           "evidence_urls": [
+            "https://cybersecurity-jp.com/news/121807",
             "https://www.sofmap.com/contents/?id=info&sid=261229"
           ]
         }
@@ -81225,7 +81293,7 @@
         }
       ],
       "added_at": "2026-12-30T11:14:22+00:00",
-      "updated_at": "2026-12-30T11:14:22+00:00"
+      "updated_at": "2026-12-31T03:14:50+00:00"
     },
     {
       "id": "7e9f2251a4fe0a24",
