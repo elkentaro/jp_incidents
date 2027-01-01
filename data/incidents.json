@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2027-01-01T15:14:33+00:00",
-  "total": 3068,
+  "updated_at": "2027-01-01T16:15:22+00:00",
+  "total": 3069,
   "date_range": {
     "start": "2021-01-29",
     "end": "2027-01-01"
@@ -362,7 +362,7 @@
     },
     {
       "date": "2027-01-01",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2027-01-02",
@@ -415,6 +415,42 @@
       ],
       "added_at": "2027-01-01T01:14:32+00:00",
       "updated_at": "2027-01-01T01:14:32+00:00"
+    },
+    {
+      "id": "1a75a88c0dd49ea0",
+      "published_at": "2026-12-31T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ベル少額短期保険",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 96000,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "d7bca56771ae0de7",
+          "relationship": "same_organization",
+          "evidence_url": "https://cybersecurity-jp.com/news/121835",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/121835"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121835"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "Web申込サイト",
+      "service_aliases": [],
+      "added_at": "2027-01-01T16:15:22+00:00",
+      "updated_at": "2027-01-01T16:15:22+00:00"
     },
     {
       "id": "7d51708a266de45b",
@@ -643,7 +679,16 @@
       "potential_records": 96000,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "1a75a88c0dd49ea0",
+          "relationship": "same_organization",
+          "evidence_url": "https://cybersecurity-jp.com/news/121835",
+          "evidence_urls": [
+            "https://cybersecurity-jp.com/news/121835"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "www.bell-shotan.co.jp",
@@ -659,7 +704,7 @@
       "affected_service": "Web申込サイト",
       "service_aliases": [],
       "added_at": "2026-12-30T20:14:43+00:00",
-      "updated_at": "2026-12-30T20:14:43+00:00"
+      "updated_at": "2027-01-01T16:15:22+00:00"
     },
     {
       "id": "1ddf88cd9c668a5f",
@@ -1892,6 +1937,37 @@
       "updated_at": "2026-12-28T20:14:22+00:00"
     },
     {
+      "id": "1a64e71dbc416051",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日野町",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 565,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "www.town.shiga-hino.lg.jp",
+          "url": "https://www.town.shiga-hino.lg.jp/0000009138.html"
+        },
+        {
+          "name": "京都新聞デジタル",
+          "url": "https://www.kyoto-np.co.jp/articles/-/1852654"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "ぐるりん日野ナビ",
+      "service_aliases": [],
+      "added_at": "2027-01-01T08:14:41+00:00",
+      "updated_at": "2027-01-01T16:15:22+00:00"
+    },
+    {
       "id": "1bde96dd00b43164",
       "published_at": "2026-12-27T15:00:00+00:00",
       "disclosed_at": null,
@@ -1990,12 +2066,16 @@
         {
           "name": "relxle.com",
           "url": "https://relxle.com/usr/news/detail/8296"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/rirakuru-phone-number-change-15432-20261229/"
         }
       ],
       "affected_system": null,
       "date_basis": "publication",
       "added_at": "2026-12-30T21:14:34+00:00",
-      "updated_at": "2026-12-30T21:14:34+00:00"
+      "updated_at": "2027-01-01T16:15:22+00:00"
     },
     {
       "id": "3b47de8e1a7c4c37",
@@ -2715,33 +2795,6 @@
       ],
       "added_at": "2026-12-28T16:14:28+00:00",
       "updated_at": "2026-12-28T16:14:28+00:00"
-    },
-    {
-      "id": "1a64e71dbc416051",
-      "published_at": "2026-12-27T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "日野町",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": 565,
-      "confidence": "medium",
-      "confidence_score": 30,
-      "related": [],
-      "sources": [
-        {
-          "name": "京都新聞デジタル",
-          "url": "https://www.kyoto-np.co.jp/articles/-/1852654"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "ingestion",
-      "affected_service": "ぐるりん日野ナビ",
-      "service_aliases": [],
-      "added_at": "2027-01-01T08:14:41+00:00",
-      "updated_at": "2027-01-01T09:14:29+00:00"
     },
     {
       "id": "1aa0b03eea2dae1e",
@@ -6230,6 +6283,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/121832"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/10a0f168129b652f69a637a6187edadca043b9f0"
         }
       ],
       "affected_system": null,
@@ -6271,7 +6328,7 @@
         }
       ],
       "added_at": "2026-12-28T01:32:11+00:00",
-      "updated_at": "2027-01-01T15:14:33+00:00"
+      "updated_at": "2027-01-01T16:15:22+00:00"
     },
     {
       "id": "e0cd80608af4be56",
@@ -20564,12 +20621,16 @@
         {
           "name": "security.plaud.ai",
           "url": "https://security.plaud.ai/notice/ja"
+        },
+        {
+          "name": "https://dreamseed.blog/",
+          "url": "https://dreamseed.blog/post-207680/"
         }
       ],
       "affected_system": null,
       "date_basis": "discovery",
       "added_at": "2027-01-01T05:14:40+00:00",
-      "updated_at": "2027-01-01T05:14:40+00:00"
+      "updated_at": "2027-01-01T16:15:22+00:00"
     },
     {
       "id": "94a6757fd96e37d4",
