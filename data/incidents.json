@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2026-12-31T23:14:35+00:00",
-  "total": 3055,
+  "updated_at": "2027-01-01T01:14:32+00:00",
+  "total": 3057,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2026-12-31"
+    "end": "2027-01-01"
   },
   "daily_counts_90d": [
     {
@@ -330,7 +330,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 33
+      "count": 34
     },
     {
       "date": "2026-12-24",
@@ -366,10 +366,56 @@
     },
     {
       "date": "2027-01-01",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "131095b397760f1d",
+      "published_at": "2026-12-31T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "日本神経科学学会",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.jnss.org/etc_8?id=261224-01"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "学会ウェブサイト / ジョセフ・アルトマン賞応募システム / 学会員の研究室便り(研究室リスト)",
+      "service_aliases": [],
+      "affected_services": [
+        "学会ウェブサイト",
+        "ジョセフ・アルトマン賞応募システム",
+        "学会員の研究室便り(研究室リスト)"
+      ],
+      "service_details": [
+        {
+          "name": "学会ウェブサイト",
+          "aliases": []
+        },
+        {
+          "name": "ジョセフ・アルトマン賞応募システム",
+          "aliases": []
+        },
+        {
+          "name": "学会員の研究室便り(研究室リスト)",
+          "aliases": []
+        }
+      ],
+      "added_at": "2027-01-01T01:14:32+00:00",
+      "updated_at": "2027-01-01T01:14:32+00:00"
+    },
     {
       "id": "14878b74e4d7769e",
       "published_at": "2026-12-30T15:00:00+00:00",
@@ -2920,6 +2966,10 @@
         {
           "name": "合同会社ロケットボーイズ",
           "url": "https://rocket-boys.co.jp/security-measures-lab/noda-general-hospital-remote-imaging-unauthorized-access-20261227/"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://nodasougou-hp.jp/wp-content/uploads/2026/12/b20de7750ed8c6320afc62ca6551db9c.pdf"
         }
       ],
       "affected_system": null,
@@ -2927,7 +2977,7 @@
       "affected_service": "遠隔読影用システム",
       "service_aliases": [],
       "added_at": "2026-12-28T23:14:35+00:00",
-      "updated_at": "2026-12-31T15:14:48+00:00"
+      "updated_at": "2027-01-01T01:14:32+00:00"
     },
     {
       "id": "63aaf79188489e14",
@@ -7637,6 +7687,41 @@
       "updated_at": "2026-12-30T09:14:54+00:00"
     },
     {
+      "id": "cb15280a6748514e",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "白鶴酒造",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 10000,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "bbc81464b3c50621",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.hakutsuru.co.jp/corporate/news/detail/20261229154723.html",
+          "evidence_urls": [
+            "https://www.hakutsuru.co.jp/corporate/news/detail/20261229154723.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.hakutsuru.co.jp/corporate/news/detail/20261229154723.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "お買い物レシート合計金額が「まる」っと戻ってくる!?キャンペーン2026",
+      "service_aliases": [],
+      "added_at": "2027-01-01T01:14:32+00:00",
+      "updated_at": "2027-01-01T01:14:32+00:00"
+    },
+    {
       "id": "d257a4679b905f74",
       "published_at": "2026-12-22T15:00:00+00:00",
       "disclosed_at": null,
@@ -9921,6 +10006,14 @@
           ]
         },
         {
+          "incident_id": "cb15280a6748514e",
+          "relationship": "affects",
+          "evidence_url": "https://www.hakutsuru.co.jp/corporate/news/detail/20261229154723.html",
+          "evidence_urls": [
+            "https://www.hakutsuru.co.jp/corporate/news/detail/20261229154723.html"
+          ]
+        },
+        {
           "incident_id": "eceadbb8a10cc546",
           "relationship": "affects",
           "evidence_url": "https://info.hands.net/information/20261229_thermoscampaign-unauthorizedaccess.pdf",
@@ -9968,7 +10061,7 @@
       "affected_service": "キャンペーンシステム",
       "service_aliases": [],
       "added_at": "2026-12-21T21:14:37+00:00",
-      "updated_at": "2026-12-31T15:14:48+00:00"
+      "updated_at": "2027-01-01T01:14:32+00:00"
     },
     {
       "id": "cff32f937b273430",
@@ -28764,6 +28857,10 @@
         {
           "name": "ScanNetSecurity",
           "url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57191.html"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://s.netsecurity.ne.jp/article/img/2026/12/29/57191/57460.html"
         }
       ],
       "affected_system": null,
@@ -28795,7 +28892,7 @@
         }
       ],
       "added_at": "2026-12-23T22:14:51+00:00",
-      "updated_at": "2026-12-29T00:19:59+00:00"
+      "updated_at": "2027-01-01T01:14:32+00:00"
     },
     {
       "id": "88e1a374ce423b7b",
