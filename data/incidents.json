@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2027-01-01T01:14:32+00:00",
-  "total": 3057,
+  "updated_at": "2027-01-01T01:31:21+00:00",
+  "total": 3060,
   "date_range": {
     "start": "2021-01-29",
     "end": "2027-01-01"
@@ -278,7 +278,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 39
+      "count": 40
     },
     {
       "date": "2026-12-11",
@@ -306,7 +306,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 41
+      "count": 42
     },
     {
       "date": "2026-12-18",
@@ -362,7 +362,7 @@
     },
     {
       "date": "2026-12-31",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2027-01-01",
@@ -415,6 +415,42 @@
       ],
       "added_at": "2027-01-01T01:14:32+00:00",
       "updated_at": "2027-01-01T01:14:32+00:00"
+    },
+    {
+      "id": "7d51708a266de45b",
+      "published_at": "2026-12-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "山形県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "b9884016a2ca736e",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.pref.yamagata.jp/110002/yozan-ic/20261231yozan_knotplace.html",
+          "evidence_urls": [
+            "https://www.pref.yamagata.jp/110002/yozan-ic/20261231yozan_knotplace.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "山形県 / Yamagata",
+          "url": "https://www.pref.yamagata.jp/110002/yozan-ic/20261231yozan_knotplace.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "YOZANイノベーションセンター",
+      "service_aliases": [],
+      "added_at": "2027-01-01T01:31:21+00:00",
+      "updated_at": "2027-01-01T01:31:21+00:00"
     },
     {
       "id": "14878b74e4d7769e",
@@ -1099,6 +1135,14 @@
           "evidence_urls": [
             "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/"
           ]
+        },
+        {
+          "incident_id": "7d51708a266de45b",
+          "relationship": "affects",
+          "evidence_url": "https://www.pref.yamagata.jp/110002/yozan-ic/20261231yozan_knotplace.html",
+          "evidence_urls": [
+            "https://www.pref.yamagata.jp/110002/yozan-ic/20261231yozan_knotplace.html"
+          ]
         }
       ],
       "sources": [
@@ -1116,7 +1160,7 @@
       "affected_service": "knotPLACE",
       "service_aliases": [],
       "added_at": "2026-12-31T15:14:48+00:00",
-      "updated_at": "2026-12-31T17:14:26+00:00"
+      "updated_at": "2027-01-01T01:31:21+00:00"
     },
     {
       "id": "ce0f488aae5b998e",
@@ -16678,6 +16722,33 @@
       "updated_at": "2026-12-28T00:14:45+00:00"
     },
     {
+      "id": "b234aef21f923cb3",
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "PAPABUBBLE",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 15267,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://papabubble.co.jp/blogs/blog/notice-20261230"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "キャンディくじ",
+      "service_aliases": [],
+      "added_at": "2027-01-01T01:31:21+00:00",
+      "updated_at": "2027-01-01T01:31:21+00:00"
+    },
+    {
       "id": "b3c620e8d7e001d9",
       "published_at": "2026-12-16T15:00:00+00:00",
       "disclosed_at": null,
@@ -26526,6 +26597,47 @@
       "date_basis": "discovery",
       "added_at": "2026-12-29T02:14:40+00:00",
       "updated_at": "2026-12-31T15:14:48+00:00"
+    },
+    {
+      "id": "203aad27bfe089a7",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ハンズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2812,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://info.hands.net/information/20261210_handsnet_unauthorizedaccess.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "イベント予約サイト「HANDS DO」 / ホームページ",
+      "service_aliases": [],
+      "affected_services": [
+        "イベント予約サイト「HANDS DO」",
+        "ホームページ"
+      ],
+      "service_details": [
+        {
+          "name": "イベント予約サイト「HANDS DO」",
+          "aliases": []
+        },
+        {
+          "name": "ホームページ",
+          "aliases": []
+        }
+      ],
+      "added_at": "2027-01-01T01:31:21+00:00",
+      "updated_at": "2027-01-01T01:31:21+00:00"
     },
     {
       "id": "2605488df069a51d",
