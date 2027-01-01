@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2027-01-01T09:14:29+00:00",
+  "updated_at": "2027-01-01T10:14:31+00:00",
   "total": 3065,
   "date_range": {
     "start": "2021-01-29",
@@ -1380,6 +1380,10 @@
         {
           "name": "Cybersecurity.jp",
           "url": "https://cybersecurity-jp.com/news/121809"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/de48bd8a-7501-49a3-af8a-6067a3012771"
         }
       ],
       "affected_system": null,
@@ -1389,7 +1393,7 @@
         "ココロストア"
       ],
       "added_at": "2026-12-29T15:14:28+00:00",
-      "updated_at": "2026-12-31T06:14:47+00:00"
+      "updated_at": "2027-01-01T10:14:30+00:00"
     },
     {
       "id": "f79185c8a12cbbc9",
@@ -1603,6 +1607,10 @@
         {
           "name": "www.nttpc.co.jp",
           "url": "https://www.nttpc.co.jp/press/info/2026/12/202612291000.html"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/nttpc-webarena-vps-cloud-731-20261229/"
         }
       ],
       "affected_system": null,
@@ -1610,7 +1618,7 @@
       "affected_service": "仮想専用サーバー(VPS)サービス",
       "service_aliases": [],
       "added_at": "2026-12-29T15:14:28+00:00",
-      "updated_at": "2026-12-30T11:14:22+00:00"
+      "updated_at": "2027-01-01T10:14:30+00:00"
     },
     {
       "id": "20b163c103c4efa7",
@@ -5605,6 +5613,72 @@
       "updated_at": "2026-12-27T01:14:46+00:00"
     },
     {
+      "id": "80d671e23ac3bcde",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ベネッセコーポレーション",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "5d9a14be96654f38",
+          "relationship": "affects",
+          "evidence_url": "https://www.city.kita.lg.jp/children-edu/schools/1018650/1027288.html",
+          "evidence_urls": [
+            "https://www.city.kita.lg.jp/children-edu/schools/1018650/1027288.html"
+          ]
+        },
+        {
+          "incident_id": "648b846d4b79a1fa",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.techno-edge.net/article/2026/12/25/6168.html",
+          "evidence_urls": [
+            "https://www.techno-edge.net/article/2026/12/25/6168.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "innovaTopia",
+          "url": "https://innovatopia.jp/cyber-security/cyber-security-news/125545/"
+        },
+        {
+          "name": "テクノエッジ TechnoEdge",
+          "url": "https://www.techno-edge.net/article/2026/12/25/6168.html"
+        },
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/"
+        },
+        {
+          "name": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/2c5dfce3f05f3ab9844973fe9f2e1c5914d71f18"
+        },
+        {
+          "name": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/28/57178.html"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2026-12-25T17:15:02+00:00",
+      "updated_at": "2027-01-01T10:14:30+00:00"
+    },
+    {
       "id": "8dc614e0287d0e8f",
       "published_at": "2026-12-23T15:00:00+00:00",
       "disclosed_at": null,
@@ -6435,68 +6509,6 @@
       "service_aliases": [],
       "added_at": "2026-12-24T09:14:42+00:00",
       "updated_at": "2026-12-26T11:14:37+00:00"
-    },
-    {
-      "id": "80d671e23ac3bcde",
-      "published_at": "2026-12-23T15:00:00+00:00",
-      "disclosed_at": null,
-      "organization": "ベネッセコーポレーション",
-      "incident_type": "data leak",
-      "incident_categories": [
-        "data leak",
-        "unauthorized access"
-      ],
-      "potential_records": null,
-      "confidence": "medium",
-      "confidence_score": 50,
-      "related": [
-        {
-          "incident_id": "5d9a14be96654f38",
-          "relationship": "affects",
-          "evidence_url": "https://www.city.kita.lg.jp/children-edu/schools/1018650/1027288.html",
-          "evidence_urls": [
-            "https://www.city.kita.lg.jp/children-edu/schools/1018650/1027288.html"
-          ]
-        },
-        {
-          "incident_id": "648b846d4b79a1fa",
-          "relationship": "same_organization",
-          "evidence_url": "https://www.techno-edge.net/article/2026/12/25/6168.html",
-          "evidence_urls": [
-            "https://www.techno-edge.net/article/2026/12/25/6168.html"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "name": "テクノエッジ TechnoEdge",
-          "url": "https://www.techno-edge.net/article/2026/12/25/6168.html"
-        },
-        {
-          "name": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/"
-        },
-        {
-          "name": "piyolog",
-          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/2c5dfce3f05f3ab9844973fe9f2e1c5914d71f18"
-        },
-        {
-          "name": "ScanNetSecurity",
-          "url": "https://scan.netsecurity.ne.jp/article/2026/12/28/57178.html"
-        },
-        {
-          "name": "ITmedia",
-          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/"
-        }
-      ],
-      "affected_system": null,
-      "date_basis": "discovery",
-      "added_at": "2026-12-25T17:15:02+00:00",
-      "updated_at": "2026-12-28T19:14:34+00:00"
     },
     {
       "id": "9228806c99ab90ef",
