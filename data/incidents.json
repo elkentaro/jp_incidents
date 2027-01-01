@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2027-01-01T01:31:21+00:00",
-  "total": 3060,
+  "updated_at": "2027-01-01T02:14:53+00:00",
+  "total": 3062,
   "date_range": {
     "start": "2021-01-29",
     "end": "2027-01-01"
@@ -310,7 +310,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 83
+      "count": 84
     },
     {
       "date": "2026-12-19",
@@ -358,7 +358,7 @@
     },
     {
       "date": "2026-12-30",
-      "count": 8
+      "count": 9
     },
     {
       "date": "2026-12-31",
@@ -754,6 +754,32 @@
       "service_aliases": [],
       "added_at": "2026-12-30T12:14:26+00:00",
       "updated_at": "2026-12-30T12:14:26+00:00"
+    },
+    {
+      "id": "5c53ae621afa353c",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "KIMOTO",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 4,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://www.kimoto.co.jp/news/news_20261230"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "KIMOTO WEB明細サービス",
+      "service_aliases": [],
+      "added_at": "2027-01-01T02:14:53+00:00",
+      "updated_at": "2027-01-01T02:14:53+00:00"
     },
     {
       "id": "6fca4541d57d1ec1",
@@ -15659,6 +15685,39 @@
       "updated_at": "2026-12-24T22:14:33+00:00"
     },
     {
+      "id": "040299d5b2db7cd2",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "disclosed_at": "2026-12-24T15:00:00+00:00",
+      "organization": "明治安田生命",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 2700,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "454543650e979b25",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejl1UFVoQ2trX2xaX091VTJtVC1memdHVkVBU2dncHA2dHlmUkNRMnh6VWFIcHpuRG9hc3J6SWJ3SFAyVEFaSFF1clVaSHZILTNESVl5SzBCTXdaZ0NjdUh5akp3WG11X3JMcDlQMGJWMFN6YXVZOUZFMl9YWkVFUFZoU0FWcnczMXhWQm45bE9vTUwyYjFQQThCSGpVZEE1dTltRGNucjllb054RUE0RFRHZHRSWlU?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejl1UFVoQ2trX2xaX091VTJtVC1memdHVkVBU2dncHA2dHlmUkNRMnh6VWFIcHpuRG9hc3J6SWJ3SFAyVEFaSFF1clVaSHZILTNESVl5SzBCTXdaZ0NjdUh5akp3WG11X3JMcDlQMGJWMFN6YXVZOUZFMl9YWkVFUFZoU0FWcnczMXhWQm45bE9vTUwyYjFQQThCSGpVZEE1dTltRGNucjllb054RUE0RFRHZHRSWlU?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejl1UFVoQ2trX2xaX091VTJtVC1memdHVkVBU2dncHA2dHlmUkNRMnh6VWFIcHpuRG9hc3J6SWJ3SFAyVEFaSFF1clVaSHZILTNESVl5SzBCTXdaZ0NjdUh5akp3WG11X3JMcDlQMGJWMFN6YXVZOUZFMl9YWkVFUFZoU0FWcnczMXhWQm45bE9vTUwyYjFQQThCSGpVZEE1dTltRGNucjllb054RUE0RFRHZHRSWlU?oc=5"
+        }
+      ],
+      "affected_service": "職員の経費精算業務",
+      "service_aliases": [],
+      "added_at": "2027-01-01T02:14:53+00:00",
+      "updated_at": "2027-01-01T02:14:53+00:00"
+    },
+    {
       "id": "0d1507ab47d6e7f0",
       "published_at": "2026-12-17T15:00:00+00:00",
       "disclosed_at": null,
@@ -21399,6 +21458,14 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "040299d5b2db7cd2",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejl1UFVoQ2trX2xaX091VTJtVC1memdHVkVBU2dncHA2dHlmUkNRMnh6VWFIcHpuRG9hc3J6SWJ3SFAyVEFaSFF1clVaSHZILTNESVl5SzBCTXdaZ0NjdUh5akp3WG11X3JMcDlQMGJWMFN6YXVZOUZFMl9YWkVFUFZoU0FWcnczMXhWQm45bE9vTUwyYjFQQThCSGpVZEE1dTltRGNucjllb054RUE0RFRHZHRSWlU?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejl1UFVoQ2trX2xaX091VTJtVC1memdHVkVBU2dncHA2dHlmUkNRMnh6VWFIcHpuRG9hc3J6SWJ3SFAyVEFaSFF1clVaSHZILTNESVl5SzBCTXdaZ0NjdUh5akp3WG11X3JMcDlQMGJWMFN6YXVZOUZFMl9YWkVFUFZoU0FWcnczMXhWQm45bE9vTUwyYjFQQThCSGpVZEE1dTltRGNucjllb054RUE0RFRHZHRSWlU?oc=5"
+          ]
+        },
+        {
           "incident_id": "1ad80bea3f71376c",
           "relationship": "affects",
           "evidence_url": "https://www.tokyo-gas.co.jp/news/press/20261223-01.html",
@@ -21438,7 +21505,7 @@
         }
       ],
       "added_at": "2026-12-23T11:14:45+00:00",
-      "updated_at": "2026-12-23T12:14:53+00:00"
+      "updated_at": "2027-01-01T02:14:53+00:00"
     },
     {
       "id": "5895e7d8bd959abb",
@@ -44656,6 +44723,10 @@
           "url": "https://www.kojima.net/corporation/ir/pdf/release20261127.pdf"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.sofmap.co.jp/media/2725"
+        },
+        {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC27B3K0X21C26A1000000/"
         },
@@ -44675,7 +44746,7 @@
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-11-27T16:17:36+00:00",
-      "updated_at": "2026-12-15T02:17:23+00:00"
+      "updated_at": "2027-01-01T02:14:53+00:00"
     },
     {
       "id": "159ee4476f56ff51",
@@ -46018,12 +46089,16 @@
         {
           "name": "legalagent list",
           "url": "https://www.kojima.net/corporation/ir/pdf/release20261127.pdf"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.sofmap.co.jp/media/2725"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-11-27T16:17:36+00:00",
-      "updated_at": "2026-12-15T02:17:23+00:00"
+      "updated_at": "2027-01-01T02:14:53+00:00"
     },
     {
       "id": "2e3287aa1c1c337b",
@@ -46158,12 +46233,16 @@
         {
           "name": "legalagent list",
           "url": "https://www.kojima.net/corporation/ir/pdf/release20261127.pdf"
+        },
+        {
+          "name": "satimo list",
+          "url": "https://www.sofmap.co.jp/media/2725"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-11-27T16:17:36+00:00",
-      "updated_at": "2026-12-15T02:17:23+00:00"
+      "updated_at": "2027-01-01T02:14:53+00:00"
     },
     {
       "id": "dbb4c6605d40c667",
