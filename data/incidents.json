@@ -1,17 +1,13 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2027-01-01T14:14:33+00:00",
-  "total": 3067,
+  "updated_at": "2027-01-01T15:14:33+00:00",
+  "total": 3068,
   "date_range": {
     "start": "2021-01-29",
     "end": "2027-01-01"
   },
   "daily_counts_90d": [
-    {
-      "date": "2026-10-04",
-      "count": 1
-    },
     {
       "date": "2026-10-05",
       "count": 9
@@ -318,7 +314,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 11
+      "count": 12
     },
     {
       "date": "2026-12-21",
@@ -367,6 +363,10 @@
     {
       "date": "2027-01-01",
       "count": 1
+    },
+    {
+      "date": "2027-01-02",
+      "count": 0
     }
   ],
   "incidents": [
@@ -539,6 +539,10 @@
         {
           "name": "中国新聞デジタル",
           "url": "https://www.chugoku-np.co.jp/articles/-/947491"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121834"
         }
       ],
       "affected_system": null,
@@ -546,7 +550,7 @@
       "affected_service": "認証システム",
       "service_aliases": [],
       "added_at": "2026-12-30T18:14:41+00:00",
-      "updated_at": "2026-12-30T19:15:05+00:00"
+      "updated_at": "2027-01-01T15:14:33+00:00"
     },
     {
       "id": "5258b29f10c1b33d",
@@ -6222,6 +6226,10 @@
         {
           "name": "Yahoo!ニュース",
           "url": "https://news.yahoo.co.jp/articles/3e1c46714d172cf0f5fdce627188bbb566ba8ee6"
+        },
+        {
+          "name": "Cybersecurity.jp",
+          "url": "https://cybersecurity-jp.com/news/121832"
         }
       ],
       "affected_system": null,
@@ -6263,7 +6271,7 @@
         }
       ],
       "added_at": "2026-12-28T01:32:11+00:00",
-      "updated_at": "2027-01-01T09:14:29+00:00"
+      "updated_at": "2027-01-01T15:14:33+00:00"
     },
     {
       "id": "e0cd80608af4be56",
@@ -11752,6 +11760,42 @@
       "updated_at": "2026-12-28T15:14:37+00:00"
     },
     {
+      "id": "647734bbdf92a07c",
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "デロイト トーマツ グループ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1604,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "a45c31a1957a9c4b",
+          "relationship": "affected_by",
+          "evidence_url": "https://www.deloitte.com/jp/ja/about/press-room/nr20261228.html",
+          "evidence_urls": [
+            "https://www.deloitte.com/jp/ja/about/press-room/nr20261228.html"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deloitte",
+          "url": "https://www.deloitte.com/jp/ja/about/press-room/nr20261228.html"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "Talent Cross",
+      "service_aliases": [],
+      "added_at": "2027-01-01T15:14:33+00:00",
+      "updated_at": "2027-01-01T15:14:33+00:00"
+    },
+    {
       "id": "77194af62b573fe9",
       "published_at": "2026-12-19T15:00:00+00:00",
       "disclosed_at": "2026-12-22T15:00:00+00:00",
@@ -11866,6 +11910,14 @@
           ]
         },
         {
+          "incident_id": "647734bbdf92a07c",
+          "relationship": "affects",
+          "evidence_url": "https://www.deloitte.com/jp/ja/about/press-room/nr20261228.html",
+          "evidence_urls": [
+            "https://www.deloitte.com/jp/ja/about/press-room/nr20261228.html"
+          ]
+        },
+        {
           "incident_id": "a705bf7b351154dd",
           "relationship": "affects",
           "evidence_url": "https://www.chuden.co.jp/publicity/press/1218896_3273.html",
@@ -11925,7 +11977,7 @@
       "affected_service": "MyTalent CRM",
       "service_aliases": [],
       "added_at": "2026-12-21T22:14:23+00:00",
-      "updated_at": "2026-12-31T09:14:24+00:00"
+      "updated_at": "2027-01-01T15:14:33+00:00"
     },
     {
       "id": "a705bf7b351154dd",
