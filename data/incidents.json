@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2027-01-02T13:14:52+00:00",
-  "total": 3090,
+  "updated_at": "2027-01-02T14:14:36+00:00",
+  "total": 3095,
   "date_range": {
     "start": "2021-01-29",
     "end": "2027-01-02"
@@ -266,7 +266,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 41
+      "count": 42
     },
     {
       "date": "2026-12-09",
@@ -278,7 +278,7 @@
     },
     {
       "date": "2026-12-11",
-      "count": 37
+      "count": 38
     },
     {
       "date": "2026-12-12",
@@ -330,11 +330,11 @@
     },
     {
       "date": "2026-12-24",
-      "count": 41
+      "count": 42
     },
     {
       "date": "2026-12-25",
-      "count": 47
+      "count": 48
     },
     {
       "date": "2026-12-26",
@@ -342,7 +342,7 @@
     },
     {
       "date": "2026-12-27",
-      "count": 3
+      "count": 4
     },
     {
       "date": "2026-12-28",
@@ -3747,6 +3747,40 @@
       "updated_at": "2026-12-28T15:14:37+00:00"
     },
     {
+      "id": "0c1ddb4da4feb09c",
+      "published_at": "2026-12-26T15:00:00+00:00",
+      "disclosed_at": "2026-12-27T15:00:00+00:00",
+      "organization": "大分県",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "b17424802649770b",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5"
+        }
+      ],
+      "affected_service": "AI等を活用した水道管路診断業務",
+      "service_aliases": [],
+      "added_at": "2027-01-02T14:14:36+00:00",
+      "updated_at": "2027-01-02T14:14:36+00:00"
+    },
+    {
       "id": "0d3f1ce8969035b3",
       "published_at": "2026-12-25T15:00:00+00:00",
       "disclosed_at": null,
@@ -5085,11 +5119,27 @@
       "confidence_score": 90,
       "related": [
         {
+          "incident_id": "0c1ddb4da4feb09c",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5"
+          ]
+        },
+        {
           "incident_id": "703e32e89d673eea",
           "relationship": "affects",
           "evidence_url": "https://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html",
           "evidence_urls": [
             "https://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html"
+          ]
+        },
+        {
+          "incident_id": "7b0641710a5e9fad",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5"
           ]
         },
         {
@@ -5122,6 +5172,14 @@
           "evidence_url": "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html",
           "evidence_urls": [
             "https://www.pref.shiga.lg.jp/dd00/press-release/36148.html"
+          ]
+        },
+        {
+          "incident_id": "a8684305c9cefa2b",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5"
           ]
         },
         {
@@ -5169,6 +5227,10 @@
         {
           "name": "assets.tenchijin.co.jp",
           "url": "https://assets.tenchijin.co.jp/corporate/e/UE3f1KCAN36xGceXuE44eEZlwa2VJ48tMCN7H9UFl6sDUL9ftEzBEen20WWdwhmx957PpcoQJm4VQ91mlDmntJQJcWmTXdPGc89-E9gg-KUNYjBRuR7vhIf5J4c4qV1JAjAX_98BnC8IOR_7nN8d-JyBm8XXBGd2k8eoUlceLMop2gdQubtzvD_IMd_MgfN-sH8HcxJVDJTpYuIKHVFnLIjaVLQydgUixDhydqeptuw7Y-E4th3i8HRnbWknDEuL2h3aIiA0ua0OTEbTBZRcj-TfzsaAPH7kwgucqKKEQiKUKIXtjA7Jn5ctcejFrS-yTPgH6Mdlr-F4RrbxXoV5YrKEllDpS7kGvlQOfDfrV1JPaoVM8EKsk_kr-1dOxPlSyWBwNw.pdf"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5"
         }
       ],
       "affected_system": null,
@@ -5190,7 +5252,7 @@
         }
       ],
       "added_at": "2026-12-25T17:15:02+00:00",
-      "updated_at": "2027-01-02T02:14:26+00:00"
+      "updated_at": "2027-01-02T14:14:36+00:00"
     },
     {
       "id": "b362a7c09b43b016",
@@ -5630,6 +5692,37 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-25T17:15:02+00:00",
       "updated_at": "2026-12-27T03:14:43+00:00"
+    },
+    {
+      "id": "7b0641710a5e9fad",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "福島市",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 129055,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "b17424802649770b",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5"
+        }
+      ],
+      "added_at": "2027-01-02T14:14:36+00:00",
+      "updated_at": "2027-01-02T14:14:36+00:00"
     },
     {
       "id": "ec09ce1674987fe7",
@@ -7287,6 +7380,39 @@
       "service_aliases": [],
       "added_at": "2026-12-24T10:14:39+00:00",
       "updated_at": "2026-12-24T10:14:39+00:00"
+    },
+    {
+      "id": "a8684305c9cefa2b",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "disclosed_at": "2026-12-23T15:00:00+00:00",
+      "organization": "下関市",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "b17424802649770b",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taW52MktYaG15MTh2ZXJEOUlLWHdtLW90dkZtMWdzWWducXVzMlJ5bHJUTGRGQ0V6WmN6d1BxNnU1ZFZPNlFnOVk4ZXZqRUFGYUtyOG5HQldBRXkyQ2owbnJsRDZ0czRlRTh4eHZwQ0pfdVYyaWNENS16b1d6TzQ?oc=5"
+        }
+      ],
+      "affected_service": "漏水調査業務",
+      "service_aliases": [],
+      "added_at": "2027-01-02T14:14:36+00:00",
+      "updated_at": "2027-01-02T14:14:36+00:00"
     },
     {
       "id": "b945c6574b0f76b5",
@@ -12707,6 +12833,10 @@
         {
           "name": "www.hitachi.com",
           "url": "https://www.hitachi.com/ja-jp/information/articles/2026/1229/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV0VWZEM4U0Z0NzU3WmtlMUhwYkM3RlZrakIyTDZ0aTFTai1BVTVFRW5mQThzbWZaei1fbEZzSWprQjZkc183MERyM1hWbkhRcXNXa2VrQTEtRy1yblJ3N0I0Y29SRGNiN21SWU9MbmluRW1sX1lEam8xR0pYZnh4Y1lCQkd1OF9XUVlFRllwcU1zd2lXNi13?oc=5"
         }
       ],
       "affected_system": null,
@@ -12714,7 +12844,7 @@
       "affected_service": "MyTalent CRM",
       "service_aliases": [],
       "added_at": "2026-12-21T22:14:23+00:00",
-      "updated_at": "2027-01-02T07:14:36+00:00"
+      "updated_at": "2027-01-02T14:14:36+00:00"
     },
     {
       "id": "a705bf7b351154dd",
@@ -27187,6 +27317,39 @@
       "updated_at": "2026-12-14T02:17:16+00:00"
     },
     {
+      "id": "39d4fffd37c06379",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "メニコン",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [
+        {
+          "incident_id": "0608128eee767eaa",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.security-next.com/194463",
+          "evidence_urls": [
+            "https://www.security-next.com/194463"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Security NEXT",
+          "url": "https://www.security-next.com/194463"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2027-01-02T14:14:36+00:00",
+      "updated_at": "2027-01-02T14:14:36+00:00"
+    },
+    {
       "id": "91a908e979cc4527",
       "published_at": "2026-12-10T15:00:00+00:00",
       "disclosed_at": null,
@@ -31523,6 +31686,31 @@
       "date_basis": "first_disclosure",
       "added_at": "2026-12-11T03:16:20+00:00",
       "updated_at": "2026-12-15T02:17:23+00:00"
+    },
+    {
+      "id": "48bdfea21666a4de",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "モルゲンロット",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "48026875.fs1.hubspotusercontent-na2.net",
+          "url": "https://48026875.fs1.hubspotusercontent-na2.net/hubfs/48026875/%E5%BD%93%E7%A4%BE%E3%81%8C%E6%A7%8B%E7%AF%89%E3%81%97%E3%81%9F%E4%B8%80%E9%83%A8%E7%92%B0%E5%A2%83%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6(%E7%AC%AC%E4%B8%80%E5%A0%B1).pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "added_at": "2027-01-02T14:14:36+00:00",
+      "updated_at": "2027-01-02T14:14:36+00:00"
     },
     {
       "id": "4ddef8c84d8d0437",
@@ -40220,7 +40408,16 @@
       "potential_records": 813,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "39d4fffd37c06379",
+          "relationship": "same_organization",
+          "evidence_url": "https://www.security-next.com/194463",
+          "evidence_urls": [
+            "https://www.security-next.com/194463"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "legalagent list",
@@ -40247,7 +40444,7 @@
         "クリックミル"
       ],
       "added_at": "2026-12-07T00:16:12+00:00",
-      "updated_at": "2026-12-28T20:14:22+00:00"
+      "updated_at": "2027-01-02T14:14:36+00:00"
     },
     {
       "id": "1dcea421fc22ca3a",
