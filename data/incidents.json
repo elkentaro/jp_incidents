@@ -1,17 +1,13 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2027-01-02T14:14:36+00:00",
-  "total": 3095,
+  "updated_at": "2027-01-02T15:14:53+00:00",
+  "total": 3098,
   "date_range": {
     "start": "2021-01-29",
     "end": "2027-01-02"
   },
   "daily_counts_90d": [
-    {
-      "date": "2026-10-05",
-      "count": 9
-    },
     {
       "date": "2026-10-06",
       "count": 13
@@ -358,7 +354,7 @@
     },
     {
       "date": "2026-12-31",
-      "count": 5
+      "count": 6
     },
     {
       "date": "2027-01-01",
@@ -366,7 +362,11 @@
     },
     {
       "date": "2027-01-02",
-      "count": 4
+      "count": 6
+    },
+    {
+      "date": "2027-01-03",
+      "count": 0
     }
   ],
   "incidents": [
@@ -396,6 +396,30 @@
       "service_aliases": [],
       "added_at": "2027-01-02T12:14:37+00:00",
       "updated_at": "2027-01-02T12:14:37+00:00"
+    },
+    {
+      "id": "0eeae916fa27d0b4",
+      "published_at": "2027-01-01T15:00:00+00:00",
+      "disclosed_at": "2027-01-01T15:00:00+00:00",
+      "organization": "日本航空",
+      "incident_type": "other",
+      "incident_categories": [
+        "other"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 50,
+      "related": [],
+      "sources": [
+        {
+          "name": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BcE9YWXcxN0ROYkxMOFdrN3FyUmMydU5xaDJiMU1WS2d5aXAzalVBTTBNZVBzYk5UYUt6YmdlUlltREZfUU52V0xoS3hiY3l3eDFjZzBTMTQ1b3podEdWT0tQTU56RkE?oc=5"
+        }
+      ],
+      "affected_service": "JALマイレージバンク",
+      "service_aliases": [],
+      "added_at": "2027-01-02T15:14:53+00:00",
+      "updated_at": "2027-01-02T15:14:53+00:00"
     },
     {
       "id": "1d03258bea54f785",
@@ -474,6 +498,41 @@
       "service_aliases": [],
       "added_at": "2027-01-02T10:14:25+00:00",
       "updated_at": "2027-01-02T10:14:25+00:00"
+    },
+    {
+      "id": "fbeaae4dc7597904",
+      "published_at": "2027-01-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "富山県富山市蓮町",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak"
+      ],
+      "potential_records": 113,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "b9884016a2ca736e",
+          "relationship": "affected_by",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51V1FUb1RHWFE4dm5NNlJMWUQxVFJrZm9IUmw3Wk9MVTFuU3Vra19id2E1YV9kLUl2T01HMXhBemFHb09oR1RlbXNPdw?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51V1FUb1RHWFE4dm5NNlJMWUQxVFJrZm9IUmw3Wk9MVTFuU3Vra19id2E1YV9kLUl2T01HMXhBemFHb09oR1RlbXNPdw?oc=5"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "北日本新聞webunプラス",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51V1FUb1RHWFE4dm5NNlJMWUQxVFJrZm9IUmw3Wk9MVTFuU3Vra19id2E1YV9kLUl2T01HMXhBemFHb09oR1RlbXNPdw?oc=5"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "ingestion",
+      "affected_service": "県創業支援施設「SCOP TOYAMA」",
+      "service_aliases": [],
+      "added_at": "2027-01-02T15:14:53+00:00",
+      "updated_at": "2027-01-02T15:14:53+00:00"
     },
     {
       "id": "131095b397760f1d",
@@ -661,6 +720,33 @@
       "service_aliases": [],
       "added_at": "2027-01-02T01:14:44+00:00",
       "updated_at": "2027-01-02T01:14:44+00:00"
+    },
+    {
+      "id": "ac12e7240de7fbf6",
+      "published_at": "2026-12-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社フリーウェイジャパン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "freeway-kyuuyo.net",
+          "url": "https://freeway-kyuuyo.net/news/view/813"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "フリーウェイ給与計算",
+      "service_aliases": [],
+      "added_at": "2027-01-02T15:14:53+00:00",
+      "updated_at": "2027-01-02T15:14:53+00:00"
     },
     {
       "id": "cad1e04a018feaa9",
@@ -1523,6 +1609,14 @@
           "evidence_urls": [
             "https://33gaku.jp/news/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e5%8f%97%e4%bb%98%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%80%8cknotplace%e3%80%8d%e3%81%ab%e3%81%8a%e3%81%91%e3%82%8b%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb/"
           ]
+        },
+        {
+          "incident_id": "fbeaae4dc7597904",
+          "relationship": "affects",
+          "evidence_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51V1FUb1RHWFE4dm5NNlJMWUQxVFJrZm9IUmw3Wk9MVTFuU3Vra19id2E1YV9kLUl2T01HMXhBemFHb09oR1RlbXNPdw?oc=5",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51V1FUb1RHWFE4dm5NNlJMWUQxVFJrZm9IUmw3Wk9MVTFuU3Vra19id2E1YV9kLUl2T01HMXhBemFHb09oR1RlbXNPdw?oc=5"
+          ]
         }
       ],
       "sources": [
@@ -1544,7 +1638,7 @@
       "affected_service": "knotPLACE",
       "service_aliases": [],
       "added_at": "2026-12-31T15:14:48+00:00",
-      "updated_at": "2027-01-02T09:14:34+00:00"
+      "updated_at": "2027-01-02T15:14:53+00:00"
     },
     {
       "id": "ce0f488aae5b998e",
