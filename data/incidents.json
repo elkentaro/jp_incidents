@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2027-01-02T01:14:44+00:00",
-  "total": 3073,
+  "updated_at": "2027-01-02T02:14:26+00:00",
+  "total": 3078,
   "date_range": {
     "start": "2021-01-29",
     "end": "2027-01-01"
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-28",
-      "count": 34
+      "count": 37
     },
     {
       "date": "2026-12-29",
@@ -358,11 +358,11 @@
     },
     {
       "date": "2026-12-31",
-      "count": 4
+      "count": 5
     },
     {
       "date": "2027-01-01",
-      "count": 2
+      "count": 3
     },
     {
       "date": "2027-01-02",
@@ -453,6 +453,39 @@
       "updated_at": "2027-01-01T16:15:22+00:00"
     },
     {
+      "id": "2314c0bbbb9cb262",
+      "published_at": "2026-12-31T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "株式会社ND&I",
+      "incident_type": "unauthorized access",
+      "incident_categories": [
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "2a3e6045a1f1c59b",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/contec-eshop-11600-20261228/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/contec-eshop-11600-20261228/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/contec-eshop-11600-20261228/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2027-01-02T02:14:26+00:00",
+      "updated_at": "2027-01-02T02:14:26+00:00"
+    },
+    {
       "id": "7d51708a266de45b",
       "published_at": "2026-12-30T15:00:00+00:00",
       "disclosed_at": null,
@@ -514,6 +547,42 @@
       "service_aliases": [],
       "added_at": "2027-01-02T01:14:44+00:00",
       "updated_at": "2027-01-02T01:14:44+00:00"
+    },
+    {
+      "id": "cad1e04a018feaa9",
+      "published_at": "2026-12-30T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "サザンガク",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "b9884016a2ca736e",
+          "relationship": "affected_by",
+          "evidence_url": "https://33gaku.jp/news/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e5%8f%97%e4%bb%98%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%80%8cknotplace%e3%80%8d%e3%81%ab%e3%81%8a%e3%81%91%e3%82%8b%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb/",
+          "evidence_urls": [
+            "https://33gaku.jp/news/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e5%8f%97%e4%bb%98%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%80%8cknotplace%e3%80%8d%e3%81%ab%e3%81%8a%e3%81%91%e3%82%8b%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "33gaku.jp",
+          "url": "https://33gaku.jp/news/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e5%8f%97%e4%bb%98%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%80%8cknotplace%e3%80%8d%e3%81%ab%e3%81%8a%e3%81%91%e3%82%8b%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "受付システム「knotPLACE」",
+      "service_aliases": [],
+      "added_at": "2027-01-02T02:14:26+00:00",
+      "updated_at": "2027-01-02T02:14:26+00:00"
     },
     {
       "id": "14878b74e4d7769e",
@@ -1318,6 +1387,14 @@
           "evidence_urls": [
             "https://www.pref.yamagata.jp/110002/yozan-ic/20261231yozan_knotplace.html"
           ]
+        },
+        {
+          "incident_id": "cad1e04a018feaa9",
+          "relationship": "affects",
+          "evidence_url": "https://33gaku.jp/news/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e5%8f%97%e4%bb%98%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%80%8cknotplace%e3%80%8d%e3%81%ab%e3%81%8a%e3%81%91%e3%82%8b%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb/",
+          "evidence_urls": [
+            "https://33gaku.jp/news/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e5%8f%97%e4%bb%98%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%80%8cknotplace%e3%80%8d%e3%81%ab%e3%81%8a%e3%81%91%e3%82%8b%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb/"
+          ]
         }
       ],
       "sources": [
@@ -1335,7 +1412,7 @@
       "affected_service": "knotPLACE",
       "service_aliases": [],
       "added_at": "2026-12-31T15:14:48+00:00",
-      "updated_at": "2027-01-01T01:31:21+00:00"
+      "updated_at": "2027-01-02T02:14:26+00:00"
     },
     {
       "id": "ce0f488aae5b998e",
@@ -2194,6 +2271,10 @@
         {
           "name": "朝日新聞",
           "url": "https://www.asahi.com/articles/ASVDX3ST7VDXUTFL016M.html"
+        },
+        {
+          "name": "佐賀新聞",
+          "url": "https://www.saga-s.co.jp/articles/-/1859879"
         }
       ],
       "affected_system": null,
@@ -2225,7 +2306,7 @@
         }
       ],
       "added_at": "2026-12-28T12:14:47+00:00",
-      "updated_at": "2026-12-29T10:14:39+00:00"
+      "updated_at": "2027-01-02T02:14:26+00:00"
     },
     {
       "id": "49866411b7df13a1",
@@ -2741,12 +2822,16 @@
         {
           "name": "CNET Japan",
           "url": "https://japan.cnet.com/article/35257128/"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://finance.biggo.jp/news/0ba92a23-3e1b-42ff-a6ef-a081d390cac1"
         }
       ],
       "affected_system": null,
       "date_basis": "ingestion",
       "added_at": "2026-12-28T12:14:47+00:00",
-      "updated_at": "2026-12-30T18:14:41+00:00"
+      "updated_at": "2027-01-02T02:14:26+00:00"
     },
     {
       "id": "2421bbe5564cef23",
@@ -2904,6 +2989,42 @@
       "updated_at": "2026-12-28T00:14:45+00:00"
     },
     {
+      "id": "2a3e6045a1f1c59b",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": "2026-12-27T15:00:00+00:00",
+      "organization": "コンテック",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "2314c0bbbb9cb262",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/contec-eshop-11600-20261228/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/contec-eshop-11600-20261228/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/contec-eshop-11600-20261228/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "CONTEC e-shop",
+      "service_aliases": [],
+      "added_at": "2027-01-02T02:14:26+00:00",
+      "updated_at": "2027-01-02T02:14:26+00:00"
+    },
+    {
       "id": "36269fd741261f4b",
       "published_at": "2026-12-27T15:00:00+00:00",
       "disclosed_at": null,
@@ -2943,6 +3064,33 @@
       "date_basis": "publication",
       "added_at": "2026-12-28T16:14:28+00:00",
       "updated_at": "2026-12-28T16:14:28+00:00"
+    },
+    {
+      "id": "4a828e26c641462e",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": "2026-12-27T15:00:00+00:00",
+      "organization": "DATAFLUCT",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "rocket-boys.co.jp",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/datafluct-customer-files-20261228/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "occurrence",
+      "affected_service": "アカウント管理システム",
+      "service_aliases": [],
+      "added_at": "2027-01-02T02:14:26+00:00",
+      "updated_at": "2027-01-02T02:14:26+00:00"
     },
     {
       "id": "54aead291dd66d5e",
@@ -3152,6 +3300,48 @@
       "updated_at": "2026-12-28T20:14:22+00:00"
     },
     {
+      "id": "ccbcf0e1498bba7f",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "東急コミュニティー",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 1289,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [
+        {
+          "incident_id": "20173e23a082e9bc",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/tokyu-community-mytalent-crm-data-breach-1289-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/tokyu-community-mytalent-crm-data-breach-1289-20261225/"
+          ]
+        },
+        {
+          "incident_id": "a45c31a1957a9c4b",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/tokyu-community-mytalent-crm-data-breach-1289-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/tokyu-community-mytalent-crm-data-breach-1289-20261225/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/tokyu-community-mytalent-crm-data-breach-1289-20261225/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2027-01-02T02:14:26+00:00",
+      "updated_at": "2027-01-02T02:14:26+00:00"
+    },
+    {
       "id": "7bff62e8a7960c30",
       "published_at": "2026-12-26T15:00:00+00:00",
       "disclosed_at": null,
@@ -3196,6 +3386,10 @@
           "url": "https://www.n-gaku.jp/news/nhk%E5%AD%A6%E5%9C%92%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"
         },
         {
+          "name": "satimo list",
+          "url": "https://www.n-gaku.jp/news/nhk%E5%AD%A6%E5%9C%92%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%AC%AC2%E5%A0%B1"
+        },
+        {
           "name": "朝日新聞",
           "url": "https://www.asahi.com/articles/ASVDW45H0VDWUCVL007M.html"
         },
@@ -3209,7 +3403,7 @@
       "affected_service": "広域通信制高校のレポート管理システム",
       "service_aliases": [],
       "added_at": "2026-12-27T14:14:30+00:00",
-      "updated_at": "2027-01-01T04:15:29+00:00"
+      "updated_at": "2027-01-02T02:14:26+00:00"
     },
     {
       "id": "e57338bbbbeaa229",
@@ -4657,6 +4851,10 @@
         {
           "name": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOUC290NQ0Z21C26A2000000/"
+        },
+        {
+          "name": "assets.tenchijin.co.jp",
+          "url": "https://assets.tenchijin.co.jp/corporate/e/UE3f1KCAN36xGceXuE44eEZlwa2VJ48tMCN7H9UFl6sDUL9ftEzBEen20WWdwhmx957PpcoQJm4VQ91mlDmntJQJcWmTXdPGc89-E9gg-KUNYjBRuR7vhIf5J4c4qV1JAjAX_98BnC8IOR_7nN8d-JyBm8XXBGd2k8eoUlceLMop2gdQubtzvD_IMd_MgfN-sH8HcxJVDJTpYuIKHVFnLIjaVLQydgUixDhydqeptuw7Y-E4th3i8HRnbWknDEuL2h3aIiA0ua0OTEbTBZRcj-TfzsaAPH7kwgucqKKEQiKUKIXtjA7Jn5ctcejFrS-yTPgH6Mdlr-F4RrbxXoV5YrKEllDpS7kGvlQOfDfrV1JPaoVM8EKsk_kr-1dOxPlSyWBwNw.pdf"
         }
       ],
       "affected_system": null,
@@ -4678,7 +4876,7 @@
         }
       ],
       "added_at": "2026-12-25T17:15:02+00:00",
-      "updated_at": "2026-12-31T19:14:36+00:00"
+      "updated_at": "2027-01-02T02:14:26+00:00"
     },
     {
       "id": "b362a7c09b43b016",
@@ -5638,6 +5836,10 @@
           "url": "https://www.keirin-autorace.or.jp/NEWS/important/20261225_03.html"
         },
         {
+          "name": "www.keirin-autorace.or.jp",
+          "url": "https://www.keirin-autorace.or.jp/NEWS/20261224.html"
+        },
+        {
           "name": "news.yahoo.co.jp",
           "url": "https://news.yahoo.co.jp/articles/4d7009f241e039989e7c07ff491358c6eae29457"
         },
@@ -5670,7 +5872,7 @@
         "競輪の基幹システムである車両情報システム"
       ],
       "added_at": "2026-12-24T02:14:48+00:00",
-      "updated_at": "2026-12-26T13:14:54+00:00"
+      "updated_at": "2027-01-02T02:14:26+00:00"
     },
     {
       "id": "50ddb2f2044e4360",
@@ -10867,6 +11069,10 @@
         {
           "name": "satimo list",
           "url": "https://www.ja-sakuasama.iijan.or.jp/information/%E8%B3%87%E6%9D%90%E5%8F%97%E6%B3%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%95%E3%81%8F%E3%81%A3%E3%81%A8%E3%82%AB%E3%83%BC%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E3%81%8A%E3%81%9D%E3%82%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/ja-sakuasama-sakutto-cart-26907-20261229/"
         }
       ],
       "affected_system": null,
@@ -10874,7 +11080,7 @@
       "affected_service": "資材受注システム(さくっとカート)",
       "service_aliases": [],
       "added_at": "2026-12-31T01:14:46+00:00",
-      "updated_at": "2026-12-31T01:14:46+00:00"
+      "updated_at": "2027-01-02T02:14:26+00:00"
     },
     {
       "id": "fcc833beffe8def8",
@@ -12139,6 +12345,14 @@
           ]
         },
         {
+          "incident_id": "ccbcf0e1498bba7f",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/tokyu-community-mytalent-crm-data-breach-1289-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/tokyu-community-mytalent-crm-data-breach-1289-20261225/"
+          ]
+        },
+        {
           "incident_id": "ce0f488aae5b998e",
           "relationship": "affects",
           "evidence_url": "https://news.yahoo.co.jp/articles/52e52ad72d5056b39a83f59315a51c3c418f26ee",
@@ -12174,7 +12388,7 @@
       "affected_service": "MyTalent CRM",
       "service_aliases": [],
       "added_at": "2026-12-21T22:14:23+00:00",
-      "updated_at": "2027-01-01T15:14:33+00:00"
+      "updated_at": "2027-01-02T02:14:26+00:00"
     },
     {
       "id": "a705bf7b351154dd",
@@ -32115,7 +32329,16 @@
       "potential_records": 20000,
       "confidence": "high",
       "confidence_score": 90,
-      "related": [],
+      "related": [
+        {
+          "incident_id": "ccbcf0e1498bba7f",
+          "relationship": "same_organization",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/tokyu-community-mytalent-crm-data-breach-1289-20261225/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/tokyu-community-mytalent-crm-data-breach-1289-20261225/"
+          ]
+        }
+      ],
       "sources": [
         {
           "name": "satimo list",
@@ -32129,7 +32352,7 @@
         "ライフタイムポータル"
       ],
       "added_at": "2026-12-13T01:16:09+00:00",
-      "updated_at": "2026-12-13T01:16:09+00:00"
+      "updated_at": "2027-01-02T02:14:26+00:00"
     },
     {
       "id": "31565314acafe389",
