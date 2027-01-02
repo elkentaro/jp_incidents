@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2027-01-02T02:14:26+00:00",
-  "total": 3078,
+  "updated_at": "2027-01-02T03:14:31+00:00",
+  "total": 3083,
   "date_range": {
     "start": "2021-01-29",
-    "end": "2027-01-01"
+    "end": "2027-01-02"
   },
   "daily_counts_90d": [
     {
@@ -302,7 +302,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 42
+      "count": 43
     },
     {
       "date": "2026-12-18",
@@ -346,11 +346,11 @@
     },
     {
       "date": "2026-12-28",
-      "count": 37
+      "count": 38
     },
     {
       "date": "2026-12-29",
-      "count": 23
+      "count": 25
     },
     {
       "date": "2026-12-30",
@@ -366,10 +366,35 @@
     },
     {
       "date": "2027-01-02",
-      "count": 0
+      "count": 1
     }
   ],
   "incidents": [
+    {
+      "id": "3a51ea28ac730c5f",
+      "published_at": "2027-01-01T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ルヴァン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/carport-maluzen-unauthorized-access-20261229/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "added_at": "2027-01-02T03:14:31+00:00",
+      "updated_at": "2027-01-02T03:14:31+00:00"
+    },
     {
       "id": "131095b397760f1d",
       "published_at": "2026-12-31T15:00:00+00:00",
@@ -930,6 +955,10 @@
         {
           "name": "フネコ - Funeco",
           "url": "https://funeco.jp/news/news-40332/"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/mitsui-ocean-cruises-reservation-system-cyberattack-data-breach-risk-20261225/"
         }
       ],
       "affected_system": null,
@@ -937,7 +966,7 @@
       "affected_service": "予約システム",
       "service_aliases": [],
       "added_at": "2026-12-30T12:14:26+00:00",
-      "updated_at": "2026-12-30T12:14:26+00:00"
+      "updated_at": "2027-01-02T03:14:31+00:00"
     },
     {
       "id": "5c53ae621afa353c",
@@ -1916,6 +1945,56 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-28T23:14:35+00:00",
       "updated_at": "2026-12-28T23:14:35+00:00"
+    },
+    {
+      "id": "abb4abdce35ac808",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": "2026-12-28T15:00:00+00:00",
+      "organization": "カーポートマルゼン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/carport-maluzen-unauthorized-access-20261229/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2027-01-02T03:14:31+00:00",
+      "updated_at": "2027-01-02T03:14:31+00:00"
+    },
+    {
+      "id": "c051759938187251",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "disclosed_at": "2026-12-28T15:00:00+00:00",
+      "organization": "マルゼンホールディングス",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/carport-maluzen-unauthorized-access-20261229/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "added_at": "2027-01-02T03:14:31+00:00",
+      "updated_at": "2027-01-02T03:14:31+00:00"
     },
     {
       "id": "eceadbb8a10cc546",
@@ -3298,6 +3377,33 @@
       "date_basis": "ingestion",
       "added_at": "2026-12-28T20:14:22+00:00",
       "updated_at": "2026-12-28T20:14:22+00:00"
+    },
+    {
+      "id": "ca0decc029c25d22",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": "2026-12-27T15:00:00+00:00",
+      "organization": "宇治商工会議所",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 25589,
+      "confidence": "medium",
+      "confidence_score": 30,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/kyoto-ujimiyage-data-breach-risk-25589-20261228/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "京都宇治土産.com",
+      "service_aliases": [],
+      "added_at": "2027-01-02T03:14:31+00:00",
+      "updated_at": "2027-01-02T03:14:31+00:00"
     },
     {
       "id": "ccbcf0e1498bba7f",
@@ -17602,6 +17708,33 @@
       "date_basis": "occurrence",
       "added_at": "2026-12-26T15:14:36+00:00",
       "updated_at": "2026-12-26T15:14:36+00:00"
+    },
+    {
+      "id": "e735b882ebb4c1df",
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "disclosed_at": null,
+      "organization": "ハンズ",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 31,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "satimo list",
+          "url": "https://info.hands.net/information/20261217_handsunauthorizedaccess.pdf"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "publication",
+      "affected_service": "ホームページ「新商品のご提案受付」フォーム",
+      "service_aliases": [],
+      "added_at": "2027-01-02T03:14:31+00:00",
+      "updated_at": "2027-01-02T03:14:31+00:00"
     },
     {
       "id": "f5b0086335554273",
