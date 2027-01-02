@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "confidence_policy": "source_priority_v3",
-  "updated_at": "2027-01-02T06:14:36+00:00",
-  "total": 3083,
+  "updated_at": "2027-01-02T07:14:36+00:00",
+  "total": 3085,
   "date_range": {
     "start": "2021-01-29",
     "end": "2027-01-02"
@@ -314,7 +314,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 12
+      "count": 13
     },
     {
       "date": "2026-12-21",
@@ -346,7 +346,7 @@
     },
     {
       "date": "2026-12-28",
-      "count": 38
+      "count": 39
     },
     {
       "date": "2026-12-29",
@@ -975,7 +975,8 @@
       "organization": "KIMOTO",
       "incident_type": "data leak",
       "incident_categories": [
-        "data leak"
+        "data leak",
+        "unauthorized access"
       ],
       "potential_records": 4,
       "confidence": "medium",
@@ -985,6 +986,10 @@
         {
           "name": "satimo list",
           "url": "https://www.kimoto.co.jp/news/news_20261230"
+        },
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/kimoto-web-invoice-1836-20261230/"
         }
       ],
       "affected_system": null,
@@ -992,7 +997,7 @@
       "affected_service": "KIMOTO WEB明細サービス",
       "service_aliases": [],
       "added_at": "2027-01-01T02:14:53+00:00",
-      "updated_at": "2027-01-01T02:14:53+00:00"
+      "updated_at": "2027-01-02T07:14:36+00:00"
     },
     {
       "id": "6fca4541d57d1ec1",
@@ -2625,6 +2630,33 @@
       "service_aliases": [],
       "added_at": "2026-12-28T09:14:37+00:00",
       "updated_at": "2026-12-28T09:14:37+00:00"
+    },
+    {
+      "id": "cc2957780c2a07e8",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "disclosed_at": "2026-12-27T15:00:00+00:00",
+      "organization": "加茂商事",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": null,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/soccer-shop-kamo-member-data-unauthorized-access-20261228/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "first_disclosure",
+      "affected_service": "店舗発注システム",
+      "service_aliases": [],
+      "added_at": "2027-01-02T07:14:36+00:00",
+      "updated_at": "2027-01-02T07:14:36+00:00"
     },
     {
       "id": "d6affa6ab7b119ba",
@@ -12443,6 +12475,14 @@
           ]
         },
         {
+          "incident_id": "ad5cbf34e8233ddf",
+          "relationship": "affects",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/garden-myrefer-mytalent-crm-2342-20261229/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/garden-myrefer-mytalent-crm-2342-20261229/"
+          ]
+        },
+        {
           "incident_id": "c5a6ea7a294850d4",
           "relationship": "affects",
           "evidence_url": "https://news.yahoo.co.jp/articles/52e52ad72d5056b39a83f59315a51c3c418f26ee",
@@ -12502,7 +12542,7 @@
       "affected_service": "MyTalent CRM",
       "service_aliases": [],
       "added_at": "2026-12-21T22:14:23+00:00",
-      "updated_at": "2027-01-02T02:14:26+00:00"
+      "updated_at": "2027-01-02T07:14:36+00:00"
     },
     {
       "id": "a705bf7b351154dd",
@@ -12545,6 +12585,42 @@
       "date_basis": "discovery",
       "added_at": "2026-12-24T10:14:39+00:00",
       "updated_at": "2026-12-24T21:14:34+00:00"
+    },
+    {
+      "id": "ad5cbf34e8233ddf",
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "disclosed_at": "2026-12-28T15:00:00+00:00",
+      "organization": "ガーデン",
+      "incident_type": "data leak",
+      "incident_categories": [
+        "data leak",
+        "unauthorized access"
+      ],
+      "potential_records": 2342,
+      "confidence": "high",
+      "confidence_score": 90,
+      "related": [
+        {
+          "incident_id": "a45c31a1957a9c4b",
+          "relationship": "affected_by",
+          "evidence_url": "https://rocket-boys.co.jp/security-measures-lab/garden-myrefer-mytalent-crm-2342-20261229/",
+          "evidence_urls": [
+            "https://rocket-boys.co.jp/security-measures-lab/garden-myrefer-mytalent-crm-2342-20261229/"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "合同会社ロケットボーイズ",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/garden-myrefer-mytalent-crm-2342-20261229/"
+        }
+      ],
+      "affected_system": null,
+      "date_basis": "discovery",
+      "affected_service": "MyRefer",
+      "service_aliases": [],
+      "added_at": "2027-01-02T07:14:36+00:00",
+      "updated_at": "2027-01-02T07:14:36+00:00"
     },
     {
       "id": "ed6b2bdc0ad749e2",
